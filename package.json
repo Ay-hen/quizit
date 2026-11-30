@@ -1,0 +1,17 @@
+{
+  "name": "qcm-morocco",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev:api": "npm run dev --workspace=apps/api",
+    "dev:web": "npm run dev --workspace=apps/web",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  }
+}

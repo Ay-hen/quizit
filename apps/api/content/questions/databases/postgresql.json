@@ -1,0 +1,355 @@
+{
+  "category": "databases",
+  "subcategory": "postgresql",
+  "questions": [
+    {
+      "code": "PGS-001",
+      "difficulty": "easy",
+      "tags": [
+        "postgresql",
+        "basics"
+      ],
+      "text": {
+        "fr": "PostgreSQL est…",
+        "en": "PostgreSQL is…"
+      },
+      "options": [
+        {
+          "fr": "un langage de programmation compilé",
+          "en": "a compiled programming language"
+        },
+        {
+          "fr": "un SGBD relationnel open source de type objet-relationnel",
+          "en": "an open-source object-relational DBMS"
+        },
+        {
+          "fr": "un système d'exploitation",
+          "en": "an operating system"
+        },
+        {
+          "fr": "un navigateur web",
+          "en": "a web browser"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "PostgreSQL est réputé pour sa conformité SQL, son extensibilité et ses types avancés (JSONB, tableaux, géométrie).",
+        "en": "PostgreSQL is known for SQL compliance, extensibility and advanced types (JSONB, arrays, geometry)."
+      }
+    },
+    {
+      "code": "PGS-002",
+      "difficulty": "medium",
+      "tags": [
+        "serial",
+        "identity"
+      ],
+      "text": {
+        "fr": "Quel type PostgreSQL crée classiquement une colonne entière auto-incrémentée ?",
+        "en": "Which PostgreSQL type classically creates an auto-incrementing integer column?"
+      },
+      "options": [
+        {
+          "fr": "ROWNUM",
+          "en": "ROWNUM"
+        },
+        {
+          "fr": "AUTO_INCREMENT",
+          "en": "AUTO_INCREMENT"
+        },
+        {
+          "fr": "SERIAL",
+          "en": "SERIAL"
+        },
+        {
+          "fr": "COUNTER",
+          "en": "COUNTER"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "SERIAL crée une séquence associée ; la forme moderne est `GENERATED ALWAYS AS IDENTITY`. AUTO_INCREMENT est propre à MySQL.",
+        "en": "SERIAL creates an associated sequence; the modern form is `GENERATED ALWAYS AS IDENTITY`. AUTO_INCREMENT is MySQL-specific."
+      }
+    },
+    {
+      "code": "PGS-003",
+      "difficulty": "medium",
+      "tags": [
+        "jsonb"
+      ],
+      "text": {
+        "fr": "Quel est l'avantage du type JSONB par rapport à JSON dans PostgreSQL ?",
+        "en": "What is the advantage of the JSONB type over JSON in PostgreSQL?"
+      },
+      "options": [
+        {
+          "fr": "Il n'accepte que des nombres",
+          "en": "It only accepts numbers"
+        },
+        {
+          "fr": "Il interdit les clés imbriquées",
+          "en": "It forbids nested keys"
+        },
+        {
+          "fr": "Il est toujours plus lent",
+          "en": "It is always slower"
+        },
+        {
+          "fr": "Stockage binaire décomposé, plus rapide à interroger et indexable (par exemple avec GIN)",
+          "en": "Decomposed binary storage, faster to query and indexable (for example with GIN)"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "JSONB ne conserve ni les espaces ni l'ordre des clés, mais autorise des opérateurs puissants (@>, ->>) et des index.",
+        "en": "JSONB keeps neither whitespace nor key order, but allows powerful operators (@>, ->>) and indexes."
+      }
+    },
+    {
+      "code": "PGS-004",
+      "difficulty": "medium",
+      "tags": [
+        "psql",
+        "commands"
+      ],
+      "text": {
+        "fr": "Quelle méta-commande psql liste les tables de la base courante ?",
+        "en": "Which psql meta-command lists the tables of the current database?"
+      },
+      "options": [
+        {
+          "fr": "\\dt",
+          "en": "\\dt"
+        },
+        {
+          "fr": "\\q",
+          "en": "\\q"
+        },
+        {
+          "fr": "\\c",
+          "en": "\\c"
+        },
+        {
+          "fr": "\\h",
+          "en": "\\h"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "\\dt liste les tables ; \\q quitte psql, \\c change de base et \\h affiche l'aide SQL.",
+        "en": "\\dt lists tables; \\q quits psql, \\c switches database and \\h shows SQL help."
+      }
+    },
+    {
+      "code": "PGS-005",
+      "difficulty": "medium",
+      "tags": [
+        "vacuum",
+        "mvcc"
+      ],
+      "text": {
+        "fr": "À quoi sert la commande VACUUM dans PostgreSQL ?",
+        "en": "What is the VACUUM command used for in PostgreSQL?"
+      },
+      "options": [
+        {
+          "fr": "Supprimer la base de données",
+          "en": "Deleting the database"
+        },
+        {
+          "fr": "Récupérer l'espace occupé par les versions mortes de lignes laissées par le MVCC",
+          "en": "Reclaiming space taken by dead row versions left by MVCC"
+        },
+        {
+          "fr": "Créer une sauvegarde complète",
+          "en": "Creating a full backup"
+        },
+        {
+          "fr": "Chiffrer les tables",
+          "en": "Encrypting tables"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Avec le MVCC, un UPDATE ou DELETE laisse d'anciennes versions ; VACUUM (et l'autovacuum) les nettoie pour éviter le gonflement des tables.",
+        "en": "With MVCC, an UPDATE or DELETE leaves old versions; VACUUM (and autovacuum) cleans them to prevent table bloat."
+      }
+    },
+    {
+      "code": "PGS-006",
+      "difficulty": "hard",
+      "tags": [
+        "isolation",
+        "default"
+      ],
+      "text": {
+        "fr": "Quel est le niveau d'isolation par défaut dans PostgreSQL ?",
+        "en": "What is the default isolation level in PostgreSQL?"
+      },
+      "options": [
+        {
+          "fr": "REPEATABLE READ",
+          "en": "REPEATABLE READ"
+        },
+        {
+          "fr": "SERIALIZABLE",
+          "en": "SERIALIZABLE"
+        },
+        {
+          "fr": "READ COMMITTED",
+          "en": "READ COMMITTED"
+        },
+        {
+          "fr": "READ UNCOMMITTED",
+          "en": "READ UNCOMMITTED"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "PostgreSQL utilise READ COMMITTED par défaut ; READ UNCOMMITTED y est traité comme READ COMMITTED.",
+        "en": "PostgreSQL uses READ COMMITTED by default; READ UNCOMMITTED is treated there as READ COMMITTED."
+      }
+    },
+    {
+      "code": "PGS-007",
+      "difficulty": "medium",
+      "tags": [
+        "returning",
+        "sql"
+      ],
+      "text": {
+        "fr": "Quelle clause PostgreSQL permet de récupérer les lignes affectées par un INSERT, UPDATE ou DELETE ?",
+        "en": "Which PostgreSQL clause returns the rows affected by an INSERT, UPDATE or DELETE?"
+      },
+      "options": [
+        {
+          "fr": "FETCH ALL",
+          "en": "FETCH ALL"
+        },
+        {
+          "fr": "SHOW ROWS",
+          "en": "SHOW ROWS"
+        },
+        {
+          "fr": "OUTPUT INTO",
+          "en": "OUTPUT INTO"
+        },
+        {
+          "fr": "RETURNING",
+          "en": "RETURNING"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Exemple : `INSERT INTO t(nom) VALUES ('a') RETURNING id;` renvoie directement l'identifiant généré.",
+        "en": "Example: `INSERT INTO t(name) VALUES ('a') RETURNING id;` directly returns the generated identifier."
+      }
+    },
+    {
+      "code": "PGS-008",
+      "difficulty": "medium",
+      "tags": [
+        "cte",
+        "recursive"
+      ],
+      "text": {
+        "fr": "À quoi sert `WITH RECURSIVE` en SQL ?",
+        "en": "What is `WITH RECURSIVE` used for in SQL?"
+      },
+      "options": [
+        {
+          "fr": "Parcourir des données hiérarchiques ou des graphes, comme une arborescence employé-manager",
+          "en": "Traversing hierarchical data or graphs, such as an employee-manager tree"
+        },
+        {
+          "fr": "Supprimer toutes les tables",
+          "en": "Dropping all tables"
+        },
+        {
+          "fr": "Créer un index récursif",
+          "en": "Creating a recursive index"
+        },
+        {
+          "fr": "Chiffrer une colonne",
+          "en": "Encrypting a column"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Une expression de table commune récursive se compose d'une partie d'ancrage et d'une partie récursive jointe à elle-même jusqu'à épuisement.",
+        "en": "A recursive common table expression consists of an anchor part and a recursive part joined to itself until exhausted."
+      }
+    },
+    {
+      "code": "PGS-009",
+      "difficulty": "hard",
+      "tags": [
+        "gin",
+        "index"
+      ],
+      "text": {
+        "fr": "Pour quels types de données ou de recherches l'index GIN est-il particulièrement adapté dans PostgreSQL ?",
+        "en": "For which data types or searches is the GIN index particularly suited in PostgreSQL?"
+      },
+      "options": [
+        {
+          "fr": "Uniquement les entiers triés",
+          "en": "Only sorted integers"
+        },
+        {
+          "fr": "Le plein texte, les tableaux et les recherches de contenu dans JSONB",
+          "en": "Full-text search, arrays and content searches in JSONB"
+        },
+        {
+          "fr": "Aucun type particulier",
+          "en": "No particular type"
+        },
+        {
+          "fr": "Uniquement les clés primaires",
+          "en": "Only primary keys"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "GIN (Generalized Inverted Index) indexe les éléments composant une valeur, ce qui convient aux valeurs multi-éléments.",
+        "en": "GIN (Generalized Inverted Index) indexes the elements making up a value, suiting multi-element values."
+      }
+    },
+    {
+      "code": "PGS-010",
+      "difficulty": "easy",
+      "tags": [
+        "port",
+        "basics"
+      ],
+      "text": {
+        "fr": "Quel est le port TCP par défaut de PostgreSQL ?",
+        "en": "What is PostgreSQL's default TCP port?"
+      },
+      "options": [
+        {
+          "fr": "3306",
+          "en": "3306"
+        },
+        {
+          "fr": "1433",
+          "en": "1433"
+        },
+        {
+          "fr": "5432",
+          "en": "5432"
+        },
+        {
+          "fr": "27017",
+          "en": "27017"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "5432 pour PostgreSQL, 3306 pour MySQL, 1433 pour SQL Server et 27017 pour MongoDB.",
+        "en": "5432 for PostgreSQL, 3306 for MySQL, 1433 for SQL Server and 27017 for MongoDB."
+      }
+    }
+  ]
+}

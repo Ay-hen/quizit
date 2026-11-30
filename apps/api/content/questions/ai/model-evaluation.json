@@ -1,0 +1,281 @@
+{
+  "category": "ai",
+  "subcategory": "model-evaluation",
+  "questions": [
+    {
+      "code": "EVL-001",
+      "difficulty": "easy",
+      "tags": [
+        "accuracy"
+      ],
+      "text": {
+        "fr": "Comment se calcule l'exactitude (accuracy) d'un classifieur ?",
+        "en": "How is a classifier's accuracy calculated?"
+      },
+      "options": [
+        {
+          "fr": "Vrais positifs ÷ faux négatifs",
+          "en": "True positives ÷ false negatives"
+        },
+        {
+          "fr": "Faux positifs ÷ nombre total",
+          "en": "False positives ÷ total"
+        },
+        {
+          "fr": "Nombre de classes ÷ nombre de lignes",
+          "en": "Number of classes ÷ number of rows"
+        },
+        {
+          "fr": "Prédictions correctes ÷ nombre total de prédictions",
+          "en": "Correct predictions ÷ total number of predictions"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Accuracy = (TP + TN) / (TP + TN + FP + FN).",
+        "en": "Accuracy = (TP + TN) / (TP + TN + FP + FN)."
+      }
+    },
+    {
+      "code": "EVL-002",
+      "difficulty": "medium",
+      "tags": [
+        "precision"
+      ],
+      "text": {
+        "fr": "Quelle est la formule de la précision (precision) ?",
+        "en": "What is the formula for precision?"
+      },
+      "options": [
+        {
+          "fr": "TP / (TP + FP)",
+          "en": "TP / (TP + FP)"
+        },
+        {
+          "fr": "TN / (TN + FP)",
+          "en": "TN / (TN + FP)"
+        },
+        {
+          "fr": "TP / (TP + FN)",
+          "en": "TP / (TP + FN)"
+        },
+        {
+          "fr": "(TP + TN) / total",
+          "en": "(TP + TN) / total"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "La précision mesure la part de vrais positifs parmi les prédictions positives.",
+        "en": "Precision measures the share of true positives among positive predictions."
+      }
+    },
+    {
+      "code": "EVL-003",
+      "difficulty": "medium",
+      "tags": [
+        "recall"
+      ],
+      "text": {
+        "fr": "Quelle est la formule du rappel (recall, sensibilité) ?",
+        "en": "What is the formula for recall (sensitivity)?"
+      },
+      "options": [
+        {
+          "fr": "FP / (FP + TN)",
+          "en": "FP / (FP + TN)"
+        },
+        {
+          "fr": "TP / (TP + FN)",
+          "en": "TP / (TP + FN)"
+        },
+        {
+          "fr": "TP / (TP + FP)",
+          "en": "TP / (TP + FP)"
+        },
+        {
+          "fr": "TN / (TN + FN)",
+          "en": "TN / (TN + FN)"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Le rappel mesure la part des vrais positifs effectivement retrouvés parmi tous les positifs réels.",
+        "en": "Recall measures the share of actual positives that are retrieved."
+      }
+    },
+    {
+      "code": "EVL-004",
+      "difficulty": "hard",
+      "tags": [
+        "confusion-matrix",
+        "calculation"
+      ],
+      "text": {
+        "fr": "Une matrice de confusion donne TP = 40, FP = 10, FN = 20, TN = 30. Quel est le rappel ?",
+        "en": "A confusion matrix gives TP = 40, FP = 10, FN = 20, TN = 30. What is the recall?"
+      },
+      "options": [
+        {
+          "fr": "0,70",
+          "en": "0.70"
+        },
+        {
+          "fr": "0,50",
+          "en": "0.50"
+        },
+        {
+          "fr": "≈ 0,67",
+          "en": "≈ 0.67"
+        },
+        {
+          "fr": "0,80",
+          "en": "0.80"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Rappel = 40 / (40 + 20) = 0,67. La précision vaut 40/50 = 0,80 et l'exactitude (40 + 30)/100 = 0,70.",
+        "en": "Recall = 40 / (40 + 20) = 0.67. Precision is 40/50 = 0.80 and accuracy is (40 + 30)/100 = 0.70."
+      }
+    },
+    {
+      "code": "EVL-005",
+      "difficulty": "medium",
+      "tags": [
+        "f1-score"
+      ],
+      "text": {
+        "fr": "Que représente le score F1 ?",
+        "en": "What does the F1 score represent?"
+      },
+      "options": [
+        {
+          "fr": "La somme de tous les faux positifs",
+          "en": "The sum of all false positives"
+        },
+        {
+          "fr": "Le nombre de classes du problème",
+          "en": "The number of classes in the problem"
+        },
+        {
+          "fr": "Le temps d'entraînement",
+          "en": "The training time"
+        },
+        {
+          "fr": "La moyenne harmonique de la précision et du rappel",
+          "en": "The harmonic mean of precision and recall"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "F1 = 2·P·R / (P + R) ; elle pénalise un déséquilibre entre les deux mesures.",
+        "en": "F1 = 2·P·R / (P + R); it penalizes an imbalance between the two measures."
+      }
+    },
+    {
+      "code": "EVL-006",
+      "difficulty": "hard",
+      "tags": [
+        "imbalanced",
+        "accuracy"
+      ],
+      "text": {
+        "fr": "Sur un jeu de données où 99 % des exemples sont négatifs, un modèle prédisant toujours « négatif » obtient 99 % d'exactitude. Que conclure ?",
+        "en": "On a dataset where 99% of examples are negative, a model that always predicts \"negative\" gets 99% accuracy. What can be concluded?"
+      },
+      "options": [
+        {
+          "fr": "L'exactitude est trompeuse : le rappel sur la classe positive est nul, il faut d'autres métriques",
+          "en": "Accuracy is misleading: recall on the positive class is zero, other metrics are needed"
+        },
+        {
+          "fr": "Le rappel vaut 99 %",
+          "en": "Recall is 99%"
+        },
+        {
+          "fr": "Le modèle est parfait",
+          "en": "The model is perfect"
+        },
+        {
+          "fr": "Le jeu de données est inutilisable",
+          "en": "The dataset is unusable"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Pour détecter par exemple une fraude rare, on privilégie rappel, précision, F1 ou AUC-PR plutôt que l'exactitude seule.",
+        "en": "To detect, for example, rare fraud, recall, precision, F1 or AUC-PR are preferred over accuracy alone."
+      }
+    },
+    {
+      "code": "EVL-007",
+      "difficulty": "medium",
+      "tags": [
+        "confusion-matrix"
+      ],
+      "text": {
+        "fr": "Que contient une matrice de confusion pour un classifieur binaire ?",
+        "en": "What does a confusion matrix contain for a binary classifier?"
+      },
+      "options": [
+        {
+          "fr": "Les temps d'exécution",
+          "en": "The execution times"
+        },
+        {
+          "fr": "Les effectifs de vrais positifs, faux positifs, vrais négatifs et faux négatifs",
+          "en": "The counts of true positives, false positives, true negatives and false negatives"
+        },
+        {
+          "fr": "Les noms des colonnes",
+          "en": "The column names"
+        },
+        {
+          "fr": "Les poids du modèle",
+          "en": "The model's weights"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Elle compare les classes réelles aux classes prédites et sert de base à toutes les métriques.",
+        "en": "It compares actual classes to predicted classes and underlies all metrics."
+      }
+    },
+    {
+      "code": "EVL-008",
+      "difficulty": "medium",
+      "tags": [
+        "roc",
+        "auc"
+      ],
+      "text": {
+        "fr": "Que représentent la courbe ROC et l'AUC ?",
+        "en": "What do the ROC curve and AUC represent?"
+      },
+      "options": [
+        {
+          "fr": "Le nombre de classes en fonction des lignes",
+          "en": "Number of classes against rows"
+        },
+        {
+          "fr": "Le coût du matériel",
+          "en": "Hardware cost"
+        },
+        {
+          "fr": "Le taux de vrais positifs en fonction du taux de faux positifs ; l'AUC mesure la capacité de séparation, 0,5 correspondant au hasard",
+          "en": "The true positive rate against the false positive rate; AUC measures separability, with 0.5 equal to random"
+        },
+        {
+          "fr": "Le temps en fonction de la mémoire",
+          "en": "Time against memory"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Un AUC de 1 indique une séparation parfaite ; il est indépendant du seuil de décision choisi.",
+        "en": "An AUC of 1 indicates perfect separation; it is independent of the chosen decision threshold."
+      }
+    }
+  ]
+}

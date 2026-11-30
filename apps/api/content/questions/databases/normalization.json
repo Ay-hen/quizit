@@ -1,0 +1,704 @@
+{
+  "category": "databases",
+  "subcategory": "normalization",
+  "questions": [
+    {
+      "code": "NRM-001",
+      "difficulty": "easy",
+      "tags": [
+        "1nf"
+      ],
+      "text": {
+        "fr": "Quelle condition caractérise la première forme normale (1NF) ?",
+        "en": "Which condition characterizes first normal form (1NF)?"
+      },
+      "options": [
+        {
+          "fr": "Il n'existe aucune dépendance transitive",
+          "en": "There are no transitive dependencies"
+        },
+        {
+          "fr": "Tous les attributs sont atomiques, sans groupes répétitifs",
+          "en": "All attributes are atomic, with no repeating groups"
+        },
+        {
+          "fr": "La table n'a pas de clé primaire",
+          "en": "The table has no primary key"
+        },
+        {
+          "fr": "Tout déterminant est une clé candidate",
+          "en": "Every determinant is a candidate key"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "La 1NF exige des valeurs indivisibles dans chaque cellule : pas de listes ni de colonnes répétées comme tel1, tel2, tel3.",
+        "en": "1NF requires indivisible values in each cell: no lists or repeated columns such as tel1, tel2, tel3."
+      }
+    },
+    {
+      "code": "NRM-002",
+      "difficulty": "easy",
+      "tags": [
+        "primary-key"
+      ],
+      "text": {
+        "fr": "Quel est le rôle d'une clé primaire ?",
+        "en": "What is the role of a primary key?"
+      },
+      "options": [
+        {
+          "fr": "Chiffrer les valeurs de la table",
+          "en": "Encrypting the table's values"
+        },
+        {
+          "fr": "Autoriser des doublons de lignes",
+          "en": "Allowing duplicate rows"
+        },
+        {
+          "fr": "Identifier de façon unique chaque ligne de la table",
+          "en": "Uniquely identifying each row of the table"
+        },
+        {
+          "fr": "Trier la table par ordre alphabétique",
+          "en": "Sorting the table alphabetically"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "La clé primaire est unique et non nulle ; elle sert aussi de cible aux clés étrangères.",
+        "en": "A primary key is unique and non-null; it is also the target of foreign keys."
+      }
+    },
+    {
+      "code": "NRM-003",
+      "difficulty": "medium",
+      "tags": [
+        "2nf",
+        "partial-dependency"
+      ],
+      "text": {
+        "fr": "Qu'exige la deuxième forme normale (2NF) en plus de la 1NF ?",
+        "en": "What does second normal form (2NF) require in addition to 1NF?"
+      },
+      "options": [
+        {
+          "fr": "Toute colonne est indexée",
+          "en": "Every column is indexed"
+        },
+        {
+          "fr": "La table contient au plus 2 colonnes",
+          "en": "The table has at most 2 columns"
+        },
+        {
+          "fr": "Aucun attribut non-clé ne dépend d'un autre attribut non-clé",
+          "en": "No non-key attribute depends on another non-key attribute"
+        },
+        {
+          "fr": "Aucun attribut non-clé ne dépend d'une partie seulement de la clé composée",
+          "en": "No non-key attribute depends on only part of a composite key"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "La 2NF supprime les dépendances partielles ; elle ne concerne que les tables à clé composée. La dépendance entre attributs non-clés relève de la 3NF.",
+        "en": "2NF removes partial dependencies; it only concerns tables with a composite key. Dependencies between non-key attributes belong to 3NF."
+      }
+    },
+    {
+      "code": "NRM-004",
+      "difficulty": "medium",
+      "tags": [
+        "3nf",
+        "transitive"
+      ],
+      "text": {
+        "fr": "Qu'exige la troisième forme normale (3NF) en plus de la 2NF ?",
+        "en": "What does third normal form (3NF) require in addition to 2NF?"
+      },
+      "options": [
+        {
+          "fr": "Aucune dépendance transitive entre un attribut non-clé et la clé",
+          "en": "No transitive dependency of a non-key attribute on the key"
+        },
+        {
+          "fr": "Une seule table dans la base",
+          "en": "Only one table in the database"
+        },
+        {
+          "fr": "Aucune clé étrangère",
+          "en": "No foreign keys"
+        },
+        {
+          "fr": "Aucune valeur nulle",
+          "en": "No null values"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Un attribut non-clé doit dépendre directement de la clé, et non d'un autre attribut non-clé : « la clé, toute la clé, rien que la clé ».",
+        "en": "A non-key attribute must depend directly on the key, not on another non-key attribute: \"the key, the whole key, nothing but the key\"."
+      }
+    },
+    {
+      "code": "NRM-005",
+      "difficulty": "medium",
+      "tags": [
+        "bcnf"
+      ],
+      "text": {
+        "fr": "Quelle est la condition de la forme normale de Boyce-Codd (BCNF) ?",
+        "en": "What is the condition of Boyce-Codd normal form (BCNF)?"
+      },
+      "options": [
+        {
+          "fr": "Les valeurs doivent être numériques",
+          "en": "Values must be numeric"
+        },
+        {
+          "fr": "Pour toute dépendance fonctionnelle non triviale X → Y, X est une clé candidate (surclé)",
+          "en": "For every non-trivial functional dependency X → Y, X is a candidate key (superkey)"
+        },
+        {
+          "fr": "Aucune clé étrangère n'est permise",
+          "en": "No foreign key is allowed"
+        },
+        {
+          "fr": "Toute table possède exactement deux colonnes",
+          "en": "Every table has exactly two columns"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "BCNF est plus stricte que 3NF : tout déterminant doit être une clé candidate.",
+        "en": "BCNF is stricter than 3NF: every determinant must be a candidate key."
+      }
+    },
+    {
+      "code": "NRM-006",
+      "difficulty": "medium",
+      "tags": [
+        "functional-dependency"
+      ],
+      "text": {
+        "fr": "Que signifie la dépendance fonctionnelle A → B ?",
+        "en": "What does the functional dependency A → B mean?"
+      },
+      "options": [
+        {
+          "fr": "B est une clé étrangère de A",
+          "en": "B is a foreign key of A"
+        },
+        {
+          "fr": "A et B sont toujours égaux",
+          "en": "A and B are always equal"
+        },
+        {
+          "fr": "Chaque valeur de A détermine une seule valeur de B",
+          "en": "Each value of A determines a single value of B"
+        },
+        {
+          "fr": "Chaque valeur de B détermine une seule valeur de A",
+          "en": "Each value of B determines a single value of A"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Si deux lignes ont la même valeur de A, elles ont forcément la même valeur de B. La réciproque n'est pas implicite.",
+        "en": "If two rows have the same value of A, they necessarily have the same value of B. The converse is not implied."
+      }
+    },
+    {
+      "code": "NRM-007",
+      "difficulty": "hard",
+      "tags": [
+        "candidate-key",
+        "closure"
+      ],
+      "text": {
+        "fr": "Soit R(A, B, C, D) avec les dépendances A → B et B → C. Quelle est la clé candidate de R ?",
+        "en": "Let R(A, B, C, D) have the dependencies A → B and B → C. What is the candidate key of R?"
+      },
+      "options": [
+        {
+          "fr": "{A}",
+          "en": "{A}"
+        },
+        {
+          "fr": "{C, D}",
+          "en": "{C, D}"
+        },
+        {
+          "fr": "{B, D}",
+          "en": "{B, D}"
+        },
+        {
+          "fr": "{A, D}",
+          "en": "{A, D}"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "La fermeture de {A, D} est {A, B, C, D} (A → B → C, et D est inclus), tandis que D n'est déterminé par aucun autre attribut : il doit faire partie de la clé. {A} seul ne détermine pas D.",
+        "en": "The closure of {A, D} is {A, B, C, D} (A → B → C, and D is included), while D is determined by no other attribute: it must be part of the key. {A} alone does not determine D."
+      }
+    },
+    {
+      "code": "NRM-008",
+      "difficulty": "hard",
+      "tags": [
+        "normal-forms",
+        "analysis"
+      ],
+      "text": {
+        "fr": "R(A, B, C) a pour seule clé candidate A, avec les dépendances A → B et B → C. Quelle est la forme normale la plus élevée respectée ?",
+        "en": "R(A, B, C) has A as its only candidate key, with dependencies A → B and B → C. What is the highest normal form satisfied?"
+      },
+      "options": [
+        {
+          "fr": "2NF",
+          "en": "2NF"
+        },
+        {
+          "fr": "3NF",
+          "en": "3NF"
+        },
+        {
+          "fr": "BCNF",
+          "en": "BCNF"
+        },
+        {
+          "fr": "1NF seulement",
+          "en": "1NF only"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "La clé étant simple, il n'y a pas de dépendance partielle : 2NF est respectée. Mais B → C est une dépendance transitive (A → B → C) avec B non-clé : la 3NF est violée.",
+        "en": "Since the key is simple, there are no partial dependencies: 2NF holds. But B → C is a transitive dependency (A → B → C) with B non-key: 3NF is violated."
+      }
+    },
+    {
+      "code": "NRM-009",
+      "difficulty": "medium",
+      "tags": [
+        "anomalies",
+        "redundancy"
+      ],
+      "text": {
+        "fr": "Quelle anomalie une table non normalisée peut-elle provoquer ?",
+        "en": "Which anomaly can an unnormalized table cause?"
+      },
+      "options": [
+        {
+          "fr": "Une réduction garantie de l'espace disque",
+          "en": "A guaranteed reduction in disk space"
+        },
+        {
+          "fr": "Des incohérences lors d'une mise à jour, car une même information est répétée dans plusieurs lignes",
+          "en": "Inconsistencies during an update, because the same information is repeated in several rows"
+        },
+        {
+          "fr": "Une accélération systématique des requêtes",
+          "en": "A systematic speedup of queries"
+        },
+        {
+          "fr": "La disparition des clés primaires",
+          "en": "The disappearance of primary keys"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "La redondance expose aux anomalies de mise à jour, d'insertion et de suppression, que la normalisation vise à éliminer.",
+        "en": "Redundancy exposes tables to update, insertion and deletion anomalies, which normalization aims to eliminate."
+      }
+    },
+    {
+      "code": "NRM-010",
+      "difficulty": "medium",
+      "tags": [
+        "denormalization",
+        "performance"
+      ],
+      "text": {
+        "fr": "Pourquoi dénormalise-t-on parfois une base de données ?",
+        "en": "Why is a database sometimes denormalized?"
+      },
+      "options": [
+        {
+          "fr": "Pour respecter la 1NF",
+          "en": "To comply with 1NF"
+        },
+        {
+          "fr": "Pour éviter de sauvegarder les données",
+          "en": "To avoid backing up data"
+        },
+        {
+          "fr": "Pour améliorer les performances de lecture en réduisant les jointures, au prix d'une redondance",
+          "en": "To improve read performance by reducing joins, at the cost of redundancy"
+        },
+        {
+          "fr": "Pour supprimer toute clé primaire",
+          "en": "To remove all primary keys"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "La dénormalisation est un choix de conception, fréquent en entrepôt de données, qui accepte de la redondance pour accélérer les requêtes.",
+        "en": "Denormalization is a design choice, common in data warehouses, that accepts redundancy to speed up queries."
+      }
+    },
+    {
+      "code": "NRM-011",
+      "difficulty": "hard",
+      "tags": [
+        "armstrong",
+        "axioms"
+      ],
+      "text": {
+        "fr": "Lequel de ces éléments n'est PAS un axiome d'Armstrong ?",
+        "en": "Which of these is NOT an Armstrong axiom?"
+      },
+      "options": [
+        {
+          "fr": "L'augmentation",
+          "en": "Augmentation"
+        },
+        {
+          "fr": "La transitivité",
+          "en": "Transitivity"
+        },
+        {
+          "fr": "La réflexivité",
+          "en": "Reflexivity"
+        },
+        {
+          "fr": "La commutativité",
+          "en": "Commutativity"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Les axiomes d'Armstrong sont la réflexivité, l'augmentation et la transitivité ; ils permettent de déduire toutes les dépendances fonctionnelles impliquées par un ensemble donné.",
+        "en": "Armstrong's axioms are reflexivity, augmentation and transitivity; they allow deriving all functional dependencies implied by a given set."
+      }
+    },
+    {
+      "code": "NRM-012",
+      "difficulty": "medium",
+      "tags": [
+        "lossless",
+        "decomposition"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'une décomposition sans perte (lossless) ?",
+        "en": "What is a lossless decomposition?"
+      },
+      "options": [
+        {
+          "fr": "Une décomposition dont la jointure des relations obtenues reconstitue exactement la relation d'origine",
+          "en": "A decomposition whose join of the resulting relations exactly reconstructs the original relation"
+        },
+        {
+          "fr": "Une décomposition qui supprime des lignes",
+          "en": "A decomposition that deletes rows"
+        },
+        {
+          "fr": "Une décomposition qui ajoute des lignes parasites",
+          "en": "A decomposition that adds spurious rows"
+        },
+        {
+          "fr": "Une décomposition sans clé primaire",
+          "en": "A decomposition without a primary key"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Une décomposition à perte, une fois rejointe, peut produire des tuples parasites absents de l'original, donc de l'information fausse.",
+        "en": "A lossy decomposition, when rejoined, can produce spurious tuples absent from the original, i.e. false information."
+      }
+    },
+    {
+      "code": "NRM-013",
+      "difficulty": "hard",
+      "tags": [
+        "lossless",
+        "decomposition"
+      ],
+      "text": {
+        "fr": "Soit R(A, B, C) avec la dépendance A → B. Quelle décomposition est sans perte ?",
+        "en": "Let R(A, B, C) have the dependency A → B. Which decomposition is lossless?"
+      },
+      "options": [
+        {
+          "fr": "R1(B, C) et R2(A)",
+          "en": "R1(B, C) and R2(A)"
+        },
+        {
+          "fr": "R1(A, B) et R2(A, C)",
+          "en": "R1(A, B) and R2(A, C)"
+        },
+        {
+          "fr": "R1(A, B) et R2(B, C)",
+          "en": "R1(A, B) and R2(B, C)"
+        },
+        {
+          "fr": "R1(A) , R2(B) et R3(C)",
+          "en": "R1(A), R2(B) and R3(C)"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "L'attribut commun A est une clé de R1(A, B) puisque A → B, donc la jointure sur A reconstitue R. Avec B comme attribut commun, B ne détermine ni A ni C : la jointure peut créer des lignes parasites.",
+        "en": "The common attribute A is a key of R1(A, B) since A → B, so joining on A reconstructs R. With B as the common attribute, B determines neither A nor C: the join may create spurious rows."
+      }
+    },
+    {
+      "code": "NRM-014",
+      "difficulty": "medium",
+      "tags": [
+        "1nf",
+        "repeating-groups"
+      ],
+      "text": {
+        "fr": "La table Etudiant(id, nom, cours1, cours2, cours3) viole quelle forme normale ?",
+        "en": "Which normal form does the table Student(id, name, course1, course2, course3) violate?"
+      },
+      "options": [
+        {
+          "fr": "La BCNF seulement",
+          "en": "BCNF only"
+        },
+        {
+          "fr": "Aucune forme normale",
+          "en": "No normal form"
+        },
+        {
+          "fr": "La 1NF, à cause du groupe répétitif de colonnes",
+          "en": "1NF, because of the repeating group of columns"
+        },
+        {
+          "fr": "La 3NF seulement",
+          "en": "3NF only"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Les colonnes cours1, cours2, cours3 forment un groupe répétitif ; on crée une table Inscription(id_etudiant, id_cours).",
+        "en": "The columns course1, course2, course3 form a repeating group; a table Enrollment(student_id, course_id) is created."
+      }
+    },
+    {
+      "code": "NRM-015",
+      "difficulty": "medium",
+      "tags": [
+        "3nf",
+        "transitive"
+      ],
+      "text": {
+        "fr": "Dans Employe(emp_id, dept_id, dept_nom), emp_id est la clé et dept_id → dept_nom. Quel problème cela pose-t-il ?",
+        "en": "In Employee(emp_id, dept_id, dept_name), emp_id is the key and dept_id → dept_name. What problem does this cause?"
+      },
+      "options": [
+        {
+          "fr": "Une violation de la 1NF",
+          "en": "A 1NF violation"
+        },
+        {
+          "fr": "Une dépendance partielle qui viole la 2NF",
+          "en": "A partial dependency violating 2NF"
+        },
+        {
+          "fr": "Aucun problème",
+          "en": "No problem"
+        },
+        {
+          "fr": "Une dépendance transitive qui viole la 3NF : dept_nom doit aller dans une table Departement",
+          "en": "A transitive dependency violating 3NF: dept_name belongs in a Department table"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "emp_id → dept_id → dept_nom : le nom du département dépend d'un attribut non-clé, d'où une redondance. On sépare Employe(emp_id, dept_id) et Departement(dept_id, dept_nom).",
+        "en": "emp_id → dept_id → dept_name: the department name depends on a non-key attribute, causing redundancy. Split into Employee(emp_id, dept_id) and Department(dept_id, dept_name)."
+      }
+    },
+    {
+      "code": "NRM-016",
+      "difficulty": "medium",
+      "tags": [
+        "2nf",
+        "partial-dependency"
+      ],
+      "text": {
+        "fr": "Dans LigneCommande(id_commande, id_produit, nom_produit, quantite) avec la clé (id_commande, id_produit), quel problème apparaît ?",
+        "en": "In OrderLine(order_id, product_id, product_name, quantity) with key (order_id, product_id), what problem appears?"
+      },
+      "options": [
+        {
+          "fr": "nom_produit dépend uniquement de id_produit : dépendance partielle, violation de la 2NF",
+          "en": "product_name depends only on product_id: a partial dependency violating 2NF"
+        },
+        {
+          "fr": "La table viole la 1NF",
+          "en": "The table violates 1NF"
+        },
+        {
+          "fr": "quantite dépend de nom_produit",
+          "en": "quantity depends on product_name"
+        },
+        {
+          "fr": "Aucun problème",
+          "en": "No problem"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Un attribut qui dépend d'une partie de la clé composée est répété pour chaque commande du même produit ; il doit être déplacé dans une table Produit.",
+        "en": "An attribute depending on part of the composite key is repeated for every order of the same product; it should move to a Product table."
+      }
+    },
+    {
+      "code": "NRM-017",
+      "difficulty": "easy",
+      "tags": [
+        "foreign-key",
+        "integrity"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'une clé étrangère ?",
+        "en": "What is a foreign key?"
+      },
+      "options": [
+        {
+          "fr": "Une clé de chiffrement venant d'un autre pays",
+          "en": "An encryption key from another country"
+        },
+        {
+          "fr": "Un attribut qui référence la clé primaire d'une autre table pour garantir l'intégrité référentielle",
+          "en": "An attribute referencing another table's primary key to ensure referential integrity"
+        },
+        {
+          "fr": "Un index automatique sur toutes les colonnes",
+          "en": "An automatic index on all columns"
+        },
+        {
+          "fr": "Un mot de passe de base de données",
+          "en": "A database password"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Elle interdit de référencer une ligne inexistante et peut propager suppression ou mise à jour (CASCADE).",
+        "en": "It prevents referencing a non-existent row and can propagate deletion or update (CASCADE)."
+      }
+    },
+    {
+      "code": "NRM-018",
+      "difficulty": "medium",
+      "tags": [
+        "4nf",
+        "mvd"
+      ],
+      "text": {
+        "fr": "Quelle forme normale traite les dépendances multivaluées ?",
+        "en": "Which normal form deals with multivalued dependencies?"
+      },
+      "options": [
+        {
+          "fr": "La 1NF",
+          "en": "1NF"
+        },
+        {
+          "fr": "La 2NF",
+          "en": "2NF"
+        },
+        {
+          "fr": "La 4NF",
+          "en": "4NF"
+        },
+        {
+          "fr": "La BCNF",
+          "en": "BCNF"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "La 4NF (après BCNF) élimine les dépendances multivaluées non triviales, par exemple un employé ayant indépendamment plusieurs compétences et plusieurs langues.",
+        "en": "4NF (after BCNF) eliminates non-trivial multivalued dependencies, for example an employee independently having several skills and several languages."
+      }
+    },
+    {
+      "code": "NRM-019",
+      "difficulty": "medium",
+      "tags": [
+        "merise",
+        "mcd",
+        "mld"
+      ],
+      "text": {
+        "fr": "En passage du MCD (Merise) au modèle relationnel, comment traduit-on une association de type plusieurs-à-plusieurs (n,n) ?",
+        "en": "When converting a Merise MCD to the relational model, how is a many-to-many (n,n) association translated?"
+      },
+      "options": [
+        {
+          "fr": "Par la suppression de l'association",
+          "en": "By deleting the association"
+        },
+        {
+          "fr": "Par une simple colonne ajoutée à l'une des tables",
+          "en": "By a simple column added to one of the tables"
+        },
+        {
+          "fr": "Par la fusion des deux entités en une seule table",
+          "en": "By merging both entities into one table"
+        },
+        {
+          "fr": "Par une table distincte dont la clé primaire est composée des clés des deux entités",
+          "en": "By a separate table whose primary key is composed of the keys of both entities"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Une association n,n devient une table de liaison portant les clés étrangères des deux entités (et les éventuelles propriétés de l'association).",
+        "en": "A n,n association becomes a junction table holding the foreign keys of both entities (and any association properties)."
+      }
+    },
+    {
+      "code": "NRM-020",
+      "difficulty": "medium",
+      "tags": [
+        "merise",
+        "mcd",
+        "foreign-key"
+      ],
+      "text": {
+        "fr": "Dans un MCD, Client (0,n) — passe — (1,1) Commande. Où place-t-on la clé étrangère dans le modèle relationnel ?",
+        "en": "In an MCD, Client (0,n) — places — (1,1) Order. Where is the foreign key placed in the relational model?"
+      },
+      "options": [
+        {
+          "fr": "Dans la table Commande, qui référence la clé primaire de Client",
+          "en": "In the Order table, referencing Client's primary key"
+        },
+        {
+          "fr": "Dans une troisième table obligatoire",
+          "en": "In a mandatory third table"
+        },
+        {
+          "fr": "Dans aucune table, il n'y a pas de clé étrangère",
+          "en": "In no table, there is no foreign key"
+        },
+        {
+          "fr": "Dans la table Client, qui référence Commande",
+          "en": "In the Client table, referencing Order"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Pour une association 1:n, la clé étrangère va du côté de la cardinalité maximale 1 : chaque commande a exactement un client, donc Commande contient id_client.",
+        "en": "For a 1:n association, the foreign key goes on the side with maximum cardinality 1: each order has exactly one client, so Order contains client_id."
+      }
+    }
+  ]
+}

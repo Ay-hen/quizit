@@ -1,0 +1,552 @@
+{
+  "category": "networks",
+  "subcategory": "fundamentals",
+  "questions": [
+    {
+      "code": "NF-001",
+      "difficulty": "easy",
+      "tags": [
+        "networking",
+        "lan",
+        "basics"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'un réseau local (LAN) ?",
+        "en": "What is a local area network (LAN)?"
+      },
+      "options": [
+        {
+          "fr": "Un réseau mondial reliant des pays et des continents par des liaisons louées",
+          "en": "A worldwide network linking countries and continents through leased lines"
+        },
+        {
+          "fr": "Un réseau sans fil limité à quelques mètres autour d'un seul appareil",
+          "en": "A wireless network limited to a few metres around a single device"
+        },
+        {
+          "fr": "Un réseau couvrant une zone restreinte comme un bureau ou un bâtiment",
+          "en": "A network covering a small area such as an office or a building"
+        },
+        {
+          "fr": "Un réseau cellulaire couvrant une ville entière grâce aux opérateurs mobiles",
+          "en": "A cellular network covering a whole city through mobile operators"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Un LAN (Local Area Network) relie des équipements proches, en général par Ethernet ou Wi-Fi, et appartient souvent à une seule organisation. La portée plus grande relève du MAN (ville) et du WAN (pays, monde).",
+        "en": "A LAN (Local Area Network) connects nearby devices, usually through Ethernet or Wi-Fi, and often belongs to a single organization. Larger ranges are the concern of the MAN (city) and the WAN (countries, world)."
+      }
+    },
+    {
+      "code": "NF-002",
+      "difficulty": "easy",
+      "tags": [
+        "networking",
+        "wan",
+        "basics"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'un réseau étendu (WAN) ?",
+        "en": "What is a wide area network (WAN)?"
+      },
+      "options": [
+        {
+          "fr": "Un réseau limité à une seule pièce reliant des appareils par Bluetooth",
+          "en": "A network limited to a single room linking devices through Bluetooth"
+        },
+        {
+          "fr": "Un réseau interne à un ordinateur reliant ses composants entre eux",
+          "en": "A network inside a computer linking its components together"
+        },
+        {
+          "fr": "Un réseau d'un seul bâtiment partageant une imprimante et des fichiers",
+          "en": "A network of a single building sharing a printer and files"
+        },
+        {
+          "fr": "Un réseau reliant des sites distants, comme Internet ou les agences d'une entreprise",
+          "en": "A network linking remote sites, such as the Internet or a company's branches"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Un WAN (Wide Area Network) relie des réseaux locaux séparés par de grandes distances, grâce à des opérateurs de télécommunication. Internet est le plus grand WAN existant.",
+        "en": "A WAN (Wide Area Network) links local networks separated by long distances, through telecommunications operators. The Internet is the largest WAN in existence."
+      }
+    },
+    {
+      "code": "NF-003",
+      "difficulty": "easy",
+      "tags": [
+        "networking",
+        "topologies",
+        "star"
+      ],
+      "text": {
+        "fr": "Quelle topologie relie tous les équipements à un équipement central, par exemple un commutateur ?",
+        "en": "Which topology connects all devices to a central device, for example a switch?"
+      },
+      "options": [
+        {
+          "fr": "La topologie point à point (deux équipements)",
+          "en": "The point-to-point topology (two devices)"
+        },
+        {
+          "fr": "La topologie en étoile",
+          "en": "The star topology"
+        },
+        {
+          "fr": "La topologie en anneau (équipements en boucle)",
+          "en": "The ring topology (devices in a loop)"
+        },
+        {
+          "fr": "La topologie en bus (un câble partagé)",
+          "en": "The bus topology (one shared cable)"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "En étoile, chaque poste a son propre câble vers le commutateur central. C'est la topologie la plus courante dans les réseaux Ethernet actuels.",
+        "en": "In a star, each computer has its own cable to the central switch. It is the most common topology in today's Ethernet networks."
+      }
+    },
+    {
+      "code": "NF-004",
+      "difficulty": "easy",
+      "tags": [
+        "networking",
+        "topologies",
+        "star"
+      ],
+      "text": {
+        "fr": "Quel est l'avantage principal d'une topologie en étoile ?",
+        "en": "What is the main advantage of a star topology?"
+      },
+      "options": [
+        {
+          "fr": "La panne d'un câble n'isole qu'un seul équipement du réseau",
+          "en": "The failure of one cable isolates only a single device from the network"
+        },
+        {
+          "fr": "Elle n'a besoin d'aucun équipement central ni d'aucun câble",
+          "en": "It needs no central device and no cable at all"
+        },
+        {
+          "fr": "Elle utilise toujours moins de câble que n'importe quelle autre topologie",
+          "en": "It always uses less cable than any other topology"
+        },
+        {
+          "fr": "Elle n'est jamais affectée par la panne de l'équipement central",
+          "en": "It is never affected by the failure of the central device"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Chaque poste a sa propre liaison, donc un câble coupé ne touche qu'un poste. Le point faible est le commutateur central : s'il tombe en panne, tout le réseau local s'arrête.",
+        "en": "Each computer has its own link, so a cut cable only affects one computer. The weak point is the central switch: if it fails, the whole local network stops."
+      }
+    },
+    {
+      "code": "NF-005",
+      "difficulty": "easy",
+      "tags": [
+        "networking",
+        "devices",
+        "switch",
+        "hub"
+      ],
+      "text": {
+        "fr": "Quelle est la différence entre un commutateur (switch) et un concentrateur (hub) ?",
+        "en": "What is the difference between a switch and a hub?"
+      },
+      "options": [
+        {
+          "fr": "Le hub filtre le trafic par adresse IP, le switch par nom de domaine",
+          "en": "The hub filters traffic by IP address, the switch by domain name"
+        },
+        {
+          "fr": "Le switch envoie la trame au seul port du destinataire, le hub la répète sur tous les ports",
+          "en": "The switch sends the frame only to the recipient's port, the hub repeats it on all ports"
+        },
+        {
+          "fr": "Le hub envoie la trame au seul port du destinataire, le switch la répète sur tous les ports",
+          "en": "The hub sends the frame only to the recipient's port, the switch repeats it on all ports"
+        },
+        {
+          "fr": "Le switch ne fonctionne qu'en Wi-Fi, alors que le hub ne fonctionne qu'avec des câbles",
+          "en": "The switch only works over Wi-Fi, whereas the hub only works with cables"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Le switch apprend les adresses MAC derrière chaque port et n'envoie la trame qu'au bon endroit, ce qui réduit les collisions et améliore la confidentialité. Le hub, lui, diffuse tout à tout le monde.",
+        "en": "The switch learns the MAC addresses behind each port and only sends the frame to the right place, which reduces collisions and improves privacy. The hub, on the other hand, broadcasts everything to everyone."
+      }
+    },
+    {
+      "code": "NF-006",
+      "difficulty": "easy",
+      "tags": [
+        "networking",
+        "devices",
+        "router"
+      ],
+      "text": {
+        "fr": "Quel est le rôle principal d'un routeur ?",
+        "en": "What is the main role of a router?"
+      },
+      "options": [
+        {
+          "fr": "Traduire les noms de domaine en adresses IP pour l'ensemble des utilisateurs",
+          "en": "Translating domain names into IP addresses for all users"
+        },
+        {
+          "fr": "Répéter le signal électrique sur tous les câbles d'un même réseau local",
+          "en": "Repeating the electrical signal on all the cables of the same local network"
+        },
+        {
+          "fr": "Relier des réseaux différents et acheminer les paquets entre eux selon leur adresse IP",
+          "en": "Connecting different networks and forwarding packets between them according to their IP address"
+        },
+        {
+          "fr": "Stocker les pages web déjà consultées pour accélérer leur affichage",
+          "en": "Storing already visited web pages to speed up their display"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Le routeur choisit, d'après sa table de routage, le prochain saut pour chaque paquet. C'est lui qui relie par exemple votre réseau local à Internet.",
+        "en": "The router chooses, from its routing table, the next hop for each packet. It is what connects, for example, your local network to the Internet."
+      }
+    },
+    {
+      "code": "NF-007",
+      "difficulty": "easy",
+      "tags": [
+        "networking",
+        "configuration",
+        "default-gateway"
+      ],
+      "text": {
+        "fr": "À quoi sert la passerelle par défaut (default gateway) configurée sur un poste ?",
+        "en": "What is the default gateway configured on a computer used for?"
+      },
+      "options": [
+        {
+          "fr": "À joindre les machines situées en dehors du réseau local, par l'intermédiaire d'un routeur",
+          "en": "To reach machines outside the local network, through a router"
+        },
+        {
+          "fr": "À traduire les noms de sites web en adresses IP lisibles par la machine",
+          "en": "To translate website names into IP addresses readable by the machine"
+        },
+        {
+          "fr": "À attribuer automatiquement une adresse IP aux autres postes du réseau",
+          "en": "To automatically assign an IP address to the other computers on the network"
+        },
+        {
+          "fr": "À protéger le poste contre les virus qui arrivent par la messagerie",
+          "en": "To protect the computer against viruses arriving through email"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Quand l'adresse de destination n'est pas dans le même réseau, le poste envoie le paquet à la passerelle, généralement l'adresse du routeur. Sans elle, le poste ne peut dialoguer qu'avec son réseau local.",
+        "en": "When the destination address is not in the same network, the computer sends the packet to the gateway, usually the router's address. Without it, the computer can only talk to its local network."
+      }
+    },
+    {
+      "code": "NF-008",
+      "difficulty": "medium",
+      "tags": [
+        "networking",
+        "addressing",
+        "mac-address"
+      ],
+      "text": {
+        "fr": "Quelle est la taille d'une adresse MAC ?",
+        "en": "What is the size of a MAC address?"
+      },
+      "options": [
+        {
+          "fr": "32 bits, comme une adresse IPv4 classique",
+          "en": "32 bits, like a classic IPv4 address"
+        },
+        {
+          "fr": "128 bits, comme une adresse IPv6 complète",
+          "en": "128 bits, like a full IPv6 address"
+        },
+        {
+          "fr": "64 bits, comme le préfixe d'une adresse IPv6",
+          "en": "64 bits, like the prefix of an IPv6 address"
+        },
+        {
+          "fr": "48 bits, soit 6 octets écrits en hexadécimal",
+          "en": "48 bits, that is 6 bytes written in hexadecimal"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Une adresse MAC compte 48 bits, notés par exemple 00:1A:2B:3C:4D:5E. Les trois premiers octets identifient le fabricant de la carte réseau, et les trois derniers la carte elle-même.",
+        "en": "A MAC address is 48 bits long, written for example 00:1A:2B:3C:4D:5E. The first three bytes identify the manufacturer of the network card, and the last three the card itself."
+      }
+    },
+    {
+      "code": "NF-009",
+      "difficulty": "medium",
+      "tags": [
+        "networking",
+        "addressing",
+        "ip-mac"
+      ],
+      "text": {
+        "fr": "Quelle est la différence entre adresse IP et adresse MAC ?",
+        "en": "What is the difference between an IP address and a MAC address?"
+      },
+      "options": [
+        {
+          "fr": "L'adresse IP est logique et dépend du réseau ; l'adresse MAC est physique et liée à la carte réseau",
+          "en": "The IP address is logical and depends on the network; the MAC address is physical and tied to the network card"
+        },
+        {
+          "fr": "L'adresse MAC est logique et dépend du réseau ; l'adresse IP est physique et liée à la carte réseau",
+          "en": "The MAC address is logical and depends on the network; the IP address is physical and tied to the network card"
+        },
+        {
+          "fr": "L'adresse MAC change à chaque connexion alors que l'adresse IP ne change jamais",
+          "en": "The MAC address changes at every connection whereas the IP address never changes"
+        },
+        {
+          "fr": "Les deux sont des adresses logiques attribuées par le serveur DNS du réseau",
+          "en": "Both are logical addresses assigned by the network's DNS server"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "L'adresse IP change quand on change de réseau et sert au routage de bout en bout. L'adresse MAC est gravée par le fabricant et ne sert qu'à la livraison sur le réseau local, d'un équipement au suivant.",
+        "en": "The IP address changes when you change network and is used for end-to-end routing. The MAC address is set by the manufacturer and is only used for delivery on the local network, from one device to the next."
+      }
+    },
+    {
+      "code": "NF-010",
+      "difficulty": "medium",
+      "tags": [
+        "networking",
+        "tools",
+        "ping",
+        "icmp"
+      ],
+      "text": {
+        "fr": "Quel protocole la commande `ping` utilise-t-elle pour tester l'accessibilité d'une machine ?",
+        "en": "Which protocol does the `ping` command use to test whether a machine is reachable?"
+      },
+      "options": [
+        {
+          "fr": "HTTP, avec des requêtes GET",
+          "en": "HTTP, with GET requests"
+        },
+        {
+          "fr": "ICMP, avec des messages d'écho",
+          "en": "ICMP, with echo messages"
+        },
+        {
+          "fr": "DNS, avec des requêtes de résolution",
+          "en": "DNS, with resolution requests"
+        },
+        {
+          "fr": "DHCP, avec des demandes d'adresse",
+          "en": "DHCP, with address requests"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "`ping` envoie des messages ICMP « echo request » et attend des « echo reply », ce qui permet aussi de mesurer le temps de réponse. ICMP appartient à la couche réseau et n'utilise ni TCP ni port.",
+        "en": "`ping` sends ICMP \"echo request\" messages and waits for \"echo reply\" ones, which also lets it measure the response time. ICMP belongs to the network layer and uses neither TCP nor a port."
+      }
+    },
+    {
+      "code": "NF-011",
+      "difficulty": "medium",
+      "tags": [
+        "networking",
+        "performance",
+        "bandwidth",
+        "latency"
+      ],
+      "text": {
+        "fr": "Quelle est la différence entre débit et latence ?",
+        "en": "What is the difference between throughput and latency?"
+      },
+      "options": [
+        {
+          "fr": "La latence est la quantité de données transmise par seconde ; le débit est le délai d'acheminement",
+          "en": "Latency is the amount of data transmitted per second; throughput is the delivery delay"
+        },
+        {
+          "fr": "Le débit mesure la distance parcourue ; la latence mesure la taille des fichiers",
+          "en": "Throughput measures the distance travelled; latency measures the size of files"
+        },
+        {
+          "fr": "Ce sont deux noms de la même grandeur, toujours mesurée en secondes",
+          "en": "They are two names for the same quantity, always measured in seconds"
+        },
+        {
+          "fr": "Le débit est la quantité de données transmise par seconde ; la latence est le délai d'acheminement",
+          "en": "Throughput is the amount of data transmitted per second; latency is the delivery delay"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Une autoroute large (grand débit) peut rester longue à traverser (forte latence). Pour le jeu en ligne ou la visioconférence, la latence compte souvent plus que le débit.",
+        "en": "A wide motorway (high throughput) can still take long to cross (high latency). For online gaming or video calls, latency often matters more than throughput."
+      }
+    },
+    {
+      "code": "NF-012",
+      "difficulty": "medium",
+      "tags": [
+        "networking",
+        "performance",
+        "bandwidth",
+        "calculation"
+      ],
+      "text": {
+        "fr": "Combien de temps faut-il au minimum pour transférer un fichier de 50 Mo (1 Mo = 1 000 000 octets) sur une liaison de 100 Mbit/s ?",
+        "en": "How long does it take at minimum to transfer a 50 MB file (1 MB = 1,000,000 bytes) over a 100 Mbit/s link?"
+      },
+      "options": [
+        {
+          "fr": "8 s",
+          "en": "8 s"
+        },
+        {
+          "fr": "0,5 s",
+          "en": "0.5 s"
+        },
+        {
+          "fr": "4 s",
+          "en": "4 s"
+        },
+        {
+          "fr": "40 s",
+          "en": "40 s"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Un octet vaut 8 bits : 50 Mo représentent 400 Mbit. À 100 Mbit/s, il faut 400 / 100 = 4 secondes, sans compter les en-têtes ni les délais. La valeur 0,5 s oublie la conversion des octets en bits.",
+        "en": "A byte is 8 bits: 50 MB is 400 Mbit. At 100 Mbit/s, it takes 400 / 100 = 4 seconds, not counting headers or delays. The value 0.5 s forgets the conversion from bytes to bits."
+      }
+    },
+    {
+      "code": "NF-013",
+      "difficulty": "medium",
+      "tags": [
+        "networking",
+        "performance",
+        "bandwidth",
+        "calculation"
+      ],
+      "text": {
+        "fr": "À combien de mégaoctets par seconde correspond un débit de 80 Mbit/s ?",
+        "en": "How many megabytes per second does a rate of 80 Mbit/s correspond to?"
+      },
+      "options": [
+        {
+          "fr": "80 Mo/s",
+          "en": "80 MB/s"
+        },
+        {
+          "fr": "10 Mo/s",
+          "en": "10 MB/s"
+        },
+        {
+          "fr": "1 Mo/s",
+          "en": "1 MB/s"
+        },
+        {
+          "fr": "640 Mo/s",
+          "en": "640 MB/s"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Un octet compte 8 bits, donc on divise par 8 : 80 / 8 = 10 Mo/s. Les opérateurs annoncent les débits en bits par seconde, tandis que les tailles de fichiers sont en octets.",
+        "en": "A byte is 8 bits, so you divide by 8: 80 / 8 = 10 MB/s. Providers advertise rates in bits per second, whereas file sizes are in bytes."
+      }
+    },
+    {
+      "code": "NF-014",
+      "difficulty": "medium",
+      "tags": [
+        "networking",
+        "media",
+        "fiber-optic"
+      ],
+      "text": {
+        "fr": "Quel support de transmission est insensible aux perturbations électromagnétiques ?",
+        "en": "Which transmission medium is immune to electromagnetic interference?"
+      },
+      "options": [
+        {
+          "fr": "Le Wi-Fi, qui transmet des ondes radio dans l'air",
+          "en": "Wi-Fi, which transmits radio waves through the air"
+        },
+        {
+          "fr": "Le câble à paires torsadées non blindées, qui transmet un courant électrique",
+          "en": "Unshielded twisted-pair cable, which transmits an electric current"
+        },
+        {
+          "fr": "Le câble coaxial non blindé, qui transmet un signal électrique",
+          "en": "Unshielded coaxial cable, which transmits an electrical signal"
+        },
+        {
+          "fr": "La fibre optique, qui transmet des impulsions lumineuses",
+          "en": "Optical fibre, which transmits light pulses"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "La fibre transporte de la lumière et non un courant, donc les champs électromagnétiques ne la perturbent pas. Elle permet aussi de grandes distances et de hauts débits, au prix d'un coût plus élevé.",
+        "en": "Fibre carries light rather than current, so electromagnetic fields do not disturb it. It also allows long distances and high speeds, at a higher cost."
+      }
+    },
+    {
+      "code": "NF-015",
+      "difficulty": "medium",
+      "tags": [
+        "networking",
+        "wireless",
+        "wi-fi",
+        "standards"
+      ],
+      "text": {
+        "fr": "Quelle norme IEEE définit les réseaux locaux sans fil Wi-Fi ?",
+        "en": "Which IEEE standard defines Wi-Fi wireless local area networks?"
+      },
+      "options": [
+        {
+          "fr": "IEEE 802.1Q (VLAN)",
+          "en": "IEEE 802.1Q (VLAN)"
+        },
+        {
+          "fr": "IEEE 802.3 (Ethernet filaire)",
+          "en": "IEEE 802.3 (wired Ethernet)"
+        },
+        {
+          "fr": "IEEE 802.11",
+          "en": "IEEE 802.11"
+        },
+        {
+          "fr": "IEEE 802.15 (Bluetooth)",
+          "en": "IEEE 802.15 (Bluetooth)"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "La famille 802.11 (802.11n, ac, ax...) définit le Wi-Fi. 802.3 est celle d'Ethernet filaire, 802.15 celle des réseaux personnels comme Bluetooth, et 802.1Q celle du marquage des VLAN.",
+        "en": "The 802.11 family (802.11n, ac, ax...) defines Wi-Fi. 802.3 is that of wired Ethernet, 802.15 that of personal networks such as Bluetooth, and 802.1Q that of VLAN tagging."
+      }
+    }
+  ]
+}

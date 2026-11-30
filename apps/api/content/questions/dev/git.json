@@ -1,0 +1,360 @@
+{
+  "category": "dev",
+  "subcategory": "git",
+  "questions": [
+    {
+      "code": "GIT-001",
+      "difficulty": "easy",
+      "tags": [
+        "git",
+        "basics"
+      ],
+      "text": {
+        "fr": "Quelle commande crée un nouveau dépôt Git dans le dossier courant ?",
+        "en": "Which command creates a new Git repository in the current folder?"
+      },
+      "options": [
+        {
+          "fr": "git start",
+          "en": "git start"
+        },
+        {
+          "fr": "git create",
+          "en": "git create"
+        },
+        {
+          "fr": "git clone",
+          "en": "git clone"
+        },
+        {
+          "fr": "git init",
+          "en": "git init"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "`git init` initialise un dépôt (dossier .git). `git clone` copie un dépôt existant.",
+        "en": "`git init` initializes a repository (.git folder). `git clone` copies an existing repository."
+      }
+    },
+    {
+      "code": "GIT-002",
+      "difficulty": "medium",
+      "tags": [
+        "git",
+        "pull",
+        "fetch"
+      ],
+      "text": {
+        "fr": "À quoi équivaut `git pull` ?",
+        "en": "What is `git pull` equivalent to?"
+      },
+      "options": [
+        {
+          "fr": "`git fetch` suivi de `git merge`",
+          "en": "`git fetch` followed by `git merge`"
+        },
+        {
+          "fr": "`git push` suivi de `git fetch`",
+          "en": "`git push` followed by `git fetch`"
+        },
+        {
+          "fr": "`git clone` suivi de `git checkout`",
+          "en": "`git clone` followed by `git checkout`"
+        },
+        {
+          "fr": "`git add` suivi de `git commit`",
+          "en": "`git add` followed by `git commit`"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Par défaut, pull récupère les nouveaux commits distants (fetch) puis les fusionne dans la branche courante ; avec `--rebase`, il rejoue vos commits par-dessus.",
+        "en": "By default, pull downloads new remote commits (fetch) then merges them into the current branch; with `--rebase`, it replays your commits on top."
+      }
+    },
+    {
+      "code": "GIT-003",
+      "difficulty": "medium",
+      "tags": [
+        "git",
+        "stash"
+      ],
+      "text": {
+        "fr": "À quoi sert `git stash` ?",
+        "en": "What is `git stash` used for?"
+      },
+      "options": [
+        {
+          "fr": "Supprimer définitivement une branche",
+          "en": "Permanently deleting a branch"
+        },
+        {
+          "fr": "Mettre de côté temporairement les modifications non commitées",
+          "en": "Temporarily setting aside uncommitted changes"
+        },
+        {
+          "fr": "Publier les commits sur le dépôt distant",
+          "en": "Publishing commits to the remote repository"
+        },
+        {
+          "fr": "Annuler un commit déjà publié",
+          "en": "Undoing an already published commit"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "stash range les modifications du répertoire de travail dans une pile et le rétablit propre ; `git stash pop` les réapplique plus tard.",
+        "en": "stash saves working directory changes onto a stack and restores a clean tree; `git stash pop` reapplies them later."
+      }
+    },
+    {
+      "code": "GIT-004",
+      "difficulty": "medium",
+      "tags": [
+        "git",
+        "merge",
+        "rebase"
+      ],
+      "text": {
+        "fr": "Quelle est la principale différence entre `git merge` et `git rebase` ?",
+        "en": "What is the main difference between `git merge` and `git rebase`?"
+      },
+      "options": [
+        {
+          "fr": "merge réécrit toujours l'historique",
+          "en": "merge always rewrites history"
+        },
+        {
+          "fr": "merge supprime la branche source, pas rebase",
+          "en": "merge deletes the source branch, rebase does not"
+        },
+        {
+          "fr": "rebase réécrit l'historique en rejouant les commits, merge crée un commit de fusion",
+          "en": "rebase rewrites history by replaying commits, merge creates a merge commit"
+        },
+        {
+          "fr": "rebase fonctionne uniquement sur le dépôt distant",
+          "en": "rebase works only on the remote repository"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Le rebase donne un historique linéaire mais change les identifiants des commits : on évite de rebaser des commits déjà partagés. Le merge conserve l'historique tel quel.",
+        "en": "Rebase yields a linear history but changes commit IDs: avoid rebasing commits already shared. Merge preserves history as is."
+      }
+    },
+    {
+      "code": "GIT-005",
+      "difficulty": "hard",
+      "tags": [
+        "git",
+        "revert",
+        "shared-branch"
+      ],
+      "text": {
+        "fr": "Quelle commande annule proprement un commit déjà poussé sur une branche partagée, sans réécrire l'historique ?",
+        "en": "Which command cleanly undoes a commit already pushed to a shared branch, without rewriting history?"
+      },
+      "options": [
+        {
+          "fr": "`git reset --hard <commit>~1` puis `git push --force`",
+          "en": "`git reset --hard <commit>~1` then `git push --force`"
+        },
+        {
+          "fr": "`git stash drop`",
+          "en": "`git stash drop`"
+        },
+        {
+          "fr": "`git rebase --root`",
+          "en": "`git rebase --root`"
+        },
+        {
+          "fr": "`git revert <commit>`",
+          "en": "`git revert <commit>`"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "revert crée un nouveau commit inverse : l'historique partagé reste intact. Un reset suivi d'un push forcé réécrit l'historique et perturbe les collègues.",
+        "en": "revert creates a new inverse commit: shared history stays intact. A reset followed by a forced push rewrites history and disrupts teammates."
+      }
+    },
+    {
+      "code": "GIT-006",
+      "difficulty": "easy",
+      "tags": [
+        "git",
+        "gitignore"
+      ],
+      "text": {
+        "fr": "À quoi sert le fichier `.gitignore` ?",
+        "en": "What is the `.gitignore` file used for?"
+      },
+      "options": [
+        {
+          "fr": "Indiquer les fichiers que Git ne doit pas suivre",
+          "en": "Listing files that Git should not track"
+        },
+        {
+          "fr": "Supprimer les fichiers du dépôt distant",
+          "en": "Deleting files from the remote repository"
+        },
+        {
+          "fr": "Lister les contributeurs du projet",
+          "en": "Listing the project contributors"
+        },
+        {
+          "fr": "Stocker les mots de passe du dépôt",
+          "en": "Storing repository passwords"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Il contient des motifs (journaux, dossiers de build, secrets locaux) que Git ignore ; il n'a pas d'effet sur les fichiers déjà suivis.",
+        "en": "It contains patterns (logs, build folders, local secrets) that Git ignores; it has no effect on files that are already tracked."
+      }
+    },
+    {
+      "code": "GIT-007",
+      "difficulty": "hard",
+      "tags": [
+        "git",
+        "reset",
+        "hard"
+      ],
+      "text": {
+        "fr": "Que fait `git reset --hard HEAD~1` ?",
+        "en": "What does `git reset --hard HEAD~1` do?"
+      },
+      "options": [
+        {
+          "fr": "Conserve toutes les modifications dans l'index",
+          "en": "Keeps all changes in the index"
+        },
+        {
+          "fr": "Déplace la branche d'un commit en arrière et écrase l'index et les fichiers de travail",
+          "en": "Moves the branch back one commit and overwrites the index and working files"
+        },
+        {
+          "fr": "Crée un commit qui annule le dernier",
+          "en": "Creates a commit that undoes the last one"
+        },
+        {
+          "fr": "Supprime uniquement le fichier HEAD",
+          "en": "Deletes only the HEAD file"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "L'option --hard aligne le pointeur de branche, l'index et le répertoire de travail sur le commit précédent : les modifications non commitées sont perdues (récupérables via reflog pour les commits).",
+        "en": "The --hard option aligns the branch pointer, index and working directory with the previous commit: uncommitted changes are lost (commits remain recoverable via reflog)."
+      }
+    },
+    {
+      "code": "GIT-008",
+      "difficulty": "medium",
+      "tags": [
+        "git",
+        "clone"
+      ],
+      "text": {
+        "fr": "Que fait `git clone <url>` ?",
+        "en": "What does `git clone <url>` do?"
+      },
+      "options": [
+        {
+          "fr": "Fusionne deux branches locales",
+          "en": "Merges two local branches"
+        },
+        {
+          "fr": "Copie un dépôt distant avec tout son historique dans un nouveau dossier local",
+          "en": "Copies a remote repository with its full history into a new local folder"
+        },
+        {
+          "fr": "Supprime le dépôt distant",
+          "en": "Deletes the remote repository"
+        },
+        {
+          "fr": "Crée un fichier .gitignore",
+          "en": "Creates a .gitignore file"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Le clone configure aussi le dépôt distant sous le nom « origin » et extrait la branche par défaut.",
+        "en": "The clone also sets up the remote as \"origin\" and checks out the default branch."
+      }
+    },
+    {
+      "code": "GIT-009",
+      "difficulty": "medium",
+      "tags": [
+        "git",
+        "cherry-pick"
+      ],
+      "text": {
+        "fr": "À quoi sert `git cherry-pick <commit>` ?",
+        "en": "What is `git cherry-pick <commit>` used for?"
+      },
+      "options": [
+        {
+          "fr": "Supprimer un commit de l'historique distant",
+          "en": "Deleting a commit from the remote history"
+        },
+        {
+          "fr": "Créer un dépôt",
+          "en": "Creating a repository"
+        },
+        {
+          "fr": "Appliquer sur la branche courante les modifications d'un commit précis pris ailleurs",
+          "en": "Applying onto the current branch the changes of a specific commit taken from elsewhere"
+        },
+        {
+          "fr": "Fusionner toutes les branches",
+          "en": "Merging all branches"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Il crée un nouveau commit contenant les mêmes changements, utile pour reporter un correctif sur une autre branche.",
+        "en": "It creates a new commit with the same changes, useful for porting a fix to another branch."
+      }
+    },
+    {
+      "code": "GIT-010",
+      "difficulty": "hard",
+      "tags": [
+        "git",
+        "detached-head"
+      ],
+      "text": {
+        "fr": "Dans quel cas Git se trouve-t-il en état « detached HEAD » ?",
+        "en": "In which case is Git in a \"detached HEAD\" state?"
+      },
+      "options": [
+        {
+          "fr": "Lorsque le réseau est coupé",
+          "en": "When the network is down"
+        },
+        {
+          "fr": "Lorsque le dépôt est vide",
+          "en": "When the repository is empty"
+        },
+        {
+          "fr": "Lorsque le fichier .gitignore est absent",
+          "en": "When the .gitignore file is missing"
+        },
+        {
+          "fr": "Lorsque HEAD pointe directement sur un commit plutôt que sur une branche",
+          "en": "When HEAD points directly to a commit rather than a branch"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Les commits créés dans cet état ne sont rattachés à aucune branche : il faut créer une branche (`git switch -c nom`) pour ne pas les perdre.",
+        "en": "Commits created in this state belong to no branch: create a branch (`git switch -c name`) so they are not lost."
+      }
+    }
+  ]
+}

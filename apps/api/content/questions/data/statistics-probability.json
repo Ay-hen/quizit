@@ -1,0 +1,523 @@
+{
+  "category": "data",
+  "subcategory": "statistics-probability",
+  "questions": [
+    {
+      "code": "STP-001",
+      "difficulty": "easy",
+      "tags": [
+        "mean"
+      ],
+      "text": {
+        "fr": "Quelle est la moyenne des valeurs 2, 4, 6 et 8 ?",
+        "en": "What is the mean of the values 2, 4, 6 and 8?"
+      },
+      "options": [
+        {
+          "fr": "4",
+          "en": "4"
+        },
+        {
+          "fr": "5",
+          "en": "5"
+        },
+        {
+          "fr": "6",
+          "en": "6"
+        },
+        {
+          "fr": "20",
+          "en": "20"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "(2 + 4 + 6 + 8) / 4 = 20 / 4 = 5.",
+        "en": "(2 + 4 + 6 + 8) / 4 = 20 / 4 = 5."
+      }
+    },
+    {
+      "code": "STP-002",
+      "difficulty": "medium",
+      "tags": [
+        "median"
+      ],
+      "text": {
+        "fr": "Quelle est la médiane de la série 7, 1, 9, 3 ?",
+        "en": "What is the median of the series 7, 1, 9, 3?"
+      },
+      "options": [
+        {
+          "fr": "5,5",
+          "en": "5.5"
+        },
+        {
+          "fr": "7",
+          "en": "7"
+        },
+        {
+          "fr": "5",
+          "en": "5"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Série triée : 1, 3, 7, 9. Avec un nombre pair de valeurs, la médiane est la moyenne des deux centrales : (3 + 7)/2 = 5.",
+        "en": "Sorted series: 1, 3, 7, 9. With an even number of values, the median is the average of the two middle ones: (3 + 7)/2 = 5."
+      }
+    },
+    {
+      "code": "STP-003",
+      "difficulty": "medium",
+      "tags": [
+        "mode",
+        "central-tendency"
+      ],
+      "text": {
+        "fr": "Que désigne le mode d'une série statistique ?",
+        "en": "What does the mode of a data series designate?"
+      },
+      "options": [
+        {
+          "fr": "La valeur centrale après tri",
+          "en": "The middle value after sorting"
+        },
+        {
+          "fr": "La somme des valeurs",
+          "en": "The sum of values"
+        },
+        {
+          "fr": "La plus grande valeur",
+          "en": "The largest value"
+        },
+        {
+          "fr": "La valeur la plus fréquente",
+          "en": "The most frequent value"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Une série peut avoir plusieurs modes ou aucun ; contrairement à la moyenne, le mode est applicable aux variables qualitatives.",
+        "en": "A series can have several modes or none; unlike the mean, the mode applies to qualitative variables."
+      }
+    },
+    {
+      "code": "STP-004",
+      "difficulty": "medium",
+      "tags": [
+        "variance",
+        "std"
+      ],
+      "text": {
+        "fr": "Quel est l'écart type de la série 2, 4, 4, 4, 5, 5, 7, 9 (population) ?",
+        "en": "What is the standard deviation of the series 2, 4, 4, 4, 5, 5, 7, 9 (population)?"
+      },
+      "options": [
+        {
+          "fr": "2",
+          "en": "2"
+        },
+        {
+          "fr": "5",
+          "en": "5"
+        },
+        {
+          "fr": "4",
+          "en": "4"
+        },
+        {
+          "fr": "1",
+          "en": "1"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Moyenne = 5 ; somme des carrés des écarts = 9 + 1 + 1 + 1 + 0 + 0 + 4 + 16 = 32 ; variance = 32/8 = 4 ; écart type = √4 = 2.",
+        "en": "Mean = 5; sum of squared deviations = 9 + 1 + 1 + 1 + 0 + 0 + 4 + 16 = 32; variance = 32/8 = 4; standard deviation = √4 = 2."
+      }
+    },
+    {
+      "code": "STP-005",
+      "difficulty": "medium",
+      "tags": [
+        "probability",
+        "union"
+      ],
+      "text": {
+        "fr": "Comment calcule-t-on P(A ∪ B) ?",
+        "en": "How is P(A ∪ B) computed?"
+      },
+      "options": [
+        {
+          "fr": "P(A) − P(B)",
+          "en": "P(A) − P(B)"
+        },
+        {
+          "fr": "P(A) + P(B) − P(A ∩ B)",
+          "en": "P(A) + P(B) − P(A ∩ B)"
+        },
+        {
+          "fr": "P(A) + P(B) + P(A ∩ B)",
+          "en": "P(A) + P(B) + P(A ∩ B)"
+        },
+        {
+          "fr": "P(A) × P(B)",
+          "en": "P(A) × P(B)"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "On retire l'intersection pour ne pas la compter deux fois ; si A et B sont incompatibles, elle vaut 0.",
+        "en": "The intersection is subtracted so it is not counted twice; if A and B are mutually exclusive, it equals 0."
+      }
+    },
+    {
+      "code": "STP-006",
+      "difficulty": "medium",
+      "tags": [
+        "independence",
+        "coin"
+      ],
+      "text": {
+        "fr": "Quelle est la probabilité d'obtenir deux fois « face » en lançant deux fois une pièce équilibrée ?",
+        "en": "What is the probability of getting two heads when flipping a fair coin twice?"
+      },
+      "options": [
+        {
+          "fr": "1/3",
+          "en": "1/3"
+        },
+        {
+          "fr": "1/2",
+          "en": "1/2"
+        },
+        {
+          "fr": "1/4",
+          "en": "1/4"
+        },
+        {
+          "fr": "2/3",
+          "en": "2/3"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Les lancers sont indépendants : 1/2 × 1/2 = 1/4.",
+        "en": "The flips are independent: 1/2 × 1/2 = 1/4."
+      }
+    },
+    {
+      "code": "STP-007",
+      "difficulty": "medium",
+      "tags": [
+        "conditional-probability"
+      ],
+      "text": {
+        "fr": "Comment se définit la probabilité conditionnelle P(A | B) ?",
+        "en": "How is the conditional probability P(A | B) defined?"
+      },
+      "options": [
+        {
+          "fr": "P(B) / P(A)",
+          "en": "P(B) / P(A)"
+        },
+        {
+          "fr": "P(A) × P(B)",
+          "en": "P(A) × P(B)"
+        },
+        {
+          "fr": "P(A) + P(B)",
+          "en": "P(A) + P(B)"
+        },
+        {
+          "fr": "P(A ∩ B) / P(B), avec P(B) > 0",
+          "en": "P(A ∩ B) / P(B), with P(B) > 0"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Elle mesure la probabilité de A sachant que B s'est produit.",
+        "en": "It measures the probability of A given that B has occurred."
+      }
+    },
+    {
+      "code": "STP-008",
+      "difficulty": "hard",
+      "tags": [
+        "bayes"
+      ],
+      "text": {
+        "fr": "Une maladie touche 1 % de la population. Un test détecte 99 % des malades et donne 5 % de faux positifs. Quelle est approximativement la probabilité d'être malade si le test est positif ?",
+        "en": "A disease affects 1% of the population. A test detects 99% of sick people and gives 5% false positives. What is approximately the probability of being sick given a positive test?"
+      },
+      "options": [
+        {
+          "fr": "≈ 17 %",
+          "en": "≈ 17%"
+        },
+        {
+          "fr": "95 %",
+          "en": "95%"
+        },
+        {
+          "fr": "99 %",
+          "en": "99%"
+        },
+        {
+          "fr": "50 %",
+          "en": "50%"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Bayes : 0,01×0,99 / (0,01×0,99 + 0,99×0,05) = 0,0099 / 0,0594 ≈ 0,167. La faible prévalence explique ce résultat contre-intuitif.",
+        "en": "Bayes: 0.01×0.99 / (0.01×0.99 + 0.99×0.05) = 0.0099 / 0.0594 ≈ 0.167. The low prevalence explains this counterintuitive result."
+      }
+    },
+    {
+      "code": "STP-009",
+      "difficulty": "medium",
+      "tags": [
+        "normal-distribution"
+      ],
+      "text": {
+        "fr": "Dans une loi normale, quelle proportion des valeurs se trouve approximativement à moins d'un écart type de la moyenne ?",
+        "en": "In a normal distribution, approximately what proportion of values lies within one standard deviation of the mean?"
+      },
+      "options": [
+        {
+          "fr": "95 %",
+          "en": "95%"
+        },
+        {
+          "fr": "68 %",
+          "en": "68%"
+        },
+        {
+          "fr": "50 %",
+          "en": "50%"
+        },
+        {
+          "fr": "99,7 %",
+          "en": "99.7%"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Règle 68-95-99,7 : environ 68 % à ±1σ, 95 % à ±2σ et 99,7 % à ±3σ.",
+        "en": "68-95-99.7 rule: about 68% within ±1σ, 95% within ±2σ and 99.7% within ±3σ."
+      }
+    },
+    {
+      "code": "STP-010",
+      "difficulty": "hard",
+      "tags": [
+        "expectation",
+        "die"
+      ],
+      "text": {
+        "fr": "Quelle est l'espérance du résultat d'un lancer d'un dé équilibré à six faces ?",
+        "en": "What is the expected value of a roll of a fair six-sided die?"
+      },
+      "options": [
+        {
+          "fr": "6",
+          "en": "6"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "3,5",
+          "en": "3.5"
+        },
+        {
+          "fr": "4",
+          "en": "4"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "E = (1 + 2 + 3 + 4 + 5 + 6) / 6 = 21 / 6 = 3,5.",
+        "en": "E = (1 + 2 + 3 + 4 + 5 + 6) / 6 = 21 / 6 = 3.5."
+      }
+    },
+    {
+      "code": "STP-011",
+      "difficulty": "medium",
+      "tags": [
+        "correlation"
+      ],
+      "text": {
+        "fr": "Que peut-on dire du coefficient de corrélation de Pearson ?",
+        "en": "What can be said about the Pearson correlation coefficient?"
+      },
+      "options": [
+        {
+          "fr": "Il ne mesure que des relations non linéaires",
+          "en": "It only measures non-linear relationships"
+        },
+        {
+          "fr": "Une corrélation prouve toujours une causalité",
+          "en": "A correlation always proves causation"
+        },
+        {
+          "fr": "Il varie entre 0 et 100",
+          "en": "It ranges between 0 and 100"
+        },
+        {
+          "fr": "Il varie entre −1 et 1 et une corrélation n'implique pas une causalité",
+          "en": "It ranges between −1 and 1 and correlation does not imply causation"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Il mesure l'intensité d'une relation linéaire ; une valeur proche de 0 n'exclut pas une relation non linéaire.",
+        "en": "It measures the strength of a linear relationship; a value near 0 does not exclude a non-linear relationship."
+      }
+    },
+    {
+      "code": "STP-012",
+      "difficulty": "medium",
+      "tags": [
+        "clt"
+      ],
+      "text": {
+        "fr": "Que dit le théorème central limite ?",
+        "en": "What does the central limit theorem state?"
+      },
+      "options": [
+        {
+          "fr": "La distribution des moyennes d'échantillons tend vers une loi normale quand la taille d'échantillon augmente",
+          "en": "The distribution of sample means tends to a normal distribution as sample size increases"
+        },
+        {
+          "fr": "La variance est toujours nulle",
+          "en": "Variance is always zero"
+        },
+        {
+          "fr": "Toutes les données suivent une loi normale",
+          "en": "All data follow a normal distribution"
+        },
+        {
+          "fr": "La moyenne est toujours égale à la médiane",
+          "en": "The mean always equals the median"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Cela justifie de nombreux tests et intervalles de confiance, même si la population d'origine n'est pas normale.",
+        "en": "This justifies many tests and confidence intervals, even if the original population is not normal."
+      }
+    },
+    {
+      "code": "STP-013",
+      "difficulty": "hard",
+      "tags": [
+        "binomial"
+      ],
+      "text": {
+        "fr": "Quelle est la probabilité d'obtenir exactement 2 « face » en 3 lancers d'une pièce équilibrée ?",
+        "en": "What is the probability of getting exactly 2 heads in 3 flips of a fair coin?"
+      },
+      "options": [
+        {
+          "fr": "1/2",
+          "en": "1/2"
+        },
+        {
+          "fr": "3/8",
+          "en": "3/8"
+        },
+        {
+          "fr": "1/8",
+          "en": "1/8"
+        },
+        {
+          "fr": "1/4",
+          "en": "1/4"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Loi binomiale : C(3,2) × (1/2)³ = 3/8. Les issues favorables sont FFP, FPF et PFF sur 8 possibles.",
+        "en": "Binomial law: C(3,2) × (1/2)³ = 3/8. Favorable outcomes are HHT, HTH and THH out of 8 possible."
+      }
+    },
+    {
+      "code": "STP-014",
+      "difficulty": "medium",
+      "tags": [
+        "p-value",
+        "hypothesis-testing"
+      ],
+      "text": {
+        "fr": "Que représente une valeur p (p-value) dans un test d'hypothèse ?",
+        "en": "What does a p-value represent in a hypothesis test?"
+      },
+      "options": [
+        {
+          "fr": "L'erreur de mesure du capteur",
+          "en": "The sensor's measurement error"
+        },
+        {
+          "fr": "Le nombre de données du jeu",
+          "en": "The number of data points in the set"
+        },
+        {
+          "fr": "La probabilité d'observer un résultat au moins aussi extrême, si l'hypothèse nulle est vraie",
+          "en": "The probability of observing a result at least as extreme, if the null hypothesis is true"
+        },
+        {
+          "fr": "La probabilité que l'hypothèse nulle soit vraie",
+          "en": "The probability that the null hypothesis is true"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Une p-value petite (par exemple < 0,05) conduit à rejeter l'hypothèse nulle, sans prouver l'hypothèse alternative.",
+        "en": "A small p-value (for example < 0.05) leads to rejecting the null hypothesis, without proving the alternative."
+      }
+    },
+    {
+      "code": "STP-015",
+      "difficulty": "easy",
+      "tags": [
+        "range",
+        "dispersion"
+      ],
+      "text": {
+        "fr": "Comment calcule-t-on l'étendue d'une série statistique ?",
+        "en": "How is the range of a data series computed?"
+      },
+      "options": [
+        {
+          "fr": "Valeur du milieu après tri",
+          "en": "Middle value after sorting"
+        },
+        {
+          "fr": "Somme des valeurs ÷ effectif",
+          "en": "Sum of values ÷ count"
+        },
+        {
+          "fr": "Valeur la plus fréquente",
+          "en": "Most frequent value"
+        },
+        {
+          "fr": "Valeur maximale − valeur minimale",
+          "en": "Maximum value − minimum value"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "L'étendue est la mesure de dispersion la plus simple, mais elle est très sensible aux valeurs extrêmes.",
+        "en": "The range is the simplest dispersion measure, but it is very sensitive to extreme values."
+      }
+    }
+  ]
+}

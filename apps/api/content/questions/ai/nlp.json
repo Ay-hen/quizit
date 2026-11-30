@@ -1,0 +1,281 @@
+{
+  "category": "ai",
+  "subcategory": "nlp",
+  "questions": [
+    {
+      "code": "NLP-001",
+      "difficulty": "easy",
+      "tags": [
+        "tokenization"
+      ],
+      "text": {
+        "fr": "Qu'est-ce que la tokenisation en traitement du langage naturel ?",
+        "en": "What is tokenization in natural language processing?"
+      },
+      "options": [
+        {
+          "fr": "Supprimer tout le texte",
+          "en": "Deleting all text"
+        },
+        {
+          "fr": "Découper un texte en unités (mots, sous-mots, caractères) appelées tokens",
+          "en": "Splitting text into units (words, subwords, characters) called tokens"
+        },
+        {
+          "fr": "Traduire le texte",
+          "en": "Translating the text"
+        },
+        {
+          "fr": "Chiffrer le texte",
+          "en": "Encrypting the text"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "C'est généralement la première étape d'un pipeline NLP.",
+        "en": "It is generally the first step in an NLP pipeline."
+      }
+    },
+    {
+      "code": "NLP-002",
+      "difficulty": "medium",
+      "tags": [
+        "stop-words"
+      ],
+      "text": {
+        "fr": "Que sont les mots vides (stop words) ?",
+        "en": "What are stop words?"
+      },
+      "options": [
+        {
+          "fr": "Des mots étrangers",
+          "en": "Foreign words"
+        },
+        {
+          "fr": "Des mots interdits par la loi",
+          "en": "Words forbidden by law"
+        },
+        {
+          "fr": "Des mots très fréquents et peu informatifs (le, de, et) souvent retirés avant l'analyse",
+          "en": "Very frequent, low-information words (the, of, and) often removed before analysis"
+        },
+        {
+          "fr": "Des mots en majuscules uniquement",
+          "en": "Uppercase words only"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Leur suppression réduit le bruit, mais n'est pas toujours souhaitable (par exemple pour l'analyse de sentiment avec négation).",
+        "en": "Removing them reduces noise but is not always desirable (for example sentiment analysis with negation)."
+      }
+    },
+    {
+      "code": "NLP-003",
+      "difficulty": "medium",
+      "tags": [
+        "tf-idf"
+      ],
+      "text": {
+        "fr": "Que mesure le TF-IDF ?",
+        "en": "What does TF-IDF measure?"
+      },
+      "options": [
+        {
+          "fr": "Le nombre de fautes d'orthographe",
+          "en": "The number of spelling mistakes"
+        },
+        {
+          "fr": "La vitesse de lecture",
+          "en": "Reading speed"
+        },
+        {
+          "fr": "La longueur d'un document",
+          "en": "A document's length"
+        },
+        {
+          "fr": "L'importance d'un terme dans un document, élevée s'il y est fréquent et rare dans le corpus",
+          "en": "A term's importance in a document, high if frequent there and rare across the corpus"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "TF mesure la fréquence du terme dans le document ; IDF pénalise les termes présents dans de nombreux documents.",
+        "en": "TF measures the term's frequency in the document; IDF penalizes terms present in many documents."
+      }
+    },
+    {
+      "code": "NLP-004",
+      "difficulty": "medium",
+      "tags": [
+        "embeddings",
+        "word2vec"
+      ],
+      "text": {
+        "fr": "Que sont les plongements de mots (word embeddings) comme Word2Vec ?",
+        "en": "What are word embeddings such as Word2Vec?"
+      },
+      "options": [
+        {
+          "fr": "Des vecteurs denses où des mots de sens proche sont proches dans l'espace",
+          "en": "Dense vectors where words with similar meaning are close in space"
+        },
+        {
+          "fr": "Des images de mots",
+          "en": "Images of words"
+        },
+        {
+          "fr": "Des mots de passe chiffrés",
+          "en": "Encrypted passwords"
+        },
+        {
+          "fr": "Des tables SQL de mots",
+          "en": "SQL tables of words"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Ils capturent des relations sémantiques, comme roi − homme + femme ≈ reine.",
+        "en": "They capture semantic relationships, such as king − man + woman ≈ queen."
+      }
+    },
+    {
+      "code": "NLP-005",
+      "difficulty": "medium",
+      "tags": [
+        "stemming",
+        "lemmatization"
+      ],
+      "text": {
+        "fr": "Quelle différence existe entre racinisation (stemming) et lemmatisation ?",
+        "en": "What is the difference between stemming and lemmatization?"
+      },
+      "options": [
+        {
+          "fr": "La lemmatisation traduit en une autre langue",
+          "en": "Lemmatization translates into another language"
+        },
+        {
+          "fr": "La lemmatisation ramène un mot à sa forme canonique grâce à la morphologie, le stemming coupe grossièrement les suffixes",
+          "en": "Lemmatization reduces a word to its dictionary form using morphology, stemming crudely chops suffixes"
+        },
+        {
+          "fr": "Le stemming est toujours plus précis",
+          "en": "Stemming is always more accurate"
+        },
+        {
+          "fr": "Ils sont identiques",
+          "en": "They are identical"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Exemple : « mangeaient » → lemme « manger » ; un stemmer pourrait produire une racine non valide.",
+        "en": "Example: \"running\" → lemma \"run\"; a stemmer might produce an invalid root."
+      }
+    },
+    {
+      "code": "NLP-006",
+      "difficulty": "hard",
+      "tags": [
+        "bert",
+        "masked-lm"
+      ],
+      "text": {
+        "fr": "Comment BERT est-il pré-entraîné ?",
+        "en": "How is BERT pretrained?"
+      },
+      "options": [
+        {
+          "fr": "Par classification d'images",
+          "en": "By image classification"
+        },
+        {
+          "fr": "Sans aucune donnée",
+          "en": "With no data"
+        },
+        {
+          "fr": "Par modélisation de langage masqué : prédire des mots cachés grâce au contexte dans les deux sens",
+          "en": "By masked language modeling: predicting hidden words using context from both directions"
+        },
+        {
+          "fr": "Uniquement par prédiction du mot suivant de gauche à droite",
+          "en": "Only by left-to-right next-word prediction"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "BERT est un encodeur Transformer bidirectionnel ; GPT est un décodeur autorégressif qui prédit le mot suivant.",
+        "en": "BERT is a bidirectional Transformer encoder; GPT is an autoregressive decoder predicting the next word."
+      }
+    },
+    {
+      "code": "NLP-007",
+      "difficulty": "medium",
+      "tags": [
+        "ner"
+      ],
+      "text": {
+        "fr": "Que fait la reconnaissance d'entités nommées (NER) ?",
+        "en": "What does named entity recognition (NER) do?"
+      },
+      "options": [
+        {
+          "fr": "Compresser le texte",
+          "en": "Compress the text"
+        },
+        {
+          "fr": "Corriger les fautes de frappe",
+          "en": "Fix typos"
+        },
+        {
+          "fr": "Compter les lettres du texte",
+          "en": "Count the letters in the text"
+        },
+        {
+          "fr": "Identifier et classer des entités comme personnes, lieux et organisations dans un texte",
+          "en": "Identify and classify entities such as persons, places and organizations in text"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Exemple : dans « Ahmed travaille à Casablanca chez OCP », on repère une personne, une ville et une organisation.",
+        "en": "Example: in \"Ahmed works in Casablanca at OCP\", a person, a city and an organization are identified."
+      }
+    },
+    {
+      "code": "NLP-008",
+      "difficulty": "medium",
+      "tags": [
+        "bag-of-words"
+      ],
+      "text": {
+        "fr": "Quelle limite présente le modèle sac de mots (bag-of-words) ?",
+        "en": "What limitation does the bag-of-words model have?"
+      },
+      "options": [
+        {
+          "fr": "Il ignore l'ordre des mots et donc une partie du sens",
+          "en": "It ignores word order and thus part of the meaning"
+        },
+        {
+          "fr": "Il ne fonctionne qu'avec une seule phrase",
+          "en": "It only works with a single sentence"
+        },
+        {
+          "fr": "Il nécessite un GPU obligatoirement",
+          "en": "It necessarily requires a GPU"
+        },
+        {
+          "fr": "Il traduit automatiquement les textes",
+          "en": "It automatically translates texts"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "« Le chien mord l'homme » et « L'homme mord le chien » ont le même sac de mots.",
+        "en": "\"The dog bites the man\" and \"The man bites the dog\" have the same bag of words."
+      }
+    }
+  ]
+}

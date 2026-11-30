@@ -1,0 +1,350 @@
+{
+  "category": "data",
+  "subcategory": "data-warehousing",
+  "questions": [
+    {
+      "code": "DWH-001",
+      "difficulty": "easy",
+      "tags": [
+        "definition"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'un entrepôt de données (data warehouse) ?",
+        "en": "What is a data warehouse?"
+      },
+      "options": [
+        {
+          "fr": "Une base centralisée de données intégrées et historisées, destinée à l'aide à la décision",
+          "en": "A centralized database of integrated, historical data intended for decision support"
+        },
+        {
+          "fr": "Un logiciel de traitement de texte",
+          "en": "A word processing program"
+        },
+        {
+          "fr": "Un entrepôt physique de serveurs",
+          "en": "A physical warehouse of servers"
+        },
+        {
+          "fr": "Un outil de retouche d'images",
+          "en": "An image editing tool"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Il consolide des données de sources multiples pour l'analyse, séparément des systèmes transactionnels.",
+        "en": "It consolidates data from multiple sources for analysis, separately from transactional systems."
+      }
+    },
+    {
+      "code": "DWH-002",
+      "difficulty": "medium",
+      "tags": [
+        "inmon",
+        "characteristics"
+      ],
+      "text": {
+        "fr": "Quelles sont les caractéristiques d'un entrepôt de données selon Inmon ?",
+        "en": "What are a data warehouse's characteristics according to Inmon?"
+      },
+      "options": [
+        {
+          "fr": "Orienté transaction, volatil et sans historique",
+          "en": "Transaction-oriented, volatile and with no history"
+        },
+        {
+          "fr": "Orienté sujet, intégré, historisé (variant dans le temps) et non volatil",
+          "en": "Subject-oriented, integrated, time-variant and non-volatile"
+        },
+        {
+          "fr": "Distribué sans aucune intégration",
+          "en": "Distributed with no integration"
+        },
+        {
+          "fr": "Limité à une seule application",
+          "en": "Limited to a single application"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Les données y sont ajoutées et conservées, rarement modifiées, ce qui permet des analyses de tendances sur le long terme.",
+        "en": "Data is added and kept, rarely modified, enabling long-term trend analysis."
+      }
+    },
+    {
+      "code": "DWH-003",
+      "difficulty": "medium",
+      "tags": [
+        "star-schema"
+      ],
+      "text": {
+        "fr": "Comment est structuré un schéma en étoile ?",
+        "en": "How is a star schema structured?"
+      },
+      "options": [
+        {
+          "fr": "Un réseau de routeurs",
+          "en": "A network of routers"
+        },
+        {
+          "fr": "Une seule table sans clés",
+          "en": "A single table with no keys"
+        },
+        {
+          "fr": "Une table de faits centrale reliée à des tables de dimensions dénormalisées",
+          "en": "A central fact table linked to denormalized dimension tables"
+        },
+        {
+          "fr": "Un arbre binaire de fichiers",
+          "en": "A binary tree of files"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Il simplifie les requêtes analytiques et offre de bonnes performances grâce à peu de jointures.",
+        "en": "It simplifies analytical queries and offers good performance thanks to few joins."
+      }
+    },
+    {
+      "code": "DWH-004",
+      "difficulty": "medium",
+      "tags": [
+        "snowflake-schema"
+      ],
+      "text": {
+        "fr": "En quoi un schéma en flocon (snowflake) diffère-t-il du schéma en étoile ?",
+        "en": "How does a snowflake schema differ from a star schema?"
+      },
+      "options": [
+        {
+          "fr": "Il n'a pas de table de faits",
+          "en": "It has no fact table"
+        },
+        {
+          "fr": "Il est identique à l'étoile",
+          "en": "It is identical to the star"
+        },
+        {
+          "fr": "Il contient uniquement des faits",
+          "en": "It contains only facts"
+        },
+        {
+          "fr": "Ses tables de dimensions sont normalisées en sous-tables",
+          "en": "Its dimension tables are normalized into sub-tables"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Le flocon économise de l'espace et limite la redondance, mais exige davantage de jointures.",
+        "en": "The snowflake saves space and limits redundancy, but requires more joins."
+      }
+    },
+    {
+      "code": "DWH-005",
+      "difficulty": "medium",
+      "tags": [
+        "fact-table"
+      ],
+      "text": {
+        "fr": "Que contient une table de faits ?",
+        "en": "What does a fact table contain?"
+      },
+      "options": [
+        {
+          "fr": "Des mesures numériques (montants, quantités) et des clés étrangères vers les dimensions",
+          "en": "Numeric measures (amounts, quantities) and foreign keys to dimensions"
+        },
+        {
+          "fr": "Les mots de passe des utilisateurs",
+          "en": "Users' passwords"
+        },
+        {
+          "fr": "Le code source des applications",
+          "en": "Applications' source code"
+        },
+        {
+          "fr": "Uniquement des descriptions textuelles",
+          "en": "Only textual descriptions"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Exemple : une table de ventes avec quantité et montant, reliée aux dimensions temps, produit et client.",
+        "en": "Example: a sales table with quantity and amount, linked to time, product and customer dimensions."
+      }
+    },
+    {
+      "code": "DWH-006",
+      "difficulty": "medium",
+      "tags": [
+        "oltp",
+        "olap"
+      ],
+      "text": {
+        "fr": "Quelle différence existe entre OLTP et OLAP ?",
+        "en": "What is the difference between OLTP and OLAP?"
+      },
+      "options": [
+        {
+          "fr": "OLAP ne fonctionne qu'avec des images",
+          "en": "OLAP only works with images"
+        },
+        {
+          "fr": "OLTP gère de nombreuses petites transactions courantes, OLAP exécute des analyses complexes sur de grands volumes historiques",
+          "en": "OLTP handles many small day-to-day transactions, OLAP runs complex analyses on large historical volumes"
+        },
+        {
+          "fr": "OLTP est réservé à l'analyse, OLAP aux transactions",
+          "en": "OLTP is reserved for analysis, OLAP for transactions"
+        },
+        {
+          "fr": "Ils sont identiques",
+          "en": "They are identical"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Un système de caisse est OLTP ; un tableau de bord de ventes sur cinq ans relève d'OLAP.",
+        "en": "A checkout system is OLTP; a five-year sales dashboard is OLAP."
+      }
+    },
+    {
+      "code": "DWH-007",
+      "difficulty": "hard",
+      "tags": [
+        "scd",
+        "type-2"
+      ],
+      "text": {
+        "fr": "Comment une dimension à évolution lente de type 2 (SCD2) conserve-t-elle l'historique ?",
+        "en": "How does a type 2 slowly changing dimension (SCD2) keep history?"
+      },
+      "options": [
+        {
+          "fr": "En écrasant l'ancienne valeur",
+          "en": "By overwriting the old value"
+        },
+        {
+          "fr": "En supprimant la dimension",
+          "en": "By deleting the dimension"
+        },
+        {
+          "fr": "En ajoutant une nouvelle ligne pour chaque changement, avec des dates de validité",
+          "en": "By adding a new row for each change, with validity dates"
+        },
+        {
+          "fr": "En ne stockant jamais l'ancienne valeur",
+          "en": "By never storing the old value"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Le type 1 écrase la valeur, le type 2 versionne la ligne ; ainsi, une vente passée reste rattachée à l'ancienne adresse du client.",
+        "en": "Type 1 overwrites the value, type 2 versions the row; thus a past sale stays linked to the customer's old address."
+      }
+    },
+    {
+      "code": "DWH-008",
+      "difficulty": "medium",
+      "tags": [
+        "data-mart"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'un data mart ?",
+        "en": "What is a data mart?"
+      },
+      "options": [
+        {
+          "fr": "Un type de câble",
+          "en": "A type of cable"
+        },
+        {
+          "fr": "Un langage de requête",
+          "en": "A query language"
+        },
+        {
+          "fr": "Un magasin de vente en ligne",
+          "en": "An online shop"
+        },
+        {
+          "fr": "Un sous-ensemble thématique de l'entrepôt, destiné à un département ou un domaine (ventes, finance)",
+          "en": "A thematic subset of the warehouse for a department or domain (sales, finance)"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Plus petit et plus ciblé que l'entrepôt complet, il accélère l'analyse métier.",
+        "en": "Smaller and more targeted than the full warehouse, it speeds up business analysis."
+      }
+    },
+    {
+      "code": "DWH-009",
+      "difficulty": "medium",
+      "tags": [
+        "olap",
+        "roll-up"
+      ],
+      "text": {
+        "fr": "Que fait l'opération OLAP « roll-up » ?",
+        "en": "What does the OLAP \"roll-up\" operation do?"
+      },
+      "options": [
+        {
+          "fr": "Agréger les données à un niveau de détail supérieur, par exemple du jour vers le mois",
+          "en": "Aggregate data to a higher level of detail, for example from day to month"
+        },
+        {
+          "fr": "Descendre vers un niveau de détail plus fin",
+          "en": "Drill down to a finer level of detail"
+        },
+        {
+          "fr": "Supprimer l'entrepôt",
+          "en": "Delete the warehouse"
+        },
+        {
+          "fr": "Chiffrer le cube",
+          "en": "Encrypt the cube"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Son inverse est le drill-down ; slice et dice filtrent le cube selon une ou plusieurs dimensions.",
+        "en": "Its inverse is drill-down; slice and dice filter the cube along one or more dimensions."
+      }
+    },
+    {
+      "code": "DWH-010",
+      "difficulty": "medium",
+      "tags": [
+        "granularity"
+      ],
+      "text": {
+        "fr": "Qu'est-ce que la granularité d'une table de faits ?",
+        "en": "What is the grain of a fact table?"
+      },
+      "options": [
+        {
+          "fr": "Le nombre d'utilisateurs",
+          "en": "The number of users"
+        },
+        {
+          "fr": "Le niveau de détail représenté par une ligne de la table",
+          "en": "The level of detail represented by one row of the table"
+        },
+        {
+          "fr": "La taille du disque",
+          "en": "The size of the disk"
+        },
+        {
+          "fr": "La couleur de la table",
+          "en": "The color of the table"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Exemple : une ligne par ticket de caisse ou par jour et par magasin. Fixer la granularité est la première étape de la modélisation dimensionnelle.",
+        "en": "Example: one row per receipt or per day and per store. Fixing the grain is the first step of dimensional modeling."
+      }
+    }
+  ]
+}

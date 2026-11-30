@@ -1,0 +1,279 @@
+{
+  "category": "data",
+  "subcategory": "etl",
+  "questions": [
+    {
+      "code": "ETL-001",
+      "difficulty": "easy",
+      "tags": [
+        "etl"
+      ],
+      "text": {
+        "fr": "Que signifie ETL ?",
+        "en": "What does ETL stand for?"
+      },
+      "options": [
+        {
+          "fr": "Encrypt, Transfer, Log",
+          "en": "Encrypt, Transfer, Log"
+        },
+        {
+          "fr": "Edit, Test, Launch",
+          "en": "Edit, Test, Launch"
+        },
+        {
+          "fr": "Extract, Transform, Load (extraire, transformer, charger)",
+          "en": "Extract, Transform, Load"
+        },
+        {
+          "fr": "Export, Translate, Link",
+          "en": "Export, Translate, Link"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Les données sont extraites des sources, transformées (nettoyage, jointures, agrégats) puis chargées dans l'entrepôt.",
+        "en": "Data is extracted from sources, transformed (cleaning, joins, aggregates) then loaded into the warehouse."
+      }
+    },
+    {
+      "code": "ETL-002",
+      "difficulty": "medium",
+      "tags": [
+        "elt"
+      ],
+      "text": {
+        "fr": "Quelle différence existe entre ETL et ELT ?",
+        "en": "What is the difference between ETL and ELT?"
+      },
+      "options": [
+        {
+          "fr": "ELT n'existe pas",
+          "en": "ELT does not exist"
+        },
+        {
+          "fr": "ETL transforme après le chargement",
+          "en": "ETL transforms after loading"
+        },
+        {
+          "fr": "En ELT, aucune donnée n'est jamais chargée",
+          "en": "In ELT, no data is ever loaded"
+        },
+        {
+          "fr": "En ELT, les données brutes sont chargées d'abord puis transformées dans le système cible, souvent un entrepôt cloud",
+          "en": "In ELT, raw data is loaded first then transformed in the target system, often a cloud warehouse"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "ELT tire parti de la puissance de calcul de l'entrepôt moderne (BigQuery, Snowflake) et conserve les données brutes.",
+        "en": "ELT leverages the compute power of modern warehouses (BigQuery, Snowflake) and retains raw data."
+      }
+    },
+    {
+      "code": "ETL-003",
+      "difficulty": "medium",
+      "tags": [
+        "staging"
+      ],
+      "text": {
+        "fr": "À quoi sert la zone de transit (staging area) ?",
+        "en": "What is the staging area used for?"
+      },
+      "options": [
+        {
+          "fr": "Héberger temporairement les données extraites avant leur transformation et leur chargement",
+          "en": "Temporarily hosting extracted data before its transformation and loading"
+        },
+        {
+          "fr": "Afficher les tableaux de bord aux utilisateurs",
+          "en": "Displaying dashboards to users"
+        },
+        {
+          "fr": "Stocker définitivement les sauvegardes",
+          "en": "Permanently storing backups"
+        },
+        {
+          "fr": "Remplacer l'entrepôt",
+          "en": "Replacing the warehouse"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Elle découple l'extraction du traitement et permet de rejouer les transformations sans interroger de nouveau les sources.",
+        "en": "It decouples extraction from processing and allows transformations to be replayed without re-querying the sources."
+      }
+    },
+    {
+      "code": "ETL-004",
+      "difficulty": "medium",
+      "tags": [
+        "incremental-load"
+      ],
+      "text": {
+        "fr": "Quel est l'intérêt d'un chargement incrémental ?",
+        "en": "What is the benefit of an incremental load?"
+      },
+      "options": [
+        {
+          "fr": "Éviter toute planification",
+          "en": "Avoid any scheduling"
+        },
+        {
+          "fr": "Ne traiter que les données nouvelles ou modifiées depuis le dernier chargement, ce qui réduit le temps et la charge",
+          "en": "Process only new or changed data since the last load, reducing time and load"
+        },
+        {
+          "fr": "Supprimer les anciennes données",
+          "en": "Delete old data"
+        },
+        {
+          "fr": "Recharger toute la base à chaque fois",
+          "en": "Reload the entire database each time"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "On s'appuie sur un horodatage, un identifiant croissant ou la capture des changements (CDC) pour identifier les nouvelles lignes.",
+        "en": "A timestamp, an increasing identifier or change data capture (CDC) is used to identify new rows."
+      }
+    },
+    {
+      "code": "ETL-005",
+      "difficulty": "medium",
+      "tags": [
+        "transformation"
+      ],
+      "text": {
+        "fr": "Lequel de ces traitements est une transformation typique d'un ETL ?",
+        "en": "Which of these is a typical ETL transformation?"
+      },
+      "options": [
+        {
+          "fr": "Le câblage du réseau",
+          "en": "Network cabling"
+        },
+        {
+          "fr": "L'installation d'un système d'exploitation",
+          "en": "Installing an operating system"
+        },
+        {
+          "fr": "La déduplication et le nettoyage des données avant chargement",
+          "en": "Deduplication and cleaning of data before loading"
+        },
+        {
+          "fr": "L'impression de rapports papier",
+          "en": "Printing paper reports"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "On y trouve aussi le changement de format, les jointures, les agrégations, le calcul de colonnes dérivées et la conformité des référentiels.",
+        "en": "It also includes format conversion, joins, aggregations, derived columns and reference data conformance."
+      }
+    },
+    {
+      "code": "ETL-006",
+      "difficulty": "medium",
+      "tags": [
+        "surrogate-key"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'une clé de substitution (surrogate key) dans un entrepôt ?",
+        "en": "What is a surrogate key in a warehouse?"
+      },
+      "options": [
+        {
+          "fr": "Une clé étrangère vers un fichier PDF",
+          "en": "A foreign key to a PDF file"
+        },
+        {
+          "fr": "Un index supprimé",
+          "en": "A deleted index"
+        },
+        {
+          "fr": "Le mot de passe de l'administrateur",
+          "en": "The administrator's password"
+        },
+        {
+          "fr": "Une clé artificielle générée par l'entrepôt, indépendante des identifiants des systèmes sources",
+          "en": "An artificial key generated by the warehouse, independent of source system identifiers"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Elle protège des changements de clés sources et facilite la gestion des dimensions à évolution lente.",
+        "en": "It shields against source key changes and eases handling of slowly changing dimensions."
+      }
+    },
+    {
+      "code": "ETL-007",
+      "difficulty": "hard",
+      "tags": [
+        "error-handling",
+        "quarantine"
+      ],
+      "text": {
+        "fr": "Comment gère-t-on souvent les lignes invalides détectées pendant un ETL ?",
+        "en": "How are invalid rows detected during an ETL often handled?"
+      },
+      "options": [
+        {
+          "fr": "On les isole dans une table de rejet (quarantaine) avec le motif, sans bloquer tout le chargement",
+          "en": "They are isolated in a reject (quarantine) table with the reason, without blocking the entire load"
+        },
+        {
+          "fr": "On supprime silencieusement tout le chargement",
+          "en": "The entire load is silently deleted"
+        },
+        {
+          "fr": "On les charge sans contrôle dans l'entrepôt",
+          "en": "They are loaded unchecked into the warehouse"
+        },
+        {
+          "fr": "On arrête définitivement l'entreprise",
+          "en": "The company is permanently shut down"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Cela préserve la qualité de l'entrepôt, trace les anomalies et permet de corriger puis de rejouer les lignes rejetées.",
+        "en": "This preserves warehouse quality, traces anomalies and lets rejected rows be corrected and replayed."
+      }
+    },
+    {
+      "code": "ETL-008",
+      "difficulty": "easy",
+      "tags": [
+        "tools"
+      ],
+      "text": {
+        "fr": "Lequel de ces outils est un outil ETL ?",
+        "en": "Which of these is an ETL tool?"
+      },
+      "options": [
+        {
+          "fr": "Photoshop",
+          "en": "Photoshop"
+        },
+        {
+          "fr": "Talend",
+          "en": "Talend"
+        },
+        {
+          "fr": "Wireshark",
+          "en": "Wireshark"
+        },
+        {
+          "fr": "PowerPoint",
+          "en": "PowerPoint"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Talend, Informatica, SSIS et Apache NiFi sont des outils d'intégration de données ; Wireshark analyse les paquets réseau.",
+        "en": "Talend, Informatica, SSIS and Apache NiFi are data integration tools; Wireshark analyzes network packets."
+      }
+    }
+  ]
+}

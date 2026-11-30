@@ -1,0 +1,180 @@
+{
+  "category": "databases",
+  "subcategory": "mysql",
+  "questions": [
+    {
+      "code": "MYS-001",
+      "difficulty": "easy",
+      "tags": [
+        "innodb",
+        "engine"
+      ],
+      "text": {
+        "fr": "Quel est le moteur de stockage par défaut de MySQL depuis la version 5.5 ?",
+        "en": "Which is MySQL's default storage engine since version 5.5?"
+      },
+      "options": [
+        {
+          "fr": "InnoDB",
+          "en": "InnoDB"
+        },
+        {
+          "fr": "MyISAM",
+          "en": "MyISAM"
+        },
+        {
+          "fr": "MEMORY",
+          "en": "MEMORY"
+        },
+        {
+          "fr": "CSV",
+          "en": "CSV"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "InnoDB est le moteur par défaut : il est transactionnel et gère les clés étrangères.",
+        "en": "InnoDB is the default engine: it is transactional and supports foreign keys."
+      }
+    },
+    {
+      "code": "MYS-002",
+      "difficulty": "medium",
+      "tags": [
+        "innodb",
+        "myisam"
+      ],
+      "text": {
+        "fr": "Quel avantage InnoDB a-t-il sur MyISAM ?",
+        "en": "What advantage does InnoDB have over MyISAM?"
+      },
+      "options": [
+        {
+          "fr": "Il n'utilise aucun disque",
+          "en": "It uses no disk"
+        },
+        {
+          "fr": "Il supporte les transactions ACID, les clés étrangères et le verrouillage au niveau ligne",
+          "en": "It supports ACID transactions, foreign keys and row-level locking"
+        },
+        {
+          "fr": "Il ne gère que les tables vides",
+          "en": "It only handles empty tables"
+        },
+        {
+          "fr": "Il interdit les index",
+          "en": "It forbids indexes"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "MyISAM verrouille la table entière et n'offre ni transactions ni clés étrangères, ce qui le rend peu adapté aux écritures concurrentes.",
+        "en": "MyISAM locks the whole table and offers neither transactions nor foreign keys, making it poorly suited to concurrent writes."
+      }
+    },
+    {
+      "code": "MYS-003",
+      "difficulty": "medium",
+      "tags": [
+        "auto-increment"
+      ],
+      "text": {
+        "fr": "Que fait l'attribut AUTO_INCREMENT sur une colonne MySQL ?",
+        "en": "What does the AUTO_INCREMENT attribute do on a MySQL column?"
+      },
+      "options": [
+        {
+          "fr": "Il supprime les anciennes lignes",
+          "en": "It deletes old rows"
+        },
+        {
+          "fr": "Il chiffre la colonne",
+          "en": "It encrypts the column"
+        },
+        {
+          "fr": "Il génère automatiquement une valeur entière séquentielle à chaque insertion",
+          "en": "It automatically generates a sequential integer value on each insert"
+        },
+        {
+          "fr": "Il double la taille de la colonne",
+          "en": "It doubles the column size"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Il est généralement associé à une clé primaire entière ; les valeurs ne sont pas réutilisées après une suppression ou un ROLLBACK.",
+        "en": "It is usually paired with an integer primary key; values are not reused after a deletion or ROLLBACK."
+      }
+    },
+    {
+      "code": "MYS-004",
+      "difficulty": "hard",
+      "tags": [
+        "isolation",
+        "innodb"
+      ],
+      "text": {
+        "fr": "Quel est le niveau d'isolation par défaut d'InnoDB dans MySQL ?",
+        "en": "What is InnoDB's default isolation level in MySQL?"
+      },
+      "options": [
+        {
+          "fr": "READ COMMITTED",
+          "en": "READ COMMITTED"
+        },
+        {
+          "fr": "READ UNCOMMITTED",
+          "en": "READ UNCOMMITTED"
+        },
+        {
+          "fr": "SERIALIZABLE",
+          "en": "SERIALIZABLE"
+        },
+        {
+          "fr": "REPEATABLE READ",
+          "en": "REPEATABLE READ"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "InnoDB utilise REPEATABLE READ par défaut, alors que PostgreSQL utilise READ COMMITTED.",
+        "en": "InnoDB uses REPEATABLE READ by default, whereas PostgreSQL uses READ COMMITTED."
+      }
+    },
+    {
+      "code": "MYS-005",
+      "difficulty": "hard",
+      "tags": [
+        "limit",
+        "sql"
+      ],
+      "text": {
+        "fr": "Que renvoie `SELECT * FROM product LIMIT 5, 10;` en MySQL ?",
+        "en": "What does `SELECT * FROM product LIMIT 5, 10;` return in MySQL?"
+      },
+      "options": [
+        {
+          "fr": "10 lignes, en sautant les 5 premières",
+          "en": "10 rows, skipping the first 5"
+        },
+        {
+          "fr": "Une erreur de syntaxe",
+          "en": "A syntax error"
+        },
+        {
+          "fr": "5 lignes, en sautant les 10 premières",
+          "en": "5 rows, skipping the first 10"
+        },
+        {
+          "fr": "Les lignes numéro 5 à 10 incluses seulement",
+          "en": "Only rows 5 through 10 inclusive"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Avec deux arguments, `LIMIT offset, nombre` : décalage de 5 lignes, puis 10 lignes retournées (équivalent à LIMIT 10 OFFSET 5).",
+        "en": "With two arguments, `LIMIT offset, count`: skip 5 rows, then return 10 rows (equivalent to LIMIT 10 OFFSET 5)."
+      }
+    }
+  ]
+}

@@ -1,0 +1,519 @@
+{
+  "category": "general",
+  "subcategory": "moroccan-institutions",
+  "questions": [
+    {
+      "code": "MIN-001",
+      "difficulty": "easy",
+      "tags": [
+        "capital"
+      ],
+      "text": {
+        "fr": "Quelle est la capitale administrative du Maroc ?",
+        "en": "What is the administrative capital of Morocco?"
+      },
+      "options": [
+        {
+          "fr": "Rabat",
+          "en": "Rabat"
+        },
+        {
+          "fr": "Marrakech",
+          "en": "Marrakesh"
+        },
+        {
+          "fr": "Fès",
+          "en": "Fez"
+        },
+        {
+          "fr": "Casablanca",
+          "en": "Casablanca"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Rabat abrite le Parlement et la plupart des institutions ; Casablanca est la capitale économique et la plus grande ville.",
+        "en": "Rabat hosts Parliament and most institutions; Casablanca is the economic capital and the largest city."
+      }
+    },
+    {
+      "code": "MIN-002",
+      "difficulty": "easy",
+      "tags": [
+        "regions"
+      ],
+      "text": {
+        "fr": "Combien de régions compte le Maroc depuis la régionalisation avancée ?",
+        "en": "How many regions does Morocco have since advanced regionalization?"
+      },
+      "options": [
+        {
+          "fr": "20",
+          "en": "20"
+        },
+        {
+          "fr": "12",
+          "en": "12"
+        },
+        {
+          "fr": "8",
+          "en": "8"
+        },
+        {
+          "fr": "16",
+          "en": "16"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Le découpage en 12 régions date de 2015 (par exemple Casablanca-Settat, Rabat-Salé-Kénitra).",
+        "en": "The division into 12 regions dates from 2015 (for example Casablanca-Settat, Rabat-Salé-Kénitra)."
+      }
+    },
+    {
+      "code": "MIN-003",
+      "difficulty": "medium",
+      "tags": [
+        "constitution"
+      ],
+      "text": {
+        "fr": "En quelle année la Constitution marocaine actuelle a-t-elle été adoptée par référendum ?",
+        "en": "In which year was Morocco's current Constitution adopted by referendum?"
+      },
+      "options": [
+        {
+          "fr": "2020",
+          "en": "2020"
+        },
+        {
+          "fr": "1996",
+          "en": "1996"
+        },
+        {
+          "fr": "2011",
+          "en": "2011"
+        },
+        {
+          "fr": "1972",
+          "en": "1972"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "La Constitution de 2011 a été adoptée le 1er juillet 2011 ; elle reconnaît notamment la langue amazighe comme langue officielle.",
+        "en": "The 2011 Constitution was adopted on 1 July 2011; it notably recognizes the Amazigh language as an official language."
+      }
+    },
+    {
+      "code": "MIN-004",
+      "difficulty": "medium",
+      "tags": [
+        "parliament"
+      ],
+      "text": {
+        "fr": "De quelles chambres se compose le Parlement marocain ?",
+        "en": "Which chambers make up the Moroccan Parliament?"
+      },
+      "options": [
+        {
+          "fr": "La Chambre des lords et la Chambre des communes",
+          "en": "The House of Lords and the House of Commons"
+        },
+        {
+          "fr": "Une chambre unique",
+          "en": "A single chamber"
+        },
+        {
+          "fr": "Le Sénat et l'Assemblée nationale",
+          "en": "The Senate and the National Assembly"
+        },
+        {
+          "fr": "La Chambre des représentants et la Chambre des conseillers",
+          "en": "The House of Representatives and the House of Councillors"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Le Parlement marocain est bicaméral : le pouvoir législatif est exercé par les deux chambres.",
+        "en": "The Moroccan Parliament is bicameral: legislative power is exercised by both chambers."
+      }
+    },
+    {
+      "code": "MIN-005",
+      "difficulty": "medium",
+      "tags": [
+        "parliament",
+        "representatives"
+      ],
+      "text": {
+        "fr": "Combien de membres compte la Chambre des représentants ?",
+        "en": "How many members does the House of Representatives have?"
+      },
+      "options": [
+        {
+          "fr": "395",
+          "en": "395"
+        },
+        {
+          "fr": "305",
+          "en": "305"
+        },
+        {
+          "fr": "120",
+          "en": "120"
+        },
+        {
+          "fr": "515",
+          "en": "515"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Les 395 députés sont élus au suffrage universel direct pour 5 ans.",
+        "en": "The 395 deputies are elected by direct universal suffrage for 5 years."
+      }
+    },
+    {
+      "code": "MIN-006",
+      "difficulty": "medium",
+      "tags": [
+        "parliament",
+        "councillors"
+      ],
+      "text": {
+        "fr": "Combien de membres compte la Chambre des conseillers ?",
+        "en": "How many members does the House of Councillors have?"
+      },
+      "options": [
+        {
+          "fr": "240",
+          "en": "240"
+        },
+        {
+          "fr": "120",
+          "en": "120"
+        },
+        {
+          "fr": "395",
+          "en": "395"
+        },
+        {
+          "fr": "60",
+          "en": "60"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Ses membres représentent les collectivités territoriales, les chambres professionnelles et les salariés, élus au suffrage indirect.",
+        "en": "Its members represent local authorities, professional chambers and employees, elected by indirect suffrage."
+      }
+    },
+    {
+      "code": "MIN-007",
+      "difficulty": "medium",
+      "tags": [
+        "languages"
+      ],
+      "text": {
+        "fr": "Quelles sont les langues officielles du Maroc selon la Constitution de 2011 ?",
+        "en": "Which are Morocco's official languages according to the 2011 Constitution?"
+      },
+      "options": [
+        {
+          "fr": "L'arabe uniquement",
+          "en": "Arabic only"
+        },
+        {
+          "fr": "Le français et l'anglais",
+          "en": "French and English"
+        },
+        {
+          "fr": "L'arabe et l'amazighe",
+          "en": "Arabic and Amazigh"
+        },
+        {
+          "fr": "L'arabe et le français",
+          "en": "Arabic and French"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "L'article 5 consacre l'arabe et l'amazighe comme langues officielles ; le français et l'anglais ne sont pas officiels.",
+        "en": "Article 5 enshrines Arabic and Amazigh as official languages; French and English are not official."
+      }
+    },
+    {
+      "code": "MIN-008",
+      "difficulty": "medium",
+      "tags": [
+        "government"
+      ],
+      "text": {
+        "fr": "Qui nomme le Chef du gouvernement au Maroc ?",
+        "en": "Who appoints the Head of Government in Morocco?"
+      },
+      "options": [
+        {
+          "fr": "Le Gouverneur de Bank Al-Maghrib",
+          "en": "The Governor of Bank Al-Maghrib"
+        },
+        {
+          "fr": "Le Président de la Chambre des conseillers",
+          "en": "The President of the House of Councillors"
+        },
+        {
+          "fr": "Le Président de la Cour des comptes",
+          "en": "The President of the Court of Audit"
+        },
+        {
+          "fr": "Le Roi, parmi les membres du parti arrivé en tête aux élections de la Chambre des représentants",
+          "en": "The King, from the party that came first in the House of Representatives elections"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Cette règle, introduite en 2011, lie la nomination au résultat des élections législatives.",
+        "en": "This rule, introduced in 2011, links the appointment to the legislative election results."
+      }
+    },
+    {
+      "code": "MIN-009",
+      "difficulty": "medium",
+      "tags": [
+        "bank-al-maghrib"
+      ],
+      "text": {
+        "fr": "Quelle institution est la banque centrale du Maroc ?",
+        "en": "Which institution is Morocco's central bank?"
+      },
+      "options": [
+        {
+          "fr": "Bank Al-Maghrib",
+          "en": "Bank Al-Maghrib"
+        },
+        {
+          "fr": "La CDG",
+          "en": "The CDG"
+        },
+        {
+          "fr": "Barid Bank",
+          "en": "Barid Bank"
+        },
+        {
+          "fr": "La CIH",
+          "en": "The CIH"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Bank Al-Maghrib émet la monnaie (le dirham), conduit la politique monétaire et supervise le secteur bancaire.",
+        "en": "Bank Al-Maghrib issues the currency (the dirham), conducts monetary policy and supervises the banking sector."
+      }
+    },
+    {
+      "code": "MIN-010",
+      "difficulty": "medium",
+      "tags": [
+        "audit",
+        "cour-des-comptes"
+      ],
+      "text": {
+        "fr": "Quelle institution contrôle les finances publiques et l'usage des deniers publics au Maroc ?",
+        "en": "Which institution audits public finances and the use of public funds in Morocco?"
+      },
+      "options": [
+        {
+          "fr": "La CNDP",
+          "en": "The CNDP"
+        },
+        {
+          "fr": "La Cour des comptes",
+          "en": "The Court of Audit"
+        },
+        {
+          "fr": "L'ANRT",
+          "en": "The ANRT"
+        },
+        {
+          "fr": "La HACA",
+          "en": "The HACA"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "La Cour des comptes est une institution constitutionnelle supérieure de contrôle des finances publiques.",
+        "en": "The Court of Audit is a constitutional supreme institution for auditing public finances."
+      }
+    },
+    {
+      "code": "MIN-011",
+      "difficulty": "medium",
+      "tags": [
+        "constitutional-court"
+      ],
+      "text": {
+        "fr": "Quelle institution contrôle la constitutionnalité des lois depuis la Constitution de 2011 ?",
+        "en": "Which institution reviews the constitutionality of laws since the 2011 Constitution?"
+      },
+      "options": [
+        {
+          "fr": "La Cour des comptes",
+          "en": "The Court of Audit"
+        },
+        {
+          "fr": "Le Conseil de la concurrence",
+          "en": "The Competition Council"
+        },
+        {
+          "fr": "La Cour constitutionnelle",
+          "en": "The Constitutional Court"
+        },
+        {
+          "fr": "La Chambre des conseillers",
+          "en": "The House of Councillors"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "La Cour constitutionnelle a succédé au Conseil constitutionnel ; elle statue notamment sur la conformité des lois organiques.",
+        "en": "The Constitutional Court succeeded the Constitutional Council; it notably rules on the conformity of organic laws."
+      }
+    },
+    {
+      "code": "MIN-012",
+      "difficulty": "medium",
+      "tags": [
+        "barid-al-maghrib"
+      ],
+      "text": {
+        "fr": "Quel opérateur public marocain assure les services postaux et propose aussi des services numériques de confiance ?",
+        "en": "Which Moroccan public operator provides postal services and also offers digital trust services?"
+      },
+      "options": [
+        {
+          "fr": "Royal Air Maroc",
+          "en": "Royal Air Maroc"
+        },
+        {
+          "fr": "L'ONCF",
+          "en": "The ONCF"
+        },
+        {
+          "fr": "L'OCP",
+          "en": "The OCP"
+        },
+        {
+          "fr": "Barid Al-Maghrib",
+          "en": "Barid Al-Maghrib"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Barid Al-Maghrib, opérateur postal national, fournit notamment des services de certification et d'horodatage.",
+        "en": "Barid Al-Maghrib, the national postal operator, notably provides certification and timestamping services."
+      }
+    },
+    {
+      "code": "MIN-013",
+      "difficulty": "medium",
+      "tags": [
+        "haca"
+      ],
+      "text": {
+        "fr": "Quel est le rôle de la HACA ?",
+        "en": "What is the role of the HACA?"
+      },
+      "options": [
+        {
+          "fr": "Réguler le secteur de la communication audiovisuelle",
+          "en": "Regulating the audiovisual communication sector"
+        },
+        {
+          "fr": "Contrôler les données personnelles",
+          "en": "Overseeing personal data"
+        },
+        {
+          "fr": "Gérer la monnaie",
+          "en": "Managing the currency"
+        },
+        {
+          "fr": "Réguler les télécommunications",
+          "en": "Regulating telecommunications"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "La Haute Autorité de la communication audiovisuelle veille au pluralisme et au respect des règles dans la radio et la télévision.",
+        "en": "The High Authority for Audiovisual Communication ensures pluralism and compliance in radio and television."
+      }
+    },
+    {
+      "code": "MIN-014",
+      "difficulty": "medium",
+      "tags": [
+        "competition-council"
+      ],
+      "text": {
+        "fr": "Quelle institution veille à la libre concurrence entre les entreprises au Maroc ?",
+        "en": "Which institution ensures free competition between businesses in Morocco?"
+      },
+      "options": [
+        {
+          "fr": "La Cour constitutionnelle",
+          "en": "The Constitutional Court"
+        },
+        {
+          "fr": "Le Conseil de la concurrence",
+          "en": "The Competition Council"
+        },
+        {
+          "fr": "La CNDP",
+          "en": "The CNDP"
+        },
+        {
+          "fr": "L'ANRT",
+          "en": "The ANRT"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Il lutte contre les ententes et abus de position dominante et peut être consulté sur les projets de textes.",
+        "en": "It fights cartels and abuses of dominant position and can be consulted on draft texts."
+      }
+    },
+    {
+      "code": "MIN-015",
+      "difficulty": "medium",
+      "tags": [
+        "cnss"
+      ],
+      "text": {
+        "fr": "Que gère la CNSS ?",
+        "en": "What does the CNSS manage?"
+      },
+      "options": [
+        {
+          "fr": "Le réseau routier",
+          "en": "The road network"
+        },
+        {
+          "fr": "La distribution de l'eau",
+          "en": "Water distribution"
+        },
+        {
+          "fr": "La protection sociale des salariés du secteur privé (prestations familiales, assurance maladie, retraite)",
+          "en": "Social protection of private-sector employees (family benefits, health insurance, pensions)"
+        },
+        {
+          "fr": "Les droits d'auteur",
+          "en": "Copyright"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "La Caisse nationale de sécurité sociale couvre les salariés affiliés du secteur privé.",
+        "en": "The National Social Security Fund covers affiliated private-sector employees."
+      }
+    }
+  ]
+}

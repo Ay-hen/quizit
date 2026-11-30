@@ -1,0 +1,183 @@
+{
+  "category": "dev",
+  "subcategory": "react",
+  "questions": [
+    {
+      "code": "RCT-001",
+      "difficulty": "easy",
+      "tags": [
+        "react",
+        "basics"
+      ],
+      "text": {
+        "fr": "Qu'est-ce que React ?",
+        "en": "What is React?"
+      },
+      "options": [
+        {
+          "fr": "Un serveur web",
+          "en": "A web server"
+        },
+        {
+          "fr": "Une bibliothèque JavaScript de construction d'interfaces par composants",
+          "en": "A JavaScript library for building component-based user interfaces"
+        },
+        {
+          "fr": "Un SGBD relationnel",
+          "en": "A relational DBMS"
+        },
+        {
+          "fr": "Un langage de style",
+          "en": "A styling language"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "React, créé par Meta, gère la vue d'une application à l'aide de composants réutilisables.",
+        "en": "React, created by Meta, handles an application's view using reusable components."
+      }
+    },
+    {
+      "code": "RCT-002",
+      "difficulty": "medium",
+      "tags": [
+        "react",
+        "hooks",
+        "state"
+      ],
+      "text": {
+        "fr": "Que renvoie `const [n, setN] = useState(0);` ?",
+        "en": "What does `const [n, setN] = useState(0);` return?"
+      },
+      "options": [
+        {
+          "fr": "Deux copies du même nombre",
+          "en": "Two copies of the same number"
+        },
+        {
+          "fr": "Une promesse et une erreur",
+          "en": "A promise and an error"
+        },
+        {
+          "fr": "La valeur d'état courante et une fonction pour la modifier",
+          "en": "The current state value and a function to update it"
+        },
+        {
+          "fr": "Un composant et son style",
+          "en": "A component and its style"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Appeler setN avec une nouvelle valeur provoque un nouveau rendu du composant.",
+        "en": "Calling setN with a new value triggers a re-render of the component."
+      }
+    },
+    {
+      "code": "RCT-003",
+      "difficulty": "medium",
+      "tags": [
+        "react",
+        "virtual-dom"
+      ],
+      "text": {
+        "fr": "Quel est le rôle du DOM virtuel dans React ?",
+        "en": "What is the role of the virtual DOM in React?"
+      },
+      "options": [
+        {
+          "fr": "Stocker les données dans une base",
+          "en": "Storing data in a database"
+        },
+        {
+          "fr": "Remplacer le navigateur",
+          "en": "Replacing the browser"
+        },
+        {
+          "fr": "Chiffrer les composants",
+          "en": "Encrypting components"
+        },
+        {
+          "fr": "Comparer l'ancien et le nouvel arbre en mémoire pour ne mettre à jour que les parties modifiées du DOM réel",
+          "en": "Comparing old and new trees in memory to update only the changed parts of the real DOM"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Cette réconciliation limite les opérations coûteuses sur le DOM réel.",
+        "en": "This reconciliation limits costly operations on the real DOM."
+      }
+    },
+    {
+      "code": "RCT-004",
+      "difficulty": "hard",
+      "tags": [
+        "react",
+        "hooks",
+        "useeffect"
+      ],
+      "text": {
+        "fr": "Quand s'exécute un effet déclaré par `useEffect(() => {...}, [])` ?",
+        "en": "When does an effect declared with `useEffect(() => {...}, [])` run?"
+      },
+      "options": [
+        {
+          "fr": "Une seule fois, après le premier rendu du composant",
+          "en": "Once, after the component's first render"
+        },
+        {
+          "fr": "Uniquement avant le premier rendu",
+          "en": "Only before the first render"
+        },
+        {
+          "fr": "À chaque rendu",
+          "en": "On every render"
+        },
+        {
+          "fr": "Jamais",
+          "en": "Never"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Le tableau de dépendances vide signifie « aucune dépendance » : l'effet n'est déclenché qu'au montage ; sa fonction de nettoyage s'exécute au démontage.",
+        "en": "The empty dependency array means \"no dependencies\": the effect fires only on mount; its cleanup function runs on unmount."
+      }
+    },
+    {
+      "code": "RCT-005",
+      "difficulty": "medium",
+      "tags": [
+        "react",
+        "props"
+      ],
+      "text": {
+        "fr": "Que sont les props en React ?",
+        "en": "What are props in React?"
+      },
+      "options": [
+        {
+          "fr": "Des requêtes HTTP",
+          "en": "HTTP requests"
+        },
+        {
+          "fr": "Des données en lecture seule transmises d'un composant parent à un enfant",
+          "en": "Read-only data passed from a parent component to a child"
+        },
+        {
+          "fr": "Des variables globales modifiables par tous",
+          "en": "Global variables modifiable by everyone"
+        },
+        {
+          "fr": "Des fichiers CSS",
+          "en": "CSS files"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Un composant ne doit pas modifier ses props ; l'état interne se gère avec useState.",
+        "en": "A component must not modify its props; internal state is managed with useState."
+      }
+    }
+  ]
+}

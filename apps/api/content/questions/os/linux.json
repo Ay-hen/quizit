@@ -1,0 +1,1292 @@
+{
+  "category": "os",
+  "subcategory": "linux",
+  "questions": [
+    {
+      "code": "LNX-001",
+      "difficulty": "easy",
+      "tags": [
+        "linux",
+        "commands",
+        "navigation"
+      ],
+      "text": {
+        "fr": "Quelle commande affiche le répertoire courant dans lequel on se trouve ?",
+        "en": "Which command displays the current directory you are in?"
+      },
+      "options": [
+        {
+          "fr": "`pwd`",
+          "en": "`pwd`"
+        },
+        {
+          "fr": "`ls`",
+          "en": "`ls`"
+        },
+        {
+          "fr": "`whoami`",
+          "en": "`whoami`"
+        },
+        {
+          "fr": "`cd`",
+          "en": "`cd`"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "`pwd` (print working directory) affiche le chemin absolu du répertoire courant. `ls` liste le contenu d'un répertoire, `cd` change de répertoire et `whoami` affiche le nom de l'utilisateur.",
+        "en": "`pwd` (print working directory) displays the absolute path of the current directory. `ls` lists the contents of a directory, `cd` changes directory and `whoami` displays the user name."
+      }
+    },
+    {
+      "code": "LNX-002",
+      "difficulty": "easy",
+      "tags": [
+        "linux",
+        "files",
+        "ls",
+        "permissions"
+      ],
+      "text": {
+        "fr": "Dans la sortie de `ls -l`, que signifie un `d` en première position d'une ligne ?",
+        "en": "In the output of `ls -l`, what does a `d` in the first position of a line mean?"
+      },
+      "options": [
+        {
+          "fr": "L'entrée est un fichier exécutable",
+          "en": "The entry is an executable file"
+        },
+        {
+          "fr": "L'entrée est un lien symbolique",
+          "en": "The entry is a symbolic link"
+        },
+        {
+          "fr": "L'entrée est un fichier supprimé",
+          "en": "The entry is a deleted file"
+        },
+        {
+          "fr": "L'entrée est un répertoire",
+          "en": "The entry is a directory"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Le premier caractère indique le type : `d` pour directory (répertoire), `-` pour un fichier ordinaire et `l` pour un lien symbolique. Les droits d'exécution se lisent dans les neuf caractères suivants.",
+        "en": "The first character indicates the type: `d` for directory, `-` for a regular file and `l` for a symbolic link. Execution rights are read in the nine characters that follow."
+      }
+    },
+    {
+      "code": "LNX-003",
+      "difficulty": "easy",
+      "tags": [
+        "linux",
+        "commands",
+        "navigation"
+      ],
+      "text": {
+        "fr": "Quelle commande permet de remonter d'un niveau dans l'arborescence ?",
+        "en": "Which command moves up one level in the directory tree?"
+      },
+      "options": [
+        {
+          "fr": "`cd .`",
+          "en": "`cd .`"
+        },
+        {
+          "fr": "`cd ..`",
+          "en": "`cd ..`"
+        },
+        {
+          "fr": "`cd /`",
+          "en": "`cd /`"
+        },
+        {
+          "fr": "`cd ~`",
+          "en": "`cd ~`"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "`..` désigne le répertoire parent, donc `cd ..` y remonte. `.` désigne le répertoire courant, `~` le répertoire personnel et `/` la racine du système.",
+        "en": "`..` designates the parent directory, so `cd ..` goes up to it. `.` designates the current directory, `~` the home directory and `/` the system root."
+      }
+    },
+    {
+      "code": "LNX-004",
+      "difficulty": "easy",
+      "tags": [
+        "linux",
+        "commands",
+        "privileges",
+        "sudo"
+      ],
+      "text": {
+        "fr": "À quoi sert la commande `sudo` ?",
+        "en": "What is the `sudo` command used for?"
+      },
+      "options": [
+        {
+          "fr": "Redémarrer le système de fichiers",
+          "en": "To restart the file system"
+        },
+        {
+          "fr": "Supprimer un utilisateur du système",
+          "en": "To delete a user from the system"
+        },
+        {
+          "fr": "Exécuter une commande avec les privilèges d'un autre utilisateur, en général root",
+          "en": "To run a command with the privileges of another user, usually root"
+        },
+        {
+          "fr": "Afficher la liste des fichiers cachés",
+          "en": "To display the list of hidden files"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "`sudo` (superuser do) donne temporairement les droits d'administration à une commande, si la configuration (`/etc/sudoers`) l'autorise. Cela évite de travailler en permanence connecté en root.",
+        "en": "`sudo` (superuser do) temporarily gives administration rights to a command, if the configuration (`/etc/sudoers`) allows it. This avoids working permanently logged in as root."
+      }
+    },
+    {
+      "code": "LNX-005",
+      "difficulty": "easy",
+      "tags": [
+        "linux",
+        "file-system",
+        "hierarchy"
+      ],
+      "text": {
+        "fr": "Quel répertoire Linux contient en général les fichiers de configuration du système ?",
+        "en": "Which Linux directory usually holds the system's configuration files?"
+      },
+      "options": [
+        {
+          "fr": "`/tmp`",
+          "en": "`/tmp`"
+        },
+        {
+          "fr": "`/bin`",
+          "en": "`/bin`"
+        },
+        {
+          "fr": "`/etc`",
+          "en": "`/etc`"
+        },
+        {
+          "fr": "`/home`",
+          "en": "`/home`"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "`/etc` rassemble les fichiers de configuration (par exemple `/etc/passwd` ou `/etc/hosts`). `/bin` contient des programmes essentiels, `/tmp` des fichiers temporaires et `/home` les dossiers personnels des utilisateurs.",
+        "en": "`/etc` gathers configuration files (for example `/etc/passwd` or `/etc/hosts`). `/bin` contains essential programs, `/tmp` temporary files and `/home` the users' personal folders."
+      }
+    },
+    {
+      "code": "LNX-006",
+      "difficulty": "easy",
+      "tags": [
+        "linux",
+        "file-system",
+        "hierarchy",
+        "logs"
+      ],
+      "text": {
+        "fr": "Dans quel répertoire trouve-t-on habituellement les journaux (logs) du système et des services ?",
+        "en": "In which directory are the logs of the system and services usually found?"
+      },
+      "options": [
+        {
+          "fr": "`/etc/log`",
+          "en": "`/etc/log`"
+        },
+        {
+          "fr": "`/var/log`",
+          "en": "`/var/log`"
+        },
+        {
+          "fr": "`/proc/log`",
+          "en": "`/proc/log`"
+        },
+        {
+          "fr": "`/usr/logs`",
+          "en": "`/usr/logs`"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Par convention, les journaux sont stockés dans `/var/log` : `/var` contient les données qui varient pendant le fonctionnement du système. Les autres chemins proposés ne suivent pas la hiérarchie standard.",
+        "en": "By convention, logs are stored in `/var/log`: `/var` holds data that varies while the system runs. The other paths listed do not follow the standard hierarchy."
+      }
+    },
+    {
+      "code": "LNX-007",
+      "difficulty": "medium",
+      "tags": [
+        "linux",
+        "processes",
+        "signals",
+        "kill"
+      ],
+      "text": {
+        "fr": "Quelle particularité a le signal envoyé par `kill -9` ?",
+        "en": "What is special about the signal sent by `kill -9`?"
+      },
+      "options": [
+        {
+          "fr": "Le processus ne peut ni l'intercepter ni l'ignorer : le noyau le termine",
+          "en": "The process can neither catch nor ignore it: the kernel terminates it"
+        },
+        {
+          "fr": "Il met le processus en pause",
+          "en": "It pauses the process"
+        },
+        {
+          "fr": "Il demande poliment au processus de se terminer",
+          "en": "It politely asks the process to terminate"
+        },
+        {
+          "fr": "Il redémarre le processus",
+          "en": "It restarts the process"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "`kill -9` envoie SIGKILL, qui ne peut être ni intercepté ni ignoré : le processus n'a aucune chance de nettoyer ses ressources. On essaie d'abord SIGTERM (`kill -15`), qui permet un arrêt propre.",
+        "en": "`kill -9` sends SIGKILL, which can be neither caught nor ignored: the process has no chance to clean up its resources. SIGTERM (`kill -15`) is tried first, as it allows a clean shutdown."
+      }
+    },
+    {
+      "code": "LNX-008",
+      "difficulty": "medium",
+      "tags": [
+        "linux",
+        "disk",
+        "df",
+        "du"
+      ],
+      "text": {
+        "fr": "Quelle commande affiche l'espace disque libre et utilisé de chaque système de fichiers monté ?",
+        "en": "Which command displays the free and used disk space of each mounted file system?"
+      },
+      "options": [
+        {
+          "fr": "`du -h`",
+          "en": "`du -h`"
+        },
+        {
+          "fr": "`free -h`",
+          "en": "`free -h`"
+        },
+        {
+          "fr": "`ls -l`",
+          "en": "`ls -l`"
+        },
+        {
+          "fr": "`df -h`",
+          "en": "`df -h`"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "`df` (disk free) rapporte l'occupation de chaque système de fichiers, et `-h` rend les tailles lisibles. `du` mesure la taille d'un répertoire, et `free` concerne la mémoire vive.",
+        "en": "`df` (disk free) reports the usage of each file system, and `-h` makes sizes human-readable. `du` measures the size of a directory, and `free` concerns RAM."
+      }
+    },
+    {
+      "code": "LNX-009",
+      "difficulty": "medium",
+      "tags": [
+        "linux",
+        "scheduling",
+        "cron"
+      ],
+      "text": {
+        "fr": "Que signifie la ligne de crontab `0 2 * * * /usr/bin/sauvegarde` ?",
+        "en": "What does the crontab line `0 2 * * * /usr/bin/sauvegarde` mean?"
+      },
+      "options": [
+        {
+          "fr": "Le script s'exécute toutes les 2 heures",
+          "en": "The script runs every 2 hours"
+        },
+        {
+          "fr": "Le script s'exécute tous les jours à 2 h 00",
+          "en": "The script runs every day at 2:00"
+        },
+        {
+          "fr": "Le script s'exécute 2 fois par minute",
+          "en": "The script runs 2 times per minute"
+        },
+        {
+          "fr": "Le script s'exécute le 2 de chaque mois à minuit",
+          "en": "The script runs on the 2nd of each month at midnight"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Les cinq champs sont minute, heure, jour du mois, mois et jour de la semaine. Ici minute 0, heure 2 et trois étoiles (tous les jours, tous les mois, tous les jours de la semaine) : chaque jour à 2 h 00.",
+        "en": "The five fields are minute, hour, day of month, month and day of week. Here minute 0, hour 2 and three stars (every day, every month, every weekday): every day at 2:00."
+      }
+    },
+    {
+      "code": "LNX-010",
+      "difficulty": "medium",
+      "tags": [
+        "linux",
+        "redirection",
+        "dev-null"
+      ],
+      "text": {
+        "fr": "À quoi sert le fichier spécial `/dev/null` ?",
+        "en": "What is the special file `/dev/null` used for?"
+      },
+      "options": [
+        {
+          "fr": "À jeter tout ce qu'on y écrit : il agit comme un trou noir",
+          "en": "To discard everything written to it: it acts like a black hole"
+        },
+        {
+          "fr": "À contenir les erreurs du système",
+          "en": "To hold system errors"
+        },
+        {
+          "fr": "À accéder à la mémoire vive",
+          "en": "To access RAM"
+        },
+        {
+          "fr": "À stocker les fichiers supprimés",
+          "en": "To store deleted files"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Tout ce qui est écrit dans `/dev/null` disparaît, et sa lecture ne renvoie rien. On l'utilise pour masquer une sortie, par exemple `commande 2>/dev/null` qui ignore les messages d'erreur.",
+        "en": "Everything written to `/dev/null` disappears, and reading it returns nothing. It is used to hide output, for example `command 2>/dev/null`, which ignores error messages."
+      }
+    },
+    {
+      "code": "LNX-011",
+      "difficulty": "medium",
+      "tags": [
+        "linux",
+        "files",
+        "links"
+      ],
+      "text": {
+        "fr": "Que devient un lien symbolique si le fichier qu'il désigne est supprimé ?",
+        "en": "What happens to a symbolic link if the file it points to is deleted?"
+      },
+      "options": [
+        {
+          "fr": "Il pointe alors vers la corbeille",
+          "en": "It then points to the trash"
+        },
+        {
+          "fr": "Il est supprimé automatiquement",
+          "en": "It is deleted automatically"
+        },
+        {
+          "fr": "Il devient un lien cassé qui ne pointe plus vers rien",
+          "en": "It becomes a broken link that points to nothing"
+        },
+        {
+          "fr": "Il garde une copie du contenu du fichier",
+          "en": "It keeps a copy of the file's contents"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Un lien symbolique ne contient qu'un chemin : si la cible disparaît, le lien reste mais est cassé. Un lien physique (hard link), lui, partage le même contenu et survit tant qu'un autre nom existe.",
+        "en": "A symbolic link only holds a path: if the target disappears, the link remains but is broken. A hard link, on the other hand, shares the same content and survives as long as another name exists."
+      }
+    },
+    {
+      "code": "LNX-012",
+      "difficulty": "medium",
+      "tags": [
+        "linux",
+        "permissions",
+        "chmod"
+      ],
+      "text": {
+        "fr": "Que signifient les droits `rw-r--r--` d'un fichier ?",
+        "en": "What do the permissions `rw-r--r--` of a file mean?"
+      },
+      "options": [
+        {
+          "fr": "Le propriétaire peut seulement lire ; les autres peuvent écrire",
+          "en": "The owner can only read; others can write"
+        },
+        {
+          "fr": "Seul le propriétaire peut lire le fichier",
+          "en": "Only the owner can read the file"
+        },
+        {
+          "fr": "Tout le monde peut lire, écrire et exécuter",
+          "en": "Everyone can read, write and execute"
+        },
+        {
+          "fr": "Le propriétaire peut lire et écrire ; le groupe et les autres peuvent seulement lire",
+          "en": "The owner can read and write; the group and others can only read"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Les neuf caractères se lisent par trois : propriétaire `rw-` (lecture et écriture), groupe `r--` et autres `r--` (lecture seule). C'est l'équivalent de `chmod 644`, valeur courante pour un fichier ordinaire.",
+        "en": "The nine characters are read in groups of three: owner `rw-` (read and write), group `r--` and others `r--` (read only). This is the equivalent of `chmod 644`, a common value for a regular file."
+      }
+    },
+    {
+      "code": "LNX-013",
+      "difficulty": "medium",
+      "tags": [
+        "linux",
+        "users",
+        "files-system",
+        "passwords"
+      ],
+      "text": {
+        "fr": "Dans quel fichier les mots de passe des utilisateurs sont-ils stockés sous forme hachée ?",
+        "en": "In which file are users' passwords stored in hashed form?"
+      },
+      "options": [
+        {
+          "fr": "`/etc/group`",
+          "en": "`/etc/group`"
+        },
+        {
+          "fr": "`/etc/passwd`",
+          "en": "`/etc/passwd`"
+        },
+        {
+          "fr": "`/etc/shadow`",
+          "en": "`/etc/shadow`"
+        },
+        {
+          "fr": "`/etc/hosts`",
+          "en": "`/etc/hosts`"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Les empreintes de mots de passe sont dans `/etc/shadow`, lisible uniquement par root. `/etc/passwd`, lisible par tous, ne liste que les comptes (nom, identifiant, répertoire personnel, shell).",
+        "en": "Password hashes are in `/etc/shadow`, readable only by root. `/etc/passwd`, readable by everyone, only lists accounts (name, identifier, home directory, shell)."
+      }
+    },
+    {
+      "code": "LNX-014",
+      "difficulty": "easy",
+      "tags": [
+        "linux",
+        "shell",
+        "arithmetic",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche la commande suivante dans un shell Bash ? `echo $((7 % 3))`",
+        "en": "What does the following command print in a Bash shell? `echo $((7 % 3))`"
+      },
+      "options": [
+        {
+          "fr": "1",
+          "en": "1"
+        },
+        {
+          "fr": "2",
+          "en": "2"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "0",
+          "en": "0"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "L'expansion `$(( ))` calcule une expression arithmétique entière, et `%` donne le reste de la division : 7 = 2 × 3 + 1, donc le reste est 1.",
+        "en": "The `$(( ))` expansion computes an integer arithmetic expression, and `%` gives the remainder of the division: 7 = 2 × 3 + 1, so the remainder is 1."
+      }
+    },
+    {
+      "code": "LNX-015",
+      "difficulty": "easy",
+      "tags": [
+        "linux",
+        "pipes",
+        "wc",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche la commande suivante dans un shell Bash ? `printf 'a\\nb\\nc\\n' | wc -l`",
+        "en": "What does the following command print in a Bash shell? `printf 'a\\nb\\nc\\n' | wc -l`"
+      },
+      "options": [
+        {
+          "fr": "0",
+          "en": "0"
+        },
+        {
+          "fr": "6",
+          "en": "6"
+        },
+        {
+          "fr": "1",
+          "en": "1"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "`printf` produit trois lignes, que le tube `|` transmet à `wc -l`. Cette commande compte les lignes, c'est-à-dire les fins de ligne : 3.",
+        "en": "`printf` produces three lines, which the pipe `|` passes to `wc -l`. This command counts lines, that is end-of-line characters: 3."
+      }
+    },
+    {
+      "code": "LNX-016",
+      "difficulty": "easy",
+      "tags": [
+        "linux",
+        "text-processing",
+        "tr",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche la commande suivante dans un shell Bash ? `echo \"Maroc\" | tr a-z A-Z`",
+        "en": "What does the following command print in a Bash shell? `echo \"Maroc\" | tr a-z A-Z`"
+      },
+      "options": [
+        {
+          "fr": "a-z A-Z",
+          "en": "a-z A-Z"
+        },
+        {
+          "fr": "MAROC",
+          "en": "MAROC"
+        },
+        {
+          "fr": "Une erreur de syntaxe",
+          "en": "A syntax error"
+        },
+        {
+          "fr": "Rien, aucun affichage",
+          "en": "Nothing, no output"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "`tr a-z A-Z` remplace chaque lettre minuscule de l'entrée par la majuscule correspondante. `echo` fournit le texte « Maroc », dont toutes les lettres sont converties : MAROC.",
+        "en": "`tr a-z A-Z` replaces each lowercase letter of the input with the matching uppercase one. `echo` supplies the text \"Maroc\", all of whose letters are converted: MAROC."
+      }
+    },
+    {
+      "code": "LNX-017",
+      "difficulty": "medium",
+      "tags": [
+        "linux",
+        "text-processing",
+        "wc",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche la commande suivante dans un shell Bash ? `echo abc | wc -c`",
+        "en": "What does the following command print in a Bash shell? `echo abc | wc -c`"
+      },
+      "options": [
+        {
+          "fr": "1",
+          "en": "1"
+        },
+        {
+          "fr": "5",
+          "en": "5"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "4",
+          "en": "4"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "`echo` ajoute un retour à la ligne après « abc ». `wc -c` compte tous les octets, y compris ce retour à la ligne : 3 lettres + 1 = 4.",
+        "en": "`echo` adds a newline after \"abc\". `wc -c` counts all bytes, including this newline: 3 letters + 1 = 4."
+      }
+    },
+    {
+      "code": "LNX-018",
+      "difficulty": "medium",
+      "tags": [
+        "linux",
+        "permissions",
+        "chmod"
+      ],
+      "text": {
+        "fr": "Quels droits affiche `ls -l` pour un fichier après cette commande ? `touch fichier && chmod 754 fichier && stat -c %A fichier`",
+        "en": "Which permissions does `ls -l` show for a file after this command? `touch fichier && chmod 754 fichier && stat -c %A fichier`"
+      },
+      "options": [
+        {
+          "fr": "-rwxr-xr-x",
+          "en": "-rwxr-xr-x"
+        },
+        {
+          "fr": "-rwxrwxr--",
+          "en": "-rwxrwxr--"
+        },
+        {
+          "fr": "-rwxr-xr--",
+          "en": "-rwxr-xr--"
+        },
+        {
+          "fr": "-rw-r-xr--",
+          "en": "-rw-r-xr--"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Chaque chiffre octal vaut lecture 4, écriture 2, exécution 1. Donc 7 = rwx (propriétaire), 5 = r-x (groupe) et 4 = r-- (autres), ce qui donne -rwxr-xr--.",
+        "en": "Each octal digit is read 4, write 2, execute 1. So 7 = rwx (owner), 5 = r-x (group) and 4 = r-- (others), which gives -rwxr-xr--."
+      }
+    },
+    {
+      "code": "LNX-019",
+      "difficulty": "medium",
+      "tags": [
+        "linux",
+        "permissions",
+        "umask"
+      ],
+      "text": {
+        "fr": "Quels droits (en octal) un nouveau fichier reçoit-il après cette commande ? `umask 022 && touch f && stat -c %a f`",
+        "en": "Which permissions (in octal) does a new file get after this command? `umask 022 && touch f && stat -c %a f`"
+      },
+      "options": [
+        {
+          "fr": "666",
+          "en": "666"
+        },
+        {
+          "fr": "644",
+          "en": "644"
+        },
+        {
+          "fr": "755",
+          "en": "755"
+        },
+        {
+          "fr": "600",
+          "en": "600"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Le `umask` retire des droits aux permissions de base : 666 pour un fichier et 777 pour un répertoire. Avec 022, on retire l'écriture au groupe et aux autres : 666 - 022 = 644.",
+        "en": "The `umask` removes rights from the base permissions: 666 for a file and 777 for a directory. With 022, write is removed for the group and others: 666 - 022 = 644."
+      }
+    },
+    {
+      "code": "LNX-020",
+      "difficulty": "medium",
+      "tags": [
+        "linux",
+        "text-processing",
+        "grep",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche la commande suivante dans un shell Bash ? `printf 'a\\nb\\na\\n' | grep -c a`",
+        "en": "What does the following command print in a Bash shell? `printf 'a\\nb\\na\\n' | grep -c a`"
+      },
+      "options": [
+        {
+          "fr": "2",
+          "en": "2"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "1",
+          "en": "1"
+        },
+        {
+          "fr": "0",
+          "en": "0"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "`grep -c` ne montre pas les lignes mais leur nombre : deux lignes sur trois contiennent la lettre « a ». Sans l'option `-c`, grep afficherait ces deux lignes.",
+        "en": "`grep -c` does not show the lines but their number: two lines out of three contain the letter \"a\". Without the `-c` option, grep would print those two lines."
+      }
+    },
+    {
+      "code": "LNX-021",
+      "difficulty": "medium",
+      "tags": [
+        "linux",
+        "text-processing",
+        "grep",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche la commande suivante dans un shell Bash ? `printf 'a\\nb\\nc\\n' | grep -v b | wc -l`",
+        "en": "What does the following command print in a Bash shell? `printf 'a\\nb\\nc\\n' | grep -v b | wc -l`"
+      },
+      "options": [
+        {
+          "fr": "0",
+          "en": "0"
+        },
+        {
+          "fr": "1",
+          "en": "1"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "2",
+          "en": "2"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "`grep -v` inverse la sélection : il garde les lignes qui ne contiennent pas « b ». Il reste les lignes a et c, que `wc -l` compte : 2.",
+        "en": "`grep -v` inverts the selection: it keeps the lines that do not contain \"b\". The lines a and c remain, which `wc -l` counts: 2."
+      }
+    },
+    {
+      "code": "LNX-022",
+      "difficulty": "medium",
+      "tags": [
+        "linux",
+        "text-processing",
+        "sort",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche la commande suivante dans un shell Bash ? `printf '10\\n9\\n100\\n' | sort | head -1`",
+        "en": "What does the following command print in a Bash shell? `printf '10\\n9\\n100\\n' | sort | head -1`"
+      },
+      "options": [
+        {
+          "fr": "9",
+          "en": "9"
+        },
+        {
+          "fr": "10",
+          "en": "10"
+        },
+        {
+          "fr": "1",
+          "en": "1"
+        },
+        {
+          "fr": "100",
+          "en": "100"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Sans option, `sort` trie dans l'ordre alphabétique des caractères : « 10 » et « 100 » viennent avant « 9 » car « 1 » précède « 9 ». Le premier est « 10 ». Pour un tri numérique, il faut `sort -n`.",
+        "en": "Without options, `sort` sorts in alphabetical character order: \"10\" and \"100\" come before \"9\" because \"1\" precedes \"9\". The first is \"10\". For a numeric sort, `sort -n` is needed."
+      }
+    },
+    {
+      "code": "LNX-023",
+      "difficulty": "medium",
+      "tags": [
+        "linux",
+        "text-processing",
+        "sort",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche la commande suivante dans un shell Bash ? `printf '10\\n9\\n100\\n' | sort -n | head -1`",
+        "en": "What does the following command print in a Bash shell? `printf '10\\n9\\n100\\n' | sort -n | head -1`"
+      },
+      "options": [
+        {
+          "fr": "10",
+          "en": "10"
+        },
+        {
+          "fr": "100",
+          "en": "100"
+        },
+        {
+          "fr": "9",
+          "en": "9"
+        },
+        {
+          "fr": "1",
+          "en": "1"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "L'option `-n` compare les valeurs numériquement : 9 < 10 < 100, donc le plus petit est 9, et `head -1` ne garde que la première ligne.",
+        "en": "The `-n` option compares values numerically: 9 < 10 < 100, so the smallest is 9, and `head -1` keeps only the first line."
+      }
+    },
+    {
+      "code": "LNX-024",
+      "difficulty": "medium",
+      "tags": [
+        "linux",
+        "text-processing",
+        "cut",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche la commande suivante dans un shell Bash ? `echo a:b:c | cut -d: -f2`",
+        "en": "What does the following command print in a Bash shell? `echo a:b:c | cut -d: -f2`"
+      },
+      "options": [
+        {
+          "fr": "b",
+          "en": "b"
+        },
+        {
+          "fr": "a",
+          "en": "a"
+        },
+        {
+          "fr": "a:b:c",
+          "en": "a:b:c"
+        },
+        {
+          "fr": "c",
+          "en": "c"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "`cut -d:` définit « : » comme séparateur et `-f2` sélectionne le deuxième champ. La chaîne a:b:c se découpe en a, b et c, donc le résultat est b.",
+        "en": "`cut -d:` sets \":\" as the separator and `-f2` selects the second field. The string a:b:c splits into a, b and c, so the result is b."
+      }
+    },
+    {
+      "code": "LNX-025",
+      "difficulty": "medium",
+      "tags": [
+        "linux",
+        "shell",
+        "exit-status",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche la commande suivante dans un shell Bash ? `false; echo $?`",
+        "en": "What does the following command print in a Bash shell? `false; echo $?`"
+      },
+      "options": [
+        {
+          "fr": "true",
+          "en": "true"
+        },
+        {
+          "fr": "0",
+          "en": "0"
+        },
+        {
+          "fr": "1",
+          "en": "1"
+        },
+        {
+          "fr": "2",
+          "en": "2"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "La commande `false` échoue toujours avec un code de retour 1. `$?` contient le code de retour de la dernière commande : 0 signifie le succès, toute autre valeur une erreur.",
+        "en": "The `false` command always fails with return code 1. `$?` holds the return code of the last command: 0 means success, any other value an error."
+      }
+    },
+    {
+      "code": "LNX-026",
+      "difficulty": "medium",
+      "tags": [
+        "linux",
+        "redirection",
+        "overwrite"
+      ],
+      "text": {
+        "fr": "Qu'affiche la commande suivante dans un shell Bash ? `echo a > f; echo b > f; cat f`",
+        "en": "What does the following command print in a Bash shell? `echo a > f; echo b > f; cat f`"
+      },
+      "options": [
+        {
+          "fr": "a",
+          "en": "a"
+        },
+        {
+          "fr": "ab",
+          "en": "ab"
+        },
+        {
+          "fr": "a b",
+          "en": "a b"
+        },
+        {
+          "fr": "b",
+          "en": "b"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "L'opérateur `>` écrase le contenu du fichier. La seconde commande remplace donc « a » par « b » : `cat` n'affiche que b. Pour ajouter à la suite, on utilise `>>`.",
+        "en": "The `>` operator overwrites the file's content. The second command therefore replaces \"a\" with \"b\": `cat` only prints b. To append, `>>` is used."
+      }
+    },
+    {
+      "code": "LNX-027",
+      "difficulty": "medium",
+      "tags": [
+        "linux",
+        "redirection",
+        "append"
+      ],
+      "text": {
+        "fr": "Qu'affiche la commande suivante dans un shell Bash ? `echo a > f; echo b >> f; wc -l < f`",
+        "en": "What does the following command print in a Bash shell? `echo a > f; echo b >> f; wc -l < f`"
+      },
+      "options": [
+        {
+          "fr": "2",
+          "en": "2"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "1",
+          "en": "1"
+        },
+        {
+          "fr": "0",
+          "en": "0"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "`>` crée le fichier avec la ligne a, puis `>>` ajoute la ligne b à la suite sans écraser. Le fichier contient deux lignes, comptées par `wc -l`. L'opérateur `<` lui fournit le fichier en entrée.",
+        "en": "`>` creates the file with line a, then `>>` appends line b without overwriting. The file contains two lines, counted by `wc -l`. The `<` operator feeds it the file as input."
+      }
+    },
+    {
+      "code": "LNX-028",
+      "difficulty": "medium",
+      "tags": [
+        "linux",
+        "paths",
+        "basename",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche la commande suivante dans un shell Bash ? `basename /home/user/file.txt`",
+        "en": "What does the following command print in a Bash shell? `basename /home/user/file.txt`"
+      },
+      "options": [
+        {
+          "fr": "user",
+          "en": "user"
+        },
+        {
+          "fr": "file.txt",
+          "en": "file.txt"
+        },
+        {
+          "fr": "file",
+          "en": "file"
+        },
+        {
+          "fr": "/home/user",
+          "en": "/home/user"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "`basename` extrait le dernier élément d'un chemin, c'est-à-dire le nom du fichier. Son complémentaire `dirname` renvoie le répertoire qui le contient.",
+        "en": "`basename` extracts the last element of a path, that is the file name. Its counterpart `dirname` returns the directory that contains it."
+      }
+    },
+    {
+      "code": "LNX-029",
+      "difficulty": "medium",
+      "tags": [
+        "linux",
+        "paths",
+        "dirname",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche la commande suivante dans un shell Bash ? `dirname /home/user/file.txt`",
+        "en": "What does the following command print in a Bash shell? `dirname /home/user/file.txt`"
+      },
+      "options": [
+        {
+          "fr": "/home",
+          "en": "/home"
+        },
+        {
+          "fr": "file.txt",
+          "en": "file.txt"
+        },
+        {
+          "fr": "/home/user/",
+          "en": "/home/user/"
+        },
+        {
+          "fr": "/home/user",
+          "en": "/home/user"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "`dirname` renvoie la partie du chemin qui précède le dernier élément, c'est-à-dire le répertoire contenant le fichier, sans barre oblique finale : /home/user.",
+        "en": "`dirname` returns the part of the path before the last element, that is the directory containing the file, without a trailing slash: /home/user."
+      }
+    },
+    {
+      "code": "LNX-030",
+      "difficulty": "medium",
+      "tags": [
+        "linux",
+        "shell",
+        "expansion",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche la commande suivante dans un shell Bash ? `echo {1..3}`",
+        "en": "What does the following command print in a Bash shell? `echo {1..3}`"
+      },
+      "options": [
+        {
+          "fr": "123",
+          "en": "123"
+        },
+        {
+          "fr": "{1..3}",
+          "en": "{1..3}"
+        },
+        {
+          "fr": "1 2 3",
+          "en": "1 2 3"
+        },
+        {
+          "fr": "1,2,3",
+          "en": "1,2,3"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Bash développe `{1..3}` en une suite de mots 1, 2 et 3 avant d'exécuter `echo`, qui les affiche séparés par des espaces. Cette expansion est faite par le shell, pas par la commande.",
+        "en": "Bash expands `{1..3}` into the sequence of words 1, 2 and 3 before running `echo`, which prints them separated by spaces. This expansion is done by the shell, not by the command."
+      }
+    },
+    {
+      "code": "LNX-031",
+      "difficulty": "medium",
+      "tags": [
+        "linux",
+        "shell",
+        "operators",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche la commande suivante dans un shell Bash ? `true && echo yes || echo no`",
+        "en": "What does the following command print in a Bash shell? `true && echo yes || echo no`"
+      },
+      "options": [
+        {
+          "fr": "yes",
+          "en": "yes"
+        },
+        {
+          "fr": "yes no",
+          "en": "yes no"
+        },
+        {
+          "fr": "no",
+          "en": "no"
+        },
+        {
+          "fr": "rien",
+          "en": "nothing"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "L'opérateur `&&` exécute la commande suivante seulement si la précédente réussit. `true` réussit, donc `echo yes` s'exécute ; comme elle réussit aussi, la partie après `||` est ignorée.",
+        "en": "The `&&` operator runs the next command only if the previous one succeeds. `true` succeeds, so `echo yes` runs; since it succeeds too, the part after `||` is skipped."
+      }
+    },
+    {
+      "code": "LNX-032",
+      "difficulty": "hard",
+      "tags": [
+        "linux",
+        "shell",
+        "operators",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche la commande suivante dans un shell Bash ? `false && echo yes || echo no`",
+        "en": "What does the following command print in a Bash shell? `false && echo yes || echo no`"
+      },
+      "options": [
+        {
+          "fr": "yes no",
+          "en": "yes no"
+        },
+        {
+          "fr": "no",
+          "en": "no"
+        },
+        {
+          "fr": "rien",
+          "en": "nothing"
+        },
+        {
+          "fr": "yes",
+          "en": "yes"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "`false` échoue, donc `echo yes` n'est pas exécutée après `&&`. Le code de retour de l'ensemble est celui d'un échec : l'opérateur `||` déclenche alors `echo no`.",
+        "en": "`false` fails, so `echo yes` is not run after `&&`. The status of the whole is that of a failure: the `||` operator then triggers `echo no`."
+      }
+    },
+    {
+      "code": "LNX-033",
+      "difficulty": "hard",
+      "tags": [
+        "linux",
+        "shell",
+        "variables",
+        "arithmetic",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche la commande suivante dans un shell Bash ? `x=5; echo $((x * 2))`",
+        "en": "What does the following command print in a Bash shell? `x=5; echo $((x * 2))`"
+      },
+      "options": [
+        {
+          "fr": "x * 2",
+          "en": "x * 2"
+        },
+        {
+          "fr": "10",
+          "en": "10"
+        },
+        {
+          "fr": "5",
+          "en": "5"
+        },
+        {
+          "fr": "55",
+          "en": "55"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "La variable `x` vaut 5 et `$(( ))` évalue l'expression avec la valeur de `x`, sans avoir besoin du signe `$` à l'intérieur : 5 × 2 = 10.",
+        "en": "The variable `x` is 5 and `$(( ))` evaluates the expression with the value of `x`, with no need for the `$` sign inside: 5 × 2 = 10."
+      }
+    },
+    {
+      "code": "LNX-034",
+      "difficulty": "hard",
+      "tags": [
+        "linux",
+        "shell",
+        "variables",
+        "expansion",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche la commande suivante dans un shell Bash ? `s=linux; echo ${#s}`",
+        "en": "What does the following command print in a Bash shell? `s=linux; echo ${#s}`"
+      },
+      "options": [
+        {
+          "fr": "6",
+          "en": "6"
+        },
+        {
+          "fr": "linux",
+          "en": "linux"
+        },
+        {
+          "fr": "5",
+          "en": "5"
+        },
+        {
+          "fr": "1",
+          "en": "1"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "L'expansion `${#s}` donne la longueur de la valeur de la variable `s` : « linux » compte 5 caractères. Sans le `#`, `${s}` donnerait la valeur elle-même.",
+        "en": "The `${#s}` expansion gives the length of the value of the variable `s`: \"linux\" has 5 characters. Without the `#`, `${s}` would give the value itself."
+      }
+    },
+    {
+      "code": "LNX-035",
+      "difficulty": "hard",
+      "tags": [
+        "linux",
+        "shell",
+        "loops",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche la commande suivante dans un shell Bash ? `for i in 1 2 3; do echo -n $i; done`",
+        "en": "What does the following command print in a Bash shell? `for i in 1 2 3; do echo -n $i; done`"
+      },
+      "options": [
+        {
+          "fr": "1 2 3",
+          "en": "1 2 3"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "1\\n2\\n3",
+          "en": "1\\n2\\n3"
+        },
+        {
+          "fr": "123",
+          "en": "123"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "La boucle affiche chaque valeur avec `echo -n`, qui supprime le retour à la ligne : les chiffres s'enchaînent sur une même ligne sans séparateur, ce qui donne 123.",
+        "en": "The loop prints each value with `echo -n`, which suppresses the newline: the digits follow one another on the same line with no separator, giving 123."
+      }
+    }
+  ]
+}

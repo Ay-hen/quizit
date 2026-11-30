@@ -1,0 +1,425 @@
+{
+  "category": "cybersecurity",
+  "subcategory": "network-security",
+  "questions": [
+    {
+      "code": "NSE-001",
+      "difficulty": "easy",
+      "tags": [
+        "vpn"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'un VPN ?",
+        "en": "What is a VPN?"
+      },
+      "options": [
+        {
+          "fr": "Un antivirus gratuit",
+          "en": "A free antivirus"
+        },
+        {
+          "fr": "Un tunnel chiffré qui relie des réseaux ou des utilisateurs à travers un réseau public",
+          "en": "An encrypted tunnel linking networks or users across a public network"
+        },
+        {
+          "fr": "Un type de câble réseau",
+          "en": "A type of network cable"
+        },
+        {
+          "fr": "Un serveur de messagerie",
+          "en": "A mail server"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Un réseau privé virtuel assure confidentialité, intégrité et authentification des échanges sur Internet.",
+        "en": "A virtual private network provides confidentiality, integrity and authentication of exchanges over the Internet."
+      }
+    },
+    {
+      "code": "NSE-002",
+      "difficulty": "medium",
+      "tags": [
+        "ids",
+        "ips"
+      ],
+      "text": {
+        "fr": "Quelle différence existe entre un IDS et un IPS ?",
+        "en": "What is the difference between an IDS and an IPS?"
+      },
+      "options": [
+        {
+          "fr": "Ils sont identiques",
+          "en": "They are identical"
+        },
+        {
+          "fr": "L'IPS ne fonctionne que sur les postes de travail",
+          "en": "An IPS only works on workstations"
+        },
+        {
+          "fr": "L'IDS détecte et alerte, l'IPS peut aussi bloquer le trafic malveillant en ligne",
+          "en": "An IDS detects and alerts, an IPS can also block malicious traffic inline"
+        },
+        {
+          "fr": "L'IDS bloque tout, l'IPS ne fait qu'observer",
+          "en": "An IDS blocks everything, an IPS only observes"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Un IPS est placé dans le chemin du trafic et peut le rejeter ; un IDS fonctionne généralement en écoute passive et génère des alertes.",
+        "en": "An IPS sits in the traffic path and can drop it; an IDS usually works as a passive listener and raises alerts."
+      }
+    },
+    {
+      "code": "NSE-003",
+      "difficulty": "medium",
+      "tags": [
+        "ipsec",
+        "layers"
+      ],
+      "text": {
+        "fr": "À quelle couche du modèle OSI IPsec opère-t-il principalement ?",
+        "en": "At which OSI layer does IPsec primarily operate?"
+      },
+      "options": [
+        {
+          "fr": "La couche physique (1)",
+          "en": "The physical layer (1)"
+        },
+        {
+          "fr": "La couche session (5)",
+          "en": "The session layer (5)"
+        },
+        {
+          "fr": "La couche application (7)",
+          "en": "The application layer (7)"
+        },
+        {
+          "fr": "La couche réseau (3)",
+          "en": "The network layer (3)"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "IPsec protège les paquets IP eux-mêmes (AH et ESP), ce qui permet de sécuriser tout le trafic sans modifier les applications.",
+        "en": "IPsec protects IP packets themselves (AH and ESP), securing all traffic without modifying applications."
+      }
+    },
+    {
+      "code": "NSE-004",
+      "difficulty": "medium",
+      "tags": [
+        "arp",
+        "spoofing"
+      ],
+      "text": {
+        "fr": "En quoi consiste une attaque d'usurpation ARP (ARP spoofing) ?",
+        "en": "What does an ARP spoofing attack consist of?"
+      },
+      "options": [
+        {
+          "fr": "Associer l'adresse MAC de l'attaquant à l'adresse IP d'une autre machine pour intercepter le trafic",
+          "en": "Associating the attacker's MAC address with another machine's IP address to intercept traffic"
+        },
+        {
+          "fr": "Saturer un serveur de requêtes HTTP",
+          "en": "Flooding a server with HTTP requests"
+        },
+        {
+          "fr": "Chiffrer le disque d'une victime",
+          "en": "Encrypting a victim's disk"
+        },
+        {
+          "fr": "Deviner un mot de passe",
+          "en": "Guessing a password"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "De fausses réponses ARP empoisonnent les caches des hôtes du réseau local, permettant une attaque de l'homme du milieu. La sécurité des ports et l'inspection ARP dynamique en limitent le risque.",
+        "en": "Fake ARP replies poison the caches of hosts on the local network, enabling a man-in-the-middle attack. Port security and dynamic ARP inspection limit the risk."
+      }
+    },
+    {
+      "code": "NSE-005",
+      "difficulty": "medium",
+      "tags": [
+        "802-1x",
+        "nac"
+      ],
+      "text": {
+        "fr": "À quoi sert la norme 802.1X ?",
+        "en": "What is the 802.1X standard used for?"
+      },
+      "options": [
+        {
+          "fr": "La définition des VLAN",
+          "en": "Defining VLANs"
+        },
+        {
+          "fr": "Le contrôle d'accès au réseau par port, avec authentification avant la connexion",
+          "en": "Port-based network access control, with authentication before connection"
+        },
+        {
+          "fr": "La résolution des noms de domaine",
+          "en": "Domain name resolution"
+        },
+        {
+          "fr": "Le chiffrement des e-mails",
+          "en": "Email encryption"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Elle impose qu'un équipement s'authentifie (souvent via RADIUS et EAP) avant que le port du switch ou le point d'accès Wi-Fi ne lui ouvre l'accès.",
+        "en": "It requires a device to authenticate (often via RADIUS and EAP) before the switch port or Wi-Fi access point grants it access."
+      }
+    },
+    {
+      "code": "NSE-006",
+      "difficulty": "medium",
+      "tags": [
+        "wifi",
+        "wpa"
+      ],
+      "text": {
+        "fr": "Quel est le protocole de sécurité Wi-Fi le plus récent et le plus robuste parmi ces choix ?",
+        "en": "Which is the most recent and robust Wi-Fi security protocol among these choices?"
+      },
+      "options": [
+        {
+          "fr": "WEP",
+          "en": "WEP"
+        },
+        {
+          "fr": "Aucun chiffrement (réseau ouvert)",
+          "en": "No encryption (open network)"
+        },
+        {
+          "fr": "WPA3",
+          "en": "WPA3"
+        },
+        {
+          "fr": "WPA",
+          "en": "WPA"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "WEP est cassé depuis longtemps et WPA est obsolète ; WPA3 renforce l'authentification et le chiffrement.",
+        "en": "WEP has long been broken and WPA is obsolete; WPA3 strengthens authentication and encryption."
+      }
+    },
+    {
+      "code": "NSE-007",
+      "difficulty": "hard",
+      "tags": [
+        "syn-flood",
+        "dos"
+      ],
+      "text": {
+        "fr": "Comment fonctionne une attaque SYN flood et quelle parade existe ?",
+        "en": "How does a SYN flood attack work and what countermeasure exists?"
+      },
+      "options": [
+        {
+          "fr": "Elle chiffre les fichiers ; une sauvegarde l'empêche",
+          "en": "It encrypts files; a backup prevents it"
+        },
+        {
+          "fr": "Elle vole des cookies de session ; HTTPS l'empêche",
+          "en": "It steals session cookies; HTTPS prevents it"
+        },
+        {
+          "fr": "Elle usurpe des réponses DNS ; DNSSEC l'empêche",
+          "en": "It spoofs DNS responses; DNSSEC prevents it"
+        },
+        {
+          "fr": "Elle laisse de nombreuses connexions TCP à moitié ouvertes ; les SYN cookies en réduisent l'effet",
+          "en": "It leaves many TCP connections half-open; SYN cookies reduce its effect"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "L'attaquant envoie des SYN sans conclure la poignée de main en trois temps, saturant la table des connexions. Les SYN cookies évitent de réserver des ressources avant l'ACK final.",
+        "en": "The attacker sends SYNs without completing the three-way handshake, exhausting the connection table. SYN cookies avoid reserving resources before the final ACK."
+      }
+    },
+    {
+      "code": "NSE-008",
+      "difficulty": "medium",
+      "tags": [
+        "segmentation",
+        "vlan"
+      ],
+      "text": {
+        "fr": "Quel est l'intérêt de la segmentation réseau (VLAN, zones) pour la sécurité ?",
+        "en": "What is the security benefit of network segmentation (VLANs, zones)?"
+      },
+      "options": [
+        {
+          "fr": "Limiter la propagation latérale d'une attaque et isoler les systèmes sensibles",
+          "en": "Limiting lateral movement of an attack and isolating sensitive systems"
+        },
+        {
+          "fr": "Réduire le nombre de câbles à zéro",
+          "en": "Reducing the number of cables to zero"
+        },
+        {
+          "fr": "Supprimer le besoin de pare-feu",
+          "en": "Removing the need for firewalls"
+        },
+        {
+          "fr": "Augmenter la taille du domaine de diffusion",
+          "en": "Enlarging the broadcast domain"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "En cloisonnant, un poste compromis ne peut pas atteindre librement les serveurs critiques, et les flux autorisés sont contrôlés entre segments.",
+        "en": "By partitioning, a compromised host cannot freely reach critical servers, and allowed flows are controlled between segments."
+      }
+    },
+    {
+      "code": "NSE-009",
+      "difficulty": "hard",
+      "tags": [
+        "dns",
+        "cache-poisoning",
+        "dnssec"
+      ],
+      "text": {
+        "fr": "Qu'est-ce que l'empoisonnement du cache DNS et quelle mesure s'y oppose ?",
+        "en": "What is DNS cache poisoning and which measure counters it?"
+      },
+      "options": [
+        {
+          "fr": "La suppression des enregistrements MX ; un pare-feu l'empêche",
+          "en": "Deleting MX records; a firewall prevents it"
+        },
+        {
+          "fr": "L'injection de fausses réponses DNS dans un résolveur ; DNSSEC permet d'en vérifier l'authenticité",
+          "en": "Injecting forged DNS responses into a resolver; DNSSEC lets responses be authenticated"
+        },
+        {
+          "fr": "Le vol de mot de passe ; le sel le prévient",
+          "en": "Password theft; salting prevents it"
+        },
+        {
+          "fr": "La saturation d'un site web ; un CDN la corrige toujours",
+          "en": "Overloading a website; a CDN always fixes it"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Un résolveur trompé renvoie une mauvaise adresse IP, redirigeant les utilisateurs vers un site frauduleux. DNSSEC signe les enregistrements pour détecter les falsifications.",
+        "en": "A tricked resolver returns a wrong IP address, redirecting users to a fraudulent site. DNSSEC signs records to detect forgeries."
+      }
+    },
+    {
+      "code": "NSE-010",
+      "difficulty": "medium",
+      "tags": [
+        "tls",
+        "ssl"
+      ],
+      "text": {
+        "fr": "Quelle est la relation entre SSL et TLS ?",
+        "en": "What is the relationship between SSL and TLS?"
+      },
+      "options": [
+        {
+          "fr": "TLS ne sert qu'à compresser les données",
+          "en": "TLS is only used to compress data"
+        },
+        {
+          "fr": "Ce sont deux protocoles de routage",
+          "en": "They are two routing protocols"
+        },
+        {
+          "fr": "TLS est le successeur de SSL, et les versions SSL sont obsolètes",
+          "en": "TLS is the successor of SSL, and SSL versions are deprecated"
+        },
+        {
+          "fr": "SSL est la version la plus récente",
+          "en": "SSL is the most recent version"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "HTTPS repose aujourd'hui sur TLS (1.2 ou 1.3) ; SSL 2.0 et 3.0 sont abandonnés pour leurs failles.",
+        "en": "HTTPS today relies on TLS (1.2 or 1.3); SSL 2.0 and 3.0 are abandoned due to their flaws."
+      }
+    },
+    {
+      "code": "NSE-011",
+      "difficulty": "medium",
+      "tags": [
+        "honeypot"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'un honeypot ?",
+        "en": "What is a honeypot?"
+      },
+      "options": [
+        {
+          "fr": "Un outil de compression",
+          "en": "A compression tool"
+        },
+        {
+          "fr": "Un câble réseau blindé",
+          "en": "A shielded network cable"
+        },
+        {
+          "fr": "Un serveur de sauvegarde",
+          "en": "A backup server"
+        },
+        {
+          "fr": "Un système leurre destiné à attirer, détecter et étudier les attaquants",
+          "en": "A decoy system designed to attract, detect and study attackers"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Un honeypot n'a pas d'usage légitime : toute interaction est suspecte, ce qui fournit des alertes précoces et des informations sur les techniques adverses.",
+        "en": "A honeypot has no legitimate use: any interaction is suspicious, giving early warnings and insight into adversary techniques."
+      }
+    },
+    {
+      "code": "NSE-012",
+      "difficulty": "hard",
+      "tags": [
+        "zero-trust",
+        "architecture"
+      ],
+      "text": {
+        "fr": "Quel principe résume le modèle « Zero Trust » ?",
+        "en": "Which principle summarizes the \"Zero Trust\" model?"
+      },
+      "options": [
+        {
+          "fr": "Ne jamais faire confiance par défaut, toujours vérifier chaque accès",
+          "en": "Never trust by default, always verify every access"
+        },
+        {
+          "fr": "Faire confiance à tout ce qui est dans le réseau interne",
+          "en": "Trust everything inside the internal network"
+        },
+        {
+          "fr": "Désactiver l'authentification pour gagner en vitesse",
+          "en": "Disable authentication for speed"
+        },
+        {
+          "fr": "Se fier uniquement au pare-feu périmétrique",
+          "en": "Rely only on the perimeter firewall"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Zero Trust abandonne la confiance fondée sur l'emplacement réseau : chaque requête est authentifiée, autorisée et évaluée selon le contexte, avec des privilèges minimaux.",
+        "en": "Zero Trust drops trust based on network location: each request is authenticated, authorized and evaluated in context, with least privilege."
+      }
+    }
+  ]
+}

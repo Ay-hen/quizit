@@ -1,0 +1,531 @@
+{
+  "category": "databases",
+  "subcategory": "mongodb",
+  "questions": [
+    {
+      "code": "MDB-001",
+      "difficulty": "easy",
+      "tags": [
+        "mongodb",
+        "basics"
+      ],
+      "text": {
+        "fr": "Quel type de SGBD est MongoDB ?",
+        "en": "What type of DBMS is MongoDB?"
+      },
+      "options": [
+        {
+          "fr": "Un moteur de graphe uniquement",
+          "en": "A graph engine only"
+        },
+        {
+          "fr": "NoSQL orienté documents, stockant des documents BSON",
+          "en": "A document-oriented NoSQL DBMS storing BSON documents"
+        },
+        {
+          "fr": "Un système de fichiers distribué",
+          "en": "A distributed file system"
+        },
+        {
+          "fr": "Relationnel strict avec tables normalisées",
+          "en": "A strict relational DBMS with normalized tables"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "MongoDB stocke des documents de type JSON (BSON) regroupés en collections, sans schéma rigide imposé.",
+        "en": "MongoDB stores JSON-like documents (BSON) grouped in collections, with no rigid schema imposed."
+      }
+    },
+    {
+      "code": "MDB-002",
+      "difficulty": "easy",
+      "tags": [
+        "mongodb",
+        "terminology"
+      ],
+      "text": {
+        "fr": "À quels concepts relationnels correspondent une collection et un document MongoDB ?",
+        "en": "To which relational concepts do a MongoDB collection and document correspond?"
+      },
+      "options": [
+        {
+          "fr": "Une ligne et une table",
+          "en": "A row and a table"
+        },
+        {
+          "fr": "Une colonne et un index",
+          "en": "A column and an index"
+        },
+        {
+          "fr": "Une table et une ligne",
+          "en": "A table and a row"
+        },
+        {
+          "fr": "Une base et un schéma",
+          "en": "A database and a schema"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "L'analogie est approximative : un document peut contenir des sous-documents et des tableaux imbriqués.",
+        "en": "The analogy is approximate: a document can contain subdocuments and nested arrays."
+      }
+    },
+    {
+      "code": "MDB-003",
+      "difficulty": "medium",
+      "tags": [
+        "mongodb",
+        "object-id"
+      ],
+      "text": {
+        "fr": "Que représente le champ _id d'un document MongoDB ?",
+        "en": "What does the _id field of a MongoDB document represent?"
+      },
+      "options": [
+        {
+          "fr": "Le nom de la collection",
+          "en": "The collection's name"
+        },
+        {
+          "fr": "La taille du document",
+          "en": "The document's size"
+        },
+        {
+          "fr": "Un mot de passe",
+          "en": "A password"
+        },
+        {
+          "fr": "Son identifiant unique, généré automatiquement (ObjectId) s'il n'est pas fourni",
+          "en": "Its unique identifier, automatically generated (ObjectId) if not provided"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "_id joue le rôle de clé primaire et est automatiquement indexé de façon unique.",
+        "en": "_id acts as the primary key and is automatically indexed uniquely."
+      }
+    },
+    {
+      "code": "MDB-004",
+      "difficulty": "medium",
+      "tags": [
+        "mongodb",
+        "query"
+      ],
+      "text": {
+        "fr": "Que renvoie `db.users.find({ age: { $gt: 18 } })` ?",
+        "en": "What does `db.users.find({ age: { $gt: 18 } })` return?"
+      },
+      "options": [
+        {
+          "fr": "Les utilisateurs dont l'âge est strictement supérieur à 18",
+          "en": "Users whose age is strictly greater than 18"
+        },
+        {
+          "fr": "Tous les utilisateurs sans filtre",
+          "en": "All users with no filter"
+        },
+        {
+          "fr": "Les utilisateurs dont l'âge est inférieur à 18",
+          "en": "Users whose age is less than 18"
+        },
+        {
+          "fr": "Les utilisateurs dont l'âge est égal à 18",
+          "en": "Users whose age equals 18"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "$gt signifie « greater than » ; $gte inclut la valeur, $lt et $lte ciblent les valeurs inférieures.",
+        "en": "$gt means \"greater than\"; $gte includes the value, $lt and $lte target lower values."
+      }
+    },
+    {
+      "code": "MDB-005",
+      "difficulty": "medium",
+      "tags": [
+        "mongodb",
+        "update"
+      ],
+      "text": {
+        "fr": "Quel est l'effet de l'opérateur $set dans une mise à jour MongoDB ?",
+        "en": "What is the effect of the $set operator in a MongoDB update?"
+      },
+      "options": [
+        {
+          "fr": "Supprimer le document",
+          "en": "Delete the document"
+        },
+        {
+          "fr": "Modifier ou ajouter des champs précis sans remplacer tout le document",
+          "en": "Modify or add specific fields without replacing the whole document"
+        },
+        {
+          "fr": "Créer une nouvelle collection",
+          "en": "Create a new collection"
+        },
+        {
+          "fr": "Remplacer entièrement le document par un autre",
+          "en": "Replace the entire document with another"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Sans opérateur, une mise à jour par remplacement écraserait les autres champs ; $set évite cela.",
+        "en": "Without an operator, a replacement update would overwrite other fields; $set avoids that."
+      }
+    },
+    {
+      "code": "MDB-006",
+      "difficulty": "medium",
+      "tags": [
+        "mongodb",
+        "aggregation"
+      ],
+      "text": {
+        "fr": "Quelles étapes composent typiquement un pipeline d'agrégation MongoDB ?",
+        "en": "Which stages typically make up a MongoDB aggregation pipeline?"
+      },
+      "options": [
+        {
+          "fr": "$create, $drop, $alter",
+          "en": "$create, $drop, $alter"
+        },
+        {
+          "fr": "$begin, $loop, $end",
+          "en": "$begin, $loop, $end"
+        },
+        {
+          "fr": "$match, $group, $sort, $project",
+          "en": "$match, $group, $sort, $project"
+        },
+        {
+          "fr": "$push, $pull, $merge uniquement",
+          "en": "$push, $pull, $merge only"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Les documents traversent les étapes successives : filtrage ($match), regroupement ($group), tri ($sort) et projection ($project).",
+        "en": "Documents flow through successive stages: filtering ($match), grouping ($group), sorting ($sort) and projection ($project)."
+      }
+    },
+    {
+      "code": "MDB-007",
+      "difficulty": "medium",
+      "tags": [
+        "mongodb",
+        "modeling"
+      ],
+      "text": {
+        "fr": "Quand privilégie-t-on l'imbrication (embedding) plutôt que la référence dans un modèle MongoDB ?",
+        "en": "When is embedding preferred over referencing in a MongoDB model?"
+      },
+      "options": [
+        {
+          "fr": "Jamais, l'imbrication est interdite",
+          "en": "Never, embedding is forbidden"
+        },
+        {
+          "fr": "Quand les sous-données sont énormes et croissent sans limite",
+          "en": "When subdata is huge and grows without limit"
+        },
+        {
+          "fr": "Quand le document dépasse largement la taille maximale",
+          "en": "When the document far exceeds the maximum size"
+        },
+        {
+          "fr": "Quand les données sont lues ensemble et la relation est de type un-à-peu",
+          "en": "When data is read together and the relationship is one-to-few"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "L'imbrication évite des jointures et permet des lectures atomiques ; pour des relations très volumineuses, on utilise des références.",
+        "en": "Embedding avoids joins and enables atomic reads; for very large relationships, references are used."
+      }
+    },
+    {
+      "code": "MDB-008",
+      "difficulty": "hard",
+      "tags": [
+        "mongodb",
+        "sharding"
+      ],
+      "text": {
+        "fr": "À quoi sert le sharding dans MongoDB ?",
+        "en": "What is sharding used for in MongoDB?"
+      },
+      "options": [
+        {
+          "fr": "Répartir horizontalement les données sur plusieurs serveurs à l'aide d'une clé de partitionnement",
+          "en": "Distributing data horizontally across several servers using a shard key"
+        },
+        {
+          "fr": "Chiffrer les données au repos",
+          "en": "Encrypting data at rest"
+        },
+        {
+          "fr": "Sauvegarder la base sur un disque externe",
+          "en": "Backing up the database to an external disk"
+        },
+        {
+          "fr": "Ajouter une colonne à toutes les tables",
+          "en": "Adding a column to all tables"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Le sharding permet la montée en charge horizontale ; le choix de la clé de partition conditionne l'équilibrage et les performances.",
+        "en": "Sharding enables horizontal scaling; the choice of shard key conditions balancing and performance."
+      }
+    },
+    {
+      "code": "MDB-009",
+      "difficulty": "hard",
+      "tags": [
+        "mongodb",
+        "replica-set"
+      ],
+      "text": {
+        "fr": "Comment fonctionne un replica set MongoDB en cas de panne du nœud primaire ?",
+        "en": "How does a MongoDB replica set behave when the primary node fails?"
+      },
+      "options": [
+        {
+          "fr": "Tous les nœuds s'arrêtent",
+          "en": "All nodes shut down"
+        },
+        {
+          "fr": "Les secondaires organisent une élection et l'un d'eux devient le nouveau primaire",
+          "en": "The secondaries hold an election and one becomes the new primary"
+        },
+        {
+          "fr": "Un administrateur doit obligatoirement reconfigurer manuellement",
+          "en": "An administrator must always reconfigure manually"
+        },
+        {
+          "fr": "La base est définitivement perdue",
+          "en": "The database is permanently lost"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Un replica set offre la haute disponibilité : réplication asynchrone du primaire vers les secondaires et basculement automatique.",
+        "en": "A replica set provides high availability: asynchronous replication from primary to secondaries and automatic failover."
+      }
+    },
+    {
+      "code": "MDB-010",
+      "difficulty": "medium",
+      "tags": [
+        "mongodb",
+        "index"
+      ],
+      "text": {
+        "fr": "Que fait `db.users.createIndex({ email: 1 }, { unique: true })` ?",
+        "en": "What does `db.users.createIndex({ email: 1 }, { unique: true })` do?"
+      },
+      "options": [
+        {
+          "fr": "Chiffre les e-mails",
+          "en": "Encrypts emails"
+        },
+        {
+          "fr": "Supprime le champ email",
+          "en": "Deletes the email field"
+        },
+        {
+          "fr": "Crée un index croissant sur email qui interdit les doublons",
+          "en": "Creates an ascending index on email that forbids duplicates"
+        },
+        {
+          "fr": "Trie définitivement la collection par e-mail",
+          "en": "Permanently sorts the collection by email"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Le 1 indique l'ordre croissant (-1 décroissant) ; l'option unique rejette toute insertion d'un e-mail déjà présent.",
+        "en": "The 1 indicates ascending order (-1 descending); the unique option rejects any insert of an email already present."
+      }
+    },
+    {
+      "code": "MDB-011",
+      "difficulty": "medium",
+      "tags": [
+        "mongodb",
+        "bson"
+      ],
+      "text": {
+        "fr": "Pourquoi MongoDB utilise-t-il BSON plutôt que JSON simple ?",
+        "en": "Why does MongoDB use BSON rather than plain JSON?"
+      },
+      "options": [
+        {
+          "fr": "BSON est un format texte plus lisible",
+          "en": "BSON is a more readable text format"
+        },
+        {
+          "fr": "BSON ne supporte que les chaînes",
+          "en": "BSON only supports strings"
+        },
+        {
+          "fr": "BSON est un langage de requête",
+          "en": "BSON is a query language"
+        },
+        {
+          "fr": "BSON est un format binaire qui prend en charge davantage de types (Date, ObjectId, binaire) et se parcourt efficacement",
+          "en": "BSON is a binary format supporting more types (Date, ObjectId, binary) and efficient traversal"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "BSON (Binary JSON) enrichit JSON de types supplémentaires et facilite le stockage et l'indexation.",
+        "en": "BSON (Binary JSON) extends JSON with extra types and eases storage and indexing."
+      }
+    },
+    {
+      "code": "MDB-012",
+      "difficulty": "hard",
+      "tags": [
+        "mongodb",
+        "update"
+      ],
+      "text": {
+        "fr": "Quelle est la différence entre updateOne et updateMany ?",
+        "en": "What is the difference between updateOne and updateMany?"
+      },
+      "options": [
+        {
+          "fr": "updateOne modifie au plus le premier document correspondant, updateMany modifie tous ceux qui correspondent",
+          "en": "updateOne modifies at most the first matching document, updateMany modifies all matching ones"
+        },
+        {
+          "fr": "updateMany supprime les documents",
+          "en": "updateMany deletes the documents"
+        },
+        {
+          "fr": "updateOne modifie tous les documents, updateMany un seul",
+          "en": "updateOne modifies all documents, updateMany only one"
+        },
+        {
+          "fr": "Elles sont identiques",
+          "en": "They are identical"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Penser à filtrer précisément : un updateMany avec un filtre vide modifierait toute la collection.",
+        "en": "Filter precisely: an updateMany with an empty filter would modify the entire collection."
+      }
+    },
+    {
+      "code": "MDB-013",
+      "difficulty": "medium",
+      "tags": [
+        "mongodb",
+        "schema"
+      ],
+      "text": {
+        "fr": "Que signifie « schéma flexible » dans MongoDB ?",
+        "en": "What does \"flexible schema\" mean in MongoDB?"
+      },
+      "options": [
+        {
+          "fr": "Les collections n'existent pas",
+          "en": "Collections do not exist"
+        },
+        {
+          "fr": "Les documents d'une même collection peuvent avoir des champs différents",
+          "en": "Documents in the same collection can have different fields"
+        },
+        {
+          "fr": "Il est interdit de définir toute validation",
+          "en": "Defining any validation is forbidden"
+        },
+        {
+          "fr": "Chaque champ doit être de type texte",
+          "en": "Every field must be text"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "On peut toutefois imposer des règles via la validation de schéma JSON ($jsonSchema).",
+        "en": "Rules can nevertheless be enforced through JSON schema validation ($jsonSchema)."
+      }
+    },
+    {
+      "code": "MDB-014",
+      "difficulty": "hard",
+      "tags": [
+        "mongodb",
+        "transactions"
+      ],
+      "text": {
+        "fr": "Que dire des transactions multi-documents ACID dans MongoDB ?",
+        "en": "What can be said about multi-document ACID transactions in MongoDB?"
+      },
+      "options": [
+        {
+          "fr": "Elles sont obligatoires pour chaque opération",
+          "en": "They are mandatory for every operation"
+        },
+        {
+          "fr": "Elles n'ont jamais existé",
+          "en": "They have never existed"
+        },
+        {
+          "fr": "Elles sont prises en charge depuis la version 4.0 (replica sets), mais leur usage doit rester modéré",
+          "en": "They are supported since version 4.0 (replica sets), but their use should remain moderate"
+        },
+        {
+          "fr": "Elles sont impossibles à utiliser avec des documents",
+          "en": "They are impossible to use with documents"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Les écritures sur un seul document sont atomiques par nature ; une bonne modélisation limite le besoin de transactions multi-documents.",
+        "en": "Single-document writes are atomic by nature; good modeling limits the need for multi-document transactions."
+      }
+    },
+    {
+      "code": "MDB-015",
+      "difficulty": "medium",
+      "tags": [
+        "mongodb",
+        "lookup"
+      ],
+      "text": {
+        "fr": "À quoi sert l'étape $lookup d'un pipeline d'agrégation ?",
+        "en": "What is the $lookup stage of an aggregation pipeline used for?"
+      },
+      "options": [
+        {
+          "fr": "Supprimer les doublons du réseau",
+          "en": "Removing network duplicates"
+        },
+        {
+          "fr": "Trier les résultats",
+          "en": "Sorting the results"
+        },
+        {
+          "fr": "Créer un utilisateur",
+          "en": "Creating a user"
+        },
+        {
+          "fr": "Réaliser une jointure externe gauche avec une autre collection",
+          "en": "Performing a left outer join with another collection"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "$lookup ajoute aux documents d'entrée les documents correspondants d'une autre collection, sous forme de tableau.",
+        "en": "$lookup adds to input documents the matching documents from another collection, as an array."
+      }
+    }
+  ]
+}

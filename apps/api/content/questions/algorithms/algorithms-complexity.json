@@ -1,0 +1,1468 @@
+{
+  "category": "algorithms",
+  "subcategory": "algorithms-complexity",
+  "questions": [
+    {
+      "code": "ALG-001",
+      "difficulty": "easy",
+      "tags": [
+        "complexity",
+        "big-o",
+        "basics"
+      ],
+      "text": {
+        "fr": "Que mesure la complexité temporelle d'un algorithme ?",
+        "en": "What does the time complexity of an algorithm measure?"
+      },
+      "options": [
+        {
+          "fr": "Le nombre de lignes de son code source",
+          "en": "The number of lines of its source code"
+        },
+        {
+          "fr": "La façon dont son temps d'exécution augmente avec la taille des données",
+          "en": "How its running time grows with the size of the input"
+        },
+        {
+          "fr": "Le temps exact en secondes sur un ordinateur donné",
+          "en": "The exact time in seconds on a given computer"
+        },
+        {
+          "fr": "La quantité de mémoire qu'il utilise",
+          "en": "The amount of memory it uses"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "La complexité temporelle décrit la croissance du nombre d'opérations en fonction de la taille n de l'entrée, indépendamment de la machine. La mémoire utilisée relève de la complexité spatiale.",
+        "en": "Time complexity describes how the number of operations grows with the input size n, independently of the machine. The memory used is the concern of space complexity."
+      }
+    },
+    {
+      "code": "ALG-002",
+      "difficulty": "easy",
+      "tags": [
+        "complexity",
+        "big-o",
+        "constant-time",
+        "arrays"
+      ],
+      "text": {
+        "fr": "Quelle est la complexité de l'accès à l'élément d'indice i d'un tableau ?",
+        "en": "What is the complexity of accessing the element at index i of an array?"
+      },
+      "options": [
+        {
+          "fr": "O(1)",
+          "en": "O(1)"
+        },
+        {
+          "fr": "O(n)",
+          "en": "O(n)"
+        },
+        {
+          "fr": "O(log n)",
+          "en": "O(log n)"
+        },
+        {
+          "fr": "O(n²)",
+          "en": "O(n²)"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Un tableau est stocké de façon contiguë : l'adresse de l'élément se calcule directement à partir de l'indice, en temps constant, quelle que soit la taille du tableau.",
+        "en": "An array is stored contiguously: the address of the element is computed directly from the index, in constant time, whatever the size of the array."
+      }
+    },
+    {
+      "code": "ALG-003",
+      "difficulty": "easy",
+      "tags": [
+        "complexity",
+        "searching",
+        "linear-search"
+      ],
+      "text": {
+        "fr": "Quelle est la complexité, dans le pire cas, de la recherche séquentielle d'une valeur dans un tableau de n éléments ?",
+        "en": "What is the worst-case complexity of a sequential search for a value in an array of n elements?"
+      },
+      "options": [
+        {
+          "fr": "O(1)",
+          "en": "O(1)"
+        },
+        {
+          "fr": "O(n log n)",
+          "en": "O(n log n)"
+        },
+        {
+          "fr": "O(log n)",
+          "en": "O(log n)"
+        },
+        {
+          "fr": "O(n)",
+          "en": "O(n)"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Dans le pire cas, la valeur est en dernière position ou absente : il faut examiner les n éléments, d'où O(n). Dans le meilleur cas, elle est en première position et un seul test suffit.",
+        "en": "In the worst case, the value is in last position or absent: all n elements must be examined, hence O(n). In the best case it is in first position and a single test is enough."
+      }
+    },
+    {
+      "code": "ALG-004",
+      "difficulty": "easy",
+      "tags": [
+        "complexity",
+        "searching",
+        "binary-search"
+      ],
+      "text": {
+        "fr": "Quelle est la complexité de la recherche dichotomique dans un tableau trié de n éléments ?",
+        "en": "What is the complexity of a binary search in a sorted array of n elements?"
+      },
+      "options": [
+        {
+          "fr": "O(n²)",
+          "en": "O(n²)"
+        },
+        {
+          "fr": "O(1)",
+          "en": "O(1)"
+        },
+        {
+          "fr": "O(log n)",
+          "en": "O(log n)"
+        },
+        {
+          "fr": "O(n)",
+          "en": "O(n)"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "À chaque étape, la dichotomie élimine la moitié des éléments restants : après k étapes il en reste n / 2^k, donc environ log₂ n étapes suffisent. Le tableau doit être trié.",
+        "en": "At each step, binary search eliminates half of the remaining elements: after k steps n / 2^k remain, so about log₂ n steps are enough. The array must be sorted."
+      }
+    },
+    {
+      "code": "ALG-005",
+      "difficulty": "easy",
+      "tags": [
+        "searching",
+        "binary-search",
+        "prerequisites"
+      ],
+      "text": {
+        "fr": "Quelle condition doit remplir un tableau pour qu'on puisse y appliquer la recherche dichotomique ?",
+        "en": "What condition must an array meet for binary search to be applied to it?"
+      },
+      "options": [
+        {
+          "fr": "Il ne doit pas contenir de doublons",
+          "en": "It must not contain duplicates"
+        },
+        {
+          "fr": "Il doit être trié",
+          "en": "It must be sorted"
+        },
+        {
+          "fr": "Il doit avoir une taille qui est une puissance de 2",
+          "en": "Its size must be a power of 2"
+        },
+        {
+          "fr": "Il doit contenir des nombres entiers uniquement",
+          "en": "It must contain integers only"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "La dichotomie compare la valeur cherchée à l'élément du milieu pour décider dans quelle moitié continuer : cela n'a de sens que si le tableau est trié. La taille et les doublons n'importent pas.",
+        "en": "Binary search compares the sought value with the middle element to decide which half to continue in: this only makes sense if the array is sorted. Size and duplicates do not matter."
+      }
+    },
+    {
+      "code": "ALG-006",
+      "difficulty": "easy",
+      "tags": [
+        "complexity",
+        "sorting",
+        "bubble-sort"
+      ],
+      "text": {
+        "fr": "Quelle est la complexité du tri à bulles dans le pire cas ?",
+        "en": "What is the worst-case complexity of bubble sort?"
+      },
+      "options": [
+        {
+          "fr": "O(n²)",
+          "en": "O(n²)"
+        },
+        {
+          "fr": "O(n log n)",
+          "en": "O(n log n)"
+        },
+        {
+          "fr": "O(log n)",
+          "en": "O(log n)"
+        },
+        {
+          "fr": "O(n)",
+          "en": "O(n)"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Le tri à bulles parcourt le tableau plusieurs fois en comparant des voisins : environ n passages de n comparaisons, soit de l'ordre de n² opérations quand le tableau est trié à l'envers.",
+        "en": "Bubble sort walks through the array several times comparing neighbours: about n passes of n comparisons, that is of the order of n² operations when the array is sorted in reverse."
+      }
+    },
+    {
+      "code": "ALG-007",
+      "difficulty": "easy",
+      "tags": [
+        "complexity",
+        "sorting",
+        "merge-sort"
+      ],
+      "text": {
+        "fr": "Quelle est la complexité du tri fusion dans tous les cas ?",
+        "en": "What is the complexity of merge sort in every case?"
+      },
+      "options": [
+        {
+          "fr": "O(n²)",
+          "en": "O(n²)"
+        },
+        {
+          "fr": "O(log n)",
+          "en": "O(log n)"
+        },
+        {
+          "fr": "O(n)",
+          "en": "O(n)"
+        },
+        {
+          "fr": "O(n log n)",
+          "en": "O(n log n)"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Le tri fusion divise le tableau en deux (log n niveaux) puis fusionne chaque niveau en O(n) : le total est O(n log n), que le tableau soit déjà trié ou non.",
+        "en": "Merge sort splits the array in two (log n levels) then merges each level in O(n): the total is O(n log n), whether or not the array is already sorted."
+      }
+    },
+    {
+      "code": "ALG-008",
+      "difficulty": "medium",
+      "tags": [
+        "complexity",
+        "sorting",
+        "quicksort"
+      ],
+      "text": {
+        "fr": "Quelle est la complexité du tri rapide (quicksort) dans le pire cas ?",
+        "en": "What is the worst-case complexity of quicksort?"
+      },
+      "options": [
+        {
+          "fr": "O(n)",
+          "en": "O(n)"
+        },
+        {
+          "fr": "O(log n)",
+          "en": "O(log n)"
+        },
+        {
+          "fr": "O(n²)",
+          "en": "O(n²)"
+        },
+        {
+          "fr": "O(n log n)",
+          "en": "O(n log n)"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Le pire cas survient quand le pivot choisi est systématiquement le plus petit ou le plus grand élément (par exemple un tableau déjà trié avec le premier élément comme pivot) : les partitions sont déséquilibrées et on atteint O(n²). En moyenne, le tri rapide reste en O(n log n).",
+        "en": "The worst case occurs when the chosen pivot is systematically the smallest or largest element (for example an already sorted array with the first element as pivot): partitions are unbalanced and O(n²) is reached. On average, quicksort remains O(n log n)."
+      }
+    },
+    {
+      "code": "ALG-009",
+      "difficulty": "easy",
+      "tags": [
+        "complexity",
+        "big-o",
+        "growth"
+      ],
+      "text": {
+        "fr": "Parmi ces complexités, laquelle croît le plus lentement quand n devient grand ?",
+        "en": "Among these complexities, which one grows the slowest as n becomes large?"
+      },
+      "options": [
+        {
+          "fr": "O(n log n)",
+          "en": "O(n log n)"
+        },
+        {
+          "fr": "O(n)",
+          "en": "O(n)"
+        },
+        {
+          "fr": "O(log n)",
+          "en": "O(log n)"
+        },
+        {
+          "fr": "O(n²)",
+          "en": "O(n²)"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "L'ordre de croissance est O(log n) < O(n) < O(n log n) < O(n²). Doubler n n'ajoute qu'une opération pour log n, mais double le coût pour n et le quadruple pour n².",
+        "en": "The order of growth is O(log n) < O(n) < O(n log n) < O(n²). Doubling n adds only one operation for log n, but doubles the cost for n and quadruples it for n²."
+      }
+    },
+    {
+      "code": "ALG-010",
+      "difficulty": "hard",
+      "tags": [
+        "complexity",
+        "sorting",
+        "lower-bound"
+      ],
+      "text": {
+        "fr": "Quelle est la meilleure complexité qu'un tri par comparaisons puisse atteindre dans le pire cas ?",
+        "en": "What is the best worst-case complexity a comparison-based sort can achieve?"
+      },
+      "options": [
+        {
+          "fr": "log n",
+          "en": "log n"
+        },
+        {
+          "fr": "n",
+          "en": "n"
+        },
+        {
+          "fr": "n²",
+          "en": "n²"
+        },
+        {
+          "fr": "n log n (borne inférieure théorique)",
+          "en": "n log n (theoretical lower bound)"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Trier n éléments revient à identifier une permutation parmi n! possibles ; chaque comparaison n'apporte qu'un bit, donc il en faut au moins log₂(n!), qui est de l'ordre de n log n. Seuls des tris sans comparaison (comme le tri par dénombrement) peuvent faire mieux dans certains cas.",
+        "en": "Sorting n elements means identifying one permutation among n! possible ones; each comparison gives only one bit, so at least log₂(n!) are needed, which is of the order of n log n. Only non-comparison sorts (such as counting sort) can do better in some cases."
+      }
+    },
+    {
+      "code": "ALG-011",
+      "difficulty": "medium",
+      "tags": [
+        "complexity",
+        "big-o",
+        "simplification"
+      ],
+      "text": {
+        "fr": "Quelle est la complexité asymptotique d'un algorithme qui effectue 3n + 5 opérations ?",
+        "en": "What is the asymptotic complexity of an algorithm that performs 3n + 5 operations?"
+      },
+      "options": [
+        {
+          "fr": "O(3n)",
+          "en": "O(3n)"
+        },
+        {
+          "fr": "O(n)",
+          "en": "O(n)"
+        },
+        {
+          "fr": "O(n + 5)",
+          "en": "O(n + 5)"
+        },
+        {
+          "fr": "O(1)",
+          "en": "O(1)"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "La notation O ignore les constantes multiplicatives et les termes d'ordre inférieur : 3n + 5 se simplifie en O(n). Écrire O(3n) ou O(n + 5) est correct mathématiquement mais jamais présenté ainsi.",
+        "en": "Big-O notation ignores multiplicative constants and lower-order terms: 3n + 5 simplifies to O(n). Writing O(3n) or O(n + 5) is mathematically valid but never presented that way."
+      }
+    },
+    {
+      "code": "ALG-012",
+      "difficulty": "medium",
+      "tags": [
+        "complexity",
+        "loops",
+        "sequential",
+        "nested"
+      ],
+      "text": {
+        "fr": "Deux boucles de n tours s'exécutent l'une après l'autre, sans être imbriquées. Quelle est la complexité totale ?",
+        "en": "Two loops of n iterations run one after the other, not nested. What is the total complexity?"
+      },
+      "options": [
+        {
+          "fr": "O(n)",
+          "en": "O(n)"
+        },
+        {
+          "fr": "O(n log n)",
+          "en": "O(n log n)"
+        },
+        {
+          "fr": "O(2^n)",
+          "en": "O(2^n)"
+        },
+        {
+          "fr": "O(n²)",
+          "en": "O(n²)"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Des boucles successives voient leurs coûts s'additionner : n + n = 2n, soit O(n) une fois la constante ignorée. Ce sont des boucles imbriquées qui multiplient les coûts et donnent O(n²).",
+        "en": "Successive loops have their costs added: n + n = 2n, that is O(n) once the constant is ignored. It is nested loops that multiply costs and give O(n²)."
+      }
+    },
+    {
+      "code": "ALG-013",
+      "difficulty": "medium",
+      "tags": [
+        "complexity",
+        "recursion",
+        "fibonacci"
+      ],
+      "text": {
+        "fr": "Quelle est la complexité de la version récursive naïve du calcul du n-ième nombre de Fibonacci ?",
+        "en": "What is the complexity of the naive recursive computation of the n-th Fibonacci number?"
+      },
+      "options": [
+        {
+          "fr": "Linéaire, O(n)",
+          "en": "Linéaire, O(n)"
+        },
+        {
+          "fr": "Quadratique, O(n²)",
+          "en": "Quadratique, O(n²)"
+        },
+        {
+          "fr": "Logarithmique, O(log n)",
+          "en": "Logarithmique, O(log n)"
+        },
+        {
+          "fr": "Exponentielle, de l'ordre de O(2^n)",
+          "en": "Exponentielle, de l'ordre de O(2^n)"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Chaque appel en génère deux autres sur des valeurs presque identiques : les mêmes sous-problèmes sont recalculés un très grand nombre de fois et le nombre d'appels est exponentiel. La mémoïsation ou une boucle ramène le coût à O(n).",
+        "en": "Each call generates two others on almost identical values: the same subproblems are recomputed a huge number of times and the number of calls is exponential. Memoization or a loop brings the cost down to O(n)."
+      }
+    },
+    {
+      "code": "ALG-014",
+      "difficulty": "medium",
+      "tags": [
+        "complexity",
+        "space",
+        "sorting"
+      ],
+      "text": {
+        "fr": "Quelle est la complexité spatiale auxiliaire d'un tri à bulles effectué sur place ?",
+        "en": "What is the auxiliary space complexity of a bubble sort performed in place?"
+      },
+      "options": [
+        {
+          "fr": "O(1)",
+          "en": "O(1)"
+        },
+        {
+          "fr": "O(log n)",
+          "en": "O(log n)"
+        },
+        {
+          "fr": "O(n²)",
+          "en": "O(n²)"
+        },
+        {
+          "fr": "O(n)",
+          "en": "O(n)"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Le tri à bulles n'utilise qu'une variable temporaire pour échanger deux éléments : la mémoire supplémentaire est constante, O(1). Le tri fusion classique, lui, demande O(n) de mémoire auxiliaire.",
+        "en": "Bubble sort only uses a temporary variable to swap two elements: the extra memory is constant, O(1). Classic merge sort, on the other hand, needs O(n) auxiliary memory."
+      }
+    },
+    {
+      "code": "ALG-015",
+      "difficulty": "medium",
+      "tags": [
+        "complexity",
+        "space",
+        "sorting",
+        "merge-sort"
+      ],
+      "text": {
+        "fr": "Quelle mémoire auxiliaire le tri fusion classique sur un tableau demande-t-il ?",
+        "en": "How much auxiliary memory does classic merge sort on an array need?"
+      },
+      "options": [
+        {
+          "fr": "O(n²)",
+          "en": "O(n²)"
+        },
+        {
+          "fr": "O(log n)",
+          "en": "O(log n)"
+        },
+        {
+          "fr": "O(n)",
+          "en": "O(n)"
+        },
+        {
+          "fr": "O(1)",
+          "en": "O(1)"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "La fusion de deux moitiés triées nécessite un tableau temporaire de la taille des données : la complexité spatiale auxiliaire est O(n). C'est le principal défaut du tri fusion face au tri rapide, qui travaille sur place.",
+        "en": "Merging two sorted halves requires a temporary array the size of the data: the auxiliary space complexity is O(n). This is the main drawback of merge sort compared with quicksort, which works in place."
+      }
+    },
+    {
+      "code": "ALG-016",
+      "difficulty": "medium",
+      "tags": [
+        "sorting",
+        "stability",
+        "merge-sort"
+      ],
+      "text": {
+        "fr": "Lequel de ces tris est stable, c'est-à-dire qu'il conserve l'ordre relatif des éléments égaux ?",
+        "en": "Which of these sorts is stable, meaning it preserves the relative order of equal elements?"
+      },
+      "options": [
+        {
+          "fr": "Le tri par tas",
+          "en": "Heap sort"
+        },
+        {
+          "fr": "Le tri fusion",
+          "en": "Merge sort"
+        },
+        {
+          "fr": "Le tri par sélection",
+          "en": "Selection sort"
+        },
+        {
+          "fr": "Le tri rapide (quicksort)",
+          "en": "Quicksort"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Le tri fusion est stable : en cas d'égalité, il prend d'abord l'élément de la moitié gauche. Les implémentations usuelles du tri rapide, du tri par tas et du tri par sélection échangent des éléments distants et ne sont pas stables.",
+        "en": "Merge sort is stable: on a tie, it takes the element from the left half first. The usual implementations of quicksort, heap sort and selection sort swap distant elements and are not stable."
+      }
+    },
+    {
+      "code": "ALG-017",
+      "difficulty": "medium",
+      "tags": [
+        "complexity",
+        "searching",
+        "hash-tables"
+      ],
+      "text": {
+        "fr": "Quelle est la complexité moyenne de la recherche d'une clé dans une table de hachage ?",
+        "en": "What is the average complexity of looking up a key in a hash table?"
+      },
+      "options": [
+        {
+          "fr": "O(log n)",
+          "en": "O(log n)"
+        },
+        {
+          "fr": "O(1)",
+          "en": "O(1)"
+        },
+        {
+          "fr": "O(n)",
+          "en": "O(n)"
+        },
+        {
+          "fr": "O(n log n)",
+          "en": "O(n log n)"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "La fonction de hachage calcule directement l'emplacement de la clé : en moyenne, l'accès se fait en temps constant. Dans le pire cas, avec de nombreuses collisions, il peut dégénérer en O(n).",
+        "en": "The hash function directly computes the location of the key: on average, access takes constant time. In the worst case, with many collisions, it can degrade to O(n)."
+      }
+    },
+    {
+      "code": "ALG-018",
+      "difficulty": "medium",
+      "tags": [
+        "complexity",
+        "arrays",
+        "insertion"
+      ],
+      "text": {
+        "fr": "Quelle est la complexité de l'insertion d'un élément au début d'un tableau de n éléments (liste Python, par exemple) ?",
+        "en": "What is the complexity of inserting an element at the start of an array of n elements (a Python list, for example)?"
+      },
+      "options": [
+        {
+          "fr": "O(n)",
+          "en": "O(n)"
+        },
+        {
+          "fr": "O(1)",
+          "en": "O(1)"
+        },
+        {
+          "fr": "O(n²)",
+          "en": "O(n²)"
+        },
+        {
+          "fr": "O(log n)",
+          "en": "O(log n)"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Pour libérer la première case, tous les éléments existants doivent être décalés d'une position : n déplacements, donc O(n). L'ajout en fin de tableau est en O(1) amorti.",
+        "en": "To free the first slot, all existing elements must be shifted by one position: n moves, hence O(n). Appending at the end of the array is O(1) amortized."
+      }
+    },
+    {
+      "code": "ALG-019",
+      "difficulty": "medium",
+      "tags": [
+        "complexity",
+        "sorting",
+        "insertion-sort"
+      ],
+      "text": {
+        "fr": "Quelle est la complexité du tri par insertion dans le meilleur cas, c'est-à-dire sur un tableau déjà trié ?",
+        "en": "What is the complexity of insertion sort in the best case, that is on an already sorted array?"
+      },
+      "options": [
+        {
+          "fr": "O(1)",
+          "en": "O(1)"
+        },
+        {
+          "fr": "O(n log n)",
+          "en": "O(n log n)"
+        },
+        {
+          "fr": "O(n)",
+          "en": "O(n)"
+        },
+        {
+          "fr": "O(n²)",
+          "en": "O(n²)"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Sur un tableau trié, chaque élément n'est comparé qu'à son prédécesseur et ne bouge pas : n - 1 comparaisons, soit O(n). C'est pourquoi le tri par insertion est apprécié sur des données presque triées.",
+        "en": "On a sorted array, each element is compared only with its predecessor and does not move: n - 1 comparisons, that is O(n). This is why insertion sort is appreciated on almost sorted data."
+      }
+    },
+    {
+      "code": "ALG-020",
+      "difficulty": "hard",
+      "tags": [
+        "complexity",
+        "recurrences",
+        "divide-and-conquer"
+      ],
+      "text": {
+        "fr": "Quelle est la solution de la récurrence T(n) = 2T(n/2) + n ?",
+        "en": "What is the solution of the recurrence T(n) = 2T(n/2) + n?"
+      },
+      "options": [
+        {
+          "fr": "O(n²)",
+          "en": "O(n²)"
+        },
+        {
+          "fr": "O(log n)",
+          "en": "O(log n)"
+        },
+        {
+          "fr": "O(n)",
+          "en": "O(n)"
+        },
+        {
+          "fr": "O(n log n)",
+          "en": "O(n log n)"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "On a log₂ n niveaux, et chaque niveau coûte au total n opérations (deux sous-problèmes de taille n/2, plus le travail de fusion). Le total est n log n. C'est la récurrence du tri fusion.",
+        "en": "There are log₂ n levels, and each level costs n operations in total (two subproblems of size n/2, plus the merge work). The total is n log n. This is the recurrence of merge sort."
+      }
+    },
+    {
+      "code": "ALG-021",
+      "difficulty": "hard",
+      "tags": [
+        "complexity",
+        "recurrences",
+        "binary-search"
+      ],
+      "text": {
+        "fr": "Quelle est la solution de la récurrence T(n) = T(n/2) + 1 ?",
+        "en": "What is the solution of the recurrence T(n) = T(n/2) + 1?"
+      },
+      "options": [
+        {
+          "fr": "O(n)",
+          "en": "O(n)"
+        },
+        {
+          "fr": "O(1)",
+          "en": "O(1)"
+        },
+        {
+          "fr": "O(n log n)",
+          "en": "O(n log n)"
+        },
+        {
+          "fr": "O(log n)",
+          "en": "O(log n)"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "À chaque étape, la taille est divisée par 2 pour un travail constant : il y a log₂ n étapes, d'où O(log n). C'est la récurrence de la recherche dichotomique.",
+        "en": "At each step, the size is divided by 2 for a constant amount of work: there are log₂ n steps, hence O(log n). This is the recurrence of binary search."
+      }
+    },
+    {
+      "code": "ALG-022",
+      "difficulty": "hard",
+      "tags": [
+        "complexity",
+        "loops",
+        "nested",
+        "logarithmic"
+      ],
+      "text": {
+        "fr": "Quelle est la complexité d'une boucle `for` de n tours contenant une boucle `while` qui double un compteur j (j = 1, 2, 4...) tant que j < n ?",
+        "en": "What is the complexity of a `for` loop of n iterations containing a `while` loop that doubles a counter j (j = 1, 2, 4...) while j < n?"
+      },
+      "options": [
+        {
+          "fr": "O(log n)",
+          "en": "O(log n)"
+        },
+        {
+          "fr": "O(n)",
+          "en": "O(n)"
+        },
+        {
+          "fr": "O(n log n)",
+          "en": "O(n log n)"
+        },
+        {
+          "fr": "O(n²)",
+          "en": "O(n²)"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "La boucle interne double j à chaque tour : elle s'exécute environ log₂ n fois. Répétée n fois par la boucle externe, elle donne n × log n opérations, soit O(n log n).",
+        "en": "The inner loop doubles j at each iteration: it runs about log₂ n times. Repeated n times by the outer loop, it gives n × log n operations, that is O(n log n)."
+      }
+    },
+    {
+      "code": "ALG-023",
+      "difficulty": "hard",
+      "tags": [
+        "complexity",
+        "loops",
+        "nested",
+        "triangular"
+      ],
+      "text": {
+        "fr": "Quelle est la complexité de deux boucles imbriquées : `for i in range(n)` puis `for j in range(i, n)` ?",
+        "en": "What is the complexity of two nested loops: `for i in range(n)` then `for j in range(i, n)`?"
+      },
+      "options": [
+        {
+          "fr": "O(n²)",
+          "en": "O(n²)"
+        },
+        {
+          "fr": "O(n log n)",
+          "en": "O(n log n)"
+        },
+        {
+          "fr": "O(n)",
+          "en": "O(n)"
+        },
+        {
+          "fr": "O(2n)",
+          "en": "O(2n)"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "La boucle interne fait n, n - 1, n - 2... 1 tours : au total n(n + 1) / 2 opérations. Ce nombre est de l'ordre de n²/2, donc O(n²) : la moitié du carré reste quadratique.",
+        "en": "The inner loop runs n, n - 1, n - 2... 1 times: n(n + 1) / 2 operations in total. This number is of the order of n²/2, so O(n²): half a square is still quadratic."
+      }
+    },
+    {
+      "code": "ALG-024",
+      "difficulty": "hard",
+      "tags": [
+        "complexity",
+        "dynamic-arrays",
+        "amortized"
+      ],
+      "text": {
+        "fr": "Pourquoi dit-on que l'ajout en fin de liste dynamique (comme `append` en Python) est en O(1) amorti ?",
+        "en": "Why is appending to the end of a dynamic list (such as `append` in Python) said to be O(1) amortized?"
+      },
+      "options": [
+        {
+          "fr": "Chaque ajout est toujours exactement en une seule opération",
+          "en": "Each append always takes exactly one operation"
+        },
+        {
+          "fr": "Les rares redimensionnements coûteux sont compensés par la grande majorité d'ajouts à coût constant",
+          "en": "The rare costly resizes are offset by the vast majority of constant-cost appends"
+        },
+        {
+          "fr": "Le système d'exploitation ajoute la mémoire en avance pour chaque programme",
+          "en": "The operating system adds memory in advance for each program"
+        },
+        {
+          "fr": "La liste est stockée dans une table de hachage",
+          "en": "The list is stored in a hash table"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Quand la capacité est atteinte, la liste copie ses éléments dans un tableau plus grand (coût O(n)), mais en doublant la capacité, cette copie devient rare. Répartie sur tous les ajouts, elle coûte O(1) en moyenne par ajout.",
+        "en": "When capacity is reached, the list copies its elements into a larger array (cost O(n)), but because the capacity is doubled, this copy becomes rare. Spread over all appends, it costs O(1) on average per append."
+      }
+    },
+    {
+      "code": "ALG-025",
+      "difficulty": "easy",
+      "tags": [
+        "algorithms",
+        "sorting",
+        "identification"
+      ],
+      "text": {
+        "fr": "Lequel de ces algorithmes n'est pas un algorithme de tri ?",
+        "en": "Which of these algorithms is not a sorting algorithm?"
+      },
+      "options": [
+        {
+          "fr": "Le tri par insertion",
+          "en": "Insertion sort"
+        },
+        {
+          "fr": "L'algorithme de Dijkstra",
+          "en": "Dijkstra's algorithm"
+        },
+        {
+          "fr": "Le tri par tas",
+          "en": "Heap sort"
+        },
+        {
+          "fr": "Le tri rapide",
+          "en": "Quicksort"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "L'algorithme de Dijkstra calcule les plus courts chemins dans un graphe pondéré. Les trois autres réordonnent une collection d'éléments.",
+        "en": "Dijkstra's algorithm computes shortest paths in a weighted graph. The other three reorder a collection of elements."
+      }
+    },
+    {
+      "code": "ALG-026",
+      "difficulty": "easy",
+      "tags": [
+        "complexity",
+        "searching",
+        "best-case"
+      ],
+      "text": {
+        "fr": "Quelle est la complexité de la recherche séquentielle dans le meilleur cas, quand la valeur est en première position ?",
+        "en": "What is the complexity of sequential search in the best case, when the value is in first position?"
+      },
+      "options": [
+        {
+          "fr": "O(n)",
+          "en": "O(n)"
+        },
+        {
+          "fr": "O(log n)",
+          "en": "O(log n)"
+        },
+        {
+          "fr": "O(1)",
+          "en": "O(1)"
+        },
+        {
+          "fr": "O(n²)",
+          "en": "O(n²)"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Dans le meilleur cas, un seul test suffit : la complexité est constante, O(1). On compare généralement les algorithmes sur leur pire cas, plus parlant pour garantir un temps maximal.",
+        "en": "In the best case, a single test is enough: the complexity is constant, O(1). Algorithms are usually compared on their worst case, which is more meaningful to guarantee a maximum time."
+      }
+    },
+    {
+      "code": "ALG-027",
+      "difficulty": "medium",
+      "tags": [
+        "algorithms",
+        "loops",
+        "counting",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code Python suivant ? `count = 0\nfor i in range(5):\n    for j in range(5):\n        count += 1\nprint(count)`",
+        "en": "What does the following Python code print? `count = 0\nfor i in range(5):\n    for j in range(5):\n        count += 1\nprint(count)`"
+      },
+      "options": [
+        {
+          "fr": "30",
+          "en": "30"
+        },
+        {
+          "fr": "5",
+          "en": "5"
+        },
+        {
+          "fr": "10",
+          "en": "10"
+        },
+        {
+          "fr": "25",
+          "en": "25"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "La boucle externe fait 5 tours et, à chacun, la boucle interne en fait 5 : le compteur est incrémenté 5 × 5 = 25 fois. C'est le comportement typique d'une complexité en O(n²).",
+        "en": "The outer loop runs 5 times and, at each one, the inner loop runs 5 times: the counter is incremented 5 × 5 = 25 times. This is the typical behaviour of an O(n²) complexity."
+      }
+    },
+    {
+      "code": "ALG-028",
+      "difficulty": "medium",
+      "tags": [
+        "algorithms",
+        "loops",
+        "counting",
+        "triangular",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code Python suivant ? `count = 0\nfor i in range(5):\n    for j in range(i):\n        count += 1\nprint(count)`",
+        "en": "What does the following Python code print? `count = 0\nfor i in range(5):\n    for j in range(i):\n        count += 1\nprint(count)`"
+      },
+      "options": [
+        {
+          "fr": "10",
+          "en": "10"
+        },
+        {
+          "fr": "25",
+          "en": "25"
+        },
+        {
+          "fr": "15",
+          "en": "15"
+        },
+        {
+          "fr": "20",
+          "en": "20"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Pour i = 0, 1, 2, 3, 4, la boucle interne fait respectivement 0, 1, 2, 3, 4 tours : 0 + 1 + 2 + 3 + 4 = 10. C'est la somme des n premiers entiers, de l'ordre de n²/2.",
+        "en": "For i = 0, 1, 2, 3, 4, the inner loop runs 0, 1, 2, 3, 4 times respectively: 0 + 1 + 2 + 3 + 4 = 10. This is the sum of the first n integers, of the order of n²/2."
+      }
+    },
+    {
+      "code": "ALG-029",
+      "difficulty": "medium",
+      "tags": [
+        "algorithms",
+        "loops",
+        "logarithmic",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code Python suivant ? `n = 64\nsteps = 0\nwhile n > 1:\n    n //= 2\n    steps += 1\nprint(steps)`",
+        "en": "What does the following Python code print? `n = 64\nsteps = 0\nwhile n > 1:\n    n //= 2\n    steps += 1\nprint(steps)`"
+      },
+      "options": [
+        {
+          "fr": "64",
+          "en": "64"
+        },
+        {
+          "fr": "6",
+          "en": "6"
+        },
+        {
+          "fr": "7",
+          "en": "7"
+        },
+        {
+          "fr": "32",
+          "en": "32"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "n vaut successivement 64, 32, 16, 8, 4, 2 puis 1 : il faut 6 divisions par 2 pour passer de 64 à 1, car 2^6 = 64. Le nombre de tours est le logarithme en base 2 de n.",
+        "en": "n successively takes the values 64, 32, 16, 8, 4, 2 and then 1: it takes 6 divisions by 2 to go from 64 to 1, because 2^6 = 64. The number of iterations is the base-2 logarithm of n."
+      }
+    },
+    {
+      "code": "ALG-030",
+      "difficulty": "medium",
+      "tags": [
+        "algorithms",
+        "recursion",
+        "factorial",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code Python suivant ? `def f(n):\n    return 1 if n == 0 else n * f(n - 1)\nprint(f(5))`",
+        "en": "What does the following Python code print? `def f(n):\n    return 1 if n == 0 else n * f(n - 1)\nprint(f(5))`"
+      },
+      "options": [
+        {
+          "fr": "120",
+          "en": "120"
+        },
+        {
+          "fr": "25",
+          "en": "25"
+        },
+        {
+          "fr": "24",
+          "en": "24"
+        },
+        {
+          "fr": "720",
+          "en": "720"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "La fonction calcule la factorielle : f(5) = 5 × f(4) = 5 × 4 × 3 × 2 × 1 = 120. La récursion s'arrête au cas de base n = 0, qui renvoie 1.",
+        "en": "The function computes the factorial: f(5) = 5 × f(4) = 5 × 4 × 3 × 2 × 1 = 120. The recursion stops at the base case n = 0, which returns 1."
+      }
+    },
+    {
+      "code": "ALG-031",
+      "difficulty": "medium",
+      "tags": [
+        "algorithms",
+        "recursion",
+        "fibonacci",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code Python suivant ? `def f(n):\n    return n if n <= 1 else f(n - 1) + f(n - 2)\nprint(f(10))`",
+        "en": "What does the following Python code print? `def f(n):\n    return n if n <= 1 else f(n - 1) + f(n - 2)\nprint(f(10))`"
+      },
+      "options": [
+        {
+          "fr": "34",
+          "en": "34"
+        },
+        {
+          "fr": "89",
+          "en": "89"
+        },
+        {
+          "fr": "10",
+          "en": "10"
+        },
+        {
+          "fr": "55",
+          "en": "55"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "La suite de Fibonacci commence 0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55 : le terme d'indice 10 vaut 55. La fonction en calcule la valeur par récursion double, avec F(0) = 0 et F(1) = 1.",
+        "en": "The Fibonacci sequence starts 0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55: the term at index 10 is 55. The function computes its value through double recursion, with F(0) = 0 and F(1) = 1."
+      }
+    },
+    {
+      "code": "ALG-032",
+      "difficulty": "medium",
+      "tags": [
+        "algorithms",
+        "euclid",
+        "gcd",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code Python suivant ? `def gcd(a, b):\n    while b:\n        a, b = b, a % b\n    return a\nprint(gcd(48, 18))`",
+        "en": "What does the following Python code print? `def gcd(a, b):\n    while b:\n        a, b = b, a % b\n    return a\nprint(gcd(48, 18))`"
+      },
+      "options": [
+        {
+          "fr": "18",
+          "en": "18"
+        },
+        {
+          "fr": "12",
+          "en": "12"
+        },
+        {
+          "fr": "6",
+          "en": "6"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "L'algorithme d'Euclide remplace (a, b) par (b, a mod b) jusqu'à ce que b soit nul : (48, 18) devient (18, 12), puis (12, 6), puis (6, 0). Le PGCD de 48 et 18 est donc 6.",
+        "en": "Euclid's algorithm replaces (a, b) by (b, a mod b) until b is zero: (48, 18) becomes (18, 12), then (12, 6), then (6, 0). The GCD of 48 and 18 is therefore 6."
+      }
+    },
+    {
+      "code": "ALG-033",
+      "difficulty": "medium",
+      "tags": [
+        "algorithms",
+        "sorting",
+        "bubble-sort",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code Python suivant ? `l = [5, 1, 4, 2]\nfor j in range(len(l) - 1):\n    if l[j] > l[j + 1]:\n        l[j], l[j + 1] = l[j + 1], l[j]\nprint(l)`",
+        "en": "What does the following Python code print? `l = [5, 1, 4, 2]\nfor j in range(len(l) - 1):\n    if l[j] > l[j + 1]:\n        l[j], l[j + 1] = l[j + 1], l[j]\nprint(l)`"
+      },
+      "options": [
+        {
+          "fr": "[5, 1, 4, 2]",
+          "en": "[5, 1, 4, 2]"
+        },
+        {
+          "fr": "[1, 4, 2, 5]",
+          "en": "[1, 4, 2, 5]"
+        },
+        {
+          "fr": "[1, 5, 4, 2]",
+          "en": "[1, 5, 4, 2]"
+        },
+        {
+          "fr": "[1, 2, 4, 5]",
+          "en": "[1, 2, 4, 5]"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Un passage du tri à bulles compare les voisins et échange ceux qui sont mal ordonnés : 5 « remonte » jusqu'à la fin, donnant [1, 4, 2, 5]. Un seul passage ne suffit pas à trier le tableau entier.",
+        "en": "One pass of bubble sort compares neighbours and swaps those that are out of order: 5 \"bubbles up\" to the end, giving [1, 4, 2, 5]. A single pass is not enough to sort the whole array."
+      }
+    },
+    {
+      "code": "ALG-034",
+      "difficulty": "medium",
+      "tags": [
+        "algorithms",
+        "sorting",
+        "selection-sort",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code Python suivant ? `l = [4, 2, 7, 1]\nm = l.index(min(l))\nl[0], l[m] = l[m], l[0]\nprint(l)`",
+        "en": "What does the following Python code print? `l = [4, 2, 7, 1]\nm = l.index(min(l))\nl[0], l[m] = l[m], l[0]\nprint(l)`"
+      },
+      "options": [
+        {
+          "fr": "[1, 2, 7, 4]",
+          "en": "[1, 2, 7, 4]"
+        },
+        {
+          "fr": "[2, 4, 7, 1]",
+          "en": "[2, 4, 7, 1]"
+        },
+        {
+          "fr": "[1, 4, 2, 7]",
+          "en": "[1, 4, 2, 7]"
+        },
+        {
+          "fr": "[1, 2, 4, 7]",
+          "en": "[1, 2, 4, 7]"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Le tri par sélection cherche le minimum (1) et l'échange avec le premier élément : 4 et 1 permutent, ce qui donne [1, 2, 7, 4]. Le reste du tableau n'est pas encore trié.",
+        "en": "Selection sort looks for the minimum (1) and swaps it with the first element: 4 and 1 trade places, which gives [1, 2, 7, 4]. The rest of the array is not sorted yet."
+      }
+    },
+    {
+      "code": "ALG-035",
+      "difficulty": "hard",
+      "tags": [
+        "algorithms",
+        "sorting",
+        "insertion-sort",
+        "inversions",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code Python suivant ? `l = [4, 3, 2, 1]\nshifts = 0\nfor i in range(1, len(l)):\n    k = l[i]\n    j = i - 1\n    while j >= 0 and l[j] > k:\n        l[j + 1] = l[j]\n        j -= 1\n        shifts += 1\n    l[j + 1] = k\nprint(shifts)`",
+        "en": "What does the following Python code print? `l = [4, 3, 2, 1]\nshifts = 0\nfor i in range(1, len(l)):\n    k = l[i]\n    j = i - 1\n    while j >= 0 and l[j] > k:\n        l[j + 1] = l[j]\n        j -= 1\n        shifts += 1\n    l[j + 1] = k\nprint(shifts)`"
+      },
+      "options": [
+        {
+          "fr": "4",
+          "en": "4"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "10",
+          "en": "10"
+        },
+        {
+          "fr": "6",
+          "en": "6"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Le nombre de décalages du tri par insertion est égal au nombre d'inversions du tableau, c'est-à-dire de paires dans le mauvais ordre. Pour [4, 3, 2, 1] toutes les paires sont inversées : 4 × 3 / 2 = 6.",
+        "en": "The number of shifts in insertion sort equals the number of inversions of the array, that is of pairs in the wrong order. For [4, 3, 2, 1] all pairs are inverted: 4 × 3 / 2 = 6."
+      }
+    },
+    {
+      "code": "ALG-036",
+      "difficulty": "medium",
+      "tags": [
+        "algorithms",
+        "searching",
+        "binary-search",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code Python suivant ? `l = [1, 3, 5, 7, 9, 11, 13]\nlo, hi, steps = 0, len(l) - 1, 0\nwhile lo <= hi:\n    mid = (lo + hi) // 2\n    steps += 1\n    if l[mid] == 11:\n        break\n    elif l[mid] < 11:\n        lo = mid + 1\n    else:\n        hi = mid - 1\nprint(steps)`",
+        "en": "What does the following Python code print? `l = [1, 3, 5, 7, 9, 11, 13]\nlo, hi, steps = 0, len(l) - 1, 0\nwhile lo <= hi:\n    mid = (lo + hi) // 2\n    steps += 1\n    if l[mid] == 11:\n        break\n    elif l[mid] < 11:\n        lo = mid + 1\n    else:\n        hi = mid - 1\nprint(steps)`"
+      },
+      "options": [
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "1",
+          "en": "1"
+        },
+        {
+          "fr": "2",
+          "en": "2"
+        },
+        {
+          "fr": "7",
+          "en": "7"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Le premier milieu est l'indice 3 (valeur 7), inférieur à 11 : on garde la moitié droite. Le nouveau milieu est l'indice 5 (valeur 11), trouvé à la deuxième étape.",
+        "en": "The first middle is index 3 (value 7), less than 11: the right half is kept. The new middle is index 5 (value 11), found at the second step."
+      }
+    },
+    {
+      "code": "ALG-037",
+      "difficulty": "medium",
+      "tags": [
+        "algorithms",
+        "loops",
+        "accumulation",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code Python suivant ? `total = 0\nfor i in range(1, 6):\n    total += i\nprint(total)`",
+        "en": "What does the following Python code print? `total = 0\nfor i in range(1, 6):\n    total += i\nprint(total)`"
+      },
+      "options": [
+        {
+          "fr": "5",
+          "en": "5"
+        },
+        {
+          "fr": "15",
+          "en": "15"
+        },
+        {
+          "fr": "10",
+          "en": "10"
+        },
+        {
+          "fr": "20",
+          "en": "20"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "La boucle additionne les entiers de 1 à 5 : 1 + 2 + 3 + 4 + 5 = 15. La borne supérieure 6 de `range(1, 6)` est exclue.",
+        "en": "The loop adds the integers from 1 to 5: 1 + 2 + 3 + 4 + 5 = 15. The upper bound 6 of `range(1, 6)` is excluded."
+      }
+    },
+    {
+      "code": "ALG-038",
+      "difficulty": "medium",
+      "tags": [
+        "algorithms",
+        "recursion",
+        "power",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code Python suivant ? `def p(x, n):\n    return 1 if n == 0 else x * p(x, n - 1)\nprint(p(2, 5))`",
+        "en": "What does the following Python code print? `def p(x, n):\n    return 1 if n == 0 else x * p(x, n - 1)\nprint(p(2, 5))`"
+      },
+      "options": [
+        {
+          "fr": "32",
+          "en": "32"
+        },
+        {
+          "fr": "10",
+          "en": "10"
+        },
+        {
+          "fr": "25",
+          "en": "25"
+        },
+        {
+          "fr": "16",
+          "en": "16"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "La fonction calcule x puissance n par récursion : p(2, 5) = 2 × p(2, 4) = 2 × 2 × 2 × 2 × 2 × p(2, 0) = 32, car p(x, 0) vaut 1. Elle effectue n appels, soit une complexité O(n).",
+        "en": "The function computes x to the power n by recursion: p(2, 5) = 2 × p(2, 4) = 2 × 2 × 2 × 2 × 2 × p(2, 0) = 32, since p(x, 0) is 1. It makes n calls, that is a complexity of O(n)."
+      }
+    },
+    {
+      "code": "ALG-039",
+      "difficulty": "hard",
+      "tags": [
+        "algorithms",
+        "loops",
+        "conditionals",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code Python suivant ? `print([i for i in range(1, 11) if i % 3 == 0])`",
+        "en": "What does the following Python code print? `print([i for i in range(1, 11) if i % 3 == 0])`"
+      },
+      "options": [
+        {
+          "fr": "[3, 6, 9, 12]",
+          "en": "[3, 6, 9, 12]"
+        },
+        {
+          "fr": "[1, 2, 3]",
+          "en": "[1, 2, 3]"
+        },
+        {
+          "fr": "[0, 3, 6, 9]",
+          "en": "[0, 3, 6, 9]"
+        },
+        {
+          "fr": "[3, 6, 9]",
+          "en": "[3, 6, 9]"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "La liste ne retient que les valeurs de 1 à 10 divisibles par 3 : 3, 6 et 9. Le test `i % 3 == 0` vérifie que le reste de la division par 3 est nul, et 12 dépasse la borne 10.",
+        "en": "The list only keeps the values from 1 to 10 divisible by 3: 3, 6 and 9. The test `i % 3 == 0` checks that the remainder of the division by 3 is zero, and 12 exceeds the bound 10."
+      }
+    },
+    {
+      "code": "ALG-040",
+      "difficulty": "hard",
+      "tags": [
+        "algorithms",
+        "recursion",
+        "hanoi",
+        "complexity",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code Python suivant ? `def h(n):\n    return 0 if n == 0 else 2 * h(n - 1) + 1\nprint(h(3))`",
+        "en": "What does the following Python code print? `def h(n):\n    return 0 if n == 0 else 2 * h(n - 1) + 1\nprint(h(3))`"
+      },
+      "options": [
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "8",
+          "en": "8"
+        },
+        {
+          "fr": "7",
+          "en": "7"
+        },
+        {
+          "fr": "6",
+          "en": "6"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Pour déplacer n disques, la solution des tours de Hanoï demande h(n) = 2h(n - 1) + 1 déplacements, c'est-à-dire 2^n - 1. Avec 3 disques : 2^3 - 1 = 7. Le coût est exponentiel.",
+        "en": "To move n disks, the Tower of Hanoi solution requires h(n) = 2h(n - 1) + 1 moves, that is 2^n - 1. With 3 disks: 2^3 - 1 = 7. The cost is exponential."
+      }
+    }
+  ]
+}

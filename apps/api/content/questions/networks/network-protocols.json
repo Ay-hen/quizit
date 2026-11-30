@@ -1,0 +1,181 @@
+{
+  "category": "networks",
+  "subcategory": "network-protocols",
+  "questions": [
+    {
+      "code": "NPR-001",
+      "difficulty": "easy",
+      "tags": [
+        "ssh",
+        "ports"
+      ],
+      "text": {
+        "fr": "Quel port TCP est utilisé par défaut par SSH ?",
+        "en": "Which TCP port does SSH use by default?"
+      },
+      "options": [
+        {
+          "fr": "22",
+          "en": "22"
+        },
+        {
+          "fr": "23",
+          "en": "23"
+        },
+        {
+          "fr": "25",
+          "en": "25"
+        },
+        {
+          "fr": "21",
+          "en": "21"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "SSH utilise le port 22. Telnet utilise 23, FTP 21 (commandes) et SMTP 25.",
+        "en": "SSH uses port 22. Telnet uses 23, FTP 21 (control) and SMTP 25."
+      }
+    },
+    {
+      "code": "NPR-002",
+      "difficulty": "medium",
+      "tags": [
+        "imap",
+        "email"
+      ],
+      "text": {
+        "fr": "Quel protocole permet de consulter ses courriels en les laissant sur le serveur, synchronisés entre plusieurs appareils ?",
+        "en": "Which protocol lets you read email while leaving it on the server, synchronized across several devices?"
+      },
+      "options": [
+        {
+          "fr": "SMTP",
+          "en": "SMTP"
+        },
+        {
+          "fr": "IMAP",
+          "en": "IMAP"
+        },
+        {
+          "fr": "SNMP",
+          "en": "SNMP"
+        },
+        {
+          "fr": "POP3 en mode suppression",
+          "en": "POP3 in delete mode"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "IMAP gère les dossiers et l'état des messages côté serveur. POP3 télécharge généralement puis supprime, et SMTP sert à l'envoi.",
+        "en": "IMAP manages folders and message state on the server. POP3 typically downloads then deletes, and SMTP is used for sending."
+      }
+    },
+    {
+      "code": "NPR-003",
+      "difficulty": "medium",
+      "tags": [
+        "snmp",
+        "monitoring"
+      ],
+      "text": {
+        "fr": "À quoi sert principalement le protocole SNMP ?",
+        "en": "What is the main purpose of the SNMP protocol?"
+      },
+      "options": [
+        {
+          "fr": "Transférer des fichiers de manière sécurisée",
+          "en": "Transferring files securely"
+        },
+        {
+          "fr": "Résoudre les noms de domaine",
+          "en": "Resolving domain names"
+        },
+        {
+          "fr": "Superviser et gérer les équipements réseau",
+          "en": "Monitoring and managing network devices"
+        },
+        {
+          "fr": "Attribuer des adresses IP dynamiquement",
+          "en": "Assigning IP addresses dynamically"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "SNMP interroge les agents des équipements (MIB) et reçoit des alertes (traps) pour la supervision. Le DNS, SFTP et DHCP couvrent les autres usages cités.",
+        "en": "SNMP polls device agents (MIB) and receives alerts (traps) for monitoring. DNS, SFTP and DHCP cover the other uses listed."
+      }
+    },
+    {
+      "code": "NPR-004",
+      "difficulty": "hard",
+      "tags": [
+        "ftp",
+        "active-mode"
+      ],
+      "text": {
+        "fr": "En FTP en mode actif, qui initie la connexion de données ?",
+        "en": "In active-mode FTP, who initiates the data connection?"
+      },
+      "options": [
+        {
+          "fr": "Le client, vers le port 20 du serveur",
+          "en": "The client, to the server's port 20"
+        },
+        {
+          "fr": "Le client, vers le port 21 du serveur",
+          "en": "The client, to the server's port 21"
+        },
+        {
+          "fr": "Aucune connexion de données n'existe",
+          "en": "No data connection exists"
+        },
+        {
+          "fr": "Le serveur, depuis son port 20 vers un port du client",
+          "en": "The server, from its port 20 to a client port"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "En mode actif, le client annonce un port via la commande PORT et le serveur ouvre la connexion depuis le port 20. Cela pose problème derrière un NAT ou un pare-feu, d'où le mode passif.",
+        "en": "In active mode, the client announces a port with the PORT command and the server opens the connection from port 20. This is problematic behind NAT or a firewall, hence passive mode."
+      }
+    },
+    {
+      "code": "NPR-005",
+      "difficulty": "medium",
+      "tags": [
+        "ntp",
+        "ports"
+      ],
+      "text": {
+        "fr": "Quel protocole de transport et quel port utilise NTP pour synchroniser les horloges ?",
+        "en": "Which transport protocol and port does NTP use to synchronize clocks?"
+      },
+      "options": [
+        {
+          "fr": "UDP 123",
+          "en": "UDP 123"
+        },
+        {
+          "fr": "TCP 161",
+          "en": "TCP 161"
+        },
+        {
+          "fr": "UDP 53",
+          "en": "UDP 53"
+        },
+        {
+          "fr": "TCP 123",
+          "en": "TCP 123"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "NTP fonctionne en UDP sur le port 123. Le port 53 est celui du DNS et 161 celui de SNMP.",
+        "en": "NTP runs over UDP on port 123. Port 53 is DNS and 161 is SNMP."
+      }
+    }
+  ]
+}

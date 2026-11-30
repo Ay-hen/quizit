@@ -1,0 +1,526 @@
+{
+  "category": "databases",
+  "subcategory": "optimization",
+  "questions": [
+    {
+      "code": "OPT-001",
+      "difficulty": "easy",
+      "tags": [
+        "index"
+      ],
+      "text": {
+        "fr": "À quoi sert principalement un index dans une base de données ?",
+        "en": "What is an index mainly used for in a database?"
+      },
+      "options": [
+        {
+          "fr": "Sauvegarder la table",
+          "en": "Backing up the table"
+        },
+        {
+          "fr": "Accélérer les recherches, au prix d'espace disque et d'écritures plus lentes",
+          "en": "Speeding up searches, at the cost of disk space and slower writes"
+        },
+        {
+          "fr": "Chiffrer les données",
+          "en": "Encrypting data"
+        },
+        {
+          "fr": "Supprimer les doublons automatiquement",
+          "en": "Automatically removing duplicates"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Un index évite de parcourir toute la table, mais doit être maintenu à chaque INSERT, UPDATE et DELETE.",
+        "en": "An index avoids scanning the whole table, but must be maintained on every INSERT, UPDATE and DELETE."
+      }
+    },
+    {
+      "code": "OPT-002",
+      "difficulty": "medium",
+      "tags": [
+        "b-tree",
+        "index"
+      ],
+      "text": {
+        "fr": "Quels types de recherche un index B-tree accélère-t-il typiquement ?",
+        "en": "Which types of search does a B-tree index typically speed up?"
+      },
+      "options": [
+        {
+          "fr": "Uniquement les recherches géographiques",
+          "en": "Only geographic searches"
+        },
+        {
+          "fr": "Uniquement les recherches textuelles plein texte",
+          "en": "Only full-text searches"
+        },
+        {
+          "fr": "Les égalités et les plages (<, >, BETWEEN), ainsi que le tri",
+          "en": "Equality and range searches (<, >, BETWEEN), as well as sorting"
+        },
+        {
+          "fr": "Aucune recherche",
+          "en": "No search"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "La structure arborescente ordonnée permet de trouver une valeur ou un intervalle en temps logarithmique.",
+        "en": "The ordered tree structure finds a value or a range in logarithmic time."
+      }
+    },
+    {
+      "code": "OPT-003",
+      "difficulty": "medium",
+      "tags": [
+        "explain"
+      ],
+      "text": {
+        "fr": "À quoi sert la commande EXPLAIN ?",
+        "en": "What is the EXPLAIN command used for?"
+      },
+      "options": [
+        {
+          "fr": "Sauvegarder la requête",
+          "en": "Saving the query"
+        },
+        {
+          "fr": "Supprimer les index inutiles",
+          "en": "Removing unused indexes"
+        },
+        {
+          "fr": "Traduire une requête en une autre langue",
+          "en": "Translating a query into another language"
+        },
+        {
+          "fr": "Afficher le plan d'exécution choisi par le SGBD pour une requête",
+          "en": "Displaying the execution plan chosen by the DBMS for a query"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Le plan montre les parcours de table ou d'index, l'ordre des jointures et les coûts estimés, ce qui guide l'optimisation.",
+        "en": "The plan shows table or index scans, join order and estimated costs, guiding optimization."
+      }
+    },
+    {
+      "code": "OPT-004",
+      "difficulty": "hard",
+      "tags": [
+        "sargable",
+        "index"
+      ],
+      "text": {
+        "fr": "Pourquoi `WHERE YEAR(order_date) = 2024` utilise-t-il mal un index sur order_date ?",
+        "en": "Why does `WHERE YEAR(order_date) = 2024` use an index on order_date poorly?"
+      },
+      "options": [
+        {
+          "fr": "La fonction appliquée à la colonne empêche l'usage efficace de l'index ; une plage de dates est préférable",
+          "en": "The function applied to the column prevents efficient index use; a date range is preferable"
+        },
+        {
+          "fr": "L'index est toujours utilisé sans problème",
+          "en": "The index is always used without issue"
+        },
+        {
+          "fr": "Les index ne fonctionnent jamais avec les dates",
+          "en": "Indexes never work with dates"
+        },
+        {
+          "fr": "YEAR n'existe pas en SQL",
+          "en": "YEAR does not exist in SQL"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Mieux vaut écrire `order_date >= '2024-01-01' AND order_date < '2025-01-01'` : la condition devient « sargable » et exploite l'index.",
+        "en": "Better to write `order_date >= '2024-01-01' AND order_date < '2025-01-01'`: the condition becomes sargable and uses the index."
+      }
+    },
+    {
+      "code": "OPT-005",
+      "difficulty": "hard",
+      "tags": [
+        "composite-index",
+        "leftmost"
+      ],
+      "text": {
+        "fr": "Avec un index composite sur (last_name, first_name), quelle requête en profite le mieux ?",
+        "en": "With a composite index on (last_name, first_name), which query benefits the most?"
+      },
+      "options": [
+        {
+          "fr": "`WHERE first_name LIKE '%a'`",
+          "en": "`WHERE first_name LIKE '%a'`"
+        },
+        {
+          "fr": "`WHERE last_name = 'Alami'`",
+          "en": "`WHERE last_name = 'Alami'`"
+        },
+        {
+          "fr": "Aucune requête ne peut l'utiliser",
+          "en": "No query can use it"
+        },
+        {
+          "fr": "`WHERE first_name = 'Sara'` seul",
+          "en": "`WHERE first_name = 'Sara'` alone"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "La règle du préfixe gauche : un index (a, b) sert les recherches sur a, ou sur a et b, mais en général pas sur b seul.",
+        "en": "The leftmost prefix rule: an (a, b) index serves searches on a, or on a and b, but generally not on b alone."
+      }
+    },
+    {
+      "code": "OPT-006",
+      "difficulty": "medium",
+      "tags": [
+        "select-star"
+      ],
+      "text": {
+        "fr": "Pourquoi évite-t-on `SELECT *` dans une requête applicative ?",
+        "en": "Why is `SELECT *` avoided in application queries?"
+      },
+      "options": [
+        {
+          "fr": "Il supprime les données",
+          "en": "It deletes data"
+        },
+        {
+          "fr": "Il ne fonctionne qu'avec une seule table",
+          "en": "It only works with a single table"
+        },
+        {
+          "fr": "Il lit des colonnes inutiles et empêche certaines optimisations comme les index couvrants",
+          "en": "It reads unnecessary columns and prevents some optimizations such as covering indexes"
+        },
+        {
+          "fr": "Il est interdit par la norme SQL",
+          "en": "It is forbidden by the SQL standard"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Lister les colonnes réduit le volume de données transférées et rend le code robuste aux changements de schéma.",
+        "en": "Listing columns reduces transferred data volume and makes code robust to schema changes."
+      }
+    },
+    {
+      "code": "OPT-007",
+      "difficulty": "medium",
+      "tags": [
+        "n-plus-one",
+        "orm"
+      ],
+      "text": {
+        "fr": "En quoi consiste le problème « N+1 » avec un ORM ?",
+        "en": "What is the \"N+1\" problem with an ORM?"
+      },
+      "options": [
+        {
+          "fr": "Une table avec N+1 clés primaires",
+          "en": "A table with N+1 primary keys"
+        },
+        {
+          "fr": "Une transaction qui dure N+1 secondes",
+          "en": "A transaction lasting N+1 seconds"
+        },
+        {
+          "fr": "Un index qui contient N+1 colonnes",
+          "en": "An index containing N+1 columns"
+        },
+        {
+          "fr": "Une requête pour la liste, puis une requête supplémentaire pour chaque élément ; on le corrige par jointure ou chargement anticipé",
+          "en": "One query for the list, then one extra query per item; fixed with a join or eager loading"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Pour 100 commandes, on exécute 1 + 100 requêtes au lieu d'une ou deux, ce qui ralentit fortement l'application.",
+        "en": "For 100 orders, 1 + 100 queries run instead of one or two, which greatly slows the application."
+      }
+    },
+    {
+      "code": "OPT-008",
+      "difficulty": "medium",
+      "tags": [
+        "like",
+        "index"
+      ],
+      "text": {
+        "fr": "Quelle condition LIKE peut exploiter un index B-tree classique sur la colonne ?",
+        "en": "Which LIKE condition can use a classic B-tree index on the column?"
+      },
+      "options": [
+        {
+          "fr": "`LIKE 'abc%'`",
+          "en": "`LIKE 'abc%'`"
+        },
+        {
+          "fr": "`LIKE '%abc%'`",
+          "en": "`LIKE '%abc%'`"
+        },
+        {
+          "fr": "Aucune",
+          "en": "None"
+        },
+        {
+          "fr": "`LIKE '%abc'`",
+          "en": "`LIKE '%abc'`"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Un préfixe fixe permet une recherche par plage ; un joker en tête oblige à parcourir toutes les valeurs.",
+        "en": "A fixed prefix allows a range search; a leading wildcard forces scanning all values."
+      }
+    },
+    {
+      "code": "OPT-009",
+      "difficulty": "hard",
+      "tags": [
+        "covering-index"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'un index couvrant (covering index) ?",
+        "en": "What is a covering index?"
+      },
+      "options": [
+        {
+          "fr": "Un index chiffré",
+          "en": "An encrypted index"
+        },
+        {
+          "fr": "Un index contenant toutes les colonnes nécessaires à la requête, évitant d'accéder à la table",
+          "en": "An index containing all columns needed by the query, avoiding table access"
+        },
+        {
+          "fr": "Un index supprimé automatiquement",
+          "en": "An automatically dropped index"
+        },
+        {
+          "fr": "Un index qui couvre toutes les tables de la base",
+          "en": "An index covering all tables in the database"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "La requête est résolue uniquement à partir de l'index (index-only scan), ce qui réduit les accès disque.",
+        "en": "The query is resolved from the index alone (index-only scan), reducing disk accesses."
+      }
+    },
+    {
+      "code": "OPT-010",
+      "difficulty": "medium",
+      "tags": [
+        "cardinality",
+        "index"
+      ],
+      "text": {
+        "fr": "Pourquoi un index B-tree est-il peu utile sur une colonne booléenne ou à très faible cardinalité ?",
+        "en": "Why is a B-tree index of little use on a boolean or very low-cardinality column?"
+      },
+      "options": [
+        {
+          "fr": "Les index n'existent qu'en lecture seule",
+          "en": "Indexes only exist as read-only"
+        },
+        {
+          "fr": "L'index devient infiniment grand",
+          "en": "The index becomes infinitely large"
+        },
+        {
+          "fr": "Il est peu sélectif : de nombreuses lignes ont la même valeur, donc le SGBD parcourt souvent la table entière",
+          "en": "It is not selective: many rows share the same value, so the DBMS often scans the whole table"
+        },
+        {
+          "fr": "Les booléens ne peuvent pas être stockés",
+          "en": "Booleans cannot be stored"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Un index est rentable quand il réduit fortement le nombre de lignes à lire ; ce n'est pas le cas si la moitié de la table correspond.",
+        "en": "An index pays off when it greatly reduces the rows to read; not when half the table matches."
+      }
+    },
+    {
+      "code": "OPT-011",
+      "difficulty": "medium",
+      "tags": [
+        "index",
+        "write-cost"
+      ],
+      "text": {
+        "fr": "Quel est l'inconvénient d'ajouter trop d'index sur une table ?",
+        "en": "What is the drawback of adding too many indexes to a table?"
+      },
+      "options": [
+        {
+          "fr": "La table ne peut plus avoir de clé primaire",
+          "en": "The table can no longer have a primary key"
+        },
+        {
+          "fr": "Les données sont perdues",
+          "en": "Data is lost"
+        },
+        {
+          "fr": "Les SELECT deviennent toujours plus lents",
+          "en": "SELECTs always become slower"
+        },
+        {
+          "fr": "Les INSERT, UPDATE et DELETE ralentissent et l'espace disque augmente",
+          "en": "INSERT, UPDATE and DELETE slow down and disk space increases"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Chaque index doit être mis à jour à chaque modification : il faut indexer selon les requêtes réellement fréquentes.",
+        "en": "Every index must be updated on each modification: index according to genuinely frequent queries."
+      }
+    },
+    {
+      "code": "OPT-012",
+      "difficulty": "hard",
+      "tags": [
+        "join",
+        "hash-join"
+      ],
+      "text": {
+        "fr": "Dans quel cas un « hash join » est-il particulièrement adapté ?",
+        "en": "When is a hash join particularly suitable?"
+      },
+      "options": [
+        {
+          "fr": "Une jointure par égalité entre de grandes tables non triées, sans index utile",
+          "en": "An equality join between large unsorted tables, with no useful index"
+        },
+        {
+          "fr": "Une jointure par inégalité stricte uniquement",
+          "en": "Only a strict inequality join"
+        },
+        {
+          "fr": "Une jointure sur une table d'une seule ligne",
+          "en": "A join on a single-row table"
+        },
+        {
+          "fr": "Une jointure impossible à exécuter",
+          "en": "A join that cannot be executed"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Le SGBD construit une table de hachage sur la plus petite entrée puis sonde avec l'autre ; il ne sert que pour les conditions d'égalité.",
+        "en": "The DBMS builds a hash table on the smaller input then probes with the other; it only serves equality conditions."
+      }
+    },
+    {
+      "code": "OPT-013",
+      "difficulty": "hard",
+      "tags": [
+        "pagination",
+        "offset"
+      ],
+      "text": {
+        "fr": "Pourquoi `LIMIT 20 OFFSET 1000000` est-il lent, et quelle alternative existe ?",
+        "en": "Why is `LIMIT 20 OFFSET 1000000` slow, and what alternative exists?"
+      },
+      "options": [
+        {
+          "fr": "LIMIT est interdit au-delà de 1 000 lignes",
+          "en": "LIMIT is forbidden beyond 1,000 rows"
+        },
+        {
+          "fr": "Le SGBD doit parcourir puis écarter 1 000 000 de lignes ; la pagination par clé (keyset) est plus efficace",
+          "en": "The DBMS must scan and discard 1,000,000 rows; keyset pagination is more efficient"
+        },
+        {
+          "fr": "Il n'existe aucune alternative",
+          "en": "No alternative exists"
+        },
+        {
+          "fr": "OFFSET supprime les lignes de la base",
+          "en": "OFFSET deletes rows from the database"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "La pagination par clé utilise une condition comme `WHERE id > dernier_id ORDER BY id LIMIT 20`, qui s'appuie sur l'index.",
+        "en": "Keyset pagination uses a condition like `WHERE id > last_id ORDER BY id LIMIT 20`, relying on the index."
+      }
+    },
+    {
+      "code": "OPT-014",
+      "difficulty": "medium",
+      "tags": [
+        "statistics",
+        "analyze"
+      ],
+      "text": {
+        "fr": "À quoi servent les statistiques d'un SGBD (ANALYZE) pour l'optimiseur ?",
+        "en": "What are DBMS statistics (ANALYZE) used for by the optimizer?"
+      },
+      "options": [
+        {
+          "fr": "Chiffrer les tables",
+          "en": "Encrypting tables"
+        },
+        {
+          "fr": "Créer des utilisateurs",
+          "en": "Creating users"
+        },
+        {
+          "fr": "Estimer la taille et la distribution des données pour choisir le meilleur plan d'exécution",
+          "en": "Estimating data size and distribution to choose the best execution plan"
+        },
+        {
+          "fr": "Convertir les types de données",
+          "en": "Converting data types"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Des statistiques obsolètes conduisent à de mauvaises estimations et donc à des plans lents.",
+        "en": "Stale statistics lead to poor estimates and therefore slow plans."
+      }
+    },
+    {
+      "code": "OPT-015",
+      "difficulty": "medium",
+      "tags": [
+        "partitioning"
+      ],
+      "text": {
+        "fr": "Qu'est-ce que le partitionnement d'une table ?",
+        "en": "What is table partitioning?"
+      },
+      "options": [
+        {
+          "fr": "Convertir une table en index",
+          "en": "Converting a table into an index"
+        },
+        {
+          "fr": "Copier la table sur un disque externe",
+          "en": "Copying the table to an external disk"
+        },
+        {
+          "fr": "Supprimer la moitié des lignes",
+          "en": "Deleting half of the rows"
+        },
+        {
+          "fr": "Diviser une grande table en parties plus petites (par plage, liste ou hachage) pour faciliter la gestion et les performances",
+          "en": "Splitting a large table into smaller parts (by range, list or hash) to ease management and performance"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Une requête filtrant sur la clé de partition peut ignorer les partitions non concernées (partition pruning).",
+        "en": "A query filtering on the partition key can skip irrelevant partitions (partition pruning)."
+      }
+    }
+  ]
+}

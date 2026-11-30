@@ -1,0 +1,352 @@
+{
+  "category": "ai",
+  "subcategory": "ml-algorithms",
+  "questions": [
+    {
+      "code": "MLA-001",
+      "difficulty": "easy",
+      "tags": [
+        "linear-regression"
+      ],
+      "text": {
+        "fr": "Que prédit une régression linéaire ?",
+        "en": "What does a linear regression predict?"
+      },
+      "options": [
+        {
+          "fr": "Une image",
+          "en": "An image"
+        },
+        {
+          "fr": "Une valeur numérique continue",
+          "en": "A continuous numeric value"
+        },
+        {
+          "fr": "Un cluster",
+          "en": "A cluster"
+        },
+        {
+          "fr": "Une catégorie parmi plusieurs",
+          "en": "One category among several"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Elle modélise la relation y = w·x + b entre les variables d'entrée et une cible continue.",
+        "en": "It models the relationship y = w·x + b between input variables and a continuous target."
+      }
+    },
+    {
+      "code": "MLA-002",
+      "difficulty": "easy",
+      "tags": [
+        "logistic-regression"
+      ],
+      "text": {
+        "fr": "À quoi sert principalement la régression logistique ?",
+        "en": "What is logistic regression mainly used for?"
+      },
+      "options": [
+        {
+          "fr": "Au tri de listes",
+          "en": "Sorting lists"
+        },
+        {
+          "fr": "À la prédiction de valeurs continues uniquement",
+          "en": "Predicting continuous values only"
+        },
+        {
+          "fr": "À la classification, en estimant une probabilité grâce à la fonction sigmoïde",
+          "en": "Classification, estimating a probability through the sigmoid function"
+        },
+        {
+          "fr": "À la compression d'images",
+          "en": "Image compression"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Malgré son nom, c'est un modèle de classification ; la sigmoïde ramène la sortie dans l'intervalle [0, 1].",
+        "en": "Despite its name, it is a classification model; the sigmoid maps the output into the interval [0, 1]."
+      }
+    },
+    {
+      "code": "MLA-003",
+      "difficulty": "medium",
+      "tags": [
+        "knn"
+      ],
+      "text": {
+        "fr": "Comment l'algorithme k-NN classe-t-il un nouvel exemple ?",
+        "en": "How does the k-NN algorithm classify a new example?"
+      },
+      "options": [
+        {
+          "fr": "En ignorant les distances",
+          "en": "By ignoring distances"
+        },
+        {
+          "fr": "En construisant un arbre binaire",
+          "en": "By building a binary tree"
+        },
+        {
+          "fr": "En ajustant une droite sur toutes les données",
+          "en": "By fitting a line to all data"
+        },
+        {
+          "fr": "Par vote majoritaire parmi ses k plus proches voisins",
+          "en": "By majority vote among its k nearest neighbors"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "k-NN est un apprentissage « paresseux » : il ne construit pas de modèle, mais il est sensible à l'échelle des variables, d'où l'intérêt de normaliser.",
+        "en": "k-NN is a \"lazy\" learner: it builds no model, but is sensitive to feature scale, hence the value of normalizing."
+      }
+    },
+    {
+      "code": "MLA-004",
+      "difficulty": "medium",
+      "tags": [
+        "decision-tree",
+        "gini"
+      ],
+      "text": {
+        "fr": "Quels critères un arbre de décision utilise-t-il pour choisir ses divisions ?",
+        "en": "Which criteria does a decision tree use to choose its splits?"
+      },
+      "options": [
+        {
+          "fr": "L'impureté de Gini ou le gain d'information (entropie)",
+          "en": "Gini impurity or information gain (entropy)"
+        },
+        {
+          "fr": "La couleur des données",
+          "en": "The color of the data"
+        },
+        {
+          "fr": "Le nom des colonnes",
+          "en": "The column names"
+        },
+        {
+          "fr": "L'ordre alphabétique",
+          "en": "Alphabetical order"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "À chaque nœud, on retient la division qui rend les sous-groupes les plus purs possible.",
+        "en": "At each node, the split that makes the subgroups as pure as possible is retained."
+      }
+    },
+    {
+      "code": "MLA-005",
+      "difficulty": "medium",
+      "tags": [
+        "random-forest",
+        "ensemble"
+      ],
+      "text": {
+        "fr": "Comment fonctionne une forêt aléatoire (random forest) ?",
+        "en": "How does a random forest work?"
+      },
+      "options": [
+        {
+          "fr": "Elle utilise un seul arbre très profond",
+          "en": "It uses a single very deep tree"
+        },
+        {
+          "fr": "Elle agrège de nombreux arbres entraînés sur des échantillons bootstrap et des sous-ensembles aléatoires de variables",
+          "en": "It aggregates many trees trained on bootstrap samples and random feature subsets"
+        },
+        {
+          "fr": "Elle n'est valable que pour le texte",
+          "en": "It is only valid for text"
+        },
+        {
+          "fr": "Elle supprime toutes les variables",
+          "en": "It removes all features"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Le vote (classification) ou la moyenne (régression) des arbres réduit la variance par rapport à un arbre isolé.",
+        "en": "The vote (classification) or average (regression) of trees reduces variance compared to a single tree."
+      }
+    },
+    {
+      "code": "MLA-006",
+      "difficulty": "medium",
+      "tags": [
+        "k-means",
+        "clustering"
+      ],
+      "text": {
+        "fr": "Quel est le principe de l'algorithme k-means ?",
+        "en": "What is the principle of the k-means algorithm?"
+      },
+      "options": [
+        {
+          "fr": "Prédire une valeur continue",
+          "en": "Predict a continuous value"
+        },
+        {
+          "fr": "Construire un arbre de décision",
+          "en": "Build a decision tree"
+        },
+        {
+          "fr": "Affecter chaque point au centroïde le plus proche, puis recalculer les centroïdes, jusqu'à stabilisation",
+          "en": "Assign each point to the nearest centroid, then recompute centroids, until stabilization"
+        },
+        {
+          "fr": "Classer des points avec des étiquettes connues",
+          "en": "Classify points with known labels"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "C'est un algorithme de clustering non supervisé qui nécessite de fixer le nombre de groupes k à l'avance.",
+        "en": "It is an unsupervised clustering algorithm requiring the number of groups k to be fixed in advance."
+      }
+    },
+    {
+      "code": "MLA-007",
+      "difficulty": "hard",
+      "tags": [
+        "svm",
+        "kernel"
+      ],
+      "text": {
+        "fr": "Quel est l'objectif d'une machine à vecteurs de support (SVM) ?",
+        "en": "What is the goal of a support vector machine (SVM)?"
+      },
+      "options": [
+        {
+          "fr": "Classer au hasard",
+          "en": "Classify at random"
+        },
+        {
+          "fr": "Compresser les données sans les séparer",
+          "en": "Compress data without separating it"
+        },
+        {
+          "fr": "Minimiser le nombre de classes",
+          "en": "Minimize the number of classes"
+        },
+        {
+          "fr": "Trouver l'hyperplan séparateur de marge maximale, avec l'astuce du noyau pour les cas non linéaires",
+          "en": "Find the maximum-margin separating hyperplane, using the kernel trick for non-linear cases"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Seuls les points proches de la frontière (vecteurs de support) déterminent l'hyperplan.",
+        "en": "Only points near the boundary (support vectors) determine the hyperplane."
+      }
+    },
+    {
+      "code": "MLA-008",
+      "difficulty": "medium",
+      "tags": [
+        "naive-bayes"
+      ],
+      "text": {
+        "fr": "Quelle hypothèse fait le classifieur de Bayes naïf ?",
+        "en": "What assumption does the Naive Bayes classifier make?"
+      },
+      "options": [
+        {
+          "fr": "Les variables sont conditionnellement indépendantes sachant la classe",
+          "en": "Features are conditionally independent given the class"
+        },
+        {
+          "fr": "Toutes les variables sont identiques",
+          "en": "All features are identical"
+        },
+        {
+          "fr": "Les classes sont toujours égales en taille",
+          "en": "Classes are always equal in size"
+        },
+        {
+          "fr": "Il n'y a aucune probabilité",
+          "en": "There are no probabilities"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Cette hypothèse simplificatrice rend le calcul très rapide et efficace pour le texte (filtre anti-spam), même si elle est rarement exacte.",
+        "en": "This simplifying assumption makes computation very fast and effective for text (spam filters), even though it is rarely exact."
+      }
+    },
+    {
+      "code": "MLA-009",
+      "difficulty": "hard",
+      "tags": [
+        "boosting",
+        "bagging"
+      ],
+      "text": {
+        "fr": "Quelle différence principale existe entre bagging et boosting ?",
+        "en": "What is the main difference between bagging and boosting?"
+      },
+      "options": [
+        {
+          "fr": "Le bagging ne s'utilise qu'avec les images",
+          "en": "Bagging is only used with images"
+        },
+        {
+          "fr": "Le bagging entraîne les modèles en parallèle sur des échantillons ; le boosting les entraîne séquentiellement en corrigeant les erreurs précédentes",
+          "en": "Bagging trains models in parallel on samples; boosting trains them sequentially, correcting previous errors"
+        },
+        {
+          "fr": "Le boosting est parallèle, le bagging séquentiel",
+          "en": "Boosting is parallel, bagging is sequential"
+        },
+        {
+          "fr": "Ils sont identiques",
+          "en": "They are identical"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Random forest illustre le bagging ; AdaBoost et le gradient boosting (XGBoost) illustrent le boosting.",
+        "en": "Random forest illustrates bagging; AdaBoost and gradient boosting (XGBoost) illustrate boosting."
+      }
+    },
+    {
+      "code": "MLA-010",
+      "difficulty": "medium",
+      "tags": [
+        "pca",
+        "dimensionality-reduction"
+      ],
+      "text": {
+        "fr": "À quoi sert l'analyse en composantes principales (ACP / PCA) ?",
+        "en": "What is principal component analysis (PCA) used for?"
+      },
+      "options": [
+        {
+          "fr": "Supprimer toutes les corrélations par suppression des lignes",
+          "en": "Removing all correlations by deleting rows"
+        },
+        {
+          "fr": "Chiffrer les données",
+          "en": "Encrypting data"
+        },
+        {
+          "fr": "Réduire la dimension en projetant les données sur les axes de variance maximale",
+          "en": "Reducing dimensionality by projecting data onto axes of maximum variance"
+        },
+        {
+          "fr": "Classer des textes par thème uniquement",
+          "en": "Only classifying texts by topic"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "L'ACP est une méthode non supervisée qui conserve le maximum d'information en moins de dimensions.",
+        "en": "PCA is an unsupervised method that retains maximum information in fewer dimensions."
+      }
+    }
+  ]
+}

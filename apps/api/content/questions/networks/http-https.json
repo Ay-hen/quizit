@@ -1,0 +1,367 @@
+{
+  "category": "networks",
+  "subcategory": "http-https",
+  "questions": [
+    {
+      "code": "HT-001",
+      "difficulty": "easy",
+      "tags": [
+        "http",
+        "https",
+        "ports"
+      ],
+      "text": {
+        "fr": "Quels sont les ports par défaut de HTTP et de HTTPS ?",
+        "en": "What are the default ports of HTTP and HTTPS?"
+      },
+      "options": [
+        {
+          "fr": "21 et 22",
+          "en": "21 and 22"
+        },
+        {
+          "fr": "80 et 443",
+          "en": "80 and 443"
+        },
+        {
+          "fr": "25 et 110",
+          "en": "25 and 110"
+        },
+        {
+          "fr": "8080 et 8443",
+          "en": "8080 and 8443"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "HTTP utilise le port 80 et HTTPS le port 443. Les ports 8080 et 8443 sont des alternatives courantes, mais ce ne sont pas les ports par défaut. 21 est FTP, 22 SSH, 25 SMTP et 110 POP3.",
+        "en": "HTTP uses port 80 and HTTPS port 443. Ports 8080 and 8443 are common alternatives, but they are not the defaults. 21 is FTP, 22 SSH, 25 SMTP and 110 POP3."
+      }
+    },
+    {
+      "code": "HT-002",
+      "difficulty": "easy",
+      "tags": [
+        "http",
+        "status-codes",
+        "404"
+      ],
+      "text": {
+        "fr": "Que signifie le code de statut HTTP 404 ?",
+        "en": "What does the HTTP status code 404 mean?"
+      },
+      "options": [
+        {
+          "fr": "La ressource demandée est introuvable",
+          "en": "The requested resource cannot be found"
+        },
+        {
+          "fr": "Le serveur a rencontré une erreur interne",
+          "en": "The server encountered an internal error"
+        },
+        {
+          "fr": "La requête a réussi et la page est renvoyée",
+          "en": "The request succeeded and the page is returned"
+        },
+        {
+          "fr": "L'accès à la ressource est interdit à l'utilisateur",
+          "en": "Access to the resource is forbidden to the user"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "404 (Not Found) signale que le serveur est joignable mais ne trouve rien à l'adresse demandée, souvent à cause d'une faute de frappe ou d'une page supprimée. La réussite est 200, l'erreur interne 500 et l'interdiction 403.",
+        "en": "404 (Not Found) signals that the server is reachable but finds nothing at the requested address, often because of a typo or a deleted page. Success is 200, an internal error 500 and a prohibition 403."
+      }
+    },
+    {
+      "code": "HT-003",
+      "difficulty": "easy",
+      "tags": [
+        "http",
+        "status-codes",
+        "families"
+      ],
+      "text": {
+        "fr": "Quelle famille de codes de statut HTTP signale une erreur du côté du serveur ?",
+        "en": "Which family of HTTP status codes signals an error on the server side?"
+      },
+      "options": [
+        {
+          "fr": "2xx",
+          "en": "2xx"
+        },
+        {
+          "fr": "4xx",
+          "en": "4xx"
+        },
+        {
+          "fr": "3xx",
+          "en": "3xx"
+        },
+        {
+          "fr": "5xx",
+          "en": "5xx"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Les codes 5xx indiquent que le serveur n'a pas pu traiter une requête valide (500, 502, 503). Les 4xx signalent une erreur du client, les 3xx une redirection et les 2xx un succès.",
+        "en": "5xx codes indicate that the server could not process a valid request (500, 502, 503). 4xx signal a client error, 3xx a redirection and 2xx a success."
+      }
+    },
+    {
+      "code": "HT-004",
+      "difficulty": "medium",
+      "tags": [
+        "http",
+        "status-codes",
+        "redirects"
+      ],
+      "text": {
+        "fr": "Quel code de statut HTTP indique qu'une ressource a été déplacée de façon permanente vers une nouvelle adresse ?",
+        "en": "Which HTTP status code indicates that a resource has been moved permanently to a new address?"
+      },
+      "options": [
+        {
+          "fr": "404",
+          "en": "404"
+        },
+        {
+          "fr": "500",
+          "en": "500"
+        },
+        {
+          "fr": "301",
+          "en": "301"
+        },
+        {
+          "fr": "200",
+          "en": "200"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "301 (Moved Permanently) redirige les navigateurs et les moteurs de recherche vers la nouvelle adresse, et indique de ne plus utiliser l'ancienne. 302 correspond à une redirection temporaire.",
+        "en": "301 (Moved Permanently) redirects browsers and search engines to the new address, and says to stop using the old one. 302 is a temporary redirect."
+      }
+    },
+    {
+      "code": "HT-005",
+      "difficulty": "medium",
+      "tags": [
+        "http",
+        "status-codes",
+        "authorization"
+      ],
+      "text": {
+        "fr": "Un utilisateur authentifié n'a pas le droit d'accéder à une ressource. Quel code le serveur renvoie-t-il normalement ?",
+        "en": "An authenticated user is not allowed to access a resource. Which code does the server normally return?"
+      },
+      "options": [
+        {
+          "fr": "401 (Unauthorized)",
+          "en": "401 (Unauthorized)"
+        },
+        {
+          "fr": "404 (Not Found)",
+          "en": "404 (Not Found)"
+        },
+        {
+          "fr": "500 (Internal Server Error)",
+          "en": "500 (Internal Server Error)"
+        },
+        {
+          "fr": "403 (Forbidden)",
+          "en": "403 (Forbidden)"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "403 signifie « interdit » : le serveur connaît l'identité de l'utilisateur mais refuse l'accès. 401 s'emploie quand l'authentification est absente ou invalide, malgré son nom trompeur « Unauthorized ».",
+        "en": "403 means \"forbidden\": the server knows the user's identity but refuses access. 401 is used when authentication is missing or invalid, despite its misleading name \"Unauthorized\"."
+      }
+    },
+    {
+      "code": "HT-006",
+      "difficulty": "medium",
+      "tags": [
+        "http",
+        "methods",
+        "get-post"
+      ],
+      "text": {
+        "fr": "Quelle est la différence entre les méthodes HTTP GET et POST ?",
+        "en": "What is the difference between the HTTP methods GET and POST?"
+      },
+      "options": [
+        {
+          "fr": "GET demande une ressource, paramètres dans l'URL ; POST envoie des données dans le corps de la requête",
+          "en": "GET requests a resource, parameters in the URL; POST sends data in the request body"
+        },
+        {
+          "fr": "POST demande une ressource, paramètres dans l'URL ; GET envoie des données dans le corps de la requête",
+          "en": "POST requests a resource, parameters in the URL; GET sends data in the request body"
+        },
+        {
+          "fr": "GET ne sert que pour les images, alors que POST ne sert que pour les pages HTML",
+          "en": "GET is only for images, whereas POST is only for HTML pages"
+        },
+        {
+          "fr": "Les deux fonctionnent exactement de la même façon et sont interchangeables partout",
+          "en": "Both work in exactly the same way and are interchangeable everywhere"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "GET lit sans modifier le serveur et ses paramètres sont visibles dans l'URL, donc à éviter pour des secrets. POST sert à créer ou envoyer des données, placées dans le corps de la requête.",
+        "en": "GET reads without changing the server and its parameters are visible in the URL, so it should be avoided for secrets. POST is used to create or send data, placed in the request body."
+      }
+    },
+    {
+      "code": "HT-007",
+      "difficulty": "medium",
+      "tags": [
+        "https",
+        "tls",
+        "security"
+      ],
+      "text": {
+        "fr": "Qu'ajoute HTTPS à HTTP ?",
+        "en": "What does HTTPS add to HTTP?"
+      },
+      "options": [
+        {
+          "fr": "Un cache automatique des pages sur le disque du client",
+          "en": "An automatic cache of pages on the client's disk"
+        },
+        {
+          "fr": "Une compression des pages qui les rend plus rapides à charger",
+          "en": "A compression of pages that makes them faster to load"
+        },
+        {
+          "fr": "Le chiffrement des échanges avec TLS et l'authentification du serveur par certificat",
+          "en": "Encryption of exchanges with TLS and authentication of the server through a certificate"
+        },
+        {
+          "fr": "Un nouveau langage de description des pages web plus moderne",
+          "en": "A new, more modern language for describing web pages"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "HTTPS, c'est HTTP transporté dans une connexion TLS : les échanges sont chiffrés, leur intégrité est protégée et le certificat prouve l'identité du serveur. Le cadenas du navigateur en est le signe.",
+        "en": "HTTPS is HTTP carried inside a TLS connection: exchanges are encrypted, their integrity is protected and the certificate proves the server's identity. The browser's padlock is its sign."
+      }
+    },
+    {
+      "code": "HT-008",
+      "difficulty": "medium",
+      "tags": [
+        "http",
+        "stateless",
+        "sessions"
+      ],
+      "text": {
+        "fr": "Que signifie que le protocole HTTP est sans état (stateless) ?",
+        "en": "What does it mean that the HTTP protocol is stateless?"
+      },
+      "options": [
+        {
+          "fr": "Le serveur garde automatiquement une session pour chaque client connecté",
+          "en": "The server automatically keeps a session for each connected client"
+        },
+        {
+          "fr": "Chaque requête est indépendante : le serveur ne garde pas de mémoire des précédentes",
+          "en": "Each request is independent: the server keeps no memory of previous ones"
+        },
+        {
+          "fr": "Le serveur ne peut jamais renvoyer de code d'erreur au navigateur",
+          "en": "The server can never return an error code to the browser"
+        },
+        {
+          "fr": "Le protocole ne fonctionne que si aucun cookie n'est utilisé par le client",
+          "en": "The protocol only works if no cookie is used by the client"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Au niveau du protocole, rien ne relie deux requêtes successives. Pour reconnaître un utilisateur connecté, les applications ajoutent leurs propres mécanismes : cookies, sessions ou jetons.",
+        "en": "At the protocol level, nothing links two successive requests. To recognise a logged-in user, applications add their own mechanisms: cookies, sessions or tokens."
+      }
+    },
+    {
+      "code": "HT-009",
+      "difficulty": "medium",
+      "tags": [
+        "http",
+        "cookies",
+        "sessions"
+      ],
+      "text": {
+        "fr": "À quoi servent les cookies pour compenser l'absence d'état de HTTP ?",
+        "en": "What are cookies used for to make up for the statelessness of HTTP?"
+      },
+      "options": [
+        {
+          "fr": "À conserver côté client un identifiant que le navigateur renvoie à chaque requête",
+          "en": "To keep on the client side an identifier that the browser sends back with each request"
+        },
+        {
+          "fr": "À chiffrer automatiquement toutes les requêtes envoyées par le navigateur",
+          "en": "To automatically encrypt all requests sent by the browser"
+        },
+        {
+          "fr": "À stocker le code source du site directement dans le navigateur",
+          "en": "To store the site's source code directly in the browser"
+        },
+        {
+          "fr": "À accélérer la résolution des noms de domaine par le serveur DNS",
+          "en": "To speed up the resolution of domain names by the DNS server"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Le serveur envoie un cookie (par exemple un identifiant de session) et le navigateur le renvoie à chaque requête, ce qui permet de reconnaître l'utilisateur. Un cookie ne chiffre rien par lui-même.",
+        "en": "The server sends a cookie (for example a session identifier) and the browser sends it back with each request, which makes it possible to recognise the user. A cookie encrypts nothing by itself."
+      }
+    },
+    {
+      "code": "HT-010",
+      "difficulty": "medium",
+      "tags": [
+        "http",
+        "methods",
+        "rest",
+        "delete"
+      ],
+      "text": {
+        "fr": "Quelle méthode HTTP sert à supprimer une ressource dans une API REST ?",
+        "en": "Which HTTP method is used to delete a resource in a REST API?"
+      },
+      "options": [
+        {
+          "fr": "HEAD",
+          "en": "HEAD"
+        },
+        {
+          "fr": "PUT",
+          "en": "PUT"
+        },
+        {
+          "fr": "GET",
+          "en": "GET"
+        },
+        {
+          "fr": "DELETE",
+          "en": "DELETE"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "`DELETE` demande la suppression de la ressource désignée par l'URL. `PUT` la remplace, `GET` la lit et `HEAD` ne renvoie que les en-têtes de la réponse.",
+        "en": "`DELETE` requests the removal of the resource designated by the URL. `PUT` replaces it, `GET` reads it and `HEAD` only returns the response headers."
+      }
+    }
+  ]
+}

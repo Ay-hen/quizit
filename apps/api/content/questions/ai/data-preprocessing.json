@@ -1,0 +1,216 @@
+{
+  "category": "ai",
+  "subcategory": "data-preprocessing",
+  "questions": [
+    {
+      "code": "DPP-001",
+      "difficulty": "easy",
+      "tags": [
+        "missing-values",
+        "imputation"
+      ],
+      "text": {
+        "fr": "Comment peut-on traiter les valeurs manquantes d'un jeu de données ?",
+        "en": "How can missing values in a dataset be handled?"
+      },
+      "options": [
+        {
+          "fr": "En doublant toutes les valeurs",
+          "en": "By doubling all values"
+        },
+        {
+          "fr": "Par suppression des lignes ou imputation (moyenne, médiane, valeur fréquente)",
+          "en": "By removing rows or imputing (mean, median, most frequent value)"
+        },
+        {
+          "fr": "En ne faisant rien, les modèles les gèrent toujours",
+          "en": "By doing nothing, models always handle them"
+        },
+        {
+          "fr": "En supprimant la colonne cible",
+          "en": "By deleting the target column"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Le choix dépend du taux de valeurs manquantes et de leur mécanisme ; la médiane résiste mieux aux valeurs extrêmes.",
+        "en": "The choice depends on the missing rate and mechanism; the median is more robust to extreme values."
+      }
+    },
+    {
+      "code": "DPP-002",
+      "difficulty": "medium",
+      "tags": [
+        "min-max",
+        "normalization"
+      ],
+      "text": {
+        "fr": "Avec une normalisation min-max sur [0, 1], quelle valeur prend x = 30 si min = 10 et max = 50 ?",
+        "en": "With min-max normalization to [0, 1], what value does x = 30 take if min = 10 and max = 50?"
+      },
+      "options": [
+        {
+          "fr": "0,3",
+          "en": "0.3"
+        },
+        {
+          "fr": "1",
+          "en": "1"
+        },
+        {
+          "fr": "0,5",
+          "en": "0.5"
+        },
+        {
+          "fr": "0,6",
+          "en": "0.6"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "x' = (x − min)/(max − min) = (30 − 10)/(50 − 10) = 20/40 = 0,5.",
+        "en": "x' = (x − min)/(max − min) = (30 − 10)/(50 − 10) = 20/40 = 0.5."
+      }
+    },
+    {
+      "code": "DPP-003",
+      "difficulty": "medium",
+      "tags": [
+        "standardization",
+        "z-score"
+      ],
+      "text": {
+        "fr": "Que produit la standardisation (z-score) d'une variable ?",
+        "en": "What does standardization (z-score) of a variable produce?"
+      },
+      "options": [
+        {
+          "fr": "Une variable supprimée",
+          "en": "A deleted variable"
+        },
+        {
+          "fr": "Une variable bornée entre 0 et 1",
+          "en": "A variable bounded between 0 and 1"
+        },
+        {
+          "fr": "Une variable convertie en texte",
+          "en": "A variable converted to text"
+        },
+        {
+          "fr": "Une variable de moyenne 0 et d'écart type 1, calculée par (x − μ)/σ",
+          "en": "A variable with mean 0 and standard deviation 1, computed as (x − μ)/σ"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Elle est utile pour les algorithmes sensibles à l'échelle (k-NN, SVM, régression régularisée, descente de gradient).",
+        "en": "It is useful for scale-sensitive algorithms (k-NN, SVM, regularized regression, gradient descent)."
+      }
+    },
+    {
+      "code": "DPP-004",
+      "difficulty": "medium",
+      "tags": [
+        "one-hot",
+        "categorical"
+      ],
+      "text": {
+        "fr": "À quoi sert l'encodage one-hot ?",
+        "en": "What is one-hot encoding used for?"
+      },
+      "options": [
+        {
+          "fr": "Transformer une variable catégorielle en colonnes binaires, une par catégorie",
+          "en": "Turning a categorical variable into binary columns, one per category"
+        },
+        {
+          "fr": "Chiffrer les mots de passe",
+          "en": "Encrypting passwords"
+        },
+        {
+          "fr": "Trier les lignes",
+          "en": "Sorting rows"
+        },
+        {
+          "fr": "Réduire la taille des images",
+          "en": "Reducing image size"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Exemple : ville ∈ {Rabat, Fès, Agadir} devient trois colonnes 0/1, ce qui évite d'introduire un faux ordre entre les catégories.",
+        "en": "Example: city ∈ {Rabat, Fès, Agadir} becomes three 0/1 columns, avoiding a false order between categories."
+      }
+    },
+    {
+      "code": "DPP-005",
+      "difficulty": "medium",
+      "tags": [
+        "outliers",
+        "iqr"
+      ],
+      "text": {
+        "fr": "Selon la règle de l'IQR, quelles valeurs sont considérées comme aberrantes ?",
+        "en": "According to the IQR rule, which values are considered outliers?"
+      },
+      "options": [
+        {
+          "fr": "Toutes les valeurs de la colonne",
+          "en": "All values in the column"
+        },
+        {
+          "fr": "Celles situées au-delà de 1,5 × IQR sous Q1 ou au-dessus de Q3",
+          "en": "Those more than 1.5 × IQR below Q1 or above Q3"
+        },
+        {
+          "fr": "Celles égales à la médiane",
+          "en": "Those equal to the median"
+        },
+        {
+          "fr": "Celles comprises entre Q1 et Q3",
+          "en": "Those between Q1 and Q3"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "L'IQR (écart interquartile) vaut Q3 − Q1 ; c'est la règle utilisée pour les moustaches d'un diagramme en boîte.",
+        "en": "The IQR (interquartile range) is Q3 − Q1; this is the rule used for box plot whiskers."
+      }
+    },
+    {
+      "code": "DPP-006",
+      "difficulty": "hard",
+      "tags": [
+        "imbalance",
+        "smote"
+      ],
+      "text": {
+        "fr": "Que fait la technique SMOTE face à un jeu de données déséquilibré ?",
+        "en": "What does the SMOTE technique do with an imbalanced dataset?"
+      },
+      "options": [
+        {
+          "fr": "Elle duplique toutes les lignes à l'identique",
+          "en": "It duplicates all rows identically"
+        },
+        {
+          "fr": "Elle supprime la classe minoritaire",
+          "en": "It removes the minority class"
+        },
+        {
+          "fr": "Elle génère des exemples synthétiques de la classe minoritaire par interpolation entre voisins",
+          "en": "It generates synthetic examples of the minority class by interpolating between neighbors"
+        },
+        {
+          "fr": "Elle supprime les colonnes inutiles",
+          "en": "It removes useless columns"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "SMOTE (Synthetic Minority Over-sampling Technique) s'applique uniquement sur l'entraînement, jamais sur le test, afin d'éviter toute fuite de données.",
+        "en": "SMOTE (Synthetic Minority Over-sampling Technique) applies to the training set only, never the test set, to avoid data leakage."
+      }
+    }
+  ]
+}

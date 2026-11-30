@@ -1,0 +1,181 @@
+{
+  "category": "data",
+  "subcategory": "data-analysis",
+  "questions": [
+    {
+      "code": "DAN-001",
+      "difficulty": "easy",
+      "tags": [
+        "pandas",
+        "dataframe"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'un DataFrame pandas ?",
+        "en": "What is a pandas DataFrame?"
+      },
+      "options": [
+        {
+          "fr": "Un fichier audio",
+          "en": "An audio file"
+        },
+        {
+          "fr": "Une connexion réseau",
+          "en": "A network connection"
+        },
+        {
+          "fr": "Un simple entier",
+          "en": "A simple integer"
+        },
+        {
+          "fr": "Une structure tabulaire à deux dimensions avec lignes et colonnes étiquetées",
+          "en": "A two-dimensional tabular structure with labeled rows and columns"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Il ressemble à une table SQL ou à une feuille de calcul et offre filtrage, jointure et agrégation.",
+        "en": "It resembles an SQL table or a spreadsheet and offers filtering, joining and aggregation."
+      }
+    },
+    {
+      "code": "DAN-002",
+      "difficulty": "medium",
+      "tags": [
+        "pandas",
+        "missing"
+      ],
+      "text": {
+        "fr": "Que fait `df.dropna()` en pandas ?",
+        "en": "What does `df.dropna()` do in pandas?"
+      },
+      "options": [
+        {
+          "fr": "Supprime les lignes contenant des valeurs manquantes",
+          "en": "Removes rows containing missing values"
+        },
+        {
+          "fr": "Supprime le DataFrame de la mémoire",
+          "en": "Deletes the DataFrame from memory"
+        },
+        {
+          "fr": "Trie les colonnes",
+          "en": "Sorts the columns"
+        },
+        {
+          "fr": "Remplace toutes les valeurs par 0",
+          "en": "Replaces all values with 0"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Pour imputer plutôt que supprimer, on utilise `fillna()`.",
+        "en": "To impute rather than remove, `fillna()` is used."
+      }
+    },
+    {
+      "code": "DAN-003",
+      "difficulty": "medium",
+      "tags": [
+        "pandas",
+        "groupby"
+      ],
+      "text": {
+        "fr": "Que renvoie `df.groupby('city')['sales'].sum()` ?",
+        "en": "What does `df.groupby('city')['sales'].sum()` return?"
+      },
+      "options": [
+        {
+          "fr": "Le nombre de villes uniquement",
+          "en": "Only the number of cities"
+        },
+        {
+          "fr": "La somme des ventes pour chaque ville",
+          "en": "The sum of sales for each city"
+        },
+        {
+          "fr": "Une erreur systématique",
+          "en": "A systematic error"
+        },
+        {
+          "fr": "La moyenne de toutes les colonnes",
+          "en": "The mean of all columns"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "groupby regroupe les lignes par valeur de la colonne clé, puis la somme est calculée par groupe.",
+        "en": "groupby groups rows by the key column's value, then the sum is computed per group."
+      }
+    },
+    {
+      "code": "DAN-004",
+      "difficulty": "medium",
+      "tags": [
+        "visualization",
+        "histogram"
+      ],
+      "text": {
+        "fr": "Quand utilise-t-on un histogramme ?",
+        "en": "When is a histogram used?"
+      },
+      "options": [
+        {
+          "fr": "Pour représenter un réseau",
+          "en": "To represent a network"
+        },
+        {
+          "fr": "Pour montrer l'évolution d'une catégorie uniquement",
+          "en": "To show the evolution of a single category only"
+        },
+        {
+          "fr": "Pour visualiser la distribution d'une variable quantitative continue en classes",
+          "en": "To visualize the distribution of a continuous quantitative variable in bins"
+        },
+        {
+          "fr": "Pour afficher une carte géographique",
+          "en": "To display a geographic map"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Contrairement au diagramme en barres (catégories), l'histogramme regroupe des valeurs numériques en intervalles.",
+        "en": "Unlike a bar chart (categories), a histogram groups numeric values into intervals."
+      }
+    },
+    {
+      "code": "DAN-005",
+      "difficulty": "medium",
+      "tags": [
+        "visualization",
+        "boxplot"
+      ],
+      "text": {
+        "fr": "Que montre un diagramme en boîte (box plot) ?",
+        "en": "What does a box plot show?"
+      },
+      "options": [
+        {
+          "fr": "Les mots les plus fréquents",
+          "en": "The most frequent words"
+        },
+        {
+          "fr": "Uniquement la moyenne",
+          "en": "Only the mean"
+        },
+        {
+          "fr": "Les coordonnées GPS",
+          "en": "GPS coordinates"
+        },
+        {
+          "fr": "La médiane, les quartiles et les valeurs aberrantes d'une distribution",
+          "en": "The median, quartiles and outliers of a distribution"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "La boîte couvre Q1 à Q3 (IQR), la ligne centrale est la médiane et les points hors moustaches sont des valeurs aberrantes.",
+        "en": "The box spans Q1 to Q3 (IQR), the central line is the median, and points beyond the whiskers are outliers."
+      }
+    }
+  ]
+}

@@ -1,0 +1,532 @@
+{
+  "category": "cybersecurity",
+  "subcategory": "cybersecurity-fundamentals",
+  "questions": [
+    {
+      "code": "SEC-001",
+      "difficulty": "easy",
+      "tags": [
+        "cia",
+        "basics"
+      ],
+      "text": {
+        "fr": "Que désigne la triade CIA en sécurité de l'information ?",
+        "en": "What does the CIA triad refer to in information security?"
+      },
+      "options": [
+        {
+          "fr": "Confidentialité, identité, autorisation",
+          "en": "Confidentiality, identity, authorization"
+        },
+        {
+          "fr": "Contrôle, inspection, audit",
+          "en": "Control, inspection, audit"
+        },
+        {
+          "fr": "Confidentialité, intégrité, disponibilité",
+          "en": "Confidentiality, integrity, availability"
+        },
+        {
+          "fr": "Cryptage, identification, authentification",
+          "en": "Encryption, identification, authentication"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "La triade CIA regroupe les trois objectifs fondamentaux : confidentialité, intégrité et disponibilité.",
+        "en": "The CIA triad groups the three core goals: confidentiality, integrity and availability."
+      }
+    },
+    {
+      "code": "SEC-002",
+      "difficulty": "easy",
+      "tags": [
+        "phishing",
+        "social-engineering"
+      ],
+      "text": {
+        "fr": "Qu'est-ce que le phishing (hameçonnage) ?",
+        "en": "What is phishing?"
+      },
+      "options": [
+        {
+          "fr": "Une faille non corrigée par l'éditeur",
+          "en": "A vulnerability not yet patched by the vendor"
+        },
+        {
+          "fr": "Une attaque qui sature un serveur de requêtes",
+          "en": "An attack that floods a server with requests"
+        },
+        {
+          "fr": "Un programme qui chiffre les fichiers contre rançon",
+          "en": "A program that encrypts files for ransom"
+        },
+        {
+          "fr": "Un message frauduleux qui usurpe une entité de confiance pour voler des informations",
+          "en": "A fraudulent message impersonating a trusted entity to steal information"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Le phishing exploite la confiance de la victime (faux e-mails, faux sites) pour obtenir identifiants ou données bancaires.",
+        "en": "Phishing exploits the victim's trust (fake emails, fake sites) to obtain credentials or banking data."
+      }
+    },
+    {
+      "code": "SEC-003",
+      "difficulty": "medium",
+      "tags": [
+        "ddos",
+        "availability"
+      ],
+      "text": {
+        "fr": "Quelle propriété de la triade CIA une attaque DDoS vise-t-elle principalement ?",
+        "en": "Which property of the CIA triad does a DDoS attack primarily target?"
+      },
+      "options": [
+        {
+          "fr": "La disponibilité",
+          "en": "Availability"
+        },
+        {
+          "fr": "La confidentialité",
+          "en": "Confidentiality"
+        },
+        {
+          "fr": "La non-répudiation",
+          "en": "Non-repudiation"
+        },
+        {
+          "fr": "L'intégrité",
+          "en": "Integrity"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Un DDoS sature les ressources du service afin de le rendre indisponible aux utilisateurs légitimes.",
+        "en": "A DDoS overwhelms the service's resources so that it becomes unavailable to legitimate users."
+      }
+    },
+    {
+      "code": "SEC-004",
+      "difficulty": "medium",
+      "tags": [
+        "sql-injection",
+        "prevention"
+      ],
+      "text": {
+        "fr": "Quelle est la meilleure défense contre les injections SQL ?",
+        "en": "What is the best defense against SQL injection?"
+      },
+      "options": [
+        {
+          "fr": "Passer le site en HTTPS",
+          "en": "Switching the site to HTTPS"
+        },
+        {
+          "fr": "Les requêtes préparées (paramétrées)",
+          "en": "Prepared (parameterized) statements"
+        },
+        {
+          "fr": "Masquer les messages d'erreur uniquement",
+          "en": "Hiding error messages only"
+        },
+        {
+          "fr": "Limiter la longueur des champs de formulaire",
+          "en": "Limiting form field length"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Les requêtes préparées séparent le code SQL des données, qui ne sont plus interprétées comme des instructions. HTTPS protège le transport, pas la requête côté serveur.",
+        "en": "Prepared statements separate SQL code from data, so input is never interpreted as instructions. HTTPS protects transport, not server-side query construction."
+      }
+    },
+    {
+      "code": "SEC-005",
+      "difficulty": "medium",
+      "tags": [
+        "xss",
+        "web"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'une faille XSS (Cross-Site Scripting) ?",
+        "en": "What is an XSS (Cross-Site Scripting) vulnerability?"
+      },
+      "options": [
+        {
+          "fr": "L'injection de commandes SQL dans la base de données",
+          "en": "Injection of SQL commands into the database"
+        },
+        {
+          "fr": "La saturation de la bande passante du serveur",
+          "en": "Exhaustion of the server's bandwidth"
+        },
+        {
+          "fr": "L'injection d'un script malveillant exécuté dans le navigateur d'autres utilisateurs",
+          "en": "Injection of a malicious script executed in other users' browsers"
+        },
+        {
+          "fr": "Le vol d'une session par écoute du réseau",
+          "en": "Session theft by network sniffing"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Avec XSS, un contenu non filtré est renvoyé aux navigateurs, qui exécutent le script injecté (vol de cookies, redirections). On l'atténue par l'échappement des sorties et une politique CSP.",
+        "en": "With XSS, unsanitized content is returned to browsers, which execute the injected script (cookie theft, redirects). It is mitigated by output escaping and a CSP policy."
+      }
+    },
+    {
+      "code": "SEC-006",
+      "difficulty": "medium",
+      "tags": [
+        "non-repudiation",
+        "signature"
+      ],
+      "text": {
+        "fr": "Quel mécanisme assure principalement la non-répudiation d'un message ?",
+        "en": "Which mechanism primarily provides non-repudiation of a message?"
+      },
+      "options": [
+        {
+          "fr": "La sauvegarde régulière",
+          "en": "Regular backups"
+        },
+        {
+          "fr": "Le pare-feu",
+          "en": "The firewall"
+        },
+        {
+          "fr": "Le chiffrement symétrique",
+          "en": "Symmetric encryption"
+        },
+        {
+          "fr": "La signature numérique",
+          "en": "The digital signature"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "La signature, créée avec la clé privée de l'auteur, prouve l'origine et l'intégrité : l'auteur ne peut pas nier l'avoir émise.",
+        "en": "The signature, created with the author's private key, proves origin and integrity: the author cannot deny having issued it."
+      }
+    },
+    {
+      "code": "SEC-007",
+      "difficulty": "medium",
+      "tags": [
+        "ransomware",
+        "malware"
+      ],
+      "text": {
+        "fr": "Que fait un rançongiciel (ransomware) ?",
+        "en": "What does ransomware do?"
+      },
+      "options": [
+        {
+          "fr": "Il chiffre les données de la victime et exige une rançon",
+          "en": "It encrypts the victim's data and demands a ransom"
+        },
+        {
+          "fr": "Il enregistre les frappes clavier",
+          "en": "It records keystrokes"
+        },
+        {
+          "fr": "Il s'installe sans se propager ni causer de dégâts",
+          "en": "It installs without spreading or causing damage"
+        },
+        {
+          "fr": "Il redirige les requêtes DNS",
+          "en": "It redirects DNS queries"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Un ransomware rend les fichiers inaccessibles par chiffrement et réclame un paiement pour la clé. Les sauvegardes hors ligne sont la parade principale.",
+        "en": "Ransomware makes files inaccessible through encryption and demands payment for the key. Offline backups are the main countermeasure."
+      }
+    },
+    {
+      "code": "SEC-008",
+      "difficulty": "medium",
+      "tags": [
+        "zero-day",
+        "vulnerability"
+      ],
+      "text": {
+        "fr": "Qu'appelle-t-on une vulnérabilité « zero-day » ?",
+        "en": "What is called a \"zero-day\" vulnerability?"
+      },
+      "options": [
+        {
+          "fr": "Une faille corrigée le jour même de sa découverte",
+          "en": "A flaw patched on the day it was discovered"
+        },
+        {
+          "fr": "Une faille inconnue de l'éditeur, sans correctif disponible",
+          "en": "A flaw unknown to the vendor, with no patch available"
+        },
+        {
+          "fr": "Un virus qui s'active à minuit",
+          "en": "A virus that triggers at midnight"
+        },
+        {
+          "fr": "Une attaque qui dure moins d'un jour",
+          "en": "An attack lasting less than a day"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Le terme indique que l'éditeur a eu « zéro jour » pour réagir : la faille peut être exploitée avant qu'un correctif n'existe.",
+        "en": "The term means the vendor has had \"zero days\" to respond: the flaw can be exploited before any patch exists."
+      }
+    },
+    {
+      "code": "SEC-009",
+      "difficulty": "hard",
+      "tags": [
+        "csrf",
+        "web"
+      ],
+      "text": {
+        "fr": "Quelle contre-mesure protège efficacement contre une attaque CSRF ?",
+        "en": "Which countermeasure effectively protects against a CSRF attack?"
+      },
+      "options": [
+        {
+          "fr": "Chiffrer le contenu des cookies",
+          "en": "Encrypting cookie contents"
+        },
+        {
+          "fr": "Utiliser un mot de passe plus long",
+          "en": "Using a longer password"
+        },
+        {
+          "fr": "Des jetons anti-CSRF imprévisibles liés à la session",
+          "en": "Unpredictable anti-CSRF tokens tied to the session"
+        },
+        {
+          "fr": "Valider uniquement la longueur des champs",
+          "en": "Validating only field length"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "CSRF force le navigateur d'une victime authentifiée à envoyer une requête non voulue. Un jeton secret par formulaire, que l'attaquant ne peut pas deviner, permet au serveur de l'écarter (le cookie SameSite aide aussi).",
+        "en": "CSRF makes an authenticated victim's browser send an unwanted request. A secret per-form token the attacker cannot guess lets the server reject it (SameSite cookies help too)."
+      }
+    },
+    {
+      "code": "SEC-010",
+      "difficulty": "medium",
+      "tags": [
+        "least-privilege",
+        "access-control"
+      ],
+      "text": {
+        "fr": "En quoi consiste le principe du moindre privilège ?",
+        "en": "What does the principle of least privilege state?"
+      },
+      "options": [
+        {
+          "fr": "Interdire tout accès par défaut sans exception",
+          "en": "Deny all access by default with no exceptions"
+        },
+        {
+          "fr": "Donner les droits administrateur aux utilisateurs de confiance",
+          "en": "Give administrator rights to trusted users"
+        },
+        {
+          "fr": "Changer les mots de passe tous les jours",
+          "en": "Change passwords every day"
+        },
+        {
+          "fr": "N'accorder que les droits strictement nécessaires à la tâche",
+          "en": "Grant only the rights strictly necessary for the task"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Limiter les droits réduit l'impact d'une erreur ou d'une compromission de compte.",
+        "en": "Limiting rights reduces the impact of a mistake or an account compromise."
+      }
+    },
+    {
+      "code": "SEC-011",
+      "difficulty": "hard",
+      "tags": [
+        "defense-in-depth",
+        "architecture"
+      ],
+      "text": {
+        "fr": "Que décrit la défense en profondeur (defense in depth) ?",
+        "en": "What does defense in depth describe?"
+      },
+      "options": [
+        {
+          "fr": "L'empilement de plusieurs couches de contrôles complémentaires",
+          "en": "Stacking several layers of complementary controls"
+        },
+        {
+          "fr": "La surveillance des seuls accès physiques",
+          "en": "Monitoring physical access only"
+        },
+        {
+          "fr": "L'usage d'un unique pare-feu très performant",
+          "en": "Using a single very powerful firewall"
+        },
+        {
+          "fr": "Le chiffrement des disques comme seule protection",
+          "en": "Disk encryption as the only protection"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Si une couche (réseau, hôte, application, données, humain) est contournée, les autres limitent l'attaquant : on évite tout point de défaillance unique.",
+        "en": "If one layer (network, host, application, data, people) is bypassed, the others limit the attacker: there is no single point of failure."
+      }
+    },
+    {
+      "code": "SEC-012",
+      "difficulty": "medium",
+      "tags": [
+        "mitm",
+        "tls"
+      ],
+      "text": {
+        "fr": "Quelle mesure protège le mieux contre une attaque « man-in-the-middle » sur une connexion web ?",
+        "en": "Which measure best protects against a man-in-the-middle attack on a web connection?"
+      },
+      "options": [
+        {
+          "fr": "Un mot de passe de 8 caractères",
+          "en": "An 8-character password"
+        },
+        {
+          "fr": "TLS avec validation du certificat du serveur",
+          "en": "TLS with server certificate validation"
+        },
+        {
+          "fr": "La désactivation des cookies",
+          "en": "Disabling cookies"
+        },
+        {
+          "fr": "Un antivirus à jour",
+          "en": "An up-to-date antivirus"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "TLS chiffre l'échange et le certificat authentifie le serveur ; un attaquant intermédiaire ne peut ni lire ni modifier le trafic sans être détecté.",
+        "en": "TLS encrypts the exchange and the certificate authenticates the server; an intermediary attacker can neither read nor alter traffic undetected."
+      }
+    },
+    {
+      "code": "SEC-013",
+      "difficulty": "hard",
+      "tags": [
+        "risk",
+        "threat",
+        "vulnerability"
+      ],
+      "text": {
+        "fr": "Quelle définition correspond le mieux au risque en sécurité de l'information ?",
+        "en": "Which definition best matches risk in information security?"
+      },
+      "options": [
+        {
+          "fr": "Un acteur ou événement susceptible de nuire",
+          "en": "An actor or event capable of causing harm"
+        },
+        {
+          "fr": "Une faiblesse dans un système",
+          "en": "A weakness in a system"
+        },
+        {
+          "fr": "La probabilité qu'une menace exploite une vulnérabilité, multipliée par l'impact",
+          "en": "The likelihood that a threat exploits a vulnerability, multiplied by the impact"
+        },
+        {
+          "fr": "Un contrôle destiné à réduire une menace",
+          "en": "A control designed to reduce a threat"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "La vulnérabilité est la faiblesse, la menace est la source potentielle de dommage ; le risque combine la probabilité d'exploitation et l'impact, et les contrôles le réduisent.",
+        "en": "A vulnerability is the weakness and a threat is the potential source of harm; risk combines the likelihood of exploitation and the impact, and controls reduce it."
+      }
+    },
+    {
+      "code": "SEC-014",
+      "difficulty": "easy",
+      "tags": [
+        "brute-force",
+        "passwords"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'une attaque par force brute sur un mot de passe ?",
+        "en": "What is a brute-force attack on a password?"
+      },
+      "options": [
+        {
+          "fr": "Tromper l'utilisateur pour qu'il révèle son mot de passe",
+          "en": "Tricking the user into revealing the password"
+        },
+        {
+          "fr": "Intercepter le mot de passe pendant sa transmission",
+          "en": "Intercepting the password in transit"
+        },
+        {
+          "fr": "Exploiter une faille du système de fichiers",
+          "en": "Exploiting a file system flaw"
+        },
+        {
+          "fr": "Essayer systématiquement toutes les combinaisons possibles",
+          "en": "Systematically trying all possible combinations"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "La force brute teste toutes les combinaisons ; la longueur du mot de passe, le verrouillage de compte et la limitation de tentatives en réduisent l'efficacité.",
+        "en": "Brute force tries every combination; password length, account lockout and rate limiting reduce its effectiveness."
+      }
+    },
+    {
+      "code": "SEC-015",
+      "difficulty": "medium",
+      "tags": [
+        "pretexting",
+        "social-engineering"
+      ],
+      "text": {
+        "fr": "Lequel de ces scénarios est un exemple d'ingénierie sociale ?",
+        "en": "Which of these scenarios is an example of social engineering?"
+      },
+      "options": [
+        {
+          "fr": "Un appel se faisant passer pour le support informatique afin d'obtenir un mot de passe",
+          "en": "A call posing as IT support to obtain a password"
+        },
+        {
+          "fr": "Une usurpation ARP sur le réseau local",
+          "en": "ARP spoofing on the local network"
+        },
+        {
+          "fr": "Un scan de ports sur un serveur",
+          "en": "A port scan of a server"
+        },
+        {
+          "fr": "Un dépassement de tampon dans un programme",
+          "en": "A buffer overflow in a program"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "L'ingénierie sociale manipule des personnes plutôt que des systèmes. Les trois autres exemples sont des attaques purement techniques.",
+        "en": "Social engineering manipulates people rather than systems. The other three examples are purely technical attacks."
+      }
+    }
+  ]
+}

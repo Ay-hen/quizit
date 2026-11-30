@@ -1,0 +1,533 @@
+{
+  "category": "cybersecurity",
+  "subcategory": "cryptography",
+  "questions": [
+    {
+      "code": "CRY-001",
+      "difficulty": "easy",
+      "tags": [
+        "aes",
+        "symmetric"
+      ],
+      "text": {
+        "fr": "AES est un algorithme de chiffrement…",
+        "en": "AES is an encryption algorithm that is…"
+      },
+      "options": [
+        {
+          "fr": "de hachage",
+          "en": "a hash function"
+        },
+        {
+          "fr": "asymétrique",
+          "en": "asymmetric"
+        },
+        {
+          "fr": "symétrique par blocs",
+          "en": "a symmetric block cipher"
+        },
+        {
+          "fr": "de signature",
+          "en": "a signature scheme"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "AES chiffre des blocs de 128 bits avec une même clé pour le chiffrement et le déchiffrement.",
+        "en": "AES encrypts 128-bit blocks using the same key for encryption and decryption."
+      }
+    },
+    {
+      "code": "CRY-002",
+      "difficulty": "easy",
+      "tags": [
+        "rsa",
+        "asymmetric"
+      ],
+      "text": {
+        "fr": "À quelle famille appartient l'algorithme RSA ?",
+        "en": "Which family does the RSA algorithm belong to?"
+      },
+      "options": [
+        {
+          "fr": "Les codes de correction d'erreurs",
+          "en": "Error-correcting codes"
+        },
+        {
+          "fr": "Les fonctions de hachage",
+          "en": "Hash functions"
+        },
+        {
+          "fr": "Le chiffrement symétrique",
+          "en": "Symmetric cryptography"
+        },
+        {
+          "fr": "Le chiffrement asymétrique (à clé publique)",
+          "en": "Asymmetric (public-key) cryptography"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "RSA repose sur une paire de clés : une publique, une privée.",
+        "en": "RSA relies on a key pair: one public, one private."
+      }
+    },
+    {
+      "code": "CRY-003",
+      "difficulty": "medium",
+      "tags": [
+        "public-key",
+        "confidentiality"
+      ],
+      "text": {
+        "fr": "Pour envoyer un message confidentiel à Alice avec un chiffrement asymétrique, avec quelle clé l'expéditeur chiffre-t-il ?",
+        "en": "To send a confidential message to Alice using asymmetric encryption, which key does the sender encrypt with?"
+      },
+      "options": [
+        {
+          "fr": "La clé publique d'Alice",
+          "en": "Alice's public key"
+        },
+        {
+          "fr": "La clé publique de l'expéditeur",
+          "en": "The sender's public key"
+        },
+        {
+          "fr": "La clé privée de l'expéditeur",
+          "en": "The sender's private key"
+        },
+        {
+          "fr": "La clé privée d'Alice",
+          "en": "Alice's private key"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Seule Alice, détentrice de la clé privée correspondante, peut déchiffrer ce qui a été chiffré avec sa clé publique.",
+        "en": "Only Alice, holding the matching private key, can decrypt what was encrypted with her public key."
+      }
+    },
+    {
+      "code": "CRY-004",
+      "difficulty": "medium",
+      "tags": [
+        "signature",
+        "private-key"
+      ],
+      "text": {
+        "fr": "Avec quelle clé un signataire crée-t-il une signature numérique ?",
+        "en": "Which key does a signer use to create a digital signature?"
+      },
+      "options": [
+        {
+          "fr": "La clé publique du destinataire",
+          "en": "The recipient's public key"
+        },
+        {
+          "fr": "Sa clé privée",
+          "en": "Their private key"
+        },
+        {
+          "fr": "Une clé secrète partagée avec le destinataire",
+          "en": "A secret key shared with the recipient"
+        },
+        {
+          "fr": "Sa clé publique",
+          "en": "Their public key"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "La signature se génère avec la clé privée du signataire et se vérifie avec sa clé publique, ce qui prouve l'origine.",
+        "en": "The signature is generated with the signer's private key and verified with their public key, proving origin."
+      }
+    },
+    {
+      "code": "CRY-005",
+      "difficulty": "medium",
+      "tags": [
+        "hash",
+        "sha-256"
+      ],
+      "text": {
+        "fr": "Quelle est la taille de l'empreinte produite par SHA-256 ?",
+        "en": "What is the size of the digest produced by SHA-256?"
+      },
+      "options": [
+        {
+          "fr": "160 bits",
+          "en": "160 bits"
+        },
+        {
+          "fr": "512 bits",
+          "en": "512 bits"
+        },
+        {
+          "fr": "256 bits",
+          "en": "256 bits"
+        },
+        {
+          "fr": "128 bits",
+          "en": "128 bits"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "SHA-256 produit toujours une empreinte de 256 bits (32 octets), quelle que soit la taille de l'entrée. 128 bits correspond à MD5 et 160 bits à SHA-1.",
+        "en": "SHA-256 always produces a 256-bit (32-byte) digest, whatever the input size. 128 bits is MD5 and 160 bits is SHA-1."
+      }
+    },
+    {
+      "code": "CRY-006",
+      "difficulty": "medium",
+      "tags": [
+        "hash",
+        "properties"
+      ],
+      "text": {
+        "fr": "Quelle propriété est essentielle pour une fonction de hachage cryptographique ?",
+        "en": "Which property is essential for a cryptographic hash function?"
+      },
+      "options": [
+        {
+          "fr": "Utiliser une clé publique",
+          "en": "Using a public key"
+        },
+        {
+          "fr": "Être réversible avec une clé",
+          "en": "Being reversible with a key"
+        },
+        {
+          "fr": "Produire une sortie de taille variable",
+          "en": "Producing a variable-size output"
+        },
+        {
+          "fr": "Être à sens unique (irréversible)",
+          "en": "Being one-way (irreversible)"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "On ne doit pas pouvoir retrouver le message à partir de l'empreinte, ni trouver facilement deux messages de même empreinte (collision).",
+        "en": "It must be infeasible to recover the message from the digest, or to easily find two messages with the same digest (collision)."
+      }
+    },
+    {
+      "code": "CRY-007",
+      "difficulty": "medium",
+      "tags": [
+        "aes",
+        "key-size"
+      ],
+      "text": {
+        "fr": "Quelles tailles de clé AES la norme prévoit-elle ?",
+        "en": "Which AES key sizes does the standard define?"
+      },
+      "options": [
+        {
+          "fr": "128, 192 et 256 bits",
+          "en": "128, 192 and 256 bits"
+        },
+        {
+          "fr": "56 et 112 bits",
+          "en": "56 and 112 bits"
+        },
+        {
+          "fr": "64, 128 et 256 bits",
+          "en": "64, 128 and 256 bits"
+        },
+        {
+          "fr": "512, 1024 et 2048 bits",
+          "en": "512, 1024 and 2048 bits"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "AES accepte des clés de 128, 192 ou 256 bits. 56 bits correspond à DES.",
+        "en": "AES accepts 128-, 192- or 256-bit keys. 56 bits is DES."
+      }
+    },
+    {
+      "code": "CRY-008",
+      "difficulty": "hard",
+      "tags": [
+        "password",
+        "salt",
+        "rainbow-tables"
+      ],
+      "text": {
+        "fr": "Pourquoi ajoute-t-on un sel (salt) aux mots de passe avant de les hacher ?",
+        "en": "Why is a salt added to passwords before hashing them?"
+      },
+      "options": [
+        {
+          "fr": "Pour raccourcir l'empreinte",
+          "en": "To shorten the digest"
+        },
+        {
+          "fr": "Pour neutraliser les tables arc-en-ciel et rendre différentes les empreintes de mots de passe identiques",
+          "en": "To defeat rainbow tables and make identical passwords hash differently"
+        },
+        {
+          "fr": "Pour pouvoir déchiffrer le mot de passe plus tard",
+          "en": "To be able to decrypt the password later"
+        },
+        {
+          "fr": "Pour éviter d'utiliser une fonction de hachage",
+          "en": "To avoid using a hash function"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Un sel unique par utilisateur oblige l'attaquant à calculer les empreintes séparément, rendant inopérantes les tables précalculées.",
+        "en": "A unique salt per user forces the attacker to compute hashes separately, making precomputed tables ineffective."
+      }
+    },
+    {
+      "code": "CRY-009",
+      "difficulty": "medium",
+      "tags": [
+        "md5",
+        "collisions"
+      ],
+      "text": {
+        "fr": "Pourquoi MD5 est-il déconseillé pour la sécurité ?",
+        "en": "Why is MD5 discouraged for security use?"
+      },
+      "options": [
+        {
+          "fr": "Il nécessite une clé publique",
+          "en": "It requires a public key"
+        },
+        {
+          "fr": "Son empreinte est trop longue",
+          "en": "Its digest is too long"
+        },
+        {
+          "fr": "Des collisions peuvent être produites facilement",
+          "en": "Collisions can be produced easily"
+        },
+        {
+          "fr": "Il est trop lent",
+          "en": "It is too slow"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "On sait fabriquer deux messages de même empreinte MD5, ce qui ruine l'intégrité et les signatures qui en dépendent.",
+        "en": "Two messages with the same MD5 digest can be crafted, which undermines integrity and signatures that depend on it."
+      }
+    },
+    {
+      "code": "CRY-010",
+      "difficulty": "hard",
+      "tags": [
+        "diffie-hellman",
+        "key-exchange"
+      ],
+      "text": {
+        "fr": "À quoi sert le protocole Diffie-Hellman ?",
+        "en": "What is the Diffie-Hellman protocol used for?"
+      },
+      "options": [
+        {
+          "fr": "Signer un document",
+          "en": "Signing a document"
+        },
+        {
+          "fr": "Compresser des données",
+          "en": "Compressing data"
+        },
+        {
+          "fr": "Hacher un mot de passe",
+          "en": "Hashing a password"
+        },
+        {
+          "fr": "Établir un secret partagé sur un canal non sûr",
+          "en": "Establishing a shared secret over an insecure channel"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Chaque partie combine sa valeur privée avec la valeur publique de l'autre : elles obtiennent la même clé sans l'avoir transmise. Sans authentification, il reste exposé à l'attaque de l'homme du milieu.",
+        "en": "Each party combines its private value with the other's public value: both obtain the same key without transmitting it. Without authentication, it remains exposed to man-in-the-middle attacks."
+      }
+    },
+    {
+      "code": "CRY-011",
+      "difficulty": "medium",
+      "tags": [
+        "tls",
+        "hybrid"
+      ],
+      "text": {
+        "fr": "Comment TLS combine-t-il cryptographie asymétrique et symétrique ?",
+        "en": "How does TLS combine asymmetric and symmetric cryptography?"
+      },
+      "options": [
+        {
+          "fr": "L'asymétrique sert à établir la clé de session, le symétrique à chiffrer les données",
+          "en": "Asymmetric establishes the session key, symmetric encrypts the data"
+        },
+        {
+          "fr": "Seul le chiffrement asymétrique est utilisé",
+          "en": "Only asymmetric encryption is used"
+        },
+        {
+          "fr": "Les deux sont utilisés sans clé",
+          "en": "Both are used without keys"
+        },
+        {
+          "fr": "Le symétrique sert à signer, l'asymétrique à chiffrer les données",
+          "en": "Symmetric signs, asymmetric encrypts the data"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Le chiffrement symétrique est bien plus rapide : on l'emploie pour le trafic, après un échange de clés ou une authentification asymétrique.",
+        "en": "Symmetric encryption is much faster: it protects the traffic, after an asymmetric key exchange or authentication."
+      }
+    },
+    {
+      "code": "CRY-012",
+      "difficulty": "medium",
+      "tags": [
+        "pki",
+        "certificate"
+      ],
+      "text": {
+        "fr": "Quel est le rôle d'une autorité de certification (CA) ?",
+        "en": "What is the role of a certificate authority (CA)?"
+      },
+      "options": [
+        {
+          "fr": "Attribuer les adresses IP",
+          "en": "Assigning IP addresses"
+        },
+        {
+          "fr": "Signer des certificats liant une clé publique à une identité",
+          "en": "Signing certificates binding a public key to an identity"
+        },
+        {
+          "fr": "Chiffrer les e-mails à la place de l'expéditeur",
+          "en": "Encrypting emails on the sender's behalf"
+        },
+        {
+          "fr": "Stocker les mots de passe des utilisateurs",
+          "en": "Storing users' passwords"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "La CA atteste par sa signature qu'une clé publique appartient bien au titulaire, ce qui fonde la confiance dans HTTPS.",
+        "en": "The CA attests with its signature that a public key belongs to the holder, which underpins trust in HTTPS."
+      }
+    },
+    {
+      "code": "CRY-013",
+      "difficulty": "hard",
+      "tags": [
+        "aes",
+        "ecb",
+        "modes"
+      ],
+      "text": {
+        "fr": "Quelle faiblesse présente le mode ECB d'un chiffrement par blocs ?",
+        "en": "What weakness does the ECB mode of a block cipher have?"
+      },
+      "options": [
+        {
+          "fr": "Il nécessite une clé publique",
+          "en": "It requires a public key"
+        },
+        {
+          "fr": "Il ne peut chiffrer que des textes courts",
+          "en": "It can only encrypt short texts"
+        },
+        {
+          "fr": "Deux blocs en clair identiques donnent deux blocs chiffrés identiques",
+          "en": "Identical plaintext blocks give identical ciphertext blocks"
+        },
+        {
+          "fr": "Il est plus lent que tous les autres modes",
+          "en": "It is slower than all other modes"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "ECB révèle la structure des données (l'image d'un pingouin reste reconnaissable). On préfère CBC, CTR ou GCM avec un vecteur d'initialisation.",
+        "en": "ECB leaks data structure (the famous penguin image stays recognizable). CBC, CTR or GCM with an initialization vector are preferred."
+      }
+    },
+    {
+      "code": "CRY-014",
+      "difficulty": "easy",
+      "tags": [
+        "caesar",
+        "classical"
+      ],
+      "text": {
+        "fr": "Avec un chiffrement de César de décalage 3, que devient « MAROC » ?",
+        "en": "With a Caesar cipher using shift 3, what does \"MAROC\" become?"
+      },
+      "options": [
+        {
+          "fr": "OCTQE",
+          "en": "OCTQE"
+        },
+        {
+          "fr": "JXOLZ",
+          "en": "JXOLZ"
+        },
+        {
+          "fr": "NBSPD",
+          "en": "NBSPD"
+        },
+        {
+          "fr": "PDURF",
+          "en": "PDURF"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Chaque lettre avance de 3 positions : M→P, A→D, R→U, O→R, C→F. PDURF.",
+        "en": "Each letter moves forward 3 positions: M→P, A→D, R→U, O→R, C→F. PDURF."
+      }
+    },
+    {
+      "code": "CRY-015",
+      "difficulty": "hard",
+      "tags": [
+        "rsa",
+        "factoring"
+      ],
+      "text": {
+        "fr": "Sur quelle difficulté mathématique repose principalement la sécurité de RSA ?",
+        "en": "On which mathematical difficulty does RSA's security mainly rely?"
+      },
+      "options": [
+        {
+          "fr": "La factorisation d'un grand entier produit de deux nombres premiers",
+          "en": "Factoring a large integer that is a product of two primes"
+        },
+        {
+          "fr": "Le calcul d'une somme de deux nombres",
+          "en": "Computing the sum of two numbers"
+        },
+        {
+          "fr": "Le tri d'une grande liste",
+          "en": "Sorting a large list"
+        },
+        {
+          "fr": "La conversion d'un texte en binaire",
+          "en": "Converting text to binary"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Multiplier deux grands nombres premiers est facile, mais retrouver les facteurs du produit est considéré comme impraticable pour des tailles suffisantes.",
+        "en": "Multiplying two large primes is easy, but recovering the factors of the product is considered infeasible for sufficient sizes."
+      }
+    }
+  ]
+}

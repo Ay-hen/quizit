@@ -1,0 +1,1293 @@
+{
+  "category": "dev",
+  "subcategory": "javascript-typescript",
+  "questions": [
+    {
+      "code": "JS-001",
+      "difficulty": "easy",
+      "tags": [
+        "javascript",
+        "basics",
+        "browsers"
+      ],
+      "text": {
+        "fr": "Quel langage permet d'ajouter de l'interactivité à une page web directement dans le navigateur ?",
+        "en": "Which language lets you add interactivity to a web page directly in the browser?"
+      },
+      "options": [
+        {
+          "fr": "CSS",
+          "en": "CSS"
+        },
+        {
+          "fr": "SQL",
+          "en": "SQL"
+        },
+        {
+          "fr": "HTML",
+          "en": "HTML"
+        },
+        {
+          "fr": "JavaScript",
+          "en": "JavaScript"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "JavaScript s'exécute dans le navigateur et réagit aux actions de l'utilisateur (clics, saisie). HTML décrit la structure de la page, CSS son apparence, et SQL sert à interroger des bases de données.",
+        "en": "JavaScript runs in the browser and reacts to user actions (clicks, typing). HTML describes the structure of the page, CSS its appearance, and SQL is used to query databases."
+      }
+    },
+    {
+      "code": "JS-002",
+      "difficulty": "easy",
+      "tags": [
+        "javascript",
+        "variables",
+        "let-const"
+      ],
+      "text": {
+        "fr": "Quelle est la différence principale entre `let` et `const` en JavaScript ?",
+        "en": "What is the main difference between `let` and `const` in JavaScript?"
+      },
+      "options": [
+        {
+          "fr": "`const` interdit de réaffecter la variable, alors que `let` l'autorise",
+          "en": "`const` forbids reassigning the variable, whereas `let` allows it"
+        },
+        {
+          "fr": "`let` interdit de réaffecter la variable, alors que `const` l'autorise",
+          "en": "`let` forbids reassigning the variable, whereas `const` allows it"
+        },
+        {
+          "fr": "`let` est réservé aux fonctions, alors que `const` est réservé aux boucles",
+          "en": "`let` is reserved for functions, whereas `const` is reserved for loops"
+        },
+        {
+          "fr": "`const` ne fonctionne qu'avec des nombres, alors que `let` accepte tous les types",
+          "en": "`const` only works with numbers, whereas `let` accepts all types"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Une variable déclarée avec `const` ne peut plus être réaffectée après son initialisation, ce qui évite les modifications accidentelles. `let` permet de changer la valeur. Les deux ont une portée de bloc.",
+        "en": "A variable declared with `const` cannot be reassigned after its initialization, which prevents accidental changes. `let` allows the value to change. Both have block scope."
+      }
+    },
+    {
+      "code": "JS-005",
+      "difficulty": "easy",
+      "tags": [
+        "javascript",
+        "dom",
+        "browsers"
+      ],
+      "text": {
+        "fr": "Que représente le DOM dans un navigateur ?",
+        "en": "What does the DOM represent in a browser?"
+      },
+      "options": [
+        {
+          "fr": "Un format de fichier servant à compresser les images d'une page web",
+          "en": "A file format used to compress the images of a web page"
+        },
+        {
+          "fr": "Une représentation en arbre de la page HTML que JavaScript peut lire et modifier",
+          "en": "A tree representation of the HTML page that JavaScript can read and modify"
+        },
+        {
+          "fr": "Une base de données intégrée au navigateur pour stocker les cookies du site",
+          "en": "A database built into the browser to store the site's cookies"
+        },
+        {
+          "fr": "Un langage de style qui décrit les couleurs et les polices de la page",
+          "en": "A style language that describes the colours and fonts of the page"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Le navigateur transforme le HTML en un arbre d'objets (le Document Object Model). Le code JavaScript s'en sert pour trouver un élément, changer son texte ou réagir à un événement.",
+        "en": "The browser turns the HTML into a tree of objects (the Document Object Model). JavaScript code uses it to find an element, change its text or react to an event."
+      }
+    },
+    {
+      "code": "JS-006",
+      "difficulty": "easy",
+      "tags": [
+        "javascript",
+        "operators",
+        "equality"
+      ],
+      "text": {
+        "fr": "Quelle est la différence entre `===` et `==` en JavaScript ?",
+        "en": "What is the difference between `===` and `==` in JavaScript?"
+      },
+      "options": [
+        {
+          "fr": "`==` compare la valeur et le type sans conversion, alors que `===` convertit les types avant de comparer",
+          "en": "`==` compares value and type without conversion, whereas `===` converts the types before comparing"
+        },
+        {
+          "fr": "`===` n'existe que dans les anciennes versions du langage et n'est plus utilisé",
+          "en": "`===` only exists in old versions of the language and is no longer used"
+        },
+        {
+          "fr": "`===` compare la valeur et le type sans conversion, alors que `==` convertit les types avant de comparer",
+          "en": "`===` compares value and type without conversion, whereas `==` converts the types before comparing"
+        },
+        {
+          "fr": "Les deux opérateurs sont strictement identiques dans tous les cas possibles",
+          "en": "The two operators are strictly identical in every possible case"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "`==` applique des conversions implicites : `0 == \"0\"` est vrai. `===` exige le même type et la même valeur : `0 === \"0\"` est faux. On recommande `===` pour éviter les surprises.",
+        "en": "`==` applies implicit conversions: `0 == \"0\"` is true. `===` requires the same type and the same value: `0 === \"0\"` is false. `===` is recommended to avoid surprises."
+      }
+    },
+    {
+      "code": "JS-007",
+      "difficulty": "medium",
+      "tags": [
+        "javascript",
+        "json",
+        "serialization"
+      ],
+      "text": {
+        "fr": "Que fait `JSON.stringify(obj)` ?",
+        "en": "What does `JSON.stringify(obj)` do?"
+      },
+      "options": [
+        {
+          "fr": "Il trie les propriétés de l'objet par ordre alphabétique des noms",
+          "en": "It sorts the properties of the object by alphabetical order of names"
+        },
+        {
+          "fr": "Il convertit une chaîne JSON en objet JavaScript utilisable dans le programme",
+          "en": "It converts a JSON string into a JavaScript object usable in the program"
+        },
+        {
+          "fr": "Il convertit un objet JavaScript en chaîne de caractères au format JSON",
+          "en": "It converts a JavaScript object into a string in JSON format"
+        },
+        {
+          "fr": "Il supprime toutes les propriétés de l'objet de la mémoire du navigateur",
+          "en": "It removes all the properties of the object from the browser's memory"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "`stringify` sérialise un objet en texte JSON, pratique pour l'envoyer à un serveur ou le stocker. L'opération inverse, de la chaîne vers l'objet, est faite par `JSON.parse`.",
+        "en": "`stringify` serializes an object into JSON text, handy to send it to a server or store it. The reverse operation, from string to object, is done by `JSON.parse`."
+      }
+    },
+    {
+      "code": "JS-008",
+      "difficulty": "medium",
+      "tags": [
+        "javascript",
+        "promises",
+        "asynchronous"
+      ],
+      "text": {
+        "fr": "Dans quels états une promesse (`Promise`) peut-elle se trouver ?",
+        "en": "In which states can a promise (`Promise`) be?"
+      },
+      "options": [
+        {
+          "fr": "Locale (local), globale (global) ou partagée (shared)",
+          "en": "Local, global or shared"
+        },
+        {
+          "fr": "Démarrée (started), terminée (finished) ou annulée (cancelled)",
+          "en": "Started, finished or cancelled"
+        },
+        {
+          "fr": "Synchrone (sync), asynchrone (async) ou différée (deferred)",
+          "en": "Synchronous, asynchronous or deferred"
+        },
+        {
+          "fr": "En attente (pending), tenue (fulfilled) ou rejetée (rejected)",
+          "en": "Pending, fulfilled or rejected"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Une promesse est d'abord en attente, puis elle se règle une seule fois : tenue avec une valeur, ou rejetée avec une erreur. Un état réglé ne change plus ensuite.",
+        "en": "A promise is first pending, then it settles exactly once: fulfilled with a value, or rejected with an error. A settled state does not change afterwards."
+      }
+    },
+    {
+      "code": "JS-009",
+      "difficulty": "medium",
+      "tags": [
+        "javascript",
+        "async-await",
+        "promises"
+      ],
+      "text": {
+        "fr": "Que renvoie toujours une fonction déclarée avec le mot-clé `async` ?",
+        "en": "What does a function declared with the `async` keyword always return?"
+      },
+      "options": [
+        {
+          "fr": "Une promesse (`Promise`), même si la fonction renvoie une valeur ordinaire",
+          "en": "A promise (`Promise`), even if the function returns an ordinary value"
+        },
+        {
+          "fr": "Un tableau contenant tous les résultats de ses appels asynchrones internes",
+          "en": "An array holding all the results of its internal asynchronous calls"
+        },
+        {
+          "fr": "Toujours `undefined`, car la fonction s'exécute en arrière-plan sans résultat",
+          "en": "Always `undefined`, since the function runs in the background with no result"
+        },
+        {
+          "fr": "Toujours la valeur brute renvoyée par l'instruction return de la fonction",
+          "en": "Always the raw value returned by the function's return statement"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Une fonction `async` enveloppe automatiquement son résultat dans une promesse, ce qui permet d'utiliser `await` pour attendre sa résolution. `await` ne peut s'utiliser que dans une telle fonction (ou au niveau d'un module).",
+        "en": "An `async` function automatically wraps its result in a promise, which lets you use `await` to wait for its resolution. `await` can only be used inside such a function (or at module level)."
+      }
+    },
+    {
+      "code": "JS-010",
+      "difficulty": "medium",
+      "tags": [
+        "typescript",
+        "basics"
+      ],
+      "text": {
+        "fr": "Qu'est-ce que TypeScript ?",
+        "en": "What is TypeScript?"
+      },
+      "options": [
+        {
+          "fr": "Un framework qui remplace complètement JavaScript dans le navigateur sans compilation",
+          "en": "A framework that completely replaces JavaScript in the browser without compilation"
+        },
+        {
+          "fr": "Un sur-ensemble de JavaScript qui ajoute un typage statique et se compile en JavaScript",
+          "en": "A superset of JavaScript that adds static typing and compiles to JavaScript"
+        },
+        {
+          "fr": "Une bibliothèque CSS qui ajoute des types aux feuilles de style de la page",
+          "en": "A CSS library that adds types to the page's style sheets"
+        },
+        {
+          "fr": "Une base de données orientée documents utilisée avec Node.js côté serveur",
+          "en": "A document-oriented database used with Node.js on the server side"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "TypeScript vérifie les types à la compilation et produit du JavaScript standard que les navigateurs comprennent. Tout code JavaScript valide est aussi du TypeScript valide.",
+        "en": "TypeScript checks types at compile time and produces standard JavaScript that browsers understand. Any valid JavaScript code is also valid TypeScript."
+      }
+    },
+    {
+      "code": "JS-011",
+      "difficulty": "medium",
+      "tags": [
+        "typescript",
+        "types",
+        "unknown",
+        "any"
+      ],
+      "text": {
+        "fr": "Quelle est la différence entre les types `unknown` et `any` en TypeScript ?",
+        "en": "What is the difference between the `unknown` and `any` types in TypeScript?"
+      },
+      "options": [
+        {
+          "fr": "`any` oblige à vérifier le type avant usage, alors que `unknown` désactive la vérification de type",
+          "en": "`any` forces you to check the type before use, whereas `unknown` turns type checking off"
+        },
+        {
+          "fr": "`unknown` oblige à vérifier le type avant usage, alors que `any` désactive la vérification de type",
+          "en": "`unknown` forces you to check the type before use, whereas `any` turns type checking off"
+        },
+        {
+          "fr": "Les deux sont des synonymes exacts qui ne diffèrent que par leur nom",
+          "en": "The two are exact synonyms that only differ in name"
+        },
+        {
+          "fr": "`unknown` n'accepte que des nombres, alors que `any` accepte uniquement des chaînes",
+          "en": "`unknown` only accepts numbers, whereas `any` only accepts strings"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Une valeur `unknown` peut recevoir n'importe quoi, mais on doit la tester (par exemple avec `typeof`) avant de l'utiliser. `any` laisse tout passer sans contrôle et fait perdre l'intérêt de TypeScript.",
+        "en": "An `unknown` value can receive anything, but it must be tested (for example with `typeof`) before being used. `any` lets everything through without checks and defeats the purpose of TypeScript."
+      }
+    },
+    {
+      "code": "JS-012",
+      "difficulty": "medium",
+      "tags": [
+        "typescript",
+        "interfaces"
+      ],
+      "text": {
+        "fr": "À quoi sert une `interface` en TypeScript ?",
+        "en": "What is an `interface` used for in TypeScript?"
+      },
+      "options": [
+        {
+          "fr": "À connecter l'application à une base de données relationnelle distante",
+          "en": "To connect the application to a remote relational database"
+        },
+        {
+          "fr": "À créer une interface graphique avec des boutons et des fenêtres pour l'utilisateur",
+          "en": "To create a graphical interface with buttons and windows for the user"
+        },
+        {
+          "fr": "À exécuter du code JavaScript plus rapidement qu'avec un compilateur classique",
+          "en": "To run JavaScript code faster than with a classic compiler"
+        },
+        {
+          "fr": "À décrire la forme d'un objet (noms et types des propriétés), vérifiée à la compilation",
+          "en": "To describe the shape of an object (names and types of properties), checked at compile time"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Une interface est un contrat de typage : elle liste les propriétés attendues et leurs types. Elle disparaît à la compilation et n'existe pas dans le JavaScript produit.",
+        "en": "An interface is a typing contract: it lists the expected properties and their types. It disappears at compilation and does not exist in the JavaScript produced."
+      }
+    },
+    {
+      "code": "JS-013",
+      "difficulty": "medium",
+      "tags": [
+        "typescript",
+        "interfaces",
+        "optional-properties"
+      ],
+      "text": {
+        "fr": "Que signifie `age?: number` dans une interface TypeScript ?",
+        "en": "What does `age?: number` mean in a TypeScript interface?"
+      },
+      "options": [
+        {
+          "fr": "La propriété `age` est facultative : elle peut être absente de l'objet",
+          "en": "The `age` property is optional: it may be absent from the object"
+        },
+        {
+          "fr": "La propriété `age` peut contenir n'importe quel type de valeur sans vérification",
+          "en": "The `age` property can hold any type of value without checking"
+        },
+        {
+          "fr": "La propriété `age` est obligatoire et doit toujours contenir un nombre positif",
+          "en": "The `age` property is mandatory and must always contain a positive number"
+        },
+        {
+          "fr": "La propriété `age` est en lecture seule et ne peut pas être modifiée après création",
+          "en": "The `age` property is read-only and cannot be modified after creation"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Le point d'interrogation rend la propriété optionnelle : son type est alors `number | undefined`. Il faut donc gérer le cas où elle est absente avant de l'utiliser.",
+        "en": "The question mark makes the property optional: its type is then `number | undefined`. The case where it is missing must therefore be handled before using it."
+      }
+    },
+    {
+      "code": "JS-014",
+      "difficulty": "medium",
+      "tags": [
+        "javascript",
+        "tooling",
+        "npm"
+      ],
+      "text": {
+        "fr": "À quoi sert npm dans un projet JavaScript ?",
+        "en": "What is npm used for in a JavaScript project?"
+      },
+      "options": [
+        {
+          "fr": "À compiler le code JavaScript en code machine pour le système d'exploitation",
+          "en": "To compile JavaScript code into machine code for the operating system"
+        },
+        {
+          "fr": "À héberger les pages d'un site sur un serveur public accessible à tous",
+          "en": "To host a site's pages on a public server accessible to everyone"
+        },
+        {
+          "fr": "À installer et gérer les paquets (bibliothèques) dont le projet dépend",
+          "en": "To install and manage the packages (libraries) the project depends on"
+        },
+        {
+          "fr": "À corriger automatiquement les erreurs de syntaxe dans les fichiers HTML",
+          "en": "To automatically fix syntax errors in HTML files"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "npm (Node Package Manager) télécharge les bibliothèques déclarées dans `package.json` et gère leurs versions, par exemple avec `npm install`. Il ne compile ni n'héberge le projet.",
+        "en": "npm (Node Package Manager) downloads the libraries declared in `package.json` and manages their versions, for example with `npm install`. It neither compiles nor hosts the project."
+      }
+    },
+    {
+      "code": "JS-003",
+      "difficulty": "easy",
+      "tags": [
+        "javascript",
+        "variables",
+        "const",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code JavaScript suivant ? `const o = { a: 1 };\no.a = 2;\nconsole.log(o.a);`",
+        "en": "What does the following JavaScript code print? `const o = { a: 1 };\no.a = 2;\nconsole.log(o.a);`"
+      },
+      "options": [
+        {
+          "fr": "undefined",
+          "en": "undefined"
+        },
+        {
+          "fr": "2",
+          "en": "2"
+        },
+        {
+          "fr": "TypeError",
+          "en": "TypeError"
+        },
+        {
+          "fr": "1",
+          "en": "1"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "`const` empêche de réaffecter la variable `o`, pas de modifier le contenu de l'objet qu'elle référence. Changer la propriété `a` est donc permis, et l'affichage donne 2. Écrire `o = {}` aurait provoqué une `TypeError`.",
+        "en": "`const` prevents reassigning the variable `o`, not modifying the content of the object it references. Changing the property `a` is therefore allowed, and the output is 2. Writing `o = {}` would have caused a `TypeError`."
+      }
+    },
+    {
+      "code": "JS-004",
+      "difficulty": "easy",
+      "tags": [
+        "javascript",
+        "types",
+        "typeof",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code JavaScript suivant ? `console.log(typeof \"abc\");`",
+        "en": "What does the following JavaScript code print? `console.log(typeof \"abc\");`"
+      },
+      "options": [
+        {
+          "fr": "text",
+          "en": "text"
+        },
+        {
+          "fr": "char",
+          "en": "char"
+        },
+        {
+          "fr": "string",
+          "en": "string"
+        },
+        {
+          "fr": "object",
+          "en": "object"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "L'opérateur `typeof` renvoie le nom du type sous forme de chaîne : une valeur textuelle a pour type `string`. JavaScript n'a pas de type `char` séparé.",
+        "en": "The `typeof` operator returns the name of the type as a string: a text value has the type `string`. JavaScript has no separate `char` type."
+      }
+    },
+    {
+      "code": "JS-015",
+      "difficulty": "medium",
+      "tags": [
+        "javascript",
+        "types",
+        "null",
+        "typeof",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code JavaScript suivant ? `console.log(typeof null);`",
+        "en": "What does the following JavaScript code print? `console.log(typeof null);`"
+      },
+      "options": [
+        {
+          "fr": "object",
+          "en": "object"
+        },
+        {
+          "fr": "null",
+          "en": "null"
+        },
+        {
+          "fr": "undefined",
+          "en": "undefined"
+        },
+        {
+          "fr": "number",
+          "en": "number"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "`typeof null` renvoie « object » : c'est une anomalie historique du langage, conservée pour la compatibilité. Pour tester `null`, on utilise `valeur === null`.",
+        "en": "`typeof null` returns \"object\": it is a historical quirk of the language, kept for compatibility. To test for `null`, use `value === null`."
+      }
+    },
+    {
+      "code": "JS-016",
+      "difficulty": "medium",
+      "tags": [
+        "javascript",
+        "coercion",
+        "operators",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code JavaScript suivant ? `console.log(\"5\" + 3);`",
+        "en": "What does the following JavaScript code print? `console.log(\"5\" + 3);`"
+      },
+      "options": [
+        {
+          "fr": "NaN",
+          "en": "NaN"
+        },
+        {
+          "fr": "TypeError",
+          "en": "TypeError"
+        },
+        {
+          "fr": "8",
+          "en": "8"
+        },
+        {
+          "fr": "53",
+          "en": "53"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Avec l'opérateur `+`, si l'un des opérandes est une chaîne, l'autre est converti en chaîne et on concatène : \"5\" + 3 donne \"53\". JavaScript ne lève pas d'erreur ici.",
+        "en": "With the `+` operator, if one operand is a string, the other is converted to a string and they are concatenated: \"5\" + 3 gives \"53\". JavaScript does not raise an error here."
+      }
+    },
+    {
+      "code": "JS-017",
+      "difficulty": "medium",
+      "tags": [
+        "javascript",
+        "coercion",
+        "operators",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code JavaScript suivant ? `console.log(\"5\" - 3);`",
+        "en": "What does the following JavaScript code print? `console.log(\"5\" - 3);`"
+      },
+      "options": [
+        {
+          "fr": "2",
+          "en": "2"
+        },
+        {
+          "fr": "NaN",
+          "en": "NaN"
+        },
+        {
+          "fr": "53",
+          "en": "53"
+        },
+        {
+          "fr": "TypeError",
+          "en": "TypeError"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "L'opérateur `-` n'existe que pour les nombres : la chaîne \"5\" est donc convertie en nombre 5, et 5 - 3 donne 2. Le même mélange avec `+` concatènerait au contraire.",
+        "en": "The `-` operator only exists for numbers: the string \"5\" is therefore converted to the number 5, and 5 - 3 gives 2. The same mix with `+` would concatenate instead."
+      }
+    },
+    {
+      "code": "JS-018",
+      "difficulty": "medium",
+      "tags": [
+        "javascript",
+        "coercion",
+        "operators",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code JavaScript suivant ? `console.log(1 + \"2\" + 3);`",
+        "en": "What does the following JavaScript code print? `console.log(1 + \"2\" + 3);`"
+      },
+      "options": [
+        {
+          "fr": "15",
+          "en": "15"
+        },
+        {
+          "fr": "NaN",
+          "en": "NaN"
+        },
+        {
+          "fr": "123",
+          "en": "123"
+        },
+        {
+          "fr": "6",
+          "en": "6"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "L'évaluation va de gauche à droite : 1 + \"2\" donne la chaîne \"12\", puis \"12\" + 3 donne \"123\". Dès qu'une chaîne intervient, les additions suivantes concatènent.",
+        "en": "Evaluation goes from left to right: 1 + \"2\" gives the string \"12\", then \"12\" + 3 gives \"123\". As soon as a string is involved, the following additions concatenate."
+      }
+    },
+    {
+      "code": "JS-019",
+      "difficulty": "medium",
+      "tags": [
+        "javascript",
+        "numbers",
+        "nan",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code JavaScript suivant ? `console.log(NaN === NaN);`",
+        "en": "What does the following JavaScript code print? `console.log(NaN === NaN);`"
+      },
+      "options": [
+        {
+          "fr": "NaN",
+          "en": "NaN"
+        },
+        {
+          "fr": "true",
+          "en": "true"
+        },
+        {
+          "fr": "undefined",
+          "en": "undefined"
+        },
+        {
+          "fr": "false",
+          "en": "false"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "`NaN` (Not a Number) est la seule valeur qui n'est pas égale à elle-même : `NaN === NaN` est faux. Pour le tester, on utilise `Number.isNaN(valeur)`.",
+        "en": "`NaN` (Not a Number) is the only value that is not equal to itself: `NaN === NaN` is false. To test for it, use `Number.isNaN(value)`."
+      }
+    },
+    {
+      "code": "JS-020",
+      "difficulty": "medium",
+      "tags": [
+        "javascript",
+        "numbers",
+        "parsing",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code JavaScript suivant ? `console.log(parseInt(\"42px\"));`",
+        "en": "What does the following JavaScript code print? `console.log(parseInt(\"42px\"));`"
+      },
+      "options": [
+        {
+          "fr": "NaN",
+          "en": "NaN"
+        },
+        {
+          "fr": "42",
+          "en": "42"
+        },
+        {
+          "fr": "0",
+          "en": "0"
+        },
+        {
+          "fr": "42px",
+          "en": "42px"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "`parseInt` lit les chiffres au début de la chaîne et s'arrête au premier caractère invalide : « 42px » donne 42. `Number(\"42px\")`, plus strict, donnerait `NaN`.",
+        "en": "`parseInt` reads the digits at the start of the string and stops at the first invalid character: \"42px\" gives 42. `Number(\"42px\")`, stricter, would give `NaN`."
+      }
+    },
+    {
+      "code": "JS-021",
+      "difficulty": "medium",
+      "tags": [
+        "javascript",
+        "arrays",
+        "map",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code JavaScript suivant ? `console.log(JSON.stringify([1, 2, 3].map(x => x * 2)));`",
+        "en": "What does the following JavaScript code print? `console.log(JSON.stringify([1, 2, 3].map(x => x * 2)));`"
+      },
+      "options": [
+        {
+          "fr": "[1,2,3]",
+          "en": "[1,2,3]"
+        },
+        {
+          "fr": "[1,4,9]",
+          "en": "[1,4,9]"
+        },
+        {
+          "fr": "[2,4,6]",
+          "en": "[2,4,6]"
+        },
+        {
+          "fr": "[2,4]",
+          "en": "[2,4]"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "`map` applique la fonction à chaque élément et renvoie un nouveau tableau de même taille, ici les valeurs doublées. Le tableau d'origine n'est pas modifié.",
+        "en": "`map` applies the function to each element and returns a new array of the same size, here the doubled values. The original array is not modified."
+      }
+    },
+    {
+      "code": "JS-022",
+      "difficulty": "medium",
+      "tags": [
+        "javascript",
+        "arrays",
+        "filter",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code JavaScript suivant ? `console.log(JSON.stringify([1, 2, 3, 4].filter(x => x % 2 === 0)));`",
+        "en": "What does the following JavaScript code print? `console.log(JSON.stringify([1, 2, 3, 4].filter(x => x % 2 === 0)));`"
+      },
+      "options": [
+        {
+          "fr": "[4]",
+          "en": "[4]"
+        },
+        {
+          "fr": "[2,4]",
+          "en": "[2,4]"
+        },
+        {
+          "fr": "[1,2,3,4]",
+          "en": "[1,2,3,4]"
+        },
+        {
+          "fr": "[1,3]",
+          "en": "[1,3]"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "`filter` conserve les éléments pour lesquels la fonction renvoie vrai : ici les nombres dont le reste de la division par 2 est nul, soit 2 et 4. Le tableau résultat peut être plus court que l'original.",
+        "en": "`filter` keeps the elements for which the function returns true: here the numbers whose remainder when divided by 2 is zero, that is 2 and 4. The resulting array may be shorter than the original."
+      }
+    },
+    {
+      "code": "JS-023",
+      "difficulty": "medium",
+      "tags": [
+        "javascript",
+        "arrays",
+        "reduce",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code JavaScript suivant ? `console.log([1, 2, 3, 4].reduce((a, b) => a + b, 0));`",
+        "en": "What does the following JavaScript code print? `console.log([1, 2, 3, 4].reduce((a, b) => a + b, 0));`"
+      },
+      "options": [
+        {
+          "fr": "4",
+          "en": "4"
+        },
+        {
+          "fr": "0",
+          "en": "0"
+        },
+        {
+          "fr": "24",
+          "en": "24"
+        },
+        {
+          "fr": "10",
+          "en": "10"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "`reduce` combine les éléments un par un avec un accumulateur qui démarre à 0 : 0 + 1 + 2 + 3 + 4 = 10. Avec une multiplication et un départ à 1, on obtiendrait 24.",
+        "en": "`reduce` combines the elements one by one with an accumulator that starts at 0: 0 + 1 + 2 + 3 + 4 = 10. With a multiplication and a start at 1, you would get 24."
+      }
+    },
+    {
+      "code": "JS-024",
+      "difficulty": "medium",
+      "tags": [
+        "javascript",
+        "hoisting",
+        "var",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code JavaScript suivant ? `console.log(x);\nvar x = 5;`",
+        "en": "What does the following JavaScript code print? `console.log(x);\nvar x = 5;`"
+      },
+      "options": [
+        {
+          "fr": "undefined",
+          "en": "undefined"
+        },
+        {
+          "fr": "5",
+          "en": "5"
+        },
+        {
+          "fr": "null",
+          "en": "null"
+        },
+        {
+          "fr": "ReferenceError",
+          "en": "ReferenceError"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "La déclaration `var x` est remontée (hoisting) en haut de la portée et initialisée à `undefined`, mais l'affectation de 5 n'a lieu qu'ensuite. Au moment de l'affichage, `x` vaut donc `undefined`.",
+        "en": "The declaration `var x` is hoisted to the top of the scope and initialized to `undefined`, but the assignment of 5 only happens afterwards. At the time of printing, `x` is therefore `undefined`."
+      }
+    },
+    {
+      "code": "JS-025",
+      "difficulty": "hard",
+      "tags": [
+        "javascript",
+        "hoisting",
+        "let",
+        "temporal-dead-zone",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Que provoque l'exécution du code JavaScript suivant ? `console.log(y);\nlet y = 5;`",
+        "en": "What does running the following JavaScript code cause? `console.log(y);\nlet y = 5;`"
+      },
+      "options": [
+        {
+          "fr": "5",
+          "en": "5"
+        },
+        {
+          "fr": "TypeError",
+          "en": "TypeError"
+        },
+        {
+          "fr": "ReferenceError",
+          "en": "ReferenceError"
+        },
+        {
+          "fr": "undefined",
+          "en": "undefined"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Une variable `let` est bien déclarée dès le début du bloc mais reste inaccessible jusqu'à sa ligne de déclaration : c'est la zone morte temporelle. L'accès provoque une `ReferenceError`, contrairement à `var`.",
+        "en": "A `let` variable is indeed declared from the start of the block but stays inaccessible until its declaration line: this is the temporal dead zone. Access causes a `ReferenceError`, unlike `var`."
+      }
+    },
+    {
+      "code": "JS-026",
+      "difficulty": "medium",
+      "tags": [
+        "javascript",
+        "closures",
+        "functions",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code JavaScript suivant ? `function make() {\n  let c = 0;\n  return () => ++c;\n}\nconst f = make();\nf();\nconsole.log(f());`",
+        "en": "What does the following JavaScript code print? `function make() {\n  let c = 0;\n  return () => ++c;\n}\nconst f = make();\nf();\nconsole.log(f());`"
+      },
+      "options": [
+        {
+          "fr": "2",
+          "en": "2"
+        },
+        {
+          "fr": "1",
+          "en": "1"
+        },
+        {
+          "fr": "undefined",
+          "en": "undefined"
+        },
+        {
+          "fr": "0",
+          "en": "0"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "La fonction renvoyée garde accès à la variable `c` de `make` : c'est une fermeture (closure). Chaque appel de `f` incrémente la même variable : le premier appel donne 1, le second 2.",
+        "en": "The returned function keeps access to the variable `c` of `make`: this is a closure. Each call of `f` increments the same variable: the first call gives 1, the second 2."
+      }
+    },
+    {
+      "code": "JS-027",
+      "difficulty": "hard",
+      "tags": [
+        "javascript",
+        "closures",
+        "var",
+        "loops",
+        "async",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code JavaScript suivant ? `const out = [];\nfor (var i = 0; i < 3; i++) {\n  setTimeout(() => {\n    out.push(i);\n    if (out.length === 3) console.log(out.join(\",\"));\n  }, 0);\n}`",
+        "en": "What does the following JavaScript code print? `const out = [];\nfor (var i = 0; i < 3; i++) {\n  setTimeout(() => {\n    out.push(i);\n    if (out.length === 3) console.log(out.join(\",\"));\n  }, 0);\n}`"
+      },
+      "options": [
+        {
+          "fr": "0,1,2",
+          "en": "0,1,2"
+        },
+        {
+          "fr": "3,3,3",
+          "en": "3,3,3"
+        },
+        {
+          "fr": "0,0,0",
+          "en": "0,0,0"
+        },
+        {
+          "fr": "1,2,3",
+          "en": "1,2,3"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Avec `var`, les trois fonctions partagent la même variable `i`. Les `setTimeout` ne s'exécutent qu'après la fin de la boucle, quand `i` vaut 3 : elles ajoutent toutes 3. Avec `let`, chaque tour aurait sa propre copie et on obtiendrait 0,1,2.",
+        "en": "With `var`, the three functions share the same variable `i`. The `setTimeout` callbacks only run after the loop has finished, when `i` is 3: they all add 3. With `let`, each iteration would have its own copy and you would get 0,1,2."
+      }
+    },
+    {
+      "code": "JS-028",
+      "difficulty": "hard",
+      "tags": [
+        "javascript",
+        "event-loop",
+        "promises",
+        "async",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code JavaScript suivant ? `const out = [];\nout.push(\"A\");\nsetTimeout(() => {\n  out.push(\"B\");\n  console.log(out.join(\"\"));\n}, 0);\nPromise.resolve().then(() => out.push(\"C\"));\nout.push(\"D\");`",
+        "en": "What does the following JavaScript code print? `const out = [];\nout.push(\"A\");\nsetTimeout(() => {\n  out.push(\"B\");\n  console.log(out.join(\"\"));\n}, 0);\nPromise.resolve().then(() => out.push(\"C\"));\nout.push(\"D\");`"
+      },
+      "options": [
+        {
+          "fr": "ACDB",
+          "en": "ACDB"
+        },
+        {
+          "fr": "ABCD",
+          "en": "ABCD"
+        },
+        {
+          "fr": "ADBC",
+          "en": "ADBC"
+        },
+        {
+          "fr": "ADCB",
+          "en": "ADCB"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Le code synchrone s'exécute d'abord (A et D). Ensuite la file des micro-tâches, qui contient le `then` de la promesse, passe avant la file des macro-tâches du `setTimeout` : C puis B. Le résultat est ADCB.",
+        "en": "Synchronous code runs first (A and D). Then the microtask queue, which holds the promise's `then`, runs before the macrotask queue of `setTimeout`: C then B. The result is ADCB."
+      }
+    },
+    {
+      "code": "JS-029",
+      "difficulty": "medium",
+      "tags": [
+        "javascript",
+        "spread",
+        "operators",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code JavaScript suivant ? `console.log(Math.max(...[3, 9, 4]));`",
+        "en": "What does the following JavaScript code print? `console.log(Math.max(...[3, 9, 4]));`"
+      },
+      "options": [
+        {
+          "fr": "4",
+          "en": "4"
+        },
+        {
+          "fr": "NaN",
+          "en": "NaN"
+        },
+        {
+          "fr": "9",
+          "en": "9"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "L'opérateur de décomposition `...` étale les éléments du tableau en arguments séparés : l'appel équivaut à `Math.max(3, 9, 4)`, qui renvoie 9. `Math.max` seul n'accepte pas directement un tableau.",
+        "en": "The spread operator `...` spreads the array elements into separate arguments: the call is equivalent to `Math.max(3, 9, 4)`, which returns 9. `Math.max` alone does not directly accept an array."
+      }
+    },
+    {
+      "code": "JS-030",
+      "difficulty": "medium",
+      "tags": [
+        "javascript",
+        "destructuring",
+        "arrays",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code JavaScript suivant ? `const [a, , b] = [1, 2, 3];\nconsole.log(a + b);`",
+        "en": "What does the following JavaScript code print? `const [a, , b] = [1, 2, 3];\nconsole.log(a + b);`"
+      },
+      "options": [
+        {
+          "fr": "4",
+          "en": "4"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "NaN",
+          "en": "NaN"
+        },
+        {
+          "fr": "6",
+          "en": "6"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "La déstructuration `[a, , b]` saute le deuxième élément grâce à la virgule vide : `a` vaut 1 et `b` vaut 3. Leur somme est 4, et la valeur 2 n'est jamais utilisée.",
+        "en": "The destructuring `[a, , b]` skips the second element thanks to the empty comma: `a` is 1 and `b` is 3. Their sum is 4, and the value 2 is never used."
+      }
+    },
+    {
+      "code": "JS-031",
+      "difficulty": "hard",
+      "tags": [
+        "javascript",
+        "arrays",
+        "sort",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code JavaScript suivant ? `console.log(JSON.stringify([10, 9, 1].sort()));`",
+        "en": "What does the following JavaScript code print? `console.log(JSON.stringify([10, 9, 1].sort()));`"
+      },
+      "options": [
+        {
+          "fr": "[10,9,1]",
+          "en": "[10,9,1]"
+        },
+        {
+          "fr": "[1,9,10]",
+          "en": "[1,9,10]"
+        },
+        {
+          "fr": "[9,10,1]",
+          "en": "[9,10,1]"
+        },
+        {
+          "fr": "[1,10,9]",
+          "en": "[1,10,9]"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Sans fonction de comparaison, `sort` convertit les éléments en chaînes et les trie par ordre alphabétique : « 1 » < « 10 » < « 9 ». Pour un tri numérique, il faut écrire `sort((a, b) => a - b)`.",
+        "en": "Without a comparison function, `sort` converts the elements to strings and sorts them alphabetically: \"1\" < \"10\" < \"9\". For a numeric sort, write `sort((a, b) => a - b)`."
+      }
+    },
+    {
+      "code": "JS-032",
+      "difficulty": "medium",
+      "tags": [
+        "javascript",
+        "strings",
+        "methods",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code JavaScript suivant ? `console.log(\"abc\".at(-1));`",
+        "en": "What does the following JavaScript code print? `console.log(\"abc\".at(-1));`"
+      },
+      "options": [
+        {
+          "fr": "a",
+          "en": "a"
+        },
+        {
+          "fr": "c",
+          "en": "c"
+        },
+        {
+          "fr": "b",
+          "en": "b"
+        },
+        {
+          "fr": "undefined",
+          "en": "undefined"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "La méthode `at` accepte les indices négatifs : `at(-1)` désigne le dernier caractère de la chaîne, ici « c ». Avec la notation `[-1]`, on obtiendrait `undefined`.",
+        "en": "The `at` method accepts negative indexes: `at(-1)` designates the last character of the string, here \"c\". With the `[-1]` notation, you would get `undefined`."
+      }
+    },
+    {
+      "code": "JS-033",
+      "difficulty": "medium",
+      "tags": [
+        "javascript",
+        "booleans",
+        "truthiness",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code JavaScript suivant ? `console.log(Boolean([]));`",
+        "en": "What does the following JavaScript code print? `console.log(Boolean([]));`"
+      },
+      "options": [
+        {
+          "fr": "false",
+          "en": "false"
+        },
+        {
+          "fr": "TypeError",
+          "en": "TypeError"
+        },
+        {
+          "fr": "undefined",
+          "en": "undefined"
+        },
+        {
+          "fr": "true",
+          "en": "true"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "En JavaScript, un tableau, même vide, est un objet et donc « vrai » lorsqu'on le convertit en booléen. Seuls 0, la chaîne vide, `null`, `undefined`, `NaN` et `false` sont faux.",
+        "en": "In JavaScript, an array, even an empty one, is an object and therefore \"truthy\" when converted to a Boolean. Only 0, the empty string, `null`, `undefined`, `NaN` and `false` are falsy."
+      }
+    },
+    {
+      "code": "JS-034",
+      "difficulty": "easy",
+      "tags": [
+        "javascript",
+        "types",
+        "typeof",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code JavaScript suivant ? `console.log(typeof undefined);`",
+        "en": "What does the following JavaScript code print? `console.log(typeof undefined);`"
+      },
+      "options": [
+        {
+          "fr": "string",
+          "en": "string"
+        },
+        {
+          "fr": "null",
+          "en": "null"
+        },
+        {
+          "fr": "undefined",
+          "en": "undefined"
+        },
+        {
+          "fr": "object",
+          "en": "object"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Une variable ou une valeur non définie a pour type `undefined`, et `typeof` renvoie ce nom sous forme de chaîne. Il ne faut pas le confondre avec `typeof null`, qui renvoie « object ».",
+        "en": "An undefined variable or value has the type `undefined`, and `typeof` returns that name as a string. It should not be confused with `typeof null`, which returns \"object\"."
+      }
+    },
+    {
+      "code": "JS-035",
+      "difficulty": "hard",
+      "tags": [
+        "javascript",
+        "objects",
+        "equality",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code JavaScript suivant ? `console.log({ a: 1 } === { a: 1 });`",
+        "en": "What does the following JavaScript code print? `console.log({ a: 1 } === { a: 1 });`"
+      },
+      "options": [
+        {
+          "fr": "true",
+          "en": "true"
+        },
+        {
+          "fr": "false",
+          "en": "false"
+        },
+        {
+          "fr": "TypeError",
+          "en": "TypeError"
+        },
+        {
+          "fr": "undefined",
+          "en": "undefined"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Les objets se comparent par référence : chaque littéral `{ a: 1 }` crée un objet distinct, donc `===` renvoie `false`, même si le contenu est identique. Il faut comparer les propriétés une à une ou sérialiser.",
+        "en": "Objects are compared by reference: each literal `{ a: 1 }` creates a distinct object, so `===` returns `false`, even though the content is identical. You must compare properties one by one or serialize."
+      }
+    }
+  ]
+}

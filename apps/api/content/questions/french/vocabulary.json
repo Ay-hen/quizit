@@ -1,0 +1,176 @@
+{
+  "category": "french",
+  "subcategory": "vocabulary",
+  "questions": [
+    {
+      "code": "FRV-001",
+      "difficulty": "easy",
+      "tags": [
+        "synonyme"
+      ],
+      "text": {
+        "fr": "Quel est un synonyme de « ardu » ?",
+        "en": "What is a synonym of \"ardu\"?"
+      },
+      "options": [
+        {
+          "fr": "rapide",
+          "en": "rapide"
+        },
+        {
+          "fr": "facile",
+          "en": "facile"
+        },
+        {
+          "fr": "difficile",
+          "en": "difficile"
+        },
+        {
+          "fr": "léger",
+          "en": "léger"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "« Ardu » qualifie ce qui demande beaucoup d'efforts : une tâche ardue est difficile.",
+        "en": "\"Ardu\" describes what requires much effort: an ardu task is difficult."
+      }
+    },
+    {
+      "code": "FRV-002",
+      "difficulty": "medium",
+      "tags": [
+        "antonyme"
+      ],
+      "text": {
+        "fr": "Quel est le contraire de « prolixe » ?",
+        "en": "What is the opposite of \"prolixe\"?"
+      },
+      "options": [
+        {
+          "fr": "bavard",
+          "en": "bavard"
+        },
+        {
+          "fr": "confus",
+          "en": "confus"
+        },
+        {
+          "fr": "long",
+          "en": "long"
+        },
+        {
+          "fr": "concis",
+          "en": "concis"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Un discours prolixe est trop long et verbeux ; son contraire est concis.",
+        "en": "A prolixe speech is too long and wordy; its opposite is concis (concise)."
+      }
+    },
+    {
+      "code": "FRV-003",
+      "difficulty": "medium",
+      "tags": [
+        "definition"
+      ],
+      "text": {
+        "fr": "Que signifie « éphémère » ?",
+        "en": "What does \"éphémère\" mean?"
+      },
+      "options": [
+        {
+          "fr": "de très courte durée",
+          "en": "of very short duration"
+        },
+        {
+          "fr": "très lourd",
+          "en": "very heavy"
+        },
+        {
+          "fr": "éternel",
+          "en": "eternal"
+        },
+        {
+          "fr": "très ancien",
+          "en": "very ancient"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Éphémère qualifie ce qui ne dure pas, comme un succès éphémère.",
+        "en": "Éphémère describes what does not last, like ephemeral success."
+      }
+    },
+    {
+      "code": "FRV-004",
+      "difficulty": "medium",
+      "tags": [
+        "synonyme"
+      ],
+      "text": {
+        "fr": "Quel est un synonyme d'« ajourner » ?",
+        "en": "What is a synonym of \"ajourner\"?"
+      },
+      "options": [
+        {
+          "fr": "annoncer",
+          "en": "annoncer"
+        },
+        {
+          "fr": "reporter",
+          "en": "reporter"
+        },
+        {
+          "fr": "annuler définitivement",
+          "en": "annuler définitivement"
+        },
+        {
+          "fr": "avancer",
+          "en": "avancer"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Ajourner une réunion, c'est la remettre à une date ultérieure.",
+        "en": "To ajourner a meeting is to postpone it to a later date."
+      }
+    },
+    {
+      "code": "FRV-005",
+      "difficulty": "hard",
+      "tags": [
+        "paronymes"
+      ],
+      "text": {
+        "fr": "Complétez : « Il est ___ connaître le règlement. »",
+        "en": "Complete: \"Il est ___ connaître le règlement.\""
+      },
+      "options": [
+        {
+          "fr": "sensé",
+          "en": "sensé"
+        },
+        {
+          "fr": "sensée",
+          "en": "sensée"
+        },
+        {
+          "fr": "censé",
+          "en": "censé"
+        },
+        {
+          "fr": "cencé",
+          "en": "cencé"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "« Censé » signifie « supposé » ; « sensé » signifie « qui a du bon sens ». Ces paronymes sont souvent confondus.",
+        "en": "\"Censé\" means \"supposed to\"; \"sensé\" means \"sensible\". These paronyms are often confused."
+      }
+    }
+  ]
+}

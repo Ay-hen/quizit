@@ -1,0 +1,1452 @@
+{
+  "category": "dev",
+  "subcategory": "programming-fundamentals",
+  "questions": [
+    {
+      "code": "PF-001",
+      "difficulty": "easy",
+      "tags": [
+        "programming",
+        "algorithms",
+        "basics"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'un algorithme ?",
+        "en": "What is an algorithm?"
+      },
+      "options": [
+        {
+          "fr": "Un programme déjà compilé",
+          "en": "An already compiled program"
+        },
+        {
+          "fr": "Un langage de programmation",
+          "en": "A programming language"
+        },
+        {
+          "fr": "Une suite finie d'instructions précises qui permet de résoudre un problème",
+          "en": "A finite sequence of precise instructions that solves a problem"
+        },
+        {
+          "fr": "Un composant matériel de l'ordinateur",
+          "en": "A hardware component of the computer"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Un algorithme décrit, étape par étape, comment passer des données d'entrée au résultat attendu. Il est indépendant du langage : on peut ensuite l'écrire en Python, en Java ou en pseudo-code.",
+        "en": "An algorithm describes, step by step, how to go from input data to the expected result. It is independent of the language: it can then be written in Python, Java or pseudo-code."
+      }
+    },
+    {
+      "code": "PF-002",
+      "difficulty": "easy",
+      "tags": [
+        "programming",
+        "compilers",
+        "interpreters"
+      ],
+      "text": {
+        "fr": "Quelle est la différence principale entre un compilateur et un interpréteur ?",
+        "en": "What is the main difference between a compiler and an interpreter?"
+      },
+      "options": [
+        {
+          "fr": "Le compilateur exécute le programme, l'interpréteur le traduit",
+          "en": "The compiler runs the program, the interpreter translates it"
+        },
+        {
+          "fr": "Le compilateur ne fonctionne qu'avec des programmes courts",
+          "en": "The compiler only works with short programs"
+        },
+        {
+          "fr": "Il n'y a aucune différence entre les deux",
+          "en": "There is no difference between the two"
+        },
+        {
+          "fr": "Le compilateur traduit tout le programme avant l'exécution, l'interpréteur l'exécute instruction par instruction",
+          "en": "The compiler translates the whole program before execution, the interpreter runs it instruction by instruction"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Un compilateur produit un fichier exécutable (ou du bytecode) à partir du code source entier, et les erreurs de syntaxe sont détectées avant l'exécution. Un interpréteur lit et exécute le code au fur et à mesure.",
+        "en": "A compiler produces an executable file (or bytecode) from the entire source code, and syntax errors are detected before execution. An interpreter reads and runs the code as it goes."
+      }
+    },
+    {
+      "code": "PF-003",
+      "difficulty": "easy",
+      "tags": [
+        "programming",
+        "variables",
+        "basics"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'une variable en programmation ?",
+        "en": "What is a variable in programming?"
+      },
+      "options": [
+        {
+          "fr": "Un fichier stocké sur le disque",
+          "en": "A file stored on the disk"
+        },
+        {
+          "fr": "Un emplacement mémoire nommé qui contient une valeur pouvant changer",
+          "en": "A named memory location holding a value that can change"
+        },
+        {
+          "fr": "Un message d'erreur du compilateur",
+          "en": "A compiler error message"
+        },
+        {
+          "fr": "Une instruction qui répète un traitement",
+          "en": "An instruction that repeats a task"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Une variable associe un nom à une zone de mémoire : on peut y lire la valeur et la modifier pendant l'exécution. Une constante, elle, ne change plus après son initialisation.",
+        "en": "A variable associates a name with an area of memory: its value can be read and changed during execution. A constant, on the other hand, no longer changes after initialization."
+      }
+    },
+    {
+      "code": "PF-004",
+      "difficulty": "easy",
+      "tags": [
+        "programming",
+        "data-types",
+        "booleans"
+      ],
+      "text": {
+        "fr": "Quel type de donnée ne peut prendre que deux valeurs, vrai ou faux ?",
+        "en": "Which data type can only take two values, true or false?"
+      },
+      "options": [
+        {
+          "fr": "Booléen",
+          "en": "Boolean"
+        },
+        {
+          "fr": "Caractère",
+          "en": "Character"
+        },
+        {
+          "fr": "Entier",
+          "en": "Integer"
+        },
+        {
+          "fr": "Réel",
+          "en": "Real number"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Le type booléen représente une valeur logique : vrai ou faux. Il résulte des comparaisons (`5 > 3`) et sert de condition aux tests et aux boucles.",
+        "en": "The Boolean type represents a logical value: true or false. It results from comparisons (`5 > 3`) and serves as the condition of tests and loops."
+      }
+    },
+    {
+      "code": "PF-005",
+      "difficulty": "easy",
+      "tags": [
+        "programming",
+        "operators",
+        "equality"
+      ],
+      "text": {
+        "fr": "Dans la plupart des langages (C, Java, Python), quel opérateur teste l'égalité de deux valeurs ?",
+        "en": "In most languages (C, Java, Python), which operator tests the equality of two values?"
+      },
+      "options": [
+        {
+          "fr": "`==`",
+          "en": "`==`"
+        },
+        {
+          "fr": "`=`",
+          "en": "`=`"
+        },
+        {
+          "fr": "`=>`",
+          "en": "`=>`"
+        },
+        {
+          "fr": "`!=`",
+          "en": "`!=`"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "`==` compare deux valeurs et donne un booléen. Le simple `=` est l'opérateur d'affectation, et `!=` teste au contraire la différence.",
+        "en": "`==` compares two values and gives a Boolean. The single `=` is the assignment operator, and `!=` tests for difference instead."
+      }
+    },
+    {
+      "code": "PF-006",
+      "difficulty": "easy",
+      "tags": [
+        "programming",
+        "control-flow",
+        "conditionals"
+      ],
+      "text": {
+        "fr": "Quelle structure permet d'exécuter un bloc d'instructions seulement si une condition est vraie ?",
+        "en": "Which structure runs a block of instructions only if a condition is true?"
+      },
+      "options": [
+        {
+          "fr": "La boucle `for`",
+          "en": "The `for` loop"
+        },
+        {
+          "fr": "La structure conditionnelle `if`",
+          "en": "The `if` conditional structure"
+        },
+        {
+          "fr": "La déclaration d'une fonction",
+          "en": "The declaration of a function"
+        },
+        {
+          "fr": "Le commentaire",
+          "en": "The comment"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "`if` évalue une condition et n'exécute son bloc que si elle est vraie ; `else` fournit l'alternative. Une boucle, au contraire, répète un bloc.",
+        "en": "`if` evaluates a condition and only runs its block if it is true; `else` provides the alternative. A loop, on the other hand, repeats a block."
+      }
+    },
+    {
+      "code": "PF-007",
+      "difficulty": "easy",
+      "tags": [
+        "programming",
+        "control-flow",
+        "loops"
+      ],
+      "text": {
+        "fr": "Quelle boucle s'exécute toujours au moins une fois, car sa condition est testée après le premier passage ?",
+        "en": "Which loop always runs at least once, because its condition is tested after the first pass?"
+      },
+      "options": [
+        {
+          "fr": "`if`",
+          "en": "`if`"
+        },
+        {
+          "fr": "`for`",
+          "en": "`for`"
+        },
+        {
+          "fr": "`do ... while`",
+          "en": "`do ... while`"
+        },
+        {
+          "fr": "`while`",
+          "en": "`while`"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Dans `do ... while`, le corps s'exécute d'abord et la condition est évaluée ensuite. Dans `while` et `for`, la condition est testée avant, donc le corps peut ne jamais s'exécuter.",
+        "en": "In `do ... while`, the body runs first and the condition is evaluated afterwards. In `while` and `for`, the condition is tested before, so the body may never run."
+      }
+    },
+    {
+      "code": "PF-008",
+      "difficulty": "easy",
+      "tags": [
+        "programming",
+        "functions",
+        "basics"
+      ],
+      "text": {
+        "fr": "À quoi sert une fonction ?",
+        "en": "What is a function used for?"
+      },
+      "options": [
+        {
+          "fr": "À stocker une valeur qui ne change jamais",
+          "en": "To store a value that never changes"
+        },
+        {
+          "fr": "À déclarer le type d'une variable",
+          "en": "To declare the type of a variable"
+        },
+        {
+          "fr": "À compiler le programme",
+          "en": "To compile the program"
+        },
+        {
+          "fr": "À regrouper des instructions réutilisables, pouvant recevoir des paramètres et renvoyer un résultat",
+          "en": "To group reusable instructions that can receive parameters and return a result"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Une fonction évite de répéter du code : on l'écrit une fois et on l'appelle autant de fois que nécessaire. Elle rend aussi le programme plus lisible et plus facile à tester.",
+        "en": "A function avoids repeating code: it is written once and called as many times as needed. It also makes the program more readable and easier to test."
+      }
+    },
+    {
+      "code": "PF-009",
+      "difficulty": "easy",
+      "tags": [
+        "programming",
+        "functions",
+        "parameters"
+      ],
+      "text": {
+        "fr": "Dans `def somme(a, b)` appelée par `somme(2, 3)`, comment nomme-t-on `a` et `b` d'une part, et 2 et 3 d'autre part ?",
+        "en": "In `def somme(a, b)` called with `somme(2, 3)`, what are `a` and `b` called on one side, and 2 and 3 on the other?"
+      },
+      "options": [
+        {
+          "fr": "`a` et `b` sont des arguments, 2 et 3 des paramètres",
+          "en": "`a` and `b` are arguments, 2 and 3 are parameters"
+        },
+        {
+          "fr": "`a` et `b` sont des paramètres, 2 et 3 des arguments",
+          "en": "`a` and `b` are parameters, 2 and 3 are arguments"
+        },
+        {
+          "fr": "Ce sont tous des types de données",
+          "en": "They are all data types"
+        },
+        {
+          "fr": "Ce sont tous des constantes",
+          "en": "They are all constants"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Les paramètres sont les noms déclarés dans la définition de la fonction. Les arguments sont les valeurs réelles transmises lors de l'appel.",
+        "en": "Parameters are the names declared in the function definition. Arguments are the actual values passed at the time of the call."
+      }
+    },
+    {
+      "code": "PF-010",
+      "difficulty": "easy",
+      "tags": [
+        "programming",
+        "syntax",
+        "comments"
+      ],
+      "text": {
+        "fr": "Quel est le rôle d'un commentaire dans un programme ?",
+        "en": "What is the role of a comment in a program?"
+      },
+      "options": [
+        {
+          "fr": "Provoquer une erreur volontaire",
+          "en": "To cause a deliberate error"
+        },
+        {
+          "fr": "Déclarer une variable",
+          "en": "To declare a variable"
+        },
+        {
+          "fr": "Expliquer le code aux lecteurs : il est ignoré à l'exécution",
+          "en": "To explain the code to readers: it is ignored at run time"
+        },
+        {
+          "fr": "Accélérer l'exécution",
+          "en": "To speed up execution"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Le compilateur ou l'interpréteur ignore les commentaires : ils servent uniquement à documenter l'intention du code. On commente surtout le pourquoi plutôt que le comment.",
+        "en": "The compiler or interpreter ignores comments: they only serve to document the intent of the code. Comments mostly explain the why rather than the how."
+      }
+    },
+    {
+      "code": "PF-011",
+      "difficulty": "easy",
+      "tags": [
+        "programming",
+        "debugging",
+        "errors"
+      ],
+      "text": {
+        "fr": "Un programme se compile et s'exécute sans erreur mais donne un résultat faux. De quel type d'erreur s'agit-il ?",
+        "en": "A program compiles and runs without error but gives a wrong result. What type of error is it?"
+      },
+      "options": [
+        {
+          "fr": "Une erreur de logique",
+          "en": "A logic error"
+        },
+        {
+          "fr": "Une panne matérielle",
+          "en": "A hardware failure"
+        },
+        {
+          "fr": "Une erreur de syntaxe",
+          "en": "A syntax error"
+        },
+        {
+          "fr": "Une erreur de compilation",
+          "en": "A compilation error"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Une erreur de syntaxe est détectée avant l'exécution. Quand le programme tourne mais ne fait pas ce qu'on attend, l'algorithme est faux : c'est une erreur de logique, souvent la plus difficile à trouver.",
+        "en": "A syntax error is detected before execution. When the program runs but does not do what is expected, the algorithm is wrong: it is a logic error, often the hardest to find."
+      }
+    },
+    {
+      "code": "PF-012",
+      "difficulty": "medium",
+      "tags": [
+        "programming",
+        "constants",
+        "basics"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'une constante ?",
+        "en": "What is a constant?"
+      },
+      "options": [
+        {
+          "fr": "Une fonction sans paramètre",
+          "en": "A function without parameters"
+        },
+        {
+          "fr": "Un commentaire spécial",
+          "en": "A special comment"
+        },
+        {
+          "fr": "Une variable qui change à chaque exécution",
+          "en": "A variable that changes at every execution"
+        },
+        {
+          "fr": "Un identificateur dont la valeur ne peut plus être modifiée après son initialisation",
+          "en": "An identifier whose value can no longer be changed after its initialization"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "On déclare une constante (par exemple `final` en Java, `const` en JavaScript) pour une valeur fixe comme TVA ou π. Cela évite les erreurs de modification et rend le code plus lisible.",
+        "en": "A constant is declared (for example `final` in Java, `const` in JavaScript) for a fixed value such as VAT or π. This prevents modification errors and makes the code more readable."
+      }
+    },
+    {
+      "code": "PF-013",
+      "difficulty": "medium",
+      "tags": [
+        "programming",
+        "scope",
+        "variables"
+      ],
+      "text": {
+        "fr": "Qu'appelle-t-on la portée (scope) d'une variable locale ?",
+        "en": "What is the scope of a local variable?"
+      },
+      "options": [
+        {
+          "fr": "Le nombre de valeurs qu'elle peut contenir",
+          "en": "The number of values it can hold"
+        },
+        {
+          "fr": "La partie du programme où elle est visible, ici la fonction ou le bloc qui la déclare",
+          "en": "The part of the program where it is visible, here the function or block that declares it"
+        },
+        {
+          "fr": "Son type de donnée",
+          "en": "Its data type"
+        },
+        {
+          "fr": "Sa taille en mémoire",
+          "en": "Its size in memory"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Une variable locale n'existe que dans la fonction ou le bloc où elle est déclarée : en dehors, son nom est inconnu. Une variable globale est au contraire visible dans tout le programme.",
+        "en": "A local variable only exists in the function or block where it is declared: outside, its name is unknown. A global variable, on the other hand, is visible throughout the program."
+      }
+    },
+    {
+      "code": "PF-014",
+      "difficulty": "medium",
+      "tags": [
+        "programming",
+        "pseudocode"
+      ],
+      "text": {
+        "fr": "Qu'est-ce que le pseudo-code ?",
+        "en": "What is pseudocode?"
+      },
+      "options": [
+        {
+          "fr": "Un fichier de configuration",
+          "en": "A configuration file"
+        },
+        {
+          "fr": "Le code machine produit par le compilateur",
+          "en": "The machine code produced by the compiler"
+        },
+        {
+          "fr": "Une description structurée d'un algorithme, indépendante de tout langage de programmation",
+          "en": "A structured description of an algorithm, independent of any programming language"
+        },
+        {
+          "fr": "Un langage de programmation compilé",
+          "en": "A compiled programming language"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Le pseudo-code décrit les étapes d'un algorithme avec des mots-clés simples (Si, Alors, Pour, Tant que) sans respecter la syntaxe d'un langage précis. Il est destiné aux humains, pas à l'ordinateur.",
+        "en": "Pseudocode describes the steps of an algorithm with simple keywords (If, Then, For, While) without following the syntax of a specific language. It is meant for humans, not for the computer."
+      }
+    },
+    {
+      "code": "PF-015",
+      "difficulty": "medium",
+      "tags": [
+        "programming",
+        "flowcharts"
+      ],
+      "text": {
+        "fr": "Dans un organigramme de programmation, quel symbole représente classiquement un test (une décision) ?",
+        "en": "In a programming flowchart, which symbol classically represents a test (a decision)?"
+      },
+      "options": [
+        {
+          "fr": "Un ovale",
+          "en": "An oval"
+        },
+        {
+          "fr": "Un cercle",
+          "en": "A circle"
+        },
+        {
+          "fr": "Un rectangle",
+          "en": "A rectangle"
+        },
+        {
+          "fr": "Un losange",
+          "en": "A diamond"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Le losange, avec une entrée et deux sorties (oui / non), représente une condition. Le rectangle correspond à une action, et l'ovale marque le début ou la fin de l'algorithme.",
+        "en": "The diamond, with one input and two outputs (yes / no), represents a condition. The rectangle corresponds to an action, and the oval marks the start or end of the algorithm."
+      }
+    },
+    {
+      "code": "PF-016",
+      "difficulty": "medium",
+      "tags": [
+        "programming",
+        "loops",
+        "infinite-loops"
+      ],
+      "text": {
+        "fr": "Pourquoi la boucle `while (i < 5) { print(i); }` ne s'arrête-t-elle jamais, si `i` vaut 0 au départ ?",
+        "en": "Why does the loop `while (i < 5) { print(i); }` never stop, if `i` is 0 at the start?"
+      },
+      "options": [
+        {
+          "fr": "Parce que `i` n'est jamais modifié dans la boucle, donc la condition reste vraie",
+          "en": "Because `i` is never modified inside the loop, so the condition stays true"
+        },
+        {
+          "fr": "Parce que `print` bloque l'exécution",
+          "en": "Because `print` blocks execution"
+        },
+        {
+          "fr": "Parce que `while` n'accepte pas de comparaison",
+          "en": "Because `while` does not accept a comparison"
+        },
+        {
+          "fr": "Parce que 5 est un nombre trop grand",
+          "en": "Because 5 is too large a number"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Pour qu'une boucle se termine, quelque chose dans son corps doit finir par rendre la condition fausse. Ici il manque une instruction comme `i = i + 1` : la condition `i < 5` reste vraie indéfiniment.",
+        "en": "For a loop to end, something in its body must eventually make the condition false. Here an instruction like `i = i + 1` is missing: the condition `i < 5` stays true indefinitely."
+      }
+    },
+    {
+      "code": "PF-017",
+      "difficulty": "medium",
+      "tags": [
+        "programming",
+        "recursion",
+        "base-case"
+      ],
+      "text": {
+        "fr": "Quelle condition est indispensable pour qu'une fonction récursive se termine ?",
+        "en": "Which condition is essential for a recursive function to terminate?"
+      },
+      "options": [
+        {
+          "fr": "Un nombre pair de paramètres",
+          "en": "An even number of parameters"
+        },
+        {
+          "fr": "L'utilisation d'une boucle `for`",
+          "en": "The use of a `for` loop"
+        },
+        {
+          "fr": "Un cas de base qui arrête les appels, atteint à coup sûr",
+          "en": "A base case that stops the calls, reached for certain"
+        },
+        {
+          "fr": "Un commentaire en début de fonction",
+          "en": "A comment at the start of the function"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Sans cas de base, la fonction s'appelle indéfiniment jusqu'au dépassement de la pile d'appels (stack overflow). Chaque appel récursif doit aussi se rapprocher du cas de base.",
+        "en": "Without a base case, the function calls itself indefinitely until the call stack overflows (stack overflow). Each recursive call must also move closer to the base case."
+      }
+    },
+    {
+      "code": "PF-018",
+      "difficulty": "medium",
+      "tags": [
+        "programming",
+        "arrays",
+        "basics"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'un tableau ?",
+        "en": "What is an array?"
+      },
+      "options": [
+        {
+          "fr": "Une collection ordonnée d'éléments, accessibles par leur indice",
+          "en": "An ordered collection of elements, accessed by their index"
+        },
+        {
+          "fr": "Une fonction qui renvoie plusieurs valeurs",
+          "en": "A function that returns several values"
+        },
+        {
+          "fr": "Une variable qui ne contient que du texte",
+          "en": "A variable that only holds text"
+        },
+        {
+          "fr": "Un type de boucle",
+          "en": "A type of loop"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Un tableau regroupe plusieurs valeurs sous un même nom. Chaque élément est repéré par un indice qui, dans la plupart des langages, commence à 0.",
+        "en": "An array groups several values under a single name. Each element is identified by an index that, in most languages, starts at 0."
+      }
+    },
+    {
+      "code": "PF-019",
+      "difficulty": "medium",
+      "tags": [
+        "programming",
+        "operators",
+        "assignment",
+        "bugs"
+      ],
+      "text": {
+        "fr": "En langage C, que provoque l'écriture `if (x = 5)` à la place de `if (x == 5)` ?",
+        "en": "In C, what does writing `if (x = 5)` instead of `if (x == 5)` cause?"
+      },
+      "options": [
+        {
+          "fr": "Elle provoque toujours une erreur de syntaxe",
+          "en": "It always causes a syntax error"
+        },
+        {
+          "fr": "Elle affecte 5 à x, et la condition est toujours vraie car 5 est non nul",
+          "en": "It assigns 5 to x, and the condition is always true since 5 is non-zero"
+        },
+        {
+          "fr": "Elle est toujours fausse",
+          "en": "It is always false"
+        },
+        {
+          "fr": "Elle compare x et 5 normalement",
+          "en": "It compares x and 5 normally"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Un seul `=` est une affectation, dont la valeur est celle affectée : 5, considérée comme vraie en C. Le test réussit donc toujours et x est modifié, un bogue classique que certains compilateurs signalent par un avertissement.",
+        "en": "A single `=` is an assignment, whose value is the one assigned: 5, treated as true in C. The test therefore always succeeds and x is modified, a classic bug that some compilers flag with a warning."
+      }
+    },
+    {
+      "code": "PF-020",
+      "difficulty": "hard",
+      "tags": [
+        "programming",
+        "operators",
+        "short-circuit"
+      ],
+      "text": {
+        "fr": "Dans l'expression `a && f()`, que se passe-t-il si `a` est faux ?",
+        "en": "In the expression `a && f()`, what happens if `a` is false?"
+      },
+      "options": [
+        {
+          "fr": "L'expression provoque une erreur",
+          "en": "The expression causes an error"
+        },
+        {
+          "fr": "`f()` est appelée deux fois",
+          "en": "`f()` is called twice"
+        },
+        {
+          "fr": "`f()` est toujours appelée en premier",
+          "en": "`f()` is always called first"
+        },
+        {
+          "fr": "`f()` n'est pas appelée, car le résultat est déjà connu",
+          "en": "`f()` is not called, because the result is already known"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "L'évaluation en court-circuit s'arrête dès que le résultat est certain : un ET dont le premier opérande est faux est forcément faux. Les effets de bord de `f()` n'ont donc pas lieu, ce qui sert par exemple à tester `p != null && p.x > 0`.",
+        "en": "Short-circuit evaluation stops as soon as the result is certain: an AND whose first operand is false is necessarily false. The side effects of `f()` therefore do not occur, which is useful for example to test `p != null && p.x > 0`."
+      }
+    },
+    {
+      "code": "PF-021",
+      "difficulty": "easy",
+      "tags": [
+        "programming",
+        "binary",
+        "number-systems"
+      ],
+      "text": {
+        "fr": "Quelle est l'écriture binaire du nombre décimal 13 ?",
+        "en": "What is the binary representation of the decimal number 13?"
+      },
+      "options": [
+        {
+          "fr": "1001",
+          "en": "1001"
+        },
+        {
+          "fr": "1101",
+          "en": "1101"
+        },
+        {
+          "fr": "1011",
+          "en": "1011"
+        },
+        {
+          "fr": "1110",
+          "en": "1110"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "13 = 8 + 4 + 1, soit 1 × 2³ + 1 × 2² + 0 × 2¹ + 1 × 2⁰, ce qui s'écrit 1101. On peut aussi diviser successivement par 2 et lire les restes à l'envers.",
+        "en": "13 = 8 + 4 + 1, that is 1 × 2³ + 1 × 2² + 0 × 2¹ + 1 × 2⁰, which is written 1101. You can also divide successively by 2 and read the remainders backwards."
+      }
+    },
+    {
+      "code": "PF-022",
+      "difficulty": "easy",
+      "tags": [
+        "programming",
+        "binary",
+        "number-systems"
+      ],
+      "text": {
+        "fr": "Quelle est la valeur décimale du nombre binaire 1010 ?",
+        "en": "What is the decimal value of the binary number 1010?"
+      },
+      "options": [
+        {
+          "fr": "10",
+          "en": "10"
+        },
+        {
+          "fr": "12",
+          "en": "12"
+        },
+        {
+          "fr": "5",
+          "en": "5"
+        },
+        {
+          "fr": "8",
+          "en": "8"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "1010 = 1 × 8 + 0 × 4 + 1 × 2 + 0 × 1 = 10. Chaque position correspond à une puissance de 2, de droite à gauche : 1, 2, 4, 8.",
+        "en": "1010 = 1 × 8 + 0 × 4 + 1 × 2 + 0 × 1 = 10. Each position corresponds to a power of 2, from right to left: 1, 2, 4, 8."
+      }
+    },
+    {
+      "code": "PF-023",
+      "difficulty": "medium",
+      "tags": [
+        "programming",
+        "hexadecimal",
+        "number-systems"
+      ],
+      "text": {
+        "fr": "Quelle est l'écriture hexadécimale du nombre décimal 255 ?",
+        "en": "What is the hexadecimal representation of the decimal number 255?"
+      },
+      "options": [
+        {
+          "fr": "1F",
+          "en": "1F"
+        },
+        {
+          "fr": "FE",
+          "en": "FE"
+        },
+        {
+          "fr": "EE",
+          "en": "EE"
+        },
+        {
+          "fr": "FF",
+          "en": "FF"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "255 = 15 × 16 + 15, et 15 s'écrit F en hexadécimal : FF. C'est aussi la plus grande valeur d'un octet, soit 8 bits tous à 1.",
+        "en": "255 = 15 × 16 + 15, and 15 is written F in hexadecimal: FF. It is also the largest value of a byte, that is 8 bits all set to 1."
+      }
+    },
+    {
+      "code": "PF-024",
+      "difficulty": "medium",
+      "tags": [
+        "programming",
+        "binary",
+        "bits"
+      ],
+      "text": {
+        "fr": "Combien de valeurs différentes peut-on représenter avec 10 bits ?",
+        "en": "How many different values can be represented with 10 bits?"
+      },
+      "options": [
+        {
+          "fr": "2048",
+          "en": "2048"
+        },
+        {
+          "fr": "100",
+          "en": "100"
+        },
+        {
+          "fr": "1024",
+          "en": "1024"
+        },
+        {
+          "fr": "512",
+          "en": "512"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Chaque bit a deux états, donc n bits donnent 2^n combinaisons : 2^10 = 1024. Ajouter un bit double le nombre de valeurs.",
+        "en": "Each bit has two states, so n bits give 2^n combinations: 2^10 = 1024. Adding one bit doubles the number of values."
+      }
+    },
+    {
+      "code": "PF-025",
+      "difficulty": "medium",
+      "tags": [
+        "programming",
+        "binary",
+        "integers"
+      ],
+      "text": {
+        "fr": "Quelle est la plus grande valeur entière non signée représentable sur 8 bits ?",
+        "en": "What is the largest unsigned integer value representable on 8 bits?"
+      },
+      "options": [
+        {
+          "fr": "256",
+          "en": "256"
+        },
+        {
+          "fr": "255",
+          "en": "255"
+        },
+        {
+          "fr": "127",
+          "en": "127"
+        },
+        {
+          "fr": "128",
+          "en": "128"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "8 bits donnent 2^8 = 256 combinaisons, de 0 à 255. Le maximum est donc 255 (tous les bits à 1). Avec un bit de signe, la plage devient -128 à 127.",
+        "en": "8 bits give 2^8 = 256 combinations, from 0 to 255. The maximum is therefore 255 (all bits set to 1). With a sign bit, the range becomes -128 to 127."
+      }
+    },
+    {
+      "code": "PF-026",
+      "difficulty": "medium",
+      "tags": [
+        "programming",
+        "octal",
+        "number-systems"
+      ],
+      "text": {
+        "fr": "Quelle est l'écriture en base 8 (octal) du nombre décimal 64 ?",
+        "en": "What is the base-8 (octal) representation of the decimal number 64?"
+      },
+      "options": [
+        {
+          "fr": "80",
+          "en": "80"
+        },
+        {
+          "fr": "40",
+          "en": "40"
+        },
+        {
+          "fr": "64",
+          "en": "64"
+        },
+        {
+          "fr": "100",
+          "en": "100"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "64 = 1 × 8² + 0 × 8 + 0, donc l'écriture octale est 100. Chaque chiffre octal correspond à trois bits, ce qui facilite la conversion depuis le binaire.",
+        "en": "64 = 1 × 8² + 0 × 8 + 0, so the octal representation is 100. Each octal digit corresponds to three bits, which makes conversion from binary easier."
+      }
+    },
+    {
+      "code": "PF-027",
+      "difficulty": "medium",
+      "tags": [
+        "programming",
+        "binary",
+        "arithmetic"
+      ],
+      "text": {
+        "fr": "Quel est le résultat de l'addition binaire 0110 + 0011 ?",
+        "en": "What is the result of the binary addition 0110 + 0011?"
+      },
+      "options": [
+        {
+          "fr": "1001",
+          "en": "1001"
+        },
+        {
+          "fr": "0101",
+          "en": "0101"
+        },
+        {
+          "fr": "1010",
+          "en": "1010"
+        },
+        {
+          "fr": "1000",
+          "en": "1000"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "0110 vaut 6 et 0011 vaut 3 : la somme est 9, soit 1001 en binaire. On retrouve le même résultat en additionnant bit par bit avec les retenues.",
+        "en": "0110 is 6 and 0011 is 3: the sum is 9, which is 1001 in binary. The same result is found by adding bit by bit with carries."
+      }
+    },
+    {
+      "code": "PF-028",
+      "difficulty": "medium",
+      "tags": [
+        "programming",
+        "hexadecimal",
+        "number-systems"
+      ],
+      "text": {
+        "fr": "Quelle est la valeur décimale du nombre hexadécimal 2F ?",
+        "en": "What is the decimal value of the hexadecimal number 2F?"
+      },
+      "options": [
+        {
+          "fr": "15",
+          "en": "15"
+        },
+        {
+          "fr": "29",
+          "en": "29"
+        },
+        {
+          "fr": "47",
+          "en": "47"
+        },
+        {
+          "fr": "32",
+          "en": "32"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "2F = 2 × 16 + F, et F vaut 15 : 32 + 15 = 47. Le chiffre de gauche pèse 16 et celui de droite pèse 1.",
+        "en": "2F = 2 × 16 + F, and F is 15: 32 + 15 = 47. The left digit weighs 16 and the right digit weighs 1."
+      }
+    },
+    {
+      "code": "PF-029",
+      "difficulty": "medium",
+      "tags": [
+        "programming",
+        "ascii",
+        "characters"
+      ],
+      "text": {
+        "fr": "Quel est le code ASCII de la lettre majuscule A ?",
+        "en": "What is the ASCII code of the capital letter A?"
+      },
+      "options": [
+        {
+          "fr": "65",
+          "en": "65"
+        },
+        {
+          "fr": "64",
+          "en": "64"
+        },
+        {
+          "fr": "66",
+          "en": "66"
+        },
+        {
+          "fr": "97",
+          "en": "97"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Les majuscules commencent à 65 (A) et les minuscules à 97 (a). Le code 64 correspond au caractère @, et 66 à la lettre B.",
+        "en": "Capital letters start at 65 (A) and lowercase letters at 97 (a). Code 64 is the @ character, and 66 is the letter B."
+      }
+    },
+    {
+      "code": "PF-030",
+      "difficulty": "medium",
+      "tags": [
+        "programming",
+        "boolean-logic",
+        "xor"
+      ],
+      "text": {
+        "fr": "Quel est le résultat de l'opération OU exclusif (XOR) entre 1 et 1 ?",
+        "en": "What is the result of the exclusive OR (XOR) operation between 1 and 1?"
+      },
+      "options": [
+        {
+          "fr": "2",
+          "en": "2"
+        },
+        {
+          "fr": "0",
+          "en": "0"
+        },
+        {
+          "fr": "10",
+          "en": "10"
+        },
+        {
+          "fr": "1",
+          "en": "1"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "XOR vaut 1 seulement quand les deux bits sont différents. Avec 1 et 1, ils sont identiques : le résultat est 0. Un OU classique, lui, donnerait 1.",
+        "en": "XOR is 1 only when the two bits are different. With 1 and 1, they are identical: the result is 0. A regular OR, on the other hand, would give 1."
+      }
+    },
+    {
+      "code": "PF-031",
+      "difficulty": "medium",
+      "tags": [
+        "programming",
+        "boolean-logic",
+        "de-morgan"
+      ],
+      "text": {
+        "fr": "Selon la loi de De Morgan, à quoi est équivalente l'expression NON (A ET B) ?",
+        "en": "According to De Morgan's law, what is the expression NOT (A AND B) equivalent to?"
+      },
+      "options": [
+        {
+          "fr": "A OU B",
+          "en": "A OR B"
+        },
+        {
+          "fr": "(NON A) ET (NON B)",
+          "en": "(NOT A) AND (NOT B)"
+        },
+        {
+          "fr": "NON (A OU B)",
+          "en": "NOT (A OR B)"
+        },
+        {
+          "fr": "(NON A) OU (NON B)",
+          "en": "(NOT A) OR (NOT B)"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "La négation d'un ET devient un OU des négations, et réciproquement la négation d'un OU devient un ET des négations. Un tableau de vérité sur les quatre cas possibles le confirme.",
+        "en": "The negation of an AND becomes an OR of the negations, and conversely the negation of an OR becomes an AND of the negations. A truth table over the four possible cases confirms it."
+      }
+    },
+    {
+      "code": "PF-032",
+      "difficulty": "hard",
+      "tags": [
+        "programming",
+        "binary",
+        "two-complement"
+      ],
+      "text": {
+        "fr": "Comment s'écrit -5 en complément à deux sur 8 bits ?",
+        "en": "How is -5 written in two's complement on 8 bits?"
+      },
+      "options": [
+        {
+          "fr": "11111010",
+          "en": "11111010"
+        },
+        {
+          "fr": "00000101",
+          "en": "00000101"
+        },
+        {
+          "fr": "11111011",
+          "en": "11111011"
+        },
+        {
+          "fr": "10000101",
+          "en": "10000101"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "On prend la représentation de 5 (00000101), on inverse tous les bits (11111010), puis on ajoute 1 : 11111011. L'option 11111010 est le complément à un, et 10000101 la notation signe-valeur.",
+        "en": "Take the representation of 5 (00000101), flip all the bits (11111010), then add 1: 11111011. The option 11111010 is one's complement, and 10000101 is sign-magnitude notation."
+      }
+    },
+    {
+      "code": "PF-033",
+      "difficulty": "hard",
+      "tags": [
+        "programming",
+        "binary",
+        "information"
+      ],
+      "text": {
+        "fr": "Combien de bits faut-il au minimum pour coder 1000 valeurs distinctes ?",
+        "en": "How many bits are needed at minimum to encode 1000 distinct values?"
+      },
+      "options": [
+        {
+          "fr": "10",
+          "en": "10"
+        },
+        {
+          "fr": "9",
+          "en": "9"
+        },
+        {
+          "fr": "11",
+          "en": "11"
+        },
+        {
+          "fr": "8",
+          "en": "8"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Avec n bits on code 2^n valeurs. 2^9 = 512 est insuffisant, alors que 2^10 = 1024 dépasse 1000 : il faut donc 10 bits, le plus petit n tel que 2^n ≥ 1000.",
+        "en": "With n bits you can encode 2^n values. 2^9 = 512 is not enough, whereas 2^10 = 1024 exceeds 1000: 10 bits are therefore needed, the smallest n such that 2^n ≥ 1000."
+      }
+    },
+    {
+      "code": "PF-034",
+      "difficulty": "medium",
+      "tags": [
+        "programming",
+        "binary",
+        "bitwise-operators"
+      ],
+      "text": {
+        "fr": "Quel est le résultat de l'opération ET bit à bit `6 & 3` ?",
+        "en": "What is the result of the bitwise AND operation `6 & 3`?"
+      },
+      "options": [
+        {
+          "fr": "7",
+          "en": "7"
+        },
+        {
+          "fr": "2",
+          "en": "2"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "0",
+          "en": "0"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "6 s'écrit 110 et 3 s'écrit 011. Le ET garde un 1 seulement aux positions où les deux bits valent 1 : 010, soit 2.",
+        "en": "6 is written 110 and 3 is written 011. The AND keeps a 1 only at positions where both bits are 1: 010, which is 2."
+      }
+    },
+    {
+      "code": "PF-035",
+      "difficulty": "easy",
+      "tags": [
+        "programming",
+        "loops",
+        "conditionals",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `total = 0\nfor i in range(1, 6):\n    if i % 2 == 0:\n        total += i\nprint(total)`",
+        "en": "What does the following code print? `total = 0\nfor i in range(1, 6):\n    if i % 2 == 0:\n        total += i\nprint(total)`"
+      },
+      "options": [
+        {
+          "fr": "9",
+          "en": "9"
+        },
+        {
+          "fr": "15",
+          "en": "15"
+        },
+        {
+          "fr": "6",
+          "en": "6"
+        },
+        {
+          "fr": "12",
+          "en": "12"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "La boucle parcourt 1 à 5 et n'additionne que les nombres pairs, 2 et 4 : 2 + 4 = 6. Le test `i % 2 == 0` vérifie que le reste de la division par 2 est nul.",
+        "en": "The loop goes through 1 to 5 and only adds the even numbers, 2 and 4: 2 + 4 = 6. The test `i % 2 == 0` checks that the remainder of the division by 2 is zero."
+      }
+    },
+    {
+      "code": "PF-036",
+      "difficulty": "hard",
+      "tags": [
+        "programming",
+        "loops",
+        "trace",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `n = 10\nc = 0\nwhile n > 0:\n    n -= 3\n    c += 1\nprint(c)`",
+        "en": "What does the following code print? `n = 10\nc = 0\nwhile n > 0:\n    n -= 3\n    c += 1\nprint(c)`"
+      },
+      "options": [
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "5",
+          "en": "5"
+        },
+        {
+          "fr": "10",
+          "en": "10"
+        },
+        {
+          "fr": "4",
+          "en": "4"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "n prend successivement les valeurs 10, 7, 4 et 1 avant la soustraction : à la quatrième itération il devient -2 et la condition `n > 0` est fausse. Le compteur vaut donc 4.",
+        "en": "n successively holds the values 10, 7, 4 and 1 before the subtraction: at the fourth iteration it becomes -2 and the condition `n > 0` is false. The counter is therefore 4."
+      }
+    },
+    {
+      "code": "PF-037",
+      "difficulty": "medium",
+      "tags": [
+        "programming",
+        "conditionals",
+        "nested",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `x = 7\nif x > 5:\n    if x > 10:\n        print(\"A\")\n    else:\n        print(\"B\")\nelse:\n    print(\"C\")`",
+        "en": "What does the following code print? `x = 7\nif x > 5:\n    if x > 10:\n        print(\"A\")\n    else:\n        print(\"B\")\nelse:\n    print(\"C\")`"
+      },
+      "options": [
+        {
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "fr": "Rien",
+          "en": "Nothing"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "x vaut 7 : le premier test `x > 5` est vrai, donc on entre dans le bloc. Le test imbriqué `x > 10` est faux, donc c'est le `else` interne qui s'exécute et affiche B.",
+        "en": "x is 7: the first test `x > 5` is true, so the block is entered. The nested test `x > 10` is false, so the inner `else` runs and prints B."
+      }
+    },
+    {
+      "code": "PF-038",
+      "difficulty": "medium",
+      "tags": [
+        "programming",
+        "functions",
+        "composition",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `def f(x):\n    return x * 2 + 1\nprint(f(f(2)))`",
+        "en": "What does the following code print? `def f(x):\n    return x * 2 + 1\nprint(f(f(2)))`"
+      },
+      "options": [
+        {
+          "fr": "5",
+          "en": "5"
+        },
+        {
+          "fr": "10",
+          "en": "10"
+        },
+        {
+          "fr": "11",
+          "en": "11"
+        },
+        {
+          "fr": "9",
+          "en": "9"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Les appels s'évaluent de l'intérieur vers l'extérieur : f(2) = 2 × 2 + 1 = 5, puis f(5) = 5 × 2 + 1 = 11. La valeur 5 n'est que le résultat intermédiaire.",
+        "en": "Calls are evaluated from the inside out: f(2) = 2 × 2 + 1 = 5, then f(5) = 5 × 2 + 1 = 11. The value 5 is only the intermediate result."
+      }
+    },
+    {
+      "code": "PF-039",
+      "difficulty": "medium",
+      "tags": [
+        "programming",
+        "strings",
+        "indexing",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `s = \"algorithme\"\nprint(s[0] + s[-1])`",
+        "en": "What does the following code print? `s = \"algorithme\"\nprint(s[0] + s[-1])`"
+      },
+      "options": [
+        {
+          "fr": "ae",
+          "en": "ae"
+        },
+        {
+          "fr": "al",
+          "en": "al"
+        },
+        {
+          "fr": "ee",
+          "en": "ee"
+        },
+        {
+          "fr": "ao",
+          "en": "ao"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "`s[0]` est le premier caractère, a, et `s[-1]` est le dernier, e. La concaténation des deux donne « ae ». L'indice négatif -1 compte depuis la fin.",
+        "en": "`s[0]` is the first character, a, and `s[-1]` is the last, e. Concatenating the two gives \"ae\". The negative index -1 counts from the end."
+      }
+    },
+    {
+      "code": "PF-040",
+      "difficulty": "hard",
+      "tags": [
+        "programming",
+        "c",
+        "integers",
+        "overflow",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le programme C suivant ? `#include <stdio.h>\nint main(void) {\n    unsigned char c = 255;\n    c++;\n    printf(\"%d\\n\", c);\n    return 0;\n}`",
+        "en": "What does the following C program print? `#include <stdio.h>\nint main(void) {\n    unsigned char c = 255;\n    c++;\n    printf(\"%d\\n\", c);\n    return 0;\n}`"
+      },
+      "options": [
+        {
+          "fr": "256",
+          "en": "256"
+        },
+        {
+          "fr": "255",
+          "en": "255"
+        },
+        {
+          "fr": "-1",
+          "en": "-1"
+        },
+        {
+          "fr": "0",
+          "en": "0"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Un `unsigned char` occupe 8 bits et vaut au maximum 255. En ajoutant 1, la valeur dépasse la capacité et repasse à 0 (arithmétique modulo 256), sans erreur signalée par le programme.",
+        "en": "An `unsigned char` uses 8 bits and has a maximum of 255. Adding 1 exceeds the capacity and wraps around to 0 (modulo-256 arithmetic), with no error reported by the program."
+      }
+    }
+  ]
+}

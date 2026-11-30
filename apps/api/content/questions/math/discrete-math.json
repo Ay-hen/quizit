@@ -1,0 +1,351 @@
+{
+  "category": "math",
+  "subcategory": "discrete-math",
+  "questions": [
+    {
+      "code": "DSM-001",
+      "difficulty": "easy",
+      "tags": [
+        "sets",
+        "subsets"
+      ],
+      "text": {
+        "fr": "Combien de sous-ensembles possède un ensemble de 4 éléments ?",
+        "en": "How many subsets does a set of 4 elements have?"
+      },
+      "options": [
+        {
+          "fr": "4",
+          "en": "4"
+        },
+        {
+          "fr": "16",
+          "en": "16"
+        },
+        {
+          "fr": "8",
+          "en": "8"
+        },
+        {
+          "fr": "24",
+          "en": "24"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Chaque élément est présent ou non : 2⁴ = 16, vide et ensemble entier compris.",
+        "en": "Each element is in or out: 2⁴ = 16, including the empty set and the full set."
+      }
+    },
+    {
+      "code": "DSM-002",
+      "difficulty": "medium",
+      "tags": [
+        "permutations"
+      ],
+      "text": {
+        "fr": "De combien de façons peut-on ordonner 5 objets distincts ?",
+        "en": "In how many ways can 5 distinct objects be ordered?"
+      },
+      "options": [
+        {
+          "fr": "60",
+          "en": "60"
+        },
+        {
+          "fr": "5",
+          "en": "5"
+        },
+        {
+          "fr": "120",
+          "en": "120"
+        },
+        {
+          "fr": "25",
+          "en": "25"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "5! = 5 × 4 × 3 × 2 × 1 = 120.",
+        "en": "5! = 5 × 4 × 3 × 2 × 1 = 120."
+      }
+    },
+    {
+      "code": "DSM-003",
+      "difficulty": "medium",
+      "tags": [
+        "combinations"
+      ],
+      "text": {
+        "fr": "Combien de comités de 2 personnes peut-on former parmi 5 ?",
+        "en": "How many 2-person committees can be formed from 5 people?"
+      },
+      "options": [
+        {
+          "fr": "20",
+          "en": "20"
+        },
+        {
+          "fr": "5",
+          "en": "5"
+        },
+        {
+          "fr": "25",
+          "en": "25"
+        },
+        {
+          "fr": "10",
+          "en": "10"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "C(5, 2) = 5! / (2! · 3!) = 10 ; l'ordre n'intervient pas.",
+        "en": "C(5, 2) = 5! / (2! · 3!) = 10; order does not matter."
+      }
+    },
+    {
+      "code": "DSM-004",
+      "difficulty": "hard",
+      "tags": [
+        "permutations",
+        "repetition"
+      ],
+      "text": {
+        "fr": "Combien d'anagrammes (distincts) possède le mot MAMA ?",
+        "en": "How many distinct arrangements of the letters of the word MAMA are there?"
+      },
+      "options": [
+        {
+          "fr": "6",
+          "en": "6"
+        },
+        {
+          "fr": "4",
+          "en": "4"
+        },
+        {
+          "fr": "24",
+          "en": "24"
+        },
+        {
+          "fr": "12",
+          "en": "12"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "4! / (2! · 2!) = 24 / 4 = 6, car M et A se répètent chacune deux fois.",
+        "en": "4! / (2! · 2!) = 24 / 4 = 6, since M and A each repeat twice."
+      }
+    },
+    {
+      "code": "DSM-005",
+      "difficulty": "medium",
+      "tags": [
+        "graphs",
+        "complete-graph"
+      ],
+      "text": {
+        "fr": "Combien d'arêtes possède le graphe complet K5 ?",
+        "en": "How many edges does the complete graph K5 have?"
+      },
+      "options": [
+        {
+          "fr": "5",
+          "en": "5"
+        },
+        {
+          "fr": "10",
+          "en": "10"
+        },
+        {
+          "fr": "15",
+          "en": "15"
+        },
+        {
+          "fr": "20",
+          "en": "20"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Chaque paire de sommets est reliée : C(5, 2) = 10.",
+        "en": "Each pair of vertices is connected: C(5, 2) = 10."
+      }
+    },
+    {
+      "code": "DSM-006",
+      "difficulty": "medium",
+      "tags": [
+        "graphs",
+        "handshake-lemma"
+      ],
+      "text": {
+        "fr": "Un graphe simple possède 6 arêtes. Que vaut la somme des degrés de ses sommets ?",
+        "en": "A simple graph has 6 edges. What is the sum of its vertices' degrees?"
+      },
+      "options": [
+        {
+          "fr": "36",
+          "en": "36"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "12",
+          "en": "12"
+        },
+        {
+          "fr": "6",
+          "en": "6"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Lemme des poignées de main : la somme des degrés vaut 2 fois le nombre d'arêtes, soit 12.",
+        "en": "Handshake lemma: the sum of degrees equals 2 times the number of edges, i.e. 12."
+      }
+    },
+    {
+      "code": "DSM-007",
+      "difficulty": "hard",
+      "tags": [
+        "trees"
+      ],
+      "text": {
+        "fr": "Combien d'arêtes possède un arbre à 10 sommets ?",
+        "en": "How many edges does a tree with 10 vertices have?"
+      },
+      "options": [
+        {
+          "fr": "11",
+          "en": "11"
+        },
+        {
+          "fr": "10",
+          "en": "10"
+        },
+        {
+          "fr": "8",
+          "en": "8"
+        },
+        {
+          "fr": "9",
+          "en": "9"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Un arbre (graphe connexe sans cycle) à n sommets possède n − 1 arêtes.",
+        "en": "A tree (connected acyclic graph) with n vertices has n − 1 edges."
+      }
+    },
+    {
+      "code": "DSM-008",
+      "difficulty": "medium",
+      "tags": [
+        "logic",
+        "implication"
+      ],
+      "text": {
+        "fr": "Dans quel cas l'implication p → q est-elle fausse ?",
+        "en": "In which case is the implication p → q false?"
+      },
+      "options": [
+        {
+          "fr": "Quand p est vrai et q est faux",
+          "en": "When p is true and q is false"
+        },
+        {
+          "fr": "Quand p et q sont faux",
+          "en": "When p and q are false"
+        },
+        {
+          "fr": "Quand p et q sont vrais",
+          "en": "When p and q are true"
+        },
+        {
+          "fr": "Quand p est faux et q est vrai",
+          "en": "When p is false and q is true"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "p → q équivaut à (non p) ou q : elle n'est fausse que si p est vrai et q faux.",
+        "en": "p → q is equivalent to (not p) or q: it is false only when p is true and q is false."
+      }
+    },
+    {
+      "code": "DSM-009",
+      "difficulty": "hard",
+      "tags": [
+        "modular-arithmetic"
+      ],
+      "text": {
+        "fr": "Que vaut 3⁴ mod 7 ?",
+        "en": "What is 3⁴ mod 7?"
+      },
+      "options": [
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "4",
+          "en": "4"
+        },
+        {
+          "fr": "6",
+          "en": "6"
+        },
+        {
+          "fr": "1",
+          "en": "1"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "3⁴ = 81 et 81 = 11 × 7 + 4, donc le reste est 4.",
+        "en": "3⁴ = 81 and 81 = 11 × 7 + 4, so the remainder is 4."
+      }
+    },
+    {
+      "code": "DSM-010",
+      "difficulty": "hard",
+      "tags": [
+        "binary-trees"
+      ],
+      "text": {
+        "fr": "Combien de nœuds au maximum possède un arbre binaire de hauteur 3 (racine au niveau 0) ?",
+        "en": "What is the maximum number of nodes in a binary tree of height 3 (root at level 0)?"
+      },
+      "options": [
+        {
+          "fr": "8",
+          "en": "8"
+        },
+        {
+          "fr": "31",
+          "en": "31"
+        },
+        {
+          "fr": "15",
+          "en": "15"
+        },
+        {
+          "fr": "7",
+          "en": "7"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "2^(h+1) − 1 = 2⁴ − 1 = 15 : 1 + 2 + 4 + 8 nœuds.",
+        "en": "2^(h+1) − 1 = 2⁴ − 1 = 15: 1 + 2 + 4 + 8 nodes."
+      }
+    }
+  ]
+}

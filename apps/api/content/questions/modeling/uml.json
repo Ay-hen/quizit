@@ -1,0 +1,289 @@
+{
+  "category": "modeling",
+  "subcategory": "uml",
+  "questions": [
+    {
+      "code": "UML-001",
+      "difficulty": "easy",
+      "tags": [
+        "uml",
+        "basics"
+      ],
+      "text": {
+        "fr": "Que signifie UML ?",
+        "en": "What does UML stand for?"
+      },
+      "options": [
+        {
+          "fr": "Universal Machine Learning",
+          "en": "Universal Machine Learning"
+        },
+        {
+          "fr": "Unified Modeling Language",
+          "en": "Unified Modeling Language"
+        },
+        {
+          "fr": "User Management Layer",
+          "en": "User Management Layer"
+        },
+        {
+          "fr": "Unique Markup Language",
+          "en": "Unique Markup Language"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "UML est un langage graphique normalisé par l'OMG pour modéliser des systèmes, notamment orientés objet.",
+        "en": "UML is a graphical language standardized by the OMG to model systems, notably object-oriented ones."
+      }
+    },
+    {
+      "code": "UML-002",
+      "difficulty": "medium",
+      "tags": [
+        "uml",
+        "class-diagram",
+        "visibility"
+      ],
+      "text": {
+        "fr": "Dans un diagramme de classes UML, que signifient les symboles +, - et # devant un membre ?",
+        "en": "In a UML class diagram, what do the symbols +, - and # before a member mean?"
+      },
+      "options": [
+        {
+          "fr": "Ajouté, supprimé et modifié",
+          "en": "Added, removed and modified"
+        },
+        {
+          "fr": "Statique, final et abstrait",
+          "en": "Static, final and abstract"
+        },
+        {
+          "fr": "Public, privé et protégé",
+          "en": "Public, private and protected"
+        },
+        {
+          "fr": "Positif, négatif et neutre",
+          "en": "Positive, negative and neutral"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "+ indique la visibilité publique, - privée, # protégée et ~ visibilité de paquetage.",
+        "en": "+ indicates public visibility, - private, # protected and ~ package visibility."
+      }
+    },
+    {
+      "code": "UML-003",
+      "difficulty": "medium",
+      "tags": [
+        "uml",
+        "inheritance"
+      ],
+      "text": {
+        "fr": "Comment représente-t-on l'héritage (généralisation) entre classes en UML ?",
+        "en": "How is inheritance (generalization) between classes represented in UML?"
+      },
+      "options": [
+        {
+          "fr": "Un cercle vide",
+          "en": "An empty circle"
+        },
+        {
+          "fr": "Une ligne en pointillés terminée par un losange plein",
+          "en": "A dotted line ending with a filled diamond"
+        },
+        {
+          "fr": "Une flèche ouverte vers une base de données",
+          "en": "An open arrow toward a database"
+        },
+        {
+          "fr": "Une ligne pleine terminée par un triangle vide pointant vers la classe parente",
+          "en": "A solid line ending with a hollow triangle pointing to the parent class"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "La flèche à pointe triangulaire vide va de la sous-classe vers la super-classe.",
+        "en": "The arrow with a hollow triangular head goes from the subclass to the superclass."
+      }
+    },
+    {
+      "code": "UML-004",
+      "difficulty": "medium",
+      "tags": [
+        "uml",
+        "multiplicity"
+      ],
+      "text": {
+        "fr": "Que signifie la multiplicité 0..* sur une association UML ?",
+        "en": "What does the multiplicity 0..* mean on a UML association?"
+      },
+      "options": [
+        {
+          "fr": "Zéro ou plusieurs instances",
+          "en": "Zero or more instances"
+        },
+        {
+          "fr": "Au moins une instance",
+          "en": "At least one instance"
+        },
+        {
+          "fr": "Exactement une instance",
+          "en": "Exactly one instance"
+        },
+        {
+          "fr": "Aucune instance possible",
+          "en": "No instance possible"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "1..* signifie au moins une instance et 1 exactement une ; * équivaut à 0..*.",
+        "en": "1..* means at least one instance and 1 exactly one; * is equivalent to 0..*."
+      }
+    },
+    {
+      "code": "UML-005",
+      "difficulty": "medium",
+      "tags": [
+        "uml",
+        "activity-diagram"
+      ],
+      "text": {
+        "fr": "Quel diagramme UML modélise le déroulement d'un processus ou d'un flux de contrôle (décisions, parallélisme) ?",
+        "en": "Which UML diagram models the flow of a process or control flow (decisions, parallelism)?"
+      },
+      "options": [
+        {
+          "fr": "Le diagramme de déploiement",
+          "en": "The deployment diagram"
+        },
+        {
+          "fr": "Le diagramme d'activités",
+          "en": "The activity diagram"
+        },
+        {
+          "fr": "Le diagramme d'objets",
+          "en": "The object diagram"
+        },
+        {
+          "fr": "Le diagramme de classes",
+          "en": "The class diagram"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Il ressemble à un organigramme enrichi, avec fourches et jointures pour représenter l'exécution parallèle.",
+        "en": "It resembles an enriched flowchart, with forks and joins to represent parallel execution."
+      }
+    },
+    {
+      "code": "UML-006",
+      "difficulty": "medium",
+      "tags": [
+        "uml",
+        "state-machine"
+      ],
+      "text": {
+        "fr": "Que représente un diagramme d'états-transitions (machine à états) ?",
+        "en": "What does a state machine diagram represent?"
+      },
+      "options": [
+        {
+          "fr": "Les acteurs d'un système",
+          "en": "A system's actors"
+        },
+        {
+          "fr": "Le câblage d'un réseau",
+          "en": "A network's cabling"
+        },
+        {
+          "fr": "Les états d'un objet et les transitions déclenchées par des événements",
+          "en": "The states of an object and the transitions triggered by events"
+        },
+        {
+          "fr": "La structure des tables d'une base",
+          "en": "The structure of a database's tables"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Exemple : une commande passe de « créée » à « payée » puis « expédiée » selon les événements reçus.",
+        "en": "Example: an order moves from \"created\" to \"paid\" then \"shipped\" depending on received events."
+      }
+    },
+    {
+      "code": "UML-007",
+      "difficulty": "hard",
+      "tags": [
+        "uml",
+        "use-case",
+        "include-extend"
+      ],
+      "text": {
+        "fr": "Quelle différence existe entre les relations « include » et « extend » dans un diagramme de cas d'utilisation ?",
+        "en": "What is the difference between \"include\" and \"extend\" relationships in a use case diagram?"
+      },
+      "options": [
+        {
+          "fr": "Elles sont identiques",
+          "en": "They are identical"
+        },
+        {
+          "fr": "Aucune des deux ne relie des cas d'utilisation",
+          "en": "Neither links use cases"
+        },
+        {
+          "fr": "« extend » est obligatoire, « include » optionnel",
+          "en": "\"extend\" is mandatory, \"include\" optional"
+        },
+        {
+          "fr": "« include » est un comportement obligatoire réutilisé, « extend » est un comportement optionnel ajouté sous condition",
+          "en": "\"include\" is mandatory reused behavior, \"extend\" is optional behavior added under a condition"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Exemple : « Payer » inclut « S'authentifier » (obligatoire) ; « Appliquer un coupon » étend « Payer » (optionnel).",
+        "en": "Example: \"Pay\" includes \"Authenticate\" (mandatory); \"Apply a coupon\" extends \"Pay\" (optional)."
+      }
+    },
+    {
+      "code": "UML-008",
+      "difficulty": "hard",
+      "tags": [
+        "uml",
+        "interface",
+        "realization"
+      ],
+      "text": {
+        "fr": "Comment représente-t-on la réalisation (implémentation) d'une interface par une classe en UML ?",
+        "en": "How is a class realizing (implementing) an interface represented in UML?"
+      },
+      "options": [
+        {
+          "fr": "Une ligne en pointillés terminée par un triangle vide vers l'interface",
+          "en": "A dashed line ending with a hollow triangle toward the interface"
+        },
+        {
+          "fr": "Une croix",
+          "en": "A cross"
+        },
+        {
+          "fr": "Une ligne pleine terminée par un losange plein",
+          "en": "A solid line ending with a filled diamond"
+        },
+        {
+          "fr": "Une double flèche pleine",
+          "en": "A solid double arrow"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "La différence avec la généralisation est le trait pointillé ; la flèche pleine ouverte en pointillé représente en revanche une dépendance.",
+        "en": "The difference from generalization is the dashed line; an open dashed arrow, on the other hand, represents a dependency."
+      }
+    }
+  ]
+}

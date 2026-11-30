@@ -1,0 +1,694 @@
+{
+  "category": "math",
+  "subcategory": "logic-reasoning",
+  "questions": [
+    {
+      "code": "LOG-001",
+      "difficulty": "medium",
+      "tags": [
+        "series"
+      ],
+      "text": {
+        "fr": "Quel nombre complète la suite 2, 6, 12, 20, 30, … ?",
+        "en": "Which number completes the series 2, 6, 12, 20, 30, …?"
+      },
+      "options": [
+        {
+          "fr": "44",
+          "en": "44"
+        },
+        {
+          "fr": "42",
+          "en": "42"
+        },
+        {
+          "fr": "40",
+          "en": "40"
+        },
+        {
+          "fr": "38",
+          "en": "38"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Les différences successives sont 4, 6, 8, 10, donc la prochaine est 12 : 30 + 12 = 42 (termes n(n+1)).",
+        "en": "Successive differences are 4, 6, 8, 10, so the next is 12: 30 + 12 = 42 (terms n(n+1))."
+      }
+    },
+    {
+      "code": "LOG-002",
+      "difficulty": "easy",
+      "tags": [
+        "series",
+        "fibonacci"
+      ],
+      "text": {
+        "fr": "Quel nombre complète la suite 1, 1, 2, 3, 5, 8, … ?",
+        "en": "Which number completes the series 1, 1, 2, 3, 5, 8, …?"
+      },
+      "options": [
+        {
+          "fr": "11",
+          "en": "11"
+        },
+        {
+          "fr": "16",
+          "en": "16"
+        },
+        {
+          "fr": "13",
+          "en": "13"
+        },
+        {
+          "fr": "12",
+          "en": "12"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "C'est la suite de Fibonacci : chaque terme est la somme des deux précédents (5 + 8 = 13).",
+        "en": "It is the Fibonacci sequence: each term is the sum of the two previous ones (5 + 8 = 13)."
+      }
+    },
+    {
+      "code": "LOG-003",
+      "difficulty": "medium",
+      "tags": [
+        "series"
+      ],
+      "text": {
+        "fr": "Quel nombre complète la suite 3, 6, 11, 18, 27, … ?",
+        "en": "Which number completes the series 3, 6, 11, 18, 27, …?"
+      },
+      "options": [
+        {
+          "fr": "35",
+          "en": "35"
+        },
+        {
+          "fr": "40",
+          "en": "40"
+        },
+        {
+          "fr": "36",
+          "en": "36"
+        },
+        {
+          "fr": "38",
+          "en": "38"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Les différences sont 3, 5, 7, 9 donc la suivante est 11 : 27 + 11 = 38.",
+        "en": "Differences are 3, 5, 7, 9 so the next is 11: 27 + 11 = 38."
+      }
+    },
+    {
+      "code": "LOG-004",
+      "difficulty": "easy",
+      "tags": [
+        "series",
+        "squares"
+      ],
+      "text": {
+        "fr": "Quel nombre complète la suite 1, 4, 9, 16, 25, … ?",
+        "en": "Which number completes the series 1, 4, 9, 16, 25, …?"
+      },
+      "options": [
+        {
+          "fr": "36",
+          "en": "36"
+        },
+        {
+          "fr": "49",
+          "en": "49"
+        },
+        {
+          "fr": "30",
+          "en": "30"
+        },
+        {
+          "fr": "35",
+          "en": "35"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Ce sont les carrés parfaits : 1², 2², 3², 4², 5², donc 6² = 36.",
+        "en": "These are perfect squares: 1², 2², 3², 4², 5², so 6² = 36."
+      }
+    },
+    {
+      "code": "LOG-005",
+      "difficulty": "easy",
+      "tags": [
+        "syllogism"
+      ],
+      "text": {
+        "fr": "Tous les développeurs sont des ingénieurs. Tous les ingénieurs aiment le café. Quelle conclusion est valide ?",
+        "en": "All developers are engineers. All engineers like coffee. Which conclusion is valid?"
+      },
+      "options": [
+        {
+          "fr": "Tous ceux qui aiment le café sont développeurs",
+          "en": "Everyone who likes coffee is a developer"
+        },
+        {
+          "fr": "Tous les développeurs aiment le café",
+          "en": "All developers like coffee"
+        },
+        {
+          "fr": "Certains développeurs détestent le café",
+          "en": "Some developers hate coffee"
+        },
+        {
+          "fr": "Aucun ingénieur n'est développeur",
+          "en": "No engineer is a developer"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Par transitivité de l'inclusion : développeurs ⊂ ingénieurs ⊂ amateurs de café. La réciproque n'est pas garantie.",
+        "en": "By transitivity of inclusion: developers ⊂ engineers ⊂ coffee lovers. The converse is not guaranteed."
+      }
+    },
+    {
+      "code": "LOG-006",
+      "difficulty": "medium",
+      "tags": [
+        "syllogism"
+      ],
+      "text": {
+        "fr": "Certains ingénieurs sont développeurs. Tous les développeurs savent programmer. Quelle conclusion est nécessairement vraie ?",
+        "en": "Some engineers are developers. All developers can program. Which conclusion is necessarily true?"
+      },
+      "options": [
+        {
+          "fr": "Tous les ingénieurs savent programmer",
+          "en": "All engineers can program"
+        },
+        {
+          "fr": "Tous ceux qui savent programmer sont ingénieurs",
+          "en": "Everyone who can program is an engineer"
+        },
+        {
+          "fr": "Certains ingénieurs savent programmer",
+          "en": "Some engineers can program"
+        },
+        {
+          "fr": "Aucun ingénieur ne sait programmer",
+          "en": "No engineer can program"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Les ingénieurs qui sont développeurs savent programmer, donc au moins certains ingénieurs savent programmer. Rien n'autorise la généralisation.",
+        "en": "Engineers who are developers can program, so at least some engineers can program. Nothing allows generalization."
+      }
+    },
+    {
+      "code": "LOG-007",
+      "difficulty": "medium",
+      "tags": [
+        "modus-tollens"
+      ],
+      "text": {
+        "fr": "S'il pleut, le sol est mouillé. Le sol n'est pas mouillé. Que peut-on conclure ?",
+        "en": "If it rains, the ground is wet. The ground is not wet. What can be concluded?"
+      },
+      "options": [
+        {
+          "fr": "Le sol est sec parce qu'il a plu",
+          "en": "The ground is dry because it rained"
+        },
+        {
+          "fr": "On ne peut rien conclure",
+          "en": "Nothing can be concluded"
+        },
+        {
+          "fr": "Il a plu",
+          "en": "It rained"
+        },
+        {
+          "fr": "Il n'a pas plu",
+          "en": "It did not rain"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "C'est le modus tollens : de P → Q et non-Q, on déduit non-P. Le raisonnement inverse (affirmation du conséquent) serait invalide.",
+        "en": "This is modus tollens: from P → Q and not-Q, we deduce not-P. The reverse reasoning (affirming the consequent) would be invalid."
+      }
+    },
+    {
+      "code": "LOG-008",
+      "difficulty": "hard",
+      "tags": [
+        "liars",
+        "puzzle"
+      ],
+      "text": {
+        "fr": "A dit : « Nous sommes tous les deux des menteurs. » Chaque personne est soit toujours sincère, soit toujours menteuse. Que sont A et B ?",
+        "en": "A says: \"We are both liars.\" Each person is either always truthful or always lying. What are A and B?"
+      },
+      "options": [
+        {
+          "fr": "A est menteur et B est sincère",
+          "en": "A is a liar and B is truthful"
+        },
+        {
+          "fr": "A est sincère et B est menteur",
+          "en": "A is truthful and B is a liar"
+        },
+        {
+          "fr": "A et B sont menteurs",
+          "en": "A and B are liars"
+        },
+        {
+          "fr": "A et B sont sincères",
+          "en": "A and B are truthful"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Si A était sincère, sa phrase serait vraie, donc A serait menteur : contradiction. A ment donc ; sa phrase est fausse, donc ils ne sont pas tous deux menteurs, et B est sincère.",
+        "en": "If A were truthful, the statement would be true, making A a liar: a contradiction. So A lies; the statement is false, so they are not both liars, and B is truthful."
+      }
+    },
+    {
+      "code": "LOG-009",
+      "difficulty": "hard",
+      "tags": [
+        "age",
+        "algebra"
+      ],
+      "text": {
+        "fr": "Un père a 3 fois l'âge de son fils. Dans 12 ans, il aura 2 fois son âge. Quel est l'âge actuel du fils ?",
+        "en": "A father is 3 times his son's age. In 12 years he will be 2 times his son's age. What is the son's current age?"
+      },
+      "options": [
+        {
+          "fr": "8 ans",
+          "en": "8 years"
+        },
+        {
+          "fr": "12 ans",
+          "en": "12 years"
+        },
+        {
+          "fr": "10 ans",
+          "en": "10 years"
+        },
+        {
+          "fr": "14 ans",
+          "en": "14 years"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "3S + 12 = 2(S + 12) donc S = 12 ; le père a 36 ans, et dans 12 ans 48 = 2 × 24.",
+        "en": "3S + 12 = 2(S + 12) so S = 12; the father is 36, and in 12 years 48 = 2 × 24."
+      }
+    },
+    {
+      "code": "LOG-010",
+      "difficulty": "medium",
+      "tags": [
+        "work-rate"
+      ],
+      "text": {
+        "fr": "Un ouvrier A fait un travail en 6 jours, un ouvrier B en 12 jours. En combien de jours le font-ils ensemble ?",
+        "en": "Worker A does a job in 6 days, worker B in 12 days. How many days do they take together?"
+      },
+      "options": [
+        {
+          "fr": "3 jours",
+          "en": "3 days"
+        },
+        {
+          "fr": "9 jours",
+          "en": "9 days"
+        },
+        {
+          "fr": "4 jours",
+          "en": "4 days"
+        },
+        {
+          "fr": "6 jours",
+          "en": "6 days"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Par jour : 1/6 + 1/12 = 3/12 = 1/4 du travail, donc 4 jours.",
+        "en": "Per day: 1/6 + 1/12 = 3/12 = 1/4 of the job, so 4 days."
+      }
+    },
+    {
+      "code": "LOG-011",
+      "difficulty": "easy",
+      "tags": [
+        "speed"
+      ],
+      "text": {
+        "fr": "Un train parcourt 120 km en 1 h 30. Quelle est sa vitesse moyenne ?",
+        "en": "A train travels 120 km in 1 h 30. What is its average speed?"
+      },
+      "options": [
+        {
+          "fr": "90 km/h",
+          "en": "90 km/h"
+        },
+        {
+          "fr": "60 km/h",
+          "en": "60 km/h"
+        },
+        {
+          "fr": "120 km/h",
+          "en": "120 km/h"
+        },
+        {
+          "fr": "80 km/h",
+          "en": "80 km/h"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "1 h 30 = 1,5 h ; v = 120 / 1,5 = 80 km/h.",
+        "en": "1 h 30 = 1.5 h; v = 120 / 1.5 = 80 km/h."
+      }
+    },
+    {
+      "code": "LOG-012",
+      "difficulty": "medium",
+      "tags": [
+        "percentage"
+      ],
+      "text": {
+        "fr": "Un prix de 200 DH augmente de 20 %, puis baisse de 20 %. Quel est le prix final ?",
+        "en": "A price of 200 DH increases by 20%, then decreases by 20%. What is the final price?"
+      },
+      "options": [
+        {
+          "fr": "192 DH",
+          "en": "192 DH"
+        },
+        {
+          "fr": "200 DH",
+          "en": "200 DH"
+        },
+        {
+          "fr": "180 DH",
+          "en": "180 DH"
+        },
+        {
+          "fr": "196 DH",
+          "en": "196 DH"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "200 × 1,2 = 240 ; 240 × 0,8 = 192. Les pourcentages ne se compensent pas car ils portent sur des bases différentes.",
+        "en": "200 × 1.2 = 240; 240 × 0.8 = 192. Percentages do not cancel because they apply to different bases."
+      }
+    },
+    {
+      "code": "LOG-013",
+      "difficulty": "easy",
+      "tags": [
+        "probability"
+      ],
+      "text": {
+        "fr": "Une urne contient 3 boules rouges et 2 bleues. Quelle est la probabilité de tirer une boule bleue ?",
+        "en": "An urn contains 3 red and 2 blue balls. What is the probability of drawing a blue ball?"
+      },
+      "options": [
+        {
+          "fr": "1/2",
+          "en": "1/2"
+        },
+        {
+          "fr": "2/5",
+          "en": "2/5"
+        },
+        {
+          "fr": "3/5",
+          "en": "3/5"
+        },
+        {
+          "fr": "1/3",
+          "en": "1/3"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Cas favorables 2 sur 5 cas possibles : 2/5.",
+        "en": "Favorable cases 2 out of 5 possible: 2/5."
+      }
+    },
+    {
+      "code": "LOG-014",
+      "difficulty": "medium",
+      "tags": [
+        "ordering"
+      ],
+      "text": {
+        "fr": "A est plus grand que B, B plus grand que C, D est plus petit que C mais plus grand que E. Qui est le plus petit ?",
+        "en": "A is taller than B, B taller than C, D is shorter than C but taller than E. Who is the shortest?"
+      },
+      "options": [
+        {
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "fr": "E",
+          "en": "E"
+        },
+        {
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "L'ordre décroissant est A > B > C > D > E : E est le plus petit.",
+        "en": "The descending order is A > B > C > D > E: E is the shortest."
+      }
+    },
+    {
+      "code": "LOG-015",
+      "difficulty": "medium",
+      "tags": [
+        "coding"
+      ],
+      "text": {
+        "fr": "Si MAROC s'écrit NBSPD (chaque lettre décalée d'un rang), comment s'écrit FES ?",
+        "en": "If MAROC is written NBSPD (each letter shifted by one place), how is FES written?"
+      },
+      "options": [
+        {
+          "fr": "EDR",
+          "en": "EDR"
+        },
+        {
+          "fr": "FET",
+          "en": "FET"
+        },
+        {
+          "fr": "GGT",
+          "en": "GGT"
+        },
+        {
+          "fr": "GFT",
+          "en": "GFT"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Chaque lettre est décalée d'un rang dans l'alphabet : F→G, E→F, S→T, d'où GFT.",
+        "en": "Each letter moves one place forward in the alphabet: F→G, E→F, S→T, giving GFT."
+      }
+    },
+    {
+      "code": "LOG-016",
+      "difficulty": "easy",
+      "tags": [
+        "odd-one-out"
+      ],
+      "text": {
+        "fr": "Quel intrus parmi Python, Java, C++ et MySQL ?",
+        "en": "Which is the odd one out among Python, Java, C++ and MySQL?"
+      },
+      "options": [
+        {
+          "fr": "MySQL",
+          "en": "MySQL"
+        },
+        {
+          "fr": "Python",
+          "en": "Python"
+        },
+        {
+          "fr": "Java",
+          "en": "Java"
+        },
+        {
+          "fr": "C++",
+          "en": "C++"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Python, Java et C++ sont des langages de programmation ; MySQL est un système de gestion de bases de données.",
+        "en": "Python, Java and C++ are programming languages; MySQL is a database management system."
+      }
+    },
+    {
+      "code": "LOG-017",
+      "difficulty": "hard",
+      "tags": [
+        "calendar",
+        "modulo"
+      ],
+      "text": {
+        "fr": "Si aujourd'hui est lundi, quel jour sera-t-on dans 100 jours ?",
+        "en": "If today is Monday, what day will it be in 100 days?"
+      },
+      "options": [
+        {
+          "fr": "Jeudi",
+          "en": "Thursday"
+        },
+        {
+          "fr": "Mercredi",
+          "en": "Wednesday"
+        },
+        {
+          "fr": "Lundi",
+          "en": "Monday"
+        },
+        {
+          "fr": "Mardi",
+          "en": "Tuesday"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "100 = 14 × 7 + 2 : on avance de 2 jours depuis lundi, soit mercredi.",
+        "en": "100 = 14 × 7 + 2: we move forward 2 days from Monday, i.e. Wednesday."
+      }
+    },
+    {
+      "code": "LOG-018",
+      "difficulty": "hard",
+      "tags": [
+        "clock",
+        "angle"
+      ],
+      "text": {
+        "fr": "Quel est l'angle entre les aiguilles d'une horloge à 3 h 15 ?",
+        "en": "What is the angle between the clock hands at 3:15?"
+      },
+      "options": [
+        {
+          "fr": "22,5°",
+          "en": "22.5°"
+        },
+        {
+          "fr": "0°",
+          "en": "0°"
+        },
+        {
+          "fr": "7,5°",
+          "en": "7.5°"
+        },
+        {
+          "fr": "15°",
+          "en": "15°"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "La grande aiguille est à 90° ; la petite à 3 h 15 est à 3 × 30 + 15 × 0,5 = 97,5°. Écart : 7,5°.",
+        "en": "The minute hand is at 90°; the hour hand at 3:15 is at 3 × 30 + 15 × 0.5 = 97.5°. Difference: 7.5°."
+      }
+    },
+    {
+      "code": "LOG-019",
+      "difficulty": "medium",
+      "tags": [
+        "combinatorics",
+        "handshakes"
+      ],
+      "text": {
+        "fr": "Six personnes se serrent la main, chacune une fois avec chacune des autres. Combien de poignées de main ?",
+        "en": "Six people shake hands, each once with each of the others. How many handshakes?"
+      },
+      "options": [
+        {
+          "fr": "30",
+          "en": "30"
+        },
+        {
+          "fr": "12",
+          "en": "12"
+        },
+        {
+          "fr": "36",
+          "en": "36"
+        },
+        {
+          "fr": "15",
+          "en": "15"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "C(6, 2) = 6 × 5 / 2 = 15.",
+        "en": "C(6, 2) = 6 × 5 / 2 = 15."
+      }
+    },
+    {
+      "code": "LOG-020",
+      "difficulty": "hard",
+      "tags": [
+        "counting",
+        "multiples"
+      ],
+      "text": {
+        "fr": "Combien de nombres à deux chiffres sont divisibles par 7 ?",
+        "en": "How many two-digit numbers are divisible by 7?"
+      },
+      "options": [
+        {
+          "fr": "13",
+          "en": "13"
+        },
+        {
+          "fr": "15",
+          "en": "15"
+        },
+        {
+          "fr": "12",
+          "en": "12"
+        },
+        {
+          "fr": "14",
+          "en": "14"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Les multiples de 7 à deux chiffres vont de 14 à 98 : (98 − 14) / 7 + 1 = 13.",
+        "en": "Two-digit multiples of 7 range from 14 to 98: (98 − 14) / 7 + 1 = 13."
+      }
+    }
+  ]
+}

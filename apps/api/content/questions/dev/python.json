@@ -1,0 +1,1664 @@
+{
+  "category": "dev",
+  "subcategory": "python",
+  "questions": [
+    {
+      "code": "PY-001",
+      "difficulty": "easy",
+      "tags": [
+        "python",
+        "syntax",
+        "comments"
+      ],
+      "text": {
+        "fr": "Quel symbole introduit un commentaire sur une seule ligne en Python ?",
+        "en": "Which symbol starts a single-line comment in Python?"
+      },
+      "options": [
+        {
+          "fr": "`/*`",
+          "en": "`/*`"
+        },
+        {
+          "fr": "`#`",
+          "en": "`#`"
+        },
+        {
+          "fr": "`--`",
+          "en": "`--`"
+        },
+        {
+          "fr": "`//`",
+          "en": "`//`"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "En Python, tout ce qui suit `#` jusqu'à la fin de la ligne est ignoré. `//` est l'opérateur de division entière, et `--` et `/*` servent à d'autres langages (SQL, C).",
+        "en": "In Python, everything after `#` up to the end of the line is ignored. `//` is the floor-division operator, and `--` and `/*` belong to other languages (SQL, C)."
+      }
+    },
+    {
+      "code": "PY-002",
+      "difficulty": "easy",
+      "tags": [
+        "python",
+        "syntax",
+        "indentation"
+      ],
+      "text": {
+        "fr": "Comment Python délimite-t-il les blocs de code (corps d'une fonction, d'une boucle) ?",
+        "en": "How does Python delimit code blocks (function body, loop body)?"
+      },
+      "options": [
+        {
+          "fr": "Par des points-virgules",
+          "en": "By semicolons"
+        },
+        {
+          "fr": "Par les mots-clés `begin` et `end`",
+          "en": "By the keywords `begin` and `end`"
+        },
+        {
+          "fr": "Par l'indentation",
+          "en": "By indentation"
+        },
+        {
+          "fr": "Par des accolades `{ }`",
+          "en": "By curly braces `{ }`"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Python utilise l'indentation comme partie de la syntaxe : les lignes d'un même bloc doivent être alignées, généralement avec 4 espaces. Une indentation incohérente provoque une `IndentationError`.",
+        "en": "Python uses indentation as part of the syntax: lines in the same block must be aligned, usually with 4 spaces. Inconsistent indentation raises an `IndentationError`."
+      }
+    },
+    {
+      "code": "PY-003",
+      "difficulty": "easy",
+      "tags": [
+        "python",
+        "input",
+        "types"
+      ],
+      "text": {
+        "fr": "Quel type de valeur la fonction `input()` renvoie-t-elle toujours ?",
+        "en": "What type of value does the `input()` function always return?"
+      },
+      "options": [
+        {
+          "fr": "`int`",
+          "en": "`int`"
+        },
+        {
+          "fr": "`bool`",
+          "en": "`bool`"
+        },
+        {
+          "fr": "`float`",
+          "en": "`float`"
+        },
+        {
+          "fr": "`str`",
+          "en": "`str`"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "`input()` renvoie toujours une chaîne de caractères, même si l'utilisateur tape 42. Il faut la convertir explicitement, par exemple avec `int(input())`, avant de faire des calculs.",
+        "en": "`input()` always returns a string, even if the user types 42. You must convert it explicitly, for example with `int(input())`, before doing any arithmetic."
+      }
+    },
+    {
+      "code": "PY-004",
+      "difficulty": "easy",
+      "tags": [
+        "python",
+        "types",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `print(type(3.14))`",
+        "en": "What does the following code print? `print(type(3.14))`"
+      },
+      "options": [
+        {
+          "fr": "<class 'float'>",
+          "en": "<class 'float'>"
+        },
+        {
+          "fr": "<class 'decimal'>",
+          "en": "<class 'decimal'>"
+        },
+        {
+          "fr": "<class 'str'>",
+          "en": "<class 'str'>"
+        },
+        {
+          "fr": "<class 'int'>",
+          "en": "<class 'int'>"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Un littéral avec un point décimal, comme 3.14, est un nombre à virgule flottante : son type est `float`. `int` désigne les entiers, et `decimal` n'est pas un type intégré (il existe un module `decimal`).",
+        "en": "A literal with a decimal point, like 3.14, is a floating-point number: its type is `float`. `int` denotes integers, and `decimal` is not a built-in type (there is a `decimal` module)."
+      }
+    },
+    {
+      "code": "PY-005",
+      "difficulty": "easy",
+      "tags": [
+        "python",
+        "strings",
+        "len",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `print(len(\"Maroc\"))`",
+        "en": "What does the following code print? `print(len(\"Maroc\"))`"
+      },
+      "options": [
+        {
+          "fr": "5",
+          "en": "5"
+        },
+        {
+          "fr": "Erreur",
+          "en": "Error"
+        },
+        {
+          "fr": "6",
+          "en": "6"
+        },
+        {
+          "fr": "4",
+          "en": "4"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "`len` renvoie le nombre de caractères d'une chaîne : « Maroc » en compte 5. La fonction s'applique aussi aux listes, tuples, dictionnaires et ensembles.",
+        "en": "`len` returns the number of characters in a string: \"Maroc\" has 5. The function also applies to lists, tuples, dictionaries and sets."
+      }
+    },
+    {
+      "code": "PY-006",
+      "difficulty": "easy",
+      "tags": [
+        "python",
+        "lists",
+        "indexing",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `l = [10, 20, 30]\nprint(l[0])`",
+        "en": "What does the following code print? `l = [10, 20, 30]\nprint(l[0])`"
+      },
+      "options": [
+        {
+          "fr": "20",
+          "en": "20"
+        },
+        {
+          "fr": "Erreur",
+          "en": "Error"
+        },
+        {
+          "fr": "10",
+          "en": "10"
+        },
+        {
+          "fr": "30",
+          "en": "30"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Les indices commencent à 0 : `l[0]` désigne le premier élément, donc 10. L'élément d'indice 1 serait 20 et celui d'indice 2 serait 30.",
+        "en": "Indexes start at 0: `l[0]` is the first element, hence 10. The element at index 1 would be 20 and the one at index 2 would be 30."
+      }
+    },
+    {
+      "code": "PY-007",
+      "difficulty": "easy",
+      "tags": [
+        "python",
+        "lists",
+        "indexing",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `l = [10, 20, 30]\nprint(l[-1])`",
+        "en": "What does the following code print? `l = [10, 20, 30]\nprint(l[-1])`"
+      },
+      "options": [
+        {
+          "fr": "Erreur",
+          "en": "Error"
+        },
+        {
+          "fr": "20",
+          "en": "20"
+        },
+        {
+          "fr": "10",
+          "en": "10"
+        },
+        {
+          "fr": "30",
+          "en": "30"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Un indice négatif compte depuis la fin : `l[-1]` est le dernier élément (30), `l[-2]` l'avant-dernier (20). Python évite ainsi de calculer `len(l) - 1`.",
+        "en": "A negative index counts from the end: `l[-1]` is the last element (30), `l[-2]` the one before it (20). Python thus avoids computing `len(l) - 1`."
+      }
+    },
+    {
+      "code": "PY-008",
+      "difficulty": "easy",
+      "tags": [
+        "python",
+        "operators",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `print(2 ** 3)`",
+        "en": "What does the following code print? `print(2 ** 3)`"
+      },
+      "options": [
+        {
+          "fr": "6",
+          "en": "6"
+        },
+        {
+          "fr": "8",
+          "en": "8"
+        },
+        {
+          "fr": "23",
+          "en": "23"
+        },
+        {
+          "fr": "9",
+          "en": "9"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "L'opérateur `**` est l'exponentiation : 2 ** 3 vaut 2 × 2 × 2 = 8. Le symbole `^`, lui, est le OU exclusif bit à bit et ne sert pas aux puissances.",
+        "en": "The `**` operator is exponentiation: 2 ** 3 is 2 × 2 × 2 = 8. The `^` symbol, on the other hand, is the bitwise XOR and is not used for powers."
+      }
+    },
+    {
+      "code": "PY-009",
+      "difficulty": "easy",
+      "tags": [
+        "python",
+        "operators",
+        "floor-division",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `print(7 // 2)`",
+        "en": "What does the following code print? `print(7 // 2)`"
+      },
+      "options": [
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "4",
+          "en": "4"
+        },
+        {
+          "fr": "3.5",
+          "en": "3.5"
+        },
+        {
+          "fr": "2",
+          "en": "2"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "`//` est la division entière : elle arrondit le quotient vers le bas, donc 7 // 2 donne 3. La division classique `/` renverrait 3.5.",
+        "en": "`//` is floor division: it rounds the quotient down, so 7 // 2 gives 3. Regular division `/` would return 3.5."
+      }
+    },
+    {
+      "code": "PY-010",
+      "difficulty": "easy",
+      "tags": [
+        "python",
+        "operators",
+        "division",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `print(10 / 4)`",
+        "en": "What does the following code print? `print(10 / 4)`"
+      },
+      "options": [
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "2.0",
+          "en": "2.0"
+        },
+        {
+          "fr": "2.5",
+          "en": "2.5"
+        },
+        {
+          "fr": "2",
+          "en": "2"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "En Python 3, l'opérateur `/` effectue toujours une division « vraie » et renvoie un `float` : 10 / 4 donne 2.5. Pour obtenir un entier, on utiliserait `//`.",
+        "en": "In Python 3, the `/` operator always performs \"true\" division and returns a `float`: 10 / 4 gives 2.5. To get an integer, you would use `//`."
+      }
+    },
+    {
+      "code": "PY-011",
+      "difficulty": "easy",
+      "tags": [
+        "python",
+        "strings",
+        "operators",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `print(\"ab\" * 3)`",
+        "en": "What does the following code print? `print(\"ab\" * 3)`"
+      },
+      "options": [
+        {
+          "fr": "ab ab ab",
+          "en": "ab ab ab"
+        },
+        {
+          "fr": "ababab",
+          "en": "ababab"
+        },
+        {
+          "fr": "aaabbb",
+          "en": "aaabbb"
+        },
+        {
+          "fr": "ab3",
+          "en": "ab3"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Multiplier une chaîne par un entier la répète : \"ab\" * 3 donne \"ababab\". Le résultat est une nouvelle chaîne, la chaîne d'origine n'est pas modifiée.",
+        "en": "Multiplying a string by an integer repeats it: \"ab\" * 3 gives \"ababab\". The result is a new string; the original string is not modified."
+      }
+    },
+    {
+      "code": "PY-012",
+      "difficulty": "easy",
+      "tags": [
+        "python",
+        "tuples",
+        "immutability",
+        "exceptions"
+      ],
+      "text": {
+        "fr": "Que provoque l'exécution du code suivant ? `t = (1, 2, 3)\nt[0] = 9`",
+        "en": "What does running the following code cause? `t = (1, 2, 3)\nt[0] = 9`"
+      },
+      "options": [
+        {
+          "fr": "IndexError",
+          "en": "IndexError"
+        },
+        {
+          "fr": "ValueError",
+          "en": "ValueError"
+        },
+        {
+          "fr": "KeyError",
+          "en": "KeyError"
+        },
+        {
+          "fr": "TypeError",
+          "en": "TypeError"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Les tuples sont immuables : affecter un élément lève une `TypeError`. Une `IndexError` concerne un indice hors limites et une `KeyError` une clé absente d'un dictionnaire.",
+        "en": "Tuples are immutable: assigning to an element raises a `TypeError`. An `IndexError` concerns an out-of-range index and a `KeyError` a key missing from a dictionary."
+      }
+    },
+    {
+      "code": "PY-013",
+      "difficulty": "easy",
+      "tags": [
+        "python",
+        "dictionaries",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `d = {\"a\": 1}\nprint(d[\"a\"])`",
+        "en": "What does the following code print? `d = {\"a\": 1}\nprint(d[\"a\"])`"
+      },
+      "options": [
+        {
+          "fr": "a",
+          "en": "a"
+        },
+        {
+          "fr": "1",
+          "en": "1"
+        },
+        {
+          "fr": "Erreur",
+          "en": "Error"
+        },
+        {
+          "fr": "None",
+          "en": "None"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Un dictionnaire associe des clés à des valeurs : `d[\"a\"]` renvoie la valeur associée à la clé \"a\", soit 1. On accède par la clé, jamais par une position.",
+        "en": "A dictionary maps keys to values: `d[\"a\"]` returns the value associated with the key \"a\", that is 1. Access is by key, never by position."
+      }
+    },
+    {
+      "code": "PY-014",
+      "difficulty": "easy",
+      "tags": [
+        "python",
+        "booleans",
+        "truthiness",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `print(bool(0))`",
+        "en": "What does the following code print? `print(bool(0))`"
+      },
+      "options": [
+        {
+          "fr": "True",
+          "en": "True"
+        },
+        {
+          "fr": "0",
+          "en": "0"
+        },
+        {
+          "fr": "None",
+          "en": "None"
+        },
+        {
+          "fr": "False",
+          "en": "False"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "`bool(0)` vaut `False` : le zéro, la chaîne vide, une liste vide et `None` sont considérés comme faux. Toute autre valeur numérique non nulle est vraie.",
+        "en": "`bool(0)` is `False`: zero, the empty string, an empty list and `None` are considered false. Any other non-zero numeric value is true."
+      }
+    },
+    {
+      "code": "PY-015",
+      "difficulty": "easy",
+      "tags": [
+        "python",
+        "none",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `x = None\nprint(x is None)`",
+        "en": "What does the following code print? `x = None\nprint(x is None)`"
+      },
+      "options": [
+        {
+          "fr": "Erreur",
+          "en": "Error"
+        },
+        {
+          "fr": "False",
+          "en": "False"
+        },
+        {
+          "fr": "True",
+          "en": "True"
+        },
+        {
+          "fr": "None",
+          "en": "None"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "`None` est l'unique valeur du type `NoneType`, et on la teste avec `is None`. Ici `x` référence bien `None`, donc l'expression vaut `True`.",
+        "en": "`None` is the only value of the type `NoneType`, and it is tested with `is None`. Here `x` does reference `None`, so the expression is `True`."
+      }
+    },
+    {
+      "code": "PY-016",
+      "difficulty": "easy",
+      "tags": [
+        "python",
+        "lists",
+        "operators",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `print(3 in [1, 2, 3])`",
+        "en": "What does the following code print? `print(3 in [1, 2, 3])`"
+      },
+      "options": [
+        {
+          "fr": "True",
+          "en": "True"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "False",
+          "en": "False"
+        },
+        {
+          "fr": "Erreur",
+          "en": "Error"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "L'opérateur `in` teste l'appartenance : 3 figure dans la liste, le résultat est donc `True`. Il fonctionne aussi sur les chaînes, tuples, ensembles et clés de dictionnaires.",
+        "en": "The `in` operator tests membership: 3 is in the list, so the result is `True`. It also works on strings, tuples, sets and dictionary keys."
+      }
+    },
+    {
+      "code": "PY-017",
+      "difficulty": "hard",
+      "tags": [
+        "python",
+        "rounding",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `print(round(2.5))`",
+        "en": "What does the following code print? `print(round(2.5))`"
+      },
+      "options": [
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "2",
+          "en": "2"
+        },
+        {
+          "fr": "2.5",
+          "en": "2.5"
+        },
+        {
+          "fr": "2.0",
+          "en": "2.0"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Depuis Python 3, `round` applique l'arrondi au pair le plus proche pour les demi-valeurs : 2.5 devient 2, mais 3.5 devient 4. Ce n'est pas l'arrondi « scolaire » vers le haut.",
+        "en": "Since Python 3, `round` applies round-half-to-even for halves: 2.5 becomes 2, but 3.5 becomes 4. It is not the usual \"school\" rounding up."
+      }
+    },
+    {
+      "code": "PY-018",
+      "difficulty": "medium",
+      "tags": [
+        "python",
+        "booleans",
+        "strings",
+        "truthiness",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `print(bool(\"False\"))`",
+        "en": "What does the following code print? `print(bool(\"False\"))`"
+      },
+      "options": [
+        {
+          "fr": "True",
+          "en": "True"
+        },
+        {
+          "fr": "False",
+          "en": "False"
+        },
+        {
+          "fr": "Erreur",
+          "en": "Error"
+        },
+        {
+          "fr": "None",
+          "en": "None"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Toute chaîne non vide est vraie, quel que soit son contenu : \"False\" est un texte de 5 caractères, donc `bool(\"False\")` vaut `True`. Seule la chaîne vide est fausse.",
+        "en": "Any non-empty string is true, whatever its content: \"False\" is a text of 5 characters, so `bool(\"False\")` is `True`. Only the empty string is false."
+      }
+    },
+    {
+      "code": "PY-019",
+      "difficulty": "medium",
+      "tags": [
+        "python",
+        "lists",
+        "slicing",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `l = [0, 1, 2, 3, 4, 5]\nprint(l[1:4])`",
+        "en": "What does the following code print? `l = [0, 1, 2, 3, 4, 5]\nprint(l[1:4])`"
+      },
+      "options": [
+        {
+          "fr": "[1, 2, 3, 4]",
+          "en": "[1, 2, 3, 4]"
+        },
+        {
+          "fr": "[0, 1, 2, 3]",
+          "en": "[0, 1, 2, 3]"
+        },
+        {
+          "fr": "[1, 2, 3]",
+          "en": "[1, 2, 3]"
+        },
+        {
+          "fr": "[2, 3, 4]",
+          "en": "[2, 3, 4]"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "La tranche `l[1:4]` va de l'indice 1 inclus à l'indice 4 exclu : elle contient les éléments d'indices 1, 2 et 3, soit [1, 2, 3].",
+        "en": "The slice `l[1:4]` goes from index 1 inclusive to index 4 exclusive: it contains the elements at indexes 1, 2 and 3, that is [1, 2, 3]."
+      }
+    },
+    {
+      "code": "PY-020",
+      "difficulty": "medium",
+      "tags": [
+        "python",
+        "lists",
+        "slicing",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `l = [1, 2, 3]\nprint(l[::-1])`",
+        "en": "What does the following code print? `l = [1, 2, 3]\nprint(l[::-1])`"
+      },
+      "options": [
+        {
+          "fr": "[1, 2, 3]",
+          "en": "[1, 2, 3]"
+        },
+        {
+          "fr": "[2, 1]",
+          "en": "[2, 1]"
+        },
+        {
+          "fr": "[3, 1]",
+          "en": "[3, 1]"
+        },
+        {
+          "fr": "[3, 2, 1]",
+          "en": "[3, 2, 1]"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Le pas -1 parcourt la liste à l'envers : `l[::-1]` renvoie une copie inversée. La liste d'origine reste inchangée, contrairement à `l.reverse()` qui l'inverse sur place.",
+        "en": "The step -1 walks through the list backwards: `l[::-1]` returns a reversed copy. The original list is unchanged, unlike `l.reverse()` which reverses it in place."
+      }
+    },
+    {
+      "code": "PY-021",
+      "difficulty": "medium",
+      "tags": [
+        "python",
+        "lists",
+        "comprehensions",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `print([i * i for i in range(4)])`",
+        "en": "What does the following code print? `print([i * i for i in range(4)])`"
+      },
+      "options": [
+        {
+          "fr": "[0, 1, 2, 3]",
+          "en": "[0, 1, 2, 3]"
+        },
+        {
+          "fr": "[1, 4, 9, 16]",
+          "en": "[1, 4, 9, 16]"
+        },
+        {
+          "fr": "[0, 1, 4, 9]",
+          "en": "[0, 1, 4, 9]"
+        },
+        {
+          "fr": "[0, 2, 4, 6]",
+          "en": "[0, 2, 4, 6]"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "`range(4)` produit 0, 1, 2, 3 et la compréhension élève chaque valeur au carré : 0, 1, 4, 9. La borne 4 de `range` est exclue.",
+        "en": "`range(4)` produces 0, 1, 2, 3 and the comprehension squares each value: 0, 1, 4, 9. The bound 4 of `range` is excluded."
+      }
+    },
+    {
+      "code": "PY-022",
+      "difficulty": "medium",
+      "tags": [
+        "python",
+        "range",
+        "sum",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `print(sum(range(5)))`",
+        "en": "What does the following code print? `print(sum(range(5)))`"
+      },
+      "options": [
+        {
+          "fr": "10",
+          "en": "10"
+        },
+        {
+          "fr": "15",
+          "en": "15"
+        },
+        {
+          "fr": "5",
+          "en": "5"
+        },
+        {
+          "fr": "4",
+          "en": "4"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "`range(5)` génère 0, 1, 2, 3, 4 (5 exclu) : leur somme est 10. Pour inclure 5, il aurait fallu écrire `range(6)`, ce qui aurait donné 15.",
+        "en": "`range(5)` generates 0, 1, 2, 3, 4 (5 excluded): their sum is 10. To include 5, you would have to write `range(6)`, which would have given 15."
+      }
+    },
+    {
+      "code": "PY-023",
+      "difficulty": "medium",
+      "tags": [
+        "python",
+        "range",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `print(list(range(2, 10, 3)))`",
+        "en": "What does the following code print? `print(list(range(2, 10, 3)))`"
+      },
+      "options": [
+        {
+          "fr": "[2, 3, 4, 5, 6, 7, 8, 9]",
+          "en": "[2, 3, 4, 5, 6, 7, 8, 9]"
+        },
+        {
+          "fr": "[2, 5, 8]",
+          "en": "[2, 5, 8]"
+        },
+        {
+          "fr": "[5, 8]",
+          "en": "[5, 8]"
+        },
+        {
+          "fr": "[2, 5, 8, 11]",
+          "en": "[2, 5, 8, 11]"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "`range(2, 10, 3)` part de 2 avec un pas de 3 et s'arrête avant 10 : 2, 5, 8. La valeur suivante, 11, dépasse la borne exclue 10.",
+        "en": "`range(2, 10, 3)` starts at 2 with a step of 3 and stops before 10: 2, 5, 8. The next value, 11, goes beyond the excluded bound 10."
+      }
+    },
+    {
+      "code": "PY-024",
+      "difficulty": "medium",
+      "tags": [
+        "python",
+        "lists",
+        "references",
+        "mutability",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `x = [1, 2, 3]\ny = x\ny.append(4)\nprint(x)`",
+        "en": "What does the following code print? `x = [1, 2, 3]\ny = x\ny.append(4)\nprint(x)`"
+      },
+      "options": [
+        {
+          "fr": "Erreur",
+          "en": "Error"
+        },
+        {
+          "fr": "[4]",
+          "en": "[4]"
+        },
+        {
+          "fr": "[1, 2, 3]",
+          "en": "[1, 2, 3]"
+        },
+        {
+          "fr": "[1, 2, 3, 4]",
+          "en": "[1, 2, 3, 4]"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "L'affectation `y = x` ne copie pas la liste : `x` et `y` désignent le même objet. Modifier `y` modifie donc aussi `x`. Pour une copie indépendante, on utilise `x.copy()` ou `list(x)`.",
+        "en": "The assignment `y = x` does not copy the list: `x` and `y` refer to the same object. Modifying `y` therefore also modifies `x`. For an independent copy, use `x.copy()` or `list(x)`."
+      }
+    },
+    {
+      "code": "PY-025",
+      "difficulty": "medium",
+      "tags": [
+        "python",
+        "types",
+        "exceptions",
+        "strings"
+      ],
+      "text": {
+        "fr": "Que provoque l'exécution du code suivant ? `print(\"5\" + 3)`",
+        "en": "What does running the following code cause? `print(\"5\" + 3)`"
+      },
+      "options": [
+        {
+          "fr": "TypeError",
+          "en": "TypeError"
+        },
+        {
+          "fr": "ValueError",
+          "en": "ValueError"
+        },
+        {
+          "fr": "8",
+          "en": "8"
+        },
+        {
+          "fr": "SyntaxError",
+          "en": "SyntaxError"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Python ne convertit pas implicitement un entier en chaîne : additionner `\"5\"` et 3 lève une `TypeError`. Il faut convertir explicitement, avec `int(\"5\") + 3` ou `\"5\" + str(3)`.",
+        "en": "Python does not implicitly convert an integer to a string: adding `\"5\"` and 3 raises a `TypeError`. You must convert explicitly, with `int(\"5\") + 3` or `\"5\" + str(3)`."
+      }
+    },
+    {
+      "code": "PY-026",
+      "difficulty": "medium",
+      "tags": [
+        "python",
+        "floating-point",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `print(0.1 + 0.2 == 0.3)`",
+        "en": "What does the following code print? `print(0.1 + 0.2 == 0.3)`"
+      },
+      "options": [
+        {
+          "fr": "Erreur",
+          "en": "Error"
+        },
+        {
+          "fr": "False",
+          "en": "False"
+        },
+        {
+          "fr": "0.3",
+          "en": "0.3"
+        },
+        {
+          "fr": "True",
+          "en": "True"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Les `float` sont représentés de façon approchée en binaire : 0.1 + 0.2 donne 0.30000000000000004, différent de 0.3. On compare des flottants avec `math.isclose`.",
+        "en": "`float`s are represented approximately in binary: 0.1 + 0.2 gives 0.30000000000000004, different from 0.3. Floats are compared with `math.isclose`."
+      }
+    },
+    {
+      "code": "PY-027",
+      "difficulty": "medium",
+      "tags": [
+        "python",
+        "sets",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `print(len({1, 1, 2, 3, 3}))`",
+        "en": "What does the following code print? `print(len({1, 1, 2, 3, 3}))`"
+      },
+      "options": [
+        {
+          "fr": "5",
+          "en": "5"
+        },
+        {
+          "fr": "4",
+          "en": "4"
+        },
+        {
+          "fr": "2",
+          "en": "2"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Un ensemble (`set`) ne contient que des éléments uniques : {1, 1, 2, 3, 3} se réduit à {1, 2, 3}, et `len` vaut donc 3. L'ordre n'est pas garanti.",
+        "en": "A `set` only holds unique elements: {1, 1, 2, 3, 3} reduces to {1, 2, 3}, so `len` is 3. The order is not guaranteed."
+      }
+    },
+    {
+      "code": "PY-028",
+      "difficulty": "medium",
+      "tags": [
+        "python",
+        "dictionaries",
+        "get",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `d = {\"a\": 1}\nprint(d.get(\"b\", 0))`",
+        "en": "What does the following code print? `d = {\"a\": 1}\nprint(d.get(\"b\", 0))`"
+      },
+      "options": [
+        {
+          "fr": "Erreur (KeyError)",
+          "en": "Error (KeyError)"
+        },
+        {
+          "fr": "None",
+          "en": "None"
+        },
+        {
+          "fr": "0",
+          "en": "0"
+        },
+        {
+          "fr": "1",
+          "en": "1"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "`d.get(cle, defaut)` renvoie la valeur par défaut quand la clé est absente, sans lever d'exception. `d[\"b\"]` aurait levé une `KeyError`, et `d.get(\"b\")` sans défaut renverrait `None`.",
+        "en": "`d.get(key, default)` returns the default value when the key is missing, without raising an exception. `d[\"b\"]` would have raised a `KeyError`, and `d.get(\"b\")` without a default would return `None`."
+      }
+    },
+    {
+      "code": "PY-029",
+      "difficulty": "medium",
+      "tags": [
+        "python",
+        "iterables",
+        "enumerate",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `print(list(enumerate(\"ab\")))`",
+        "en": "What does the following code print? `print(list(enumerate(\"ab\")))`"
+      },
+      "options": [
+        {
+          "fr": "[0, 1]",
+          "en": "[0, 1]"
+        },
+        {
+          "fr": "[(1, 'a'), (2, 'b')]",
+          "en": "[(1, 'a'), (2, 'b')]"
+        },
+        {
+          "fr": "[('a', 0), ('b', 1)]",
+          "en": "[('a', 0), ('b', 1)]"
+        },
+        {
+          "fr": "[(0, 'a'), (1, 'b')]",
+          "en": "[(0, 'a'), (1, 'b')]"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "`enumerate` associe chaque élément à son indice, en commençant à 0 par défaut, sous forme de couples (indice, élément). Un paramètre `start=1` permettrait de commencer à 1.",
+        "en": "`enumerate` pairs each element with its index, starting at 0 by default, as (index, element) tuples. A `start=1` parameter would let you begin at 1."
+      }
+    },
+    {
+      "code": "PY-030",
+      "difficulty": "medium",
+      "tags": [
+        "python",
+        "iterables",
+        "zip",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `print(list(zip([1, 2, 3], \"ab\")))`",
+        "en": "What does the following code print? `print(list(zip([1, 2, 3], \"ab\")))`"
+      },
+      "options": [
+        {
+          "fr": "Erreur",
+          "en": "Error"
+        },
+        {
+          "fr": "[(1, 'a'), (2, 'b')]",
+          "en": "[(1, 'a'), (2, 'b')]"
+        },
+        {
+          "fr": "[(1, 'a'), (2, 'b'), (3, None)]",
+          "en": "[(1, 'a'), (2, 'b'), (3, None)]"
+        },
+        {
+          "fr": "[(1, 'a')]",
+          "en": "[(1, 'a')]"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "`zip` s'arrête à la plus courte des séquences : la chaîne \"ab\" n'a que deux éléments, donc le 3 de la liste est ignoré. Pour compléter avec une valeur, il faut `itertools.zip_longest`.",
+        "en": "`zip` stops at the shortest sequence: the string \"ab\" has only two elements, so the 3 of the list is ignored. To fill in with a value, you need `itertools.zip_longest`."
+      }
+    },
+    {
+      "code": "PY-031",
+      "difficulty": "medium",
+      "tags": [
+        "python",
+        "functional",
+        "lambda",
+        "map",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `print(list(map(lambda x: x * 2, [1, 2, 3])))`",
+        "en": "What does the following code print? `print(list(map(lambda x: x * 2, [1, 2, 3])))`"
+      },
+      "options": [
+        {
+          "fr": "[2, 4, 6]",
+          "en": "[2, 4, 6]"
+        },
+        {
+          "fr": "<map object>",
+          "en": "<map object>"
+        },
+        {
+          "fr": "[1, 4, 9]",
+          "en": "[1, 4, 9]"
+        },
+        {
+          "fr": "[1, 2, 3, 1, 2, 3]",
+          "en": "[1, 2, 3, 1, 2, 3]"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "`map` applique la fonction lambda à chaque élément, ici en doublant la valeur. `map` renvoie un itérateur, c'est `list(...)` qui le transforme en liste affichable : [2, 4, 6].",
+        "en": "`map` applies the lambda function to each element, here doubling the value. `map` returns an iterator, and it is `list(...)` that turns it into a printable list: [2, 4, 6]."
+      }
+    },
+    {
+      "code": "PY-032",
+      "difficulty": "hard",
+      "tags": [
+        "python",
+        "lists",
+        "sort",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `l = [3, 1, 2]\nr = l.sort()\nprint(r)`",
+        "en": "What does the following code print? `l = [3, 1, 2]\nr = l.sort()\nprint(r)`"
+      },
+      "options": [
+        {
+          "fr": "Erreur",
+          "en": "Error"
+        },
+        {
+          "fr": "[1, 2, 3]",
+          "en": "[1, 2, 3]"
+        },
+        {
+          "fr": "None",
+          "en": "None"
+        },
+        {
+          "fr": "[3, 1, 2]",
+          "en": "[3, 1, 2]"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "`list.sort()` trie la liste sur place et renvoie `None`, d'où l'affichage de `None`. Pour obtenir une nouvelle liste triée, on utilise la fonction `sorted(l)`.",
+        "en": "`list.sort()` sorts the list in place and returns `None`, hence the output `None`. To get a new sorted list, use the `sorted(l)` function."
+      }
+    },
+    {
+      "code": "PY-033",
+      "difficulty": "medium",
+      "tags": [
+        "python",
+        "functions",
+        "args",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `def f(*args):\n    return len(args)\nprint(f(1, 2, 3))`",
+        "en": "What does the following code print? `def f(*args):\n    return len(args)\nprint(f(1, 2, 3))`"
+      },
+      "options": [
+        {
+          "fr": "6",
+          "en": "6"
+        },
+        {
+          "fr": "Erreur",
+          "en": "Error"
+        },
+        {
+          "fr": "1",
+          "en": "1"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Le paramètre `*args` regroupe tous les arguments positionnels dans un tuple : l'appel `f(1, 2, 3)` fournit un tuple de 3 éléments, dont la longueur est 3.",
+        "en": "The `*args` parameter gathers all positional arguments into a tuple: the call `f(1, 2, 3)` provides a tuple of 3 elements, whose length is 3."
+      }
+    },
+    {
+      "code": "PY-034",
+      "difficulty": "medium",
+      "tags": [
+        "python",
+        "exceptions",
+        "finally",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `try:\n    print(1 / 0)\nexcept ZeroDivisionError:\n    print(\"E\", end=\"\")\nfinally:\n    print(\"F\")`",
+        "en": "What does the following code print? `try:\n    print(1 / 0)\nexcept ZeroDivisionError:\n    print(\"E\", end=\"\")\nfinally:\n    print(\"F\")`"
+      },
+      "options": [
+        {
+          "fr": "F",
+          "en": "F"
+        },
+        {
+          "fr": "1.0",
+          "en": "1.0"
+        },
+        {
+          "fr": "EF",
+          "en": "EF"
+        },
+        {
+          "fr": "E",
+          "en": "E"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "La division par zéro lève une `ZeroDivisionError`, interceptée par `except` qui affiche E. Le bloc `finally` s'exécute ensuite dans tous les cas et affiche F : le résultat est EF.",
+        "en": "The division by zero raises a `ZeroDivisionError`, caught by `except`, which prints E. The `finally` block then runs in every case and prints F: the result is EF."
+      }
+    },
+    {
+      "code": "PY-035",
+      "difficulty": "medium",
+      "tags": [
+        "python",
+        "strings",
+        "split",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `print(\"a,b,c\".split(\",\"))`",
+        "en": "What does the following code print? `print(\"a,b,c\".split(\",\"))`"
+      },
+      "options": [
+        {
+          "fr": "a b c",
+          "en": "a b c"
+        },
+        {
+          "fr": "['a', 'b', 'c']",
+          "en": "['a', 'b', 'c']"
+        },
+        {
+          "fr": "('a', 'b', 'c')",
+          "en": "('a', 'b', 'c')"
+        },
+        {
+          "fr": "['a,b,c']",
+          "en": "['a,b,c']"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "`split(\",\")` découpe la chaîne à chaque virgule et renvoie une liste de chaînes. Sans argument, `split()` découpe sur les espaces. Le séparateur lui-même n'apparaît pas dans le résultat.",
+        "en": "`split(\",\")` cuts the string at each comma and returns a list of strings. Without an argument, `split()` cuts on whitespace. The separator itself does not appear in the result."
+      }
+    },
+    {
+      "code": "PY-036",
+      "difficulty": "medium",
+      "tags": [
+        "python",
+        "strings",
+        "f-strings",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `name = \"Sara\"\nprint(f\"Hello {name}!\")`",
+        "en": "What does the following code print? `name = \"Sara\"\nprint(f\"Hello {name}!\")`"
+      },
+      "options": [
+        {
+          "fr": "Hello Sara!",
+          "en": "Hello Sara!"
+        },
+        {
+          "fr": "Hello {name}!",
+          "en": "Hello {name}!"
+        },
+        {
+          "fr": "Erreur",
+          "en": "Error"
+        },
+        {
+          "fr": "Hello name!",
+          "en": "Hello name!"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Le préfixe `f` active l'interpolation : l'expression entre accolades est remplacée par sa valeur. Sans ce `f`, les accolades seraient affichées telles quelles.",
+        "en": "The `f` prefix enables interpolation: the expression between braces is replaced by its value. Without this `f`, the braces would be printed as they are."
+      }
+    },
+    {
+      "code": "PY-037",
+      "difficulty": "medium",
+      "tags": [
+        "python",
+        "scope",
+        "variables",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `x = 1\ndef f():\n    x = 2\nf()\nprint(x)`",
+        "en": "What does the following code print? `x = 1\ndef f():\n    x = 2\nf()\nprint(x)`"
+      },
+      "options": [
+        {
+          "fr": "None",
+          "en": "None"
+        },
+        {
+          "fr": "Erreur",
+          "en": "Error"
+        },
+        {
+          "fr": "2",
+          "en": "2"
+        },
+        {
+          "fr": "1",
+          "en": "1"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Dans `f`, l'affectation `x = 2` crée une variable locale qui masque le `x` global sans le modifier. Après l'appel, le `x` global vaut toujours 1. Il faudrait déclarer `global x` pour le changer.",
+        "en": "In `f`, the assignment `x = 2` creates a local variable that shadows the global `x` without changing it. After the call, the global `x` is still 1. You would have to declare `global x` to change it."
+      }
+    },
+    {
+      "code": "PY-038",
+      "difficulty": "medium",
+      "tags": [
+        "python",
+        "types",
+        "division",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `print(type(5 / 1))`",
+        "en": "What does the following code print? `print(type(5 / 1))`"
+      },
+      "options": [
+        {
+          "fr": "<class 'str'>",
+          "en": "<class 'str'>"
+        },
+        {
+          "fr": "<class 'float'>",
+          "en": "<class 'float'>"
+        },
+        {
+          "fr": "<class 'bool'>",
+          "en": "<class 'bool'>"
+        },
+        {
+          "fr": "<class 'int'>",
+          "en": "<class 'int'>"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "L'opérateur `/` renvoie toujours un `float` en Python 3, même quand le résultat est un nombre entier : 5 / 1 vaut 5.0. Seul `//` conserve des entiers pour des opérandes entiers.",
+        "en": "The `/` operator always returns a `float` in Python 3, even when the result is a whole number: 5 / 1 is 5.0. Only `//` keeps integers for integer operands."
+      }
+    },
+    {
+      "code": "PY-039",
+      "difficulty": "medium",
+      "tags": [
+        "python",
+        "functions",
+        "divmod",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `print(divmod(17, 5))`",
+        "en": "What does the following code print? `print(divmod(17, 5))`"
+      },
+      "options": [
+        {
+          "fr": "(3, 2)",
+          "en": "(3, 2)"
+        },
+        {
+          "fr": "(3, 17)",
+          "en": "(3, 17)"
+        },
+        {
+          "fr": "(2, 3)",
+          "en": "(2, 3)"
+        },
+        {
+          "fr": "3.4",
+          "en": "3.4"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "`divmod(a, b)` renvoie le couple (quotient entier, reste) : 17 = 5 × 3 + 2, donc (3, 2). C'est l'équivalent de `(a // b, a % b)` en un seul appel.",
+        "en": "`divmod(a, b)` returns the pair (integer quotient, remainder): 17 = 5 × 3 + 2, so (3, 2). It is the equivalent of `(a // b, a % b)` in a single call."
+      }
+    },
+    {
+      "code": "PY-040",
+      "difficulty": "medium",
+      "tags": [
+        "python",
+        "strings",
+        "slicing",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `print(\"Python\"[1:3])`",
+        "en": "What does the following code print? `print(\"Python\"[1:3])`"
+      },
+      "options": [
+        {
+          "fr": "Pyt",
+          "en": "Pyt"
+        },
+        {
+          "fr": "yth",
+          "en": "yth"
+        },
+        {
+          "fr": "yt",
+          "en": "yt"
+        },
+        {
+          "fr": "th",
+          "en": "th"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "La tranche `[1:3]` prend les caractères d'indices 1 et 2 (le 3 est exclu) : « Python » donne « yt ». Le caractère d'indice 0, P, est ignoré.",
+        "en": "The slice `[1:3]` takes the characters at indexes 1 and 2 (3 is excluded): \"Python\" gives \"yt\". The character at index 0, P, is ignored."
+      }
+    },
+    {
+      "code": "PY-041",
+      "difficulty": "hard",
+      "tags": [
+        "python",
+        "functions",
+        "mutable-defaults",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `def f(a, l=[]):\n    l.append(a)\n    return l\nf(1)\nprint(f(2))`",
+        "en": "What does the following code print? `def f(a, l=[]):\n    l.append(a)\n    return l\nf(1)\nprint(f(2))`"
+      },
+      "options": [
+        {
+          "fr": "[1]",
+          "en": "[1]"
+        },
+        {
+          "fr": "Erreur",
+          "en": "Error"
+        },
+        {
+          "fr": "[2]",
+          "en": "[2]"
+        },
+        {
+          "fr": "[1, 2]",
+          "en": "[1, 2]"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "La valeur par défaut `l=[]` est créée une seule fois, à la définition de la fonction, puis partagée entre les appels. Le second appel ajoute donc 2 à la liste qui contient déjà 1. On utilise `None` comme valeur par défaut pour éviter ce piège.",
+        "en": "The default value `l=[]` is created only once, when the function is defined, then shared between calls. The second call therefore appends 2 to the list that already holds 1. Use `None` as the default value to avoid this trap."
+      }
+    },
+    {
+      "code": "PY-042",
+      "difficulty": "hard",
+      "tags": [
+        "python",
+        "closures",
+        "lambda",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `fs = [lambda: i for i in range(3)]\nprint([f() for f in fs])`",
+        "en": "What does the following code print? `fs = [lambda: i for i in range(3)]\nprint([f() for f in fs])`"
+      },
+      "options": [
+        {
+          "fr": "[0, 1, 2]",
+          "en": "[0, 1, 2]"
+        },
+        {
+          "fr": "[3, 3, 3]",
+          "en": "[3, 3, 3]"
+        },
+        {
+          "fr": "[2, 2, 2]",
+          "en": "[2, 2, 2]"
+        },
+        {
+          "fr": "[0, 0, 0]",
+          "en": "[0, 0, 0]"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Les lambdas capturent la variable `i`, pas sa valeur au moment de la création. Quand elles sont appelées, la boucle est terminée et `i` vaut 2 : elles renvoient toutes 2. On fixe la valeur avec `lambda i=i: i`.",
+        "en": "The lambdas capture the variable `i`, not its value at creation time. When they are called, the loop has finished and `i` is 2: they all return 2. The value is frozen with `lambda i=i: i`."
+      }
+    },
+    {
+      "code": "PY-043",
+      "difficulty": "hard",
+      "tags": [
+        "python",
+        "types",
+        "conversion",
+        "exceptions"
+      ],
+      "text": {
+        "fr": "Que provoque l'exécution du code suivant ? `print(int(\"3.7\"))`",
+        "en": "What does running the following code cause? `print(int(\"3.7\"))`"
+      },
+      "options": [
+        {
+          "fr": "TypeError",
+          "en": "TypeError"
+        },
+        {
+          "fr": "ValueError",
+          "en": "ValueError"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "4",
+          "en": "4"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "`int` n'accepte que des chaînes représentant un entier : \"3.7\" contient un point décimal et lève une `ValueError`. Il faudrait écrire `int(float(\"3.7\"))` pour obtenir 3.",
+        "en": "`int` only accepts strings representing an integer: \"3.7\" contains a decimal point and raises a `ValueError`. You would have to write `int(float(\"3.7\"))` to get 3."
+      }
+    },
+    {
+      "code": "PY-044",
+      "difficulty": "hard",
+      "tags": [
+        "python",
+        "generators",
+        "iterators",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `g = (x for x in range(3))\nprint(sum(g), sum(g))`",
+        "en": "What does the following code print? `g = (x for x in range(3))\nprint(sum(g), sum(g))`"
+      },
+      "options": [
+        {
+          "fr": "3 0",
+          "en": "3 0"
+        },
+        {
+          "fr": "0 0",
+          "en": "0 0"
+        },
+        {
+          "fr": "0 3",
+          "en": "0 3"
+        },
+        {
+          "fr": "3 3",
+          "en": "3 3"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Une expression génératrice ne peut être parcourue qu'une fois. Le premier `sum(g)` la consomme (0 + 1 + 2 = 3), et le second la trouve épuisée : il renvoie 0.",
+        "en": "A generator expression can only be iterated once. The first `sum(g)` consumes it (0 + 1 + 2 = 3), and the second finds it exhausted: it returns 0."
+      }
+    },
+    {
+      "code": "PY-045",
+      "difficulty": "hard",
+      "tags": [
+        "python",
+        "equality",
+        "identity",
+        "lists",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `print([1, 2, 3] == [1, 2, 3], [1, 2, 3] is [1, 2, 3])`",
+        "en": "What does the following code print? `print([1, 2, 3] == [1, 2, 3], [1, 2, 3] is [1, 2, 3])`"
+      },
+      "options": [
+        {
+          "fr": "False True",
+          "en": "False True"
+        },
+        {
+          "fr": "True False",
+          "en": "True False"
+        },
+        {
+          "fr": "False False",
+          "en": "False False"
+        },
+        {
+          "fr": "True True",
+          "en": "True True"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "`==` compare les valeurs : les deux listes sont égales. `is` compare l'identité : chaque littéral crée un objet distinct, donc les deux listes ne sont pas le même objet. Le résultat est « True False ».",
+        "en": "`==` compares values: the two lists are equal. `is` compares identity: each literal creates a distinct object, so the two lists are not the same object. The result is \"True False\"."
+      }
+    }
+  ]
+}

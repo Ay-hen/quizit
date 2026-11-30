@@ -1,0 +1,349 @@
+{
+  "category": "math",
+  "subcategory": "general-math",
+  "questions": [
+    {
+      "code": "MTH-001",
+      "difficulty": "easy",
+      "tags": [
+        "percentage"
+      ],
+      "text": {
+        "fr": "Que vaut 15 % de 240 ?",
+        "en": "What is 15% of 240?"
+      },
+      "options": [
+        {
+          "fr": "30",
+          "en": "30"
+        },
+        {
+          "fr": "40",
+          "en": "40"
+        },
+        {
+          "fr": "24",
+          "en": "24"
+        },
+        {
+          "fr": "36",
+          "en": "36"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "15 % de 240 = 240 × 0,15 = 36. Autre méthode : 10 % de 240 = 24 et 5 % = 12, donc 24 + 12 = 36.",
+        "en": "15% of 240 = 240 × 0.15 = 36. Another way: 10% of 240 = 24 and 5% = 12, so 24 + 12 = 36."
+      }
+    },
+    {
+      "code": "MTH-002",
+      "difficulty": "easy",
+      "tags": [
+        "equations"
+      ],
+      "text": {
+        "fr": "Résoudre 3x + 5 = 20.",
+        "en": "Solve 3x + 5 = 20."
+      },
+      "options": [
+        {
+          "fr": "x = 5",
+          "en": "x = 5"
+        },
+        {
+          "fr": "x = 15",
+          "en": "x = 15"
+        },
+        {
+          "fr": "x = 8",
+          "en": "x = 8"
+        },
+        {
+          "fr": "x = 25",
+          "en": "x = 25"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "On retire 5 des deux côtés : 3x = 15, puis on divise par 3 : x = 5. Vérification : 3 × 5 + 5 = 20.",
+        "en": "Subtract 5 from both sides: 3x = 15, then divide by 3: x = 5. Check: 3 × 5 + 5 = 20."
+      }
+    },
+    {
+      "code": "MTH-003",
+      "difficulty": "medium",
+      "tags": [
+        "quadratic"
+      ],
+      "text": {
+        "fr": "Quelles sont les racines de x² − 5x + 6 = 0 ?",
+        "en": "What are the roots of x² − 5x + 6 = 0?"
+      },
+      "options": [
+        {
+          "fr": "−2 et −3",
+          "en": "−2 and −3"
+        },
+        {
+          "fr": "2 et 3",
+          "en": "2 and 3"
+        },
+        {
+          "fr": "5 et 6",
+          "en": "5 and 6"
+        },
+        {
+          "fr": "1 et 6",
+          "en": "1 and 6"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "x² − 5x + 6 = (x − 2)(x − 3) ; somme 5 et produit 6.",
+        "en": "x² − 5x + 6 = (x − 2)(x − 3); sum 5 and product 6."
+      }
+    },
+    {
+      "code": "MTH-004",
+      "difficulty": "medium",
+      "tags": [
+        "derivative"
+      ],
+      "text": {
+        "fr": "Quelle est la dérivée de f(x) = x³ ?",
+        "en": "What is the derivative of f(x) = x³?"
+      },
+      "options": [
+        {
+          "fr": "x⁴/4",
+          "en": "x⁴/4"
+        },
+        {
+          "fr": "x²",
+          "en": "x²"
+        },
+        {
+          "fr": "3x²",
+          "en": "3x²"
+        },
+        {
+          "fr": "3x",
+          "en": "3x"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "On applique (xⁿ)' = n·xⁿ⁻¹. x⁴/4 est une primitive.",
+        "en": "Apply (xⁿ)' = n·xⁿ⁻¹. x⁴/4 is an antiderivative."
+      }
+    },
+    {
+      "code": "MTH-005",
+      "difficulty": "medium",
+      "tags": [
+        "integral"
+      ],
+      "text": {
+        "fr": "Que vaut ∫ 2x dx ?",
+        "en": "What is ∫ 2x dx?"
+      },
+      "options": [
+        {
+          "fr": "2x² + C",
+          "en": "2x² + C"
+        },
+        {
+          "fr": "2 + C",
+          "en": "2 + C"
+        },
+        {
+          "fr": "x + C",
+          "en": "x + C"
+        },
+        {
+          "fr": "x² + C",
+          "en": "x² + C"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Une primitive de 2x est x², à une constante C près.",
+        "en": "An antiderivative of 2x is x², up to a constant C."
+      }
+    },
+    {
+      "code": "MTH-006",
+      "difficulty": "medium",
+      "tags": [
+        "logarithm"
+      ],
+      "text": {
+        "fr": "Que vaut log₂(32) ?",
+        "en": "What is log₂(32)?"
+      },
+      "options": [
+        {
+          "fr": "5",
+          "en": "5"
+        },
+        {
+          "fr": "4",
+          "en": "4"
+        },
+        {
+          "fr": "16",
+          "en": "16"
+        },
+        {
+          "fr": "6",
+          "en": "6"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "2⁵ = 32, donc log₂(32) = 5.",
+        "en": "2⁵ = 32, so log₂(32) = 5."
+      }
+    },
+    {
+      "code": "MTH-007",
+      "difficulty": "medium",
+      "tags": [
+        "series",
+        "gauss"
+      ],
+      "text": {
+        "fr": "Que vaut la somme 1 + 2 + 3 + … + 100 ?",
+        "en": "What is the sum 1 + 2 + 3 + … + 100?"
+      },
+      "options": [
+        {
+          "fr": "4950",
+          "en": "4950"
+        },
+        {
+          "fr": "5050",
+          "en": "5050"
+        },
+        {
+          "fr": "10100",
+          "en": "10100"
+        },
+        {
+          "fr": "5000",
+          "en": "5000"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "n(n + 1)/2 = 100 × 101 / 2 = 5050 (formule de Gauss).",
+        "en": "n(n + 1)/2 = 100 × 101 / 2 = 5050 (Gauss's formula)."
+      }
+    },
+    {
+      "code": "MTH-008",
+      "difficulty": "medium",
+      "tags": [
+        "matrices",
+        "determinant"
+      ],
+      "text": {
+        "fr": "Quel est le déterminant de la matrice [[2, 3], [1, 4]] ?",
+        "en": "What is the determinant of the matrix [[2, 3], [1, 4]]?"
+      },
+      "options": [
+        {
+          "fr": "8",
+          "en": "8"
+        },
+        {
+          "fr": "11",
+          "en": "11"
+        },
+        {
+          "fr": "5",
+          "en": "5"
+        },
+        {
+          "fr": "−5",
+          "en": "−5"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "ad − bc = 2×4 − 3×1 = 8 − 3 = 5.",
+        "en": "ad − bc = 2×4 − 3×1 = 8 − 3 = 5."
+      }
+    },
+    {
+      "code": "MTH-009",
+      "difficulty": "hard",
+      "tags": [
+        "geometric-series"
+      ],
+      "text": {
+        "fr": "Que vaut la somme infinie 1 + 1/2 + 1/4 + 1/8 + … ?",
+        "en": "What is the infinite sum 1 + 1/2 + 1/4 + 1/8 + …?"
+      },
+      "options": [
+        {
+          "fr": "1",
+          "en": "1"
+        },
+        {
+          "fr": "Elle diverge",
+          "en": "It diverges"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "2",
+          "en": "2"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Série géométrique de raison 1/2 : 1 / (1 − 1/2) = 2.",
+        "en": "Geometric series with ratio 1/2: 1 / (1 − 1/2) = 2."
+      }
+    },
+    {
+      "code": "MTH-010",
+      "difficulty": "medium",
+      "tags": [
+        "geometry",
+        "pythagoras"
+      ],
+      "text": {
+        "fr": "Un triangle rectangle a des côtés de l'angle droit de 6 et 8. Quelle est l'hypoténuse ?",
+        "en": "A right triangle has legs of 6 and 8. What is the hypotenuse?"
+      },
+      "options": [
+        {
+          "fr": "10",
+          "en": "10"
+        },
+        {
+          "fr": "14",
+          "en": "14"
+        },
+        {
+          "fr": "7",
+          "en": "7"
+        },
+        {
+          "fr": "12",
+          "en": "12"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "√(6² + 8²) = √100 = 10.",
+        "en": "√(6² + 8²) = √100 = 10."
+      }
+    }
+  ]
+}

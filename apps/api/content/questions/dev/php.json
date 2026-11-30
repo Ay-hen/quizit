@@ -1,0 +1,396 @@
+{
+  "category": "dev",
+  "subcategory": "php",
+  "questions": [
+    {
+      "code": "PHP-001",
+      "difficulty": "easy",
+      "tags": [
+        "php",
+        "basics"
+      ],
+      "text": {
+        "fr": "Entre quelles balises place-t-on le code PHP dans un fichier ?",
+        "en": "Between which tags is PHP code placed in a file?"
+      },
+      "options": [
+        {
+          "fr": "<% ... %>",
+          "en": "<% ... %>"
+        },
+        {
+          "fr": "<script> ... </script>",
+          "en": "<script> ... </script>"
+        },
+        {
+          "fr": "<?php ... ?>",
+          "en": "<?php ... ?>"
+        },
+        {
+          "fr": "{{ ... }}",
+          "en": "{{ ... }}"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Le serveur exécute le code situé entre <?php et ?> et envoie le résultat au navigateur. <script> est utilisé pour JavaScript.",
+        "en": "The server executes the code between <?php and ?> and sends the result to the browser. <script> is used for JavaScript."
+      }
+    },
+    {
+      "code": "PHP-002",
+      "difficulty": "easy",
+      "tags": [
+        "php",
+        "variables"
+      ],
+      "text": {
+        "fr": "Par quel caractère commence le nom d'une variable en PHP ?",
+        "en": "With which character does a variable name begin in PHP?"
+      },
+      "options": [
+        {
+          "fr": "@",
+          "en": "@"
+        },
+        {
+          "fr": "&",
+          "en": "&"
+        },
+        {
+          "fr": "#",
+          "en": "#"
+        },
+        {
+          "fr": "$",
+          "en": "$"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Toute variable PHP est précédée du signe dollar, par exemple $nom.",
+        "en": "Every PHP variable is preceded by the dollar sign, for example $name."
+      }
+    },
+    {
+      "code": "PHP-003",
+      "difficulty": "medium",
+      "tags": [
+        "php",
+        "comparison"
+      ],
+      "text": {
+        "fr": "Que renvoie `var_dump(\"5\" === 5);` en PHP ?",
+        "en": "What does `var_dump(\"5\" === 5);` output in PHP?"
+      },
+      "options": [
+        {
+          "fr": "bool(false)",
+          "en": "bool(false)"
+        },
+        {
+          "fr": "bool(true)",
+          "en": "bool(true)"
+        },
+        {
+          "fr": "Une erreur fatale",
+          "en": "A fatal error"
+        },
+        {
+          "fr": "int(5)",
+          "en": "int(5)"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "L'opérateur === compare la valeur et le type : une chaîne et un entier diffèrent. Avec ==, \"5\" == 5 vaudrait true.",
+        "en": "The === operator compares value and type: a string and an integer differ. With ==, \"5\" == 5 would be true."
+      }
+    },
+    {
+      "code": "PHP-004",
+      "difficulty": "medium",
+      "tags": [
+        "php",
+        "http",
+        "post"
+      ],
+      "text": {
+        "fr": "Quelle différence existe entre $_GET et $_POST ?",
+        "en": "What is the difference between $_GET and $_POST?"
+      },
+      "options": [
+        {
+          "fr": "Ce sont deux noms pour la même chose",
+          "en": "They are two names for the same thing"
+        },
+        {
+          "fr": "$_GET lit les paramètres de l'URL, $_POST ceux du corps de la requête",
+          "en": "$_GET reads URL parameters, $_POST reads those in the request body"
+        },
+        {
+          "fr": "$_POST lit les paramètres de l'URL, $_GET ceux du corps de la requête",
+          "en": "$_POST reads URL parameters, $_GET reads those in the request body"
+        },
+        {
+          "fr": "Les deux lisent uniquement les cookies",
+          "en": "Both only read cookies"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "GET expose les paramètres dans l'URL (historique, journaux) ; POST convient aux formulaires et aux données sensibles, même si il ne remplace pas HTTPS.",
+        "en": "GET exposes parameters in the URL (history, logs); POST suits forms and sensitive data, although it does not replace HTTPS."
+      }
+    },
+    {
+      "code": "PHP-005",
+      "difficulty": "medium",
+      "tags": [
+        "php",
+        "security",
+        "passwords"
+      ],
+      "text": {
+        "fr": "Quelles fonctions PHP utilise-t-on pour stocker et vérifier un mot de passe de façon sécurisée ?",
+        "en": "Which PHP functions are used to store and verify a password securely?"
+      },
+      "options": [
+        {
+          "fr": "crypt_plain() et compare()",
+          "en": "crypt_plain() and compare()"
+        },
+        {
+          "fr": "base64_encode() et base64_decode()",
+          "en": "base64_encode() and base64_decode()"
+        },
+        {
+          "fr": "password_hash() et password_verify()",
+          "en": "password_hash() and password_verify()"
+        },
+        {
+          "fr": "md5() et strcmp()",
+          "en": "md5() and strcmp()"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "password_hash() produit un hachage salé et lent (bcrypt ou Argon2) ; password_verify() le vérifie. MD5 et Base64 ne conviennent pas.",
+        "en": "password_hash() produces a salted, slow hash (bcrypt or Argon2); password_verify() checks it. MD5 and Base64 are unsuitable."
+      }
+    },
+    {
+      "code": "PHP-006",
+      "difficulty": "medium",
+      "tags": [
+        "php",
+        "pdo",
+        "sql-injection"
+      ],
+      "text": {
+        "fr": "Quel mécanisme PHP protège le mieux contre l'injection SQL ?",
+        "en": "Which PHP mechanism best protects against SQL injection?"
+      },
+      "options": [
+        {
+          "fr": "La concaténation de variables dans la requête",
+          "en": "Concatenating variables into the query"
+        },
+        {
+          "fr": "La fonction die() après chaque requête",
+          "en": "The die() function after each query"
+        },
+        {
+          "fr": "L'affichage des erreurs à l'écran",
+          "en": "Displaying errors on screen"
+        },
+        {
+          "fr": "Les requêtes préparées avec PDO ou MySQLi",
+          "en": "Prepared statements with PDO or MySQLi"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Avec `$stmt = $pdo->prepare('SELECT * FROM u WHERE id = ?')`, les paramètres sont transmis séparément du code SQL.",
+        "en": "With `$stmt = $pdo->prepare('SELECT * FROM u WHERE id = ?')`, parameters are passed separately from the SQL code."
+      }
+    },
+    {
+      "code": "PHP-007",
+      "difficulty": "hard",
+      "tags": [
+        "php",
+        "include",
+        "require"
+      ],
+      "text": {
+        "fr": "Quelle est la différence entre include et require en PHP ?",
+        "en": "What is the difference between include and require in PHP?"
+      },
+      "options": [
+        {
+          "fr": "require provoque une erreur fatale si le fichier est introuvable, include n'émet qu'un avertissement",
+          "en": "require causes a fatal error if the file is missing, include only emits a warning"
+        },
+        {
+          "fr": "Aucune différence",
+          "en": "No difference"
+        },
+        {
+          "fr": "require n'accepte que les fichiers HTML",
+          "en": "require only accepts HTML files"
+        },
+        {
+          "fr": "include provoque une erreur fatale, require n'émet qu'un avertissement",
+          "en": "include causes a fatal error, require only emits a warning"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "On utilise require pour les fichiers indispensables (configuration, classes). require_once et include_once évitent les inclusions multiples.",
+        "en": "require is used for essential files (configuration, classes). require_once and include_once avoid multiple inclusions."
+      }
+    },
+    {
+      "code": "PHP-008",
+      "difficulty": "medium",
+      "tags": [
+        "php",
+        "sessions"
+      ],
+      "text": {
+        "fr": "Que doit-on appeler avant d'utiliser $_SESSION en PHP ?",
+        "en": "What must be called before using $_SESSION in PHP?"
+      },
+      "options": [
+        {
+          "fr": "start_php()",
+          "en": "start_php()"
+        },
+        {
+          "fr": "session_start()",
+          "en": "session_start()"
+        },
+        {
+          "fr": "open_session_file()",
+          "en": "open_session_file()"
+        },
+        {
+          "fr": "cookie_init()",
+          "en": "cookie_init()"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "session_start() doit être appelée avant toute sortie vers le navigateur ; elle crée ou reprend la session identifiée par un cookie.",
+        "en": "session_start() must be called before any output to the browser; it creates or resumes the session identified by a cookie."
+      }
+    },
+    {
+      "code": "PHP-009",
+      "difficulty": "hard",
+      "tags": [
+        "php",
+        "floats"
+      ],
+      "text": {
+        "fr": "Que renvoie `var_dump(0.1 + 0.2 == 0.3);` ?",
+        "en": "What does `var_dump(0.1 + 0.2 == 0.3);` output?"
+      },
+      "options": [
+        {
+          "fr": "int(0)",
+          "en": "int(0)"
+        },
+        {
+          "fr": "float(0.3)",
+          "en": "float(0.3)"
+        },
+        {
+          "fr": "bool(false)",
+          "en": "bool(false)"
+        },
+        {
+          "fr": "bool(true)",
+          "en": "bool(true)"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "La représentation binaire des flottants introduit une imprécision : 0.1 + 0.2 vaut environ 0.30000000000000004. On compare avec une tolérance.",
+        "en": "Binary floating-point representation introduces imprecision: 0.1 + 0.2 is about 0.30000000000000004. Compare with a tolerance."
+      }
+    },
+    {
+      "code": "PHP-010",
+      "difficulty": "medium",
+      "tags": [
+        "php",
+        "arrays"
+      ],
+      "text": {
+        "fr": "Quelle fonction PHP renvoie le nombre d'éléments d'un tableau ?",
+        "en": "Which PHP function returns the number of elements in an array?"
+      },
+      "options": [
+        {
+          "fr": "total()",
+          "en": "total()"
+        },
+        {
+          "fr": "length()",
+          "en": "length()"
+        },
+        {
+          "fr": "size()",
+          "en": "size()"
+        },
+        {
+          "fr": "count()",
+          "en": "count()"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "count($tableau) renvoie le nombre d'éléments ; strlen() sert aux chaînes.",
+        "en": "count($array) returns the number of elements; strlen() is for strings."
+      }
+    },
+    {
+      "code": "PHP-011",
+      "difficulty": "medium",
+      "tags": [
+        "php",
+        "xss",
+        "escaping"
+      ],
+      "text": {
+        "fr": "Quelle fonction PHP aide à prévenir les failles XSS lors de l'affichage de données utilisateur ?",
+        "en": "Which PHP function helps prevent XSS when displaying user data?"
+      },
+      "options": [
+        {
+          "fr": "htmlspecialchars()",
+          "en": "htmlspecialchars()"
+        },
+        {
+          "fr": "md5()",
+          "en": "md5()"
+        },
+        {
+          "fr": "strtolower()",
+          "en": "strtolower()"
+        },
+        {
+          "fr": "trim()",
+          "en": "trim()"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "htmlspecialchars() convertit <, >, & et les guillemets en entités HTML : le navigateur affiche le texte au lieu de l'exécuter.",
+        "en": "htmlspecialchars() converts <, >, & and quotes into HTML entities: the browser displays the text instead of executing it."
+      }
+    }
+  ]
+}

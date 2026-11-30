@@ -1,0 +1,541 @@
+{
+  "category": "dev",
+  "subcategory": "c-cpp",
+  "questions": [
+    {
+      "code": "CPP-001",
+      "difficulty": "easy",
+      "tags": [
+        "c",
+        "arrays"
+      ],
+      "text": {
+        "fr": "En C, quels sont les indices valides du tableau déclaré par `int a[5];` ?",
+        "en": "In C, what are the valid indices of the array declared by `int a[5];`?"
+      },
+      "options": [
+        {
+          "fr": "1 à 4",
+          "en": "1 to 4"
+        },
+        {
+          "fr": "0 à 4",
+          "en": "0 to 4"
+        },
+        {
+          "fr": "1 à 5",
+          "en": "1 to 5"
+        },
+        {
+          "fr": "0 à 5",
+          "en": "0 to 5"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Les tableaux C sont indexés à partir de 0 : 5 éléments, indices 0 à 4. Accéder à a[5] est un dépassement.",
+        "en": "C arrays are 0-indexed: 5 elements, indices 0 to 4. Accessing a[5] is out of bounds."
+      }
+    },
+    {
+      "code": "CPP-002",
+      "difficulty": "medium",
+      "tags": [
+        "c",
+        "pointers"
+      ],
+      "text": {
+        "fr": "Après `int x = 1; int *p = &x; *p = 5;`, quelle est la valeur de x ?",
+        "en": "After `int x = 1; int *p = &x; *p = 5;`, what is the value of x?"
+      },
+      "options": [
+        {
+          "fr": "Indéfinie",
+          "en": "Undefined"
+        },
+        {
+          "fr": "L'adresse de x",
+          "en": "The address of x"
+        },
+        {
+          "fr": "5",
+          "en": "5"
+        },
+        {
+          "fr": "1",
+          "en": "1"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "p contient l'adresse de x ; `*p = 5` écrit 5 à cet emplacement, donc x vaut 5.",
+        "en": "p holds the address of x; `*p = 5` writes 5 at that location, so x is 5."
+      }
+    },
+    {
+      "code": "CPP-003",
+      "difficulty": "hard",
+      "tags": [
+        "c",
+        "undefined-behavior"
+      ],
+      "text": {
+        "fr": "Que produit `int x = 5; int y = x++ + ++x;` en C ?",
+        "en": "What does `int x = 5; int y = x++ + ++x;` produce in C?"
+      },
+      "options": [
+        {
+          "fr": "y = 11",
+          "en": "y = 11"
+        },
+        {
+          "fr": "y = 12",
+          "en": "y = 12"
+        },
+        {
+          "fr": "Une erreur de syntaxe",
+          "en": "A syntax error"
+        },
+        {
+          "fr": "Un comportement indéfini",
+          "en": "Undefined behavior"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "x est modifié deux fois sans point de séquence entre les opérandes : le résultat n'est pas défini par le standard, et le compilateur peut produire n'importe quelle valeur.",
+        "en": "x is modified twice with no sequence point between the operands: the result is not defined by the standard, and the compiler may produce any value."
+      }
+    },
+    {
+      "code": "CPP-004",
+      "difficulty": "medium",
+      "tags": [
+        "c",
+        "strings",
+        "sizeof"
+      ],
+      "text": {
+        "fr": "Que vaut `sizeof(s)` pour `char s[] = \"abc\";` ?",
+        "en": "What is `sizeof(s)` for `char s[] = \"abc\";`?"
+      },
+      "options": [
+        {
+          "fr": "4",
+          "en": "4"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "8",
+          "en": "8"
+        },
+        {
+          "fr": "2",
+          "en": "2"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Le tableau contient 'a', 'b', 'c' et le caractère terminal '\\0', soit 4 octets.",
+        "en": "The array holds 'a', 'b', 'c' and the terminating '\\0' character, i.e. 4 bytes."
+      }
+    },
+    {
+      "code": "CPP-005",
+      "difficulty": "medium",
+      "tags": [
+        "cpp",
+        "references",
+        "pointers"
+      ],
+      "text": {
+        "fr": "Quelle différence existe entre une référence et un pointeur en C++ ?",
+        "en": "What is a difference between a reference and a pointer in C++?"
+      },
+      "options": [
+        {
+          "fr": "Une référence peut valoir nullptr",
+          "en": "A reference can be nullptr"
+        },
+        {
+          "fr": "Une référence doit être initialisée et ne peut pas être réaffectée à un autre objet",
+          "en": "A reference must be initialized and cannot be reassigned to another object"
+        },
+        {
+          "fr": "Une référence occupe toujours plus de mémoire qu'un pointeur",
+          "en": "A reference always uses more memory than a pointer"
+        },
+        {
+          "fr": "Une référence permet l'arithmétique d'adresses",
+          "en": "A reference allows address arithmetic"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Une référence est un alias lié dès sa déclaration à un objet existant, sans valeur nulle ni arithmétique. Un pointeur peut être nul, réaffecté et incrémenté.",
+        "en": "A reference is an alias bound at declaration to an existing object, with no null value or arithmetic. A pointer can be null, reassigned and incremented."
+      }
+    },
+    {
+      "code": "CPP-006",
+      "difficulty": "hard",
+      "tags": [
+        "c",
+        "integer-division"
+      ],
+      "text": {
+        "fr": "Que fait afficher `printf(\"%d %d\", 7/2, -7/2);` en C99 ou plus récent ?",
+        "en": "What does `printf(\"%d %d\", 7/2, -7/2);` print in C99 or later?"
+      },
+      "options": [
+        {
+          "fr": "3 -4",
+          "en": "3 -4"
+        },
+        {
+          "fr": "4 -3",
+          "en": "4 -3"
+        },
+        {
+          "fr": "3 -3",
+          "en": "3 -3"
+        },
+        {
+          "fr": "3.5 -3.5",
+          "en": "3.5 -3.5"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Depuis C99, la division entière tronque vers zéro : 7/2 = 3 et -7/2 = -3. Les deux opérandes étant entiers, il n'y a pas de partie décimale.",
+        "en": "Since C99, integer division truncates toward zero: 7/2 = 3 and -7/2 = -3. Both operands being integers, there is no fractional part."
+      }
+    },
+    {
+      "code": "CPP-007",
+      "difficulty": "medium",
+      "tags": [
+        "cpp",
+        "virtual",
+        "destructor"
+      ],
+      "text": {
+        "fr": "Pourquoi déclare-t-on virtuel le destructeur d'une classe de base polymorphe en C++ ?",
+        "en": "Why is the destructor of a polymorphic base class declared virtual in C++?"
+      },
+      "options": [
+        {
+          "fr": "Pour interdire l'héritage de la classe",
+          "en": "To forbid inheriting from the class"
+        },
+        {
+          "fr": "Pour accélérer l'exécution du destructeur",
+          "en": "To speed up destructor execution"
+        },
+        {
+          "fr": "Pour empêcher la copie des objets",
+          "en": "To prevent copying of objects"
+        },
+        {
+          "fr": "Pour que `delete` via un pointeur de base détruise correctement l'objet dérivé",
+          "en": "So that `delete` through a base pointer correctly destroys the derived object"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Sans destructeur virtuel, supprimer un objet dérivé via un pointeur de base est un comportement indéfini : le destructeur de la classe dérivée n'est pas appelé.",
+        "en": "Without a virtual destructor, deleting a derived object through a base pointer is undefined behavior: the derived class destructor is not called."
+      }
+    },
+    {
+      "code": "CPP-008",
+      "difficulty": "easy",
+      "tags": [
+        "c",
+        "memory",
+        "malloc"
+      ],
+      "text": {
+        "fr": "Quelle fonction libère la mémoire allouée par `malloc` en C ?",
+        "en": "Which function releases memory allocated with `malloc` in C?"
+      },
+      "options": [
+        {
+          "fr": "free",
+          "en": "free"
+        },
+        {
+          "fr": "delete",
+          "en": "delete"
+        },
+        {
+          "fr": "dealloc",
+          "en": "dealloc"
+        },
+        {
+          "fr": "release",
+          "en": "release"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "En C, la mémoire allouée par malloc, calloc ou realloc se libère avec free. `delete` appartient à C++ et s'associe à `new`.",
+        "en": "In C, memory allocated by malloc, calloc or realloc is released with free. `delete` belongs to C++ and pairs with `new`."
+      }
+    },
+    {
+      "code": "CPP-009",
+      "difficulty": "hard",
+      "tags": [
+        "c",
+        "memory-leak"
+      ],
+      "text": {
+        "fr": "Que provoque `int *p = malloc(5 * sizeof(int)); p = malloc(10 * sizeof(int));` ?",
+        "en": "What does `int *p = malloc(5 * sizeof(int)); p = malloc(10 * sizeof(int));` cause?"
+      },
+      "options": [
+        {
+          "fr": "La libération automatique du premier bloc",
+          "en": "Automatic release of the first block"
+        },
+        {
+          "fr": "Une fuite mémoire du premier bloc",
+          "en": "A memory leak of the first block"
+        },
+        {
+          "fr": "Une erreur de compilation",
+          "en": "A compilation error"
+        },
+        {
+          "fr": "Un agrandissement automatique du premier bloc",
+          "en": "Automatic growth of the first block"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "La seconde affectation écrase la seule référence vers le premier bloc, qui ne pourra plus être libéré. Pour redimensionner, il faut utiliser realloc.",
+        "en": "The second assignment overwrites the only reference to the first block, which can no longer be freed. To resize, realloc should be used."
+      }
+    },
+    {
+      "code": "CPP-010",
+      "difficulty": "medium",
+      "tags": [
+        "cpp",
+        "new",
+        "delete"
+      ],
+      "text": {
+        "fr": "Comment faut-il libérer un tableau alloué par `int *a = new int[10];` en C++ ?",
+        "en": "How should an array allocated by `int *a = new int[10];` be freed in C++?"
+      },
+      "options": [
+        {
+          "fr": "`a = nullptr;`",
+          "en": "`a = nullptr;`"
+        },
+        {
+          "fr": "`delete a;`",
+          "en": "`delete a;`"
+        },
+        {
+          "fr": "`delete[] a;`",
+          "en": "`delete[] a;`"
+        },
+        {
+          "fr": "`free(a);`",
+          "en": "`free(a);`"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Une allocation avec `new[]` doit être libérée par `delete[]`. Utiliser `delete` ou `free` est un comportement indéfini, et affecter nullptr ne libère rien.",
+        "en": "An allocation made with `new[]` must be released with `delete[]`. Using `delete` or `free` is undefined behavior, and assigning nullptr frees nothing."
+      }
+    },
+    {
+      "code": "CPP-011",
+      "difficulty": "hard",
+      "tags": [
+        "c",
+        "const",
+        "pointers"
+      ],
+      "text": {
+        "fr": "Que signifie la déclaration `int * const p = &x;` ?",
+        "en": "What does the declaration `int * const p = &x;` mean?"
+      },
+      "options": [
+        {
+          "fr": "p est une variable globale",
+          "en": "p is a global variable"
+        },
+        {
+          "fr": "Ni *p ni p ne peuvent être modifiés",
+          "en": "Neither *p nor p can be modified"
+        },
+        {
+          "fr": "On ne peut pas modifier *p mais on peut changer p",
+          "en": "*p cannot be modified but p can be changed"
+        },
+        {
+          "fr": "p est un pointeur constant : on peut modifier *p mais pas faire pointer p ailleurs",
+          "en": "p is a constant pointer: *p can be modified but p cannot be made to point elsewhere"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "`const int *p` (ou `int const *p`) interdit de modifier la valeur pointée ; `int * const p` fixe l'adresse contenue dans p. Le premier const lu à gauche du `*` ou à droite change le sens.",
+        "en": "`const int *p` (or `int const *p`) forbids modifying the pointed value; `int * const p` fixes the address held by p. Whether const is left or right of `*` changes the meaning."
+      }
+    },
+    {
+      "code": "CPP-012",
+      "difficulty": "medium",
+      "tags": [
+        "cpp",
+        "struct",
+        "class"
+      ],
+      "text": {
+        "fr": "Quelle est la différence par défaut entre struct et class en C++ ?",
+        "en": "What is the default difference between struct and class in C++?"
+      },
+      "options": [
+        {
+          "fr": "Les membres d'une struct sont publics par défaut, ceux d'une class sont privés",
+          "en": "Struct members are public by default, class members are private"
+        },
+        {
+          "fr": "Il n'y a aucune différence d'accès",
+          "en": "There is no access difference"
+        },
+        {
+          "fr": "Une struct ne peut pas contenir de fonctions",
+          "en": "A struct cannot contain functions"
+        },
+        {
+          "fr": "Une class ne peut pas avoir de constructeur",
+          "en": "A class cannot have a constructor"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Hormis l'accès par défaut (et l'héritage par défaut), struct et class sont équivalentes en C++.",
+        "en": "Apart from default access (and default inheritance), struct and class are equivalent in C++."
+      }
+    },
+    {
+      "code": "CPP-013",
+      "difficulty": "hard",
+      "tags": [
+        "c",
+        "operators",
+        "code"
+      ],
+      "text": {
+        "fr": "Que fait afficher `printf(\"%d\", 5 > 3 > 1);` en C ?",
+        "en": "What does `printf(\"%d\", 5 > 3 > 1);` print in C?"
+      },
+      "options": [
+        {
+          "fr": "Une erreur de compilation",
+          "en": "A compilation error"
+        },
+        {
+          "fr": "0",
+          "en": "0"
+        },
+        {
+          "fr": "5",
+          "en": "5"
+        },
+        {
+          "fr": "1",
+          "en": "1"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Les opérateurs de comparaison s'évaluent de gauche à droite : (5 > 3) vaut 1, puis 1 > 1 vaut 0.",
+        "en": "Comparison operators evaluate left to right: (5 > 3) is 1, then 1 > 1 is 0."
+      }
+    },
+    {
+      "code": "CPP-014",
+      "difficulty": "medium",
+      "tags": [
+        "c",
+        "pass-by-value",
+        "swap"
+      ],
+      "text": {
+        "fr": "Pourquoi `void swap(int a, int b)` n'échange-t-elle pas les variables de l'appelant en C ?",
+        "en": "Why does `void swap(int a, int b)` not swap the caller's variables in C?"
+      },
+      "options": [
+        {
+          "fr": "Parce que C interdit les fonctions de deux paramètres",
+          "en": "Because C forbids two-parameter functions"
+        },
+        {
+          "fr": "Parce que les entiers sont immuables",
+          "en": "Because integers are immutable"
+        },
+        {
+          "fr": "Les arguments sont passés par valeur : la fonction modifie des copies",
+          "en": "Arguments are passed by value: the function modifies copies"
+        },
+        {
+          "fr": "Parce que la fonction est void",
+          "en": "Because the function is void"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Il faut passer des pointeurs, `void swap(int *a, int *b)`, et les déréférencer pour modifier les originaux.",
+        "en": "Pointers must be passed, `void swap(int *a, int *b)`, and dereferenced to modify the originals."
+      }
+    },
+    {
+      "code": "CPP-015",
+      "difficulty": "medium",
+      "tags": [
+        "c",
+        "static",
+        "storage"
+      ],
+      "text": {
+        "fr": "Que fait le mot-clé `static` sur une variable locale en C ?",
+        "en": "What does the `static` keyword do on a local variable in C?"
+      },
+      "options": [
+        {
+          "fr": "Elle est allouée sur le tas à chaque appel",
+          "en": "It is allocated on the heap on each call"
+        },
+        {
+          "fr": "Elle devient une constante",
+          "en": "It becomes a constant"
+        },
+        {
+          "fr": "Elle devient visible dans tout le programme",
+          "en": "It becomes visible throughout the program"
+        },
+        {
+          "fr": "La variable conserve sa valeur d'un appel à l'autre de la fonction",
+          "en": "The variable keeps its value between calls of the function"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Sa durée de vie couvre l'exécution du programme, mais sa portée reste limitée à la fonction.",
+        "en": "Its lifetime spans the program's execution, but its scope remains limited to the function."
+      }
+    }
+  ]
+}

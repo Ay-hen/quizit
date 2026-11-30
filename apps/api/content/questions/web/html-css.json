@@ -1,0 +1,288 @@
+{
+  "category": "web",
+  "subcategory": "html-css",
+  "questions": [
+    {
+      "code": "HTM-001",
+      "difficulty": "easy",
+      "tags": [
+        "html",
+        "semantic"
+      ],
+      "text": {
+        "fr": "Quelle balise HTML5 sémantique désigne un bloc de liens de navigation ?",
+        "en": "Which semantic HTML5 tag designates a block of navigation links?"
+      },
+      "options": [
+        {
+          "fr": "<section>",
+          "en": "<section>"
+        },
+        {
+          "fr": "<aside>",
+          "en": "<aside>"
+        },
+        {
+          "fr": "<footer>",
+          "en": "<footer>"
+        },
+        {
+          "fr": "<nav>",
+          "en": "<nav>"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "<nav> regroupe les liens principaux de navigation, ce qui aide l'accessibilité et le référencement.",
+        "en": "<nav> groups the main navigation links, helping accessibility and SEO."
+      }
+    },
+    {
+      "code": "HTM-002",
+      "difficulty": "medium",
+      "tags": [
+        "css",
+        "box-model"
+      ],
+      "text": {
+        "fr": "Dans le modèle de boîte CSS, quel est l'ordre de l'intérieur vers l'extérieur ?",
+        "en": "In the CSS box model, what is the order from inside to outside?"
+      },
+      "options": [
+        {
+          "fr": "contenu, padding, bordure, marge",
+          "en": "content, padding, border, margin"
+        },
+        {
+          "fr": "marge, bordure, padding, contenu",
+          "en": "margin, border, padding, content"
+        },
+        {
+          "fr": "contenu, marge, bordure, padding",
+          "en": "content, margin, border, padding"
+        },
+        {
+          "fr": "bordure, contenu, marge, padding",
+          "en": "border, content, margin, padding"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Le padding est l'espace entre le contenu et la bordure ; la marge est l'espace extérieur à la bordure.",
+        "en": "Padding is the space between the content and the border; margin is the space outside the border."
+      }
+    },
+    {
+      "code": "HTM-003",
+      "difficulty": "medium",
+      "tags": [
+        "css",
+        "specificity"
+      ],
+      "text": {
+        "fr": "Quel sélecteur CSS a la spécificité la plus élevée ?",
+        "en": "Which CSS selector has the highest specificity?"
+      },
+      "options": [
+        {
+          "fr": ".item",
+          "en": ".item"
+        },
+        {
+          "fr": "#menu",
+          "en": "#menu"
+        },
+        {
+          "fr": "li",
+          "en": "li"
+        },
+        {
+          "fr": "ul li",
+          "en": "ul li"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "L'ordre de spécificité est : style en ligne > identifiant (#) > classe/attribut/pseudo-classe > élément.",
+        "en": "The specificity order is: inline style > id (#) > class/attribute/pseudo-class > element."
+      }
+    },
+    {
+      "code": "HTM-004",
+      "difficulty": "medium",
+      "tags": [
+        "css",
+        "flexbox"
+      ],
+      "text": {
+        "fr": "Que fait `display: flex; justify-content: center;` sur un conteneur ?",
+        "en": "What does `display: flex; justify-content: center;` do on a container?"
+      },
+      "options": [
+        {
+          "fr": "Masque les éléments enfants",
+          "en": "Hides the child items"
+        },
+        {
+          "fr": "Passe les éléments en position absolue",
+          "en": "Makes items absolutely positioned"
+        },
+        {
+          "fr": "Centre les éléments enfants le long de l'axe principal",
+          "en": "Centers the child items along the main axis"
+        },
+        {
+          "fr": "Supprime les marges",
+          "en": "Removes margins"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Pour un centrage sur l'axe secondaire, on ajoute `align-items: center`.",
+        "en": "For centering on the cross axis, `align-items: center` is added."
+      }
+    },
+    {
+      "code": "HTM-005",
+      "difficulty": "hard",
+      "tags": [
+        "css",
+        "box-sizing",
+        "calculation"
+      ],
+      "text": {
+        "fr": "Une div a `width: 200px; padding: 20px; border: 5px solid;` avec `box-sizing: content-box` (valeur par défaut). Quelle est sa largeur totale affichée ?",
+        "en": "A div has `width: 200px; padding: 20px; border: 5px solid;` with `box-sizing: content-box` (the default). What is its total rendered width?"
+      },
+      "options": [
+        {
+          "fr": "225px",
+          "en": "225px"
+        },
+        {
+          "fr": "200px",
+          "en": "200px"
+        },
+        {
+          "fr": "245px",
+          "en": "245px"
+        },
+        {
+          "fr": "250px",
+          "en": "250px"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "En content-box : 200 + 2×20 + 2×5 = 250 px. Avec `border-box`, la largeur totale serait de 200 px.",
+        "en": "With content-box: 200 + 2×20 + 2×5 = 250 px. With `border-box`, the total width would be 200 px."
+      }
+    },
+    {
+      "code": "HTM-006",
+      "difficulty": "medium",
+      "tags": [
+        "css",
+        "responsive"
+      ],
+      "text": {
+        "fr": "Quelle règle CSS applique des styles uniquement sur les écrans de 600 px de large au maximum ?",
+        "en": "Which CSS rule applies styles only on screens up to 600 px wide?"
+      },
+      "options": [
+        {
+          "fr": "@media (max-width: 600px) { ... }",
+          "en": "@media (max-width: 600px) { ... }"
+        },
+        {
+          "fr": "@font-face (600) { ... }",
+          "en": "@font-face (600) { ... }"
+        },
+        {
+          "fr": "@screen (width: 600) { ... }",
+          "en": "@screen (width: 600) { ... }"
+        },
+        {
+          "fr": "@import (max: 600) { ... }",
+          "en": "@import (max: 600) { ... }"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Les media queries sont la base du design responsive ; on les combine avec la balise meta viewport.",
+        "en": "Media queries are the basis of responsive design; they are combined with the viewport meta tag."
+      }
+    },
+    {
+      "code": "HTM-007",
+      "difficulty": "medium",
+      "tags": [
+        "html",
+        "security",
+        "links"
+      ],
+      "text": {
+        "fr": "Pourquoi ajoute-t-on `rel=\"noopener noreferrer\"` à un lien `target=\"_blank\"` ?",
+        "en": "Why is `rel=\"noopener noreferrer\"` added to a `target=\"_blank\"` link?"
+      },
+      "options": [
+        {
+          "fr": "Pour supprimer les cookies",
+          "en": "To delete cookies"
+        },
+        {
+          "fr": "Pour empêcher la page ouverte d'accéder à window.opener et de manipuler la page d'origine",
+          "en": "To prevent the opened page from accessing window.opener and manipulating the originating page"
+        },
+        {
+          "fr": "Pour accélérer le chargement des images",
+          "en": "To speed up image loading"
+        },
+        {
+          "fr": "Pour chiffrer le lien",
+          "en": "To encrypt the link"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Sans cet attribut, une page tierce pouvait rediriger l'onglet d'origine (tabnabbing) ; les navigateurs récents appliquent noopener par défaut.",
+        "en": "Without this attribute, a third-party page could redirect the original tab (tabnabbing); recent browsers apply noopener by default."
+      }
+    },
+    {
+      "code": "HTM-008",
+      "difficulty": "hard",
+      "tags": [
+        "css",
+        "positioning"
+      ],
+      "text": {
+        "fr": "Par rapport à quoi un élément `position: absolute` est-il positionné ?",
+        "en": "What is a `position: absolute` element positioned relative to?"
+      },
+      "options": [
+        {
+          "fr": "Son élément frère précédent",
+          "en": "Its previous sibling"
+        },
+        {
+          "fr": "Toujours le coin supérieur gauche de l'écran",
+          "en": "Always the top-left corner of the screen"
+        },
+        {
+          "fr": "Son plus proche ancêtre positionné (position différente de static), sinon la page",
+          "en": "Its nearest positioned ancestor (position other than static), otherwise the page"
+        },
+        {
+          "fr": "Le contenu du navigateur",
+          "en": "The browser content"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Pour ancrer un élément absolu à un conteneur, on donne à ce conteneur `position: relative`.",
+        "en": "To anchor an absolute element to a container, that container is given `position: relative`."
+      }
+    }
+  ]
+}

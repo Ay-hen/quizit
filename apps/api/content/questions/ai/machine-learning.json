@@ -1,0 +1,695 @@
+{
+  "category": "ai",
+  "subcategory": "machine-learning",
+  "questions": [
+    {
+      "code": "MLE-001",
+      "difficulty": "easy",
+      "tags": [
+        "ml",
+        "definition"
+      ],
+      "text": {
+        "fr": "Qu'est-ce que l'apprentissage automatique (machine learning) ?",
+        "en": "What is machine learning?"
+      },
+      "options": [
+        {
+          "fr": "Le stockage de données sur disque",
+          "en": "Storing data on disk"
+        },
+        {
+          "fr": "La conception de circuits imprimés",
+          "en": "Designing printed circuit boards"
+        },
+        {
+          "fr": "La programmation d'un robot ligne par ligne",
+          "en": "Programming a robot line by line"
+        },
+        {
+          "fr": "Des méthodes permettant à un système d'améliorer ses performances à partir de données, sans être explicitement programmé pour chaque cas",
+          "en": "Methods letting a system improve its performance from data, without being explicitly programmed for each case"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Au lieu d'écrire des règles à la main, on laisse un algorithme en dégager des régularités à partir d'exemples.",
+        "en": "Instead of hand-writing rules, an algorithm is left to extract regularities from examples."
+      }
+    },
+    {
+      "code": "MLE-002",
+      "difficulty": "easy",
+      "tags": [
+        "train-test"
+      ],
+      "text": {
+        "fr": "Pourquoi sépare-t-on les données en ensembles d'entraînement et de test ?",
+        "en": "Why are data split into training and test sets?"
+      },
+      "options": [
+        {
+          "fr": "Pour évaluer le modèle sur des données jamais vues pendant l'entraînement",
+          "en": "To evaluate the model on data never seen during training"
+        },
+        {
+          "fr": "Pour chiffrer les données",
+          "en": "To encrypt the data"
+        },
+        {
+          "fr": "Pour supprimer les valeurs manquantes",
+          "en": "To remove missing values"
+        },
+        {
+          "fr": "Pour doubler la taille du jeu de données",
+          "en": "To double the dataset size"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "L'erreur sur le jeu de test estime la capacité de généralisation ; évaluer sur les données d'entraînement serait trop optimiste.",
+        "en": "Error on the test set estimates generalization ability; evaluating on training data would be overly optimistic."
+      }
+    },
+    {
+      "code": "MLE-003",
+      "difficulty": "medium",
+      "tags": [
+        "overfitting"
+      ],
+      "text": {
+        "fr": "Qu'est-ce que le surapprentissage (overfitting) ?",
+        "en": "What is overfitting?"
+      },
+      "options": [
+        {
+          "fr": "Un modèle trop simple qui échoue partout",
+          "en": "A model too simple that fails everywhere"
+        },
+        {
+          "fr": "Un modèle trop adapté aux données d'entraînement qui généralise mal à de nouvelles données",
+          "en": "A model too tailored to training data that generalizes poorly to new data"
+        },
+        {
+          "fr": "Un manque de puissance de calcul",
+          "en": "A lack of computing power"
+        },
+        {
+          "fr": "Un modèle sans aucun paramètre",
+          "en": "A model with no parameters"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Signe typique : erreur d'entraînement très faible mais erreur de validation élevée.",
+        "en": "Typical sign: very low training error but high validation error."
+      }
+    },
+    {
+      "code": "MLE-004",
+      "difficulty": "medium",
+      "tags": [
+        "underfitting"
+      ],
+      "text": {
+        "fr": "Quel symptôme caractérise le sous-apprentissage (underfitting) ?",
+        "en": "Which symptom characterizes underfitting?"
+      },
+      "options": [
+        {
+          "fr": "Un temps d'entraînement infini",
+          "en": "Infinite training time"
+        },
+        {
+          "fr": "Une erreur nulle sur l'entraînement et élevée sur le test",
+          "en": "Zero error on training and high on test"
+        },
+        {
+          "fr": "Une erreur élevée à la fois sur l'entraînement et sur le test",
+          "en": "High error on both training and test"
+        },
+        {
+          "fr": "Une erreur nulle sur le test",
+          "en": "Zero error on test"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Le modèle est trop simple pour capturer la structure des données : on augmente sa capacité ou on enrichit les variables.",
+        "en": "The model is too simple to capture the data's structure: increase its capacity or enrich the features."
+      }
+    },
+    {
+      "code": "MLE-005",
+      "difficulty": "medium",
+      "tags": [
+        "bias-variance"
+      ],
+      "text": {
+        "fr": "Dans le compromis biais-variance, à quoi correspond une variance élevée ?",
+        "en": "In the bias-variance trade-off, what does high variance correspond to?"
+      },
+      "options": [
+        {
+          "fr": "À un modèle sans erreur",
+          "en": "A model with no error"
+        },
+        {
+          "fr": "À un manque de données de test",
+          "en": "A lack of test data"
+        },
+        {
+          "fr": "À un modèle trop rigide",
+          "en": "A model that is too rigid"
+        },
+        {
+          "fr": "À un modèle très sensible aux données d'entraînement, donc sujet au surapprentissage",
+          "en": "A model very sensitive to training data, hence prone to overfitting"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Un biais élevé correspond au sous-apprentissage ; on cherche l'équilibre minimisant l'erreur totale.",
+        "en": "High bias corresponds to underfitting; the goal is the balance minimizing total error."
+      }
+    },
+    {
+      "code": "MLE-006",
+      "difficulty": "medium",
+      "tags": [
+        "regularization"
+      ],
+      "text": {
+        "fr": "À quoi sert la régularisation L1 ou L2 ?",
+        "en": "What is L1 or L2 regularization used for?"
+      },
+      "options": [
+        {
+          "fr": "Pénaliser les poids élevés pour réduire le surapprentissage",
+          "en": "Penalizing large weights to reduce overfitting"
+        },
+        {
+          "fr": "Accélérer le réseau Wi-Fi",
+          "en": "Speeding up the Wi-Fi network"
+        },
+        {
+          "fr": "Augmenter la taille du jeu de test",
+          "en": "Increasing the test set size"
+        },
+        {
+          "fr": "Convertir les images en texte",
+          "en": "Converting images to text"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "La régularisation L1 (Lasso) tend à produire des poids nuls (sélection de variables) ; la L2 (Ridge) réduit les poids sans les annuler.",
+        "en": "L1 (Lasso) regularization tends to produce zero weights (feature selection); L2 (Ridge) shrinks weights without zeroing them."
+      }
+    },
+    {
+      "code": "MLE-007",
+      "difficulty": "hard",
+      "tags": [
+        "gradient-descent",
+        "learning-rate"
+      ],
+      "text": {
+        "fr": "Que peut provoquer un taux d'apprentissage α trop grand dans la descente de gradient ?",
+        "en": "What can a too-large learning rate α cause in gradient descent?"
+      },
+      "options": [
+        {
+          "fr": "L'absence de mise à jour des poids",
+          "en": "No weight updates"
+        },
+        {
+          "fr": "Une divergence ou des oscillations autour du minimum",
+          "en": "Divergence or oscillations around the minimum"
+        },
+        {
+          "fr": "Une réduction automatique du nombre de données",
+          "en": "An automatic reduction of the amount of data"
+        },
+        {
+          "fr": "Une convergence toujours plus rapide et plus précise",
+          "en": "Always faster and more precise convergence"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "La règle de mise à jour est θ ← θ − α∇J(θ) : un pas trop grand dépasse le minimum, un pas trop petit rend l'apprentissage très lent.",
+        "en": "The update rule is θ ← θ − α∇J(θ): a step too large overshoots the minimum, one too small makes learning very slow."
+      }
+    },
+    {
+      "code": "MLE-008",
+      "difficulty": "medium",
+      "tags": [
+        "cross-validation"
+      ],
+      "text": {
+        "fr": "Comment fonctionne la validation croisée à k blocs (k-fold) ?",
+        "en": "How does k-fold cross-validation work?"
+      },
+      "options": [
+        {
+          "fr": "Le modèle est évalué sur les données d'entraînement uniquement",
+          "en": "The model is evaluated on training data only"
+        },
+        {
+          "fr": "Le modèle est entraîné une seule fois sur 1 bloc",
+          "en": "The model is trained only once on 1 fold"
+        },
+        {
+          "fr": "Les données sont divisées en k blocs ; chacun sert tour à tour de validation, les autres à l'entraînement",
+          "en": "Data is split into k folds; each serves in turn as validation, the others for training"
+        },
+        {
+          "fr": "Les données sont dupliquées k fois sans division",
+          "en": "Data is duplicated k times without splitting"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "La performance finale est la moyenne sur les k essais, ce qui donne une estimation plus stable qu'un simple découpage.",
+        "en": "The final performance is the average over the k runs, giving a more stable estimate than a single split."
+      }
+    },
+    {
+      "code": "MLE-009",
+      "difficulty": "medium",
+      "tags": [
+        "features",
+        "labels"
+      ],
+      "text": {
+        "fr": "Dans un jeu de données d'apprentissage supervisé, que sont les caractéristiques (features) et l'étiquette (label) ?",
+        "en": "In a supervised learning dataset, what are features and the label?"
+      },
+      "options": [
+        {
+          "fr": "Les features sont les résultats, le label est l'entrée",
+          "en": "Features are the outputs, the label is the input"
+        },
+        {
+          "fr": "Les deux désignent le même nombre",
+          "en": "Both designate the same number"
+        },
+        {
+          "fr": "Le label est le nom du fichier",
+          "en": "The label is the file name"
+        },
+        {
+          "fr": "Les features sont les variables d'entrée, le label est la valeur à prédire",
+          "en": "Features are the input variables, the label is the value to predict"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Exemple : surface et quartier (features) pour prédire le prix d'un logement (label).",
+        "en": "Example: area and neighborhood (features) to predict a home's price (label)."
+      }
+    },
+    {
+      "code": "MLE-010",
+      "difficulty": "hard",
+      "tags": [
+        "data-leakage"
+      ],
+      "text": {
+        "fr": "Qu'est-ce que la fuite de données (data leakage) en apprentissage automatique ?",
+        "en": "What is data leakage in machine learning?"
+      },
+      "options": [
+        {
+          "fr": "L'utilisation, à l'entraînement, d'informations issues du jeu de test ou de la cible, qui gonfle artificiellement les performances",
+          "en": "Using, during training, information from the test set or the target, artificially inflating performance"
+        },
+        {
+          "fr": "La perte de données sur le disque",
+          "en": "Loss of data on the disk"
+        },
+        {
+          "fr": "La suppression d'un jeu de données",
+          "en": "Deletion of a dataset"
+        },
+        {
+          "fr": "Le vol de données par un pirate",
+          "en": "Theft of data by a hacker"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Exemple : normaliser tout le jeu de données avant le découpage train/test. Il faut ajuster le normaliseur sur l'entraînement uniquement.",
+        "en": "Example: normalizing the whole dataset before the train/test split. The scaler must be fit on training data only."
+      }
+    },
+    {
+      "code": "MLE-011",
+      "difficulty": "hard",
+      "tags": [
+        "precision-recall",
+        "threshold"
+      ],
+      "text": {
+        "fr": "Que se passe-t-il généralement quand on relève le seuil de décision d'un classifieur binaire ?",
+        "en": "What generally happens when the decision threshold of a binary classifier is raised?"
+      },
+      "options": [
+        {
+          "fr": "Le rappel augmente et la précision diminue toujours",
+          "en": "Recall increases and precision always decreases"
+        },
+        {
+          "fr": "La précision tend à augmenter et le rappel à diminuer",
+          "en": "Precision tends to increase and recall to decrease"
+        },
+        {
+          "fr": "Les deux métriques augmentent obligatoirement",
+          "en": "Both metrics necessarily increase"
+        },
+        {
+          "fr": "Les deux métriques deviennent nulles",
+          "en": "Both metrics become zero"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Un seuil plus strict produit moins de prédictions positives, plus sûres, mais manque davantage de vrais positifs. Le choix dépend du coût des faux positifs et des faux négatifs.",
+        "en": "A stricter threshold yields fewer, more reliable positive predictions but misses more true positives. The choice depends on the cost of false positives and false negatives."
+      }
+    },
+    {
+      "code": "MLE-012",
+      "difficulty": "hard",
+      "tags": [
+        "l1",
+        "sparsity"
+      ],
+      "text": {
+        "fr": "Pourquoi la régularisation L1 (Lasso) produit-elle souvent des poids exactement nuls ?",
+        "en": "Why does L1 (Lasso) regularization often produce exactly zero weights?"
+      },
+      "options": [
+        {
+          "fr": "Elle supprime aléatoirement des lignes de données",
+          "en": "It randomly deletes data rows"
+        },
+        {
+          "fr": "Elle n'agit que sur le biais",
+          "en": "It only acts on the bias"
+        },
+        {
+          "fr": "Sa pénalité en valeur absolue favorise des solutions parcimonieuses, ce qui sélectionne les variables",
+          "en": "Its absolute-value penalty favors sparse solutions, which selects features"
+        },
+        {
+          "fr": "Elle multiplie tous les poids par 100",
+          "en": "It multiplies all weights by 100"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "La pénalité L2 réduit les poids sans les annuler ; la L1 les annule pour les variables peu utiles.",
+        "en": "The L2 penalty shrinks weights without zeroing them; L1 zeroes them for less useful features."
+      }
+    },
+    {
+      "code": "MLE-013",
+      "difficulty": "hard",
+      "tags": [
+        "imbalanced",
+        "auc-pr"
+      ],
+      "text": {
+        "fr": "Pour un problème à classe positive très rare, quelle mesure est souvent plus informative que l'AUC-ROC ?",
+        "en": "For a problem with a very rare positive class, which measure is often more informative than ROC AUC?"
+      },
+      "options": [
+        {
+          "fr": "Le nombre de colonnes",
+          "en": "The number of columns"
+        },
+        {
+          "fr": "L'exactitude (accuracy)",
+          "en": "Accuracy"
+        },
+        {
+          "fr": "Le temps d'entraînement",
+          "en": "Training time"
+        },
+        {
+          "fr": "L'aire sous la courbe précision-rappel (AUC-PR)",
+          "en": "The area under the precision-recall curve (PR AUC)"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "L'AUC-ROC peut paraître excellente à cause de la masse de vrais négatifs ; la courbe précision-rappel se concentre sur la classe rare.",
+        "en": "ROC AUC can look excellent because of the mass of true negatives; the precision-recall curve focuses on the rare class."
+      }
+    },
+    {
+      "code": "MLE-014",
+      "difficulty": "hard",
+      "tags": [
+        "cross-validation",
+        "stratified"
+      ],
+      "text": {
+        "fr": "Quel est l'intérêt d'une validation croisée stratifiée ?",
+        "en": "What is the benefit of stratified cross-validation?"
+      },
+      "options": [
+        {
+          "fr": "Conserver dans chaque bloc la même proportion de classes que dans le jeu complet",
+          "en": "Keeping in each fold the same class proportions as in the full dataset"
+        },
+        {
+          "fr": "Supprimer la classe minoritaire",
+          "en": "Removing the minority class"
+        },
+        {
+          "fr": "Utiliser un seul bloc",
+          "en": "Using a single fold"
+        },
+        {
+          "fr": "Mélanger les étiquettes",
+          "en": "Shuffling the labels"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Elle réduit la variance des estimations en cas de classes déséquilibrées, car chaque bloc contient des exemples rares.",
+        "en": "It reduces estimate variance with imbalanced classes, since each fold contains rare examples."
+      }
+    },
+    {
+      "code": "MLE-015",
+      "difficulty": "hard",
+      "tags": [
+        "gradient-boosting"
+      ],
+      "text": {
+        "fr": "Que fait chaque nouvel arbre dans un gradient boosting ?",
+        "en": "What does each new tree do in gradient boosting?"
+      },
+      "options": [
+        {
+          "fr": "Il est entraîné indépendamment sans tenir compte des autres",
+          "en": "It is trained independently without considering the others"
+        },
+        {
+          "fr": "Il apprend à corriger les erreurs (résidus, gradient négatif de la perte) du modèle courant",
+          "en": "It learns to correct the errors (residuals, negative loss gradient) of the current model"
+        },
+        {
+          "fr": "Il supprime les arbres précédents",
+          "en": "It deletes previous trees"
+        },
+        {
+          "fr": "Il ne s'entraîne pas",
+          "en": "It is not trained"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Les arbres sont ajoutés séquentiellement et pondérés par un taux d'apprentissage ; XGBoost et LightGBM en sont des implémentations.",
+        "en": "Trees are added sequentially and weighted by a learning rate; XGBoost and LightGBM are implementations."
+      }
+    },
+    {
+      "code": "MLE-016",
+      "difficulty": "hard",
+      "tags": [
+        "curse-of-dimensionality"
+      ],
+      "text": {
+        "fr": "Qu'appelle-t-on le fléau de la dimension (curse of dimensionality) ?",
+        "en": "What is the curse of dimensionality?"
+      },
+      "options": [
+        {
+          "fr": "Le manque de mémoire vive",
+          "en": "The lack of RAM"
+        },
+        {
+          "fr": "L'excès de lignes uniquement",
+          "en": "Only an excess of rows"
+        },
+        {
+          "fr": "En grande dimension, les données deviennent clairsemées et les distances moins discriminantes, ce qui pénalise des méthodes comme k-NN",
+          "en": "In high dimensions, data becomes sparse and distances less discriminative, hurting methods like k-NN"
+        },
+        {
+          "fr": "Le trop petit nombre de variables",
+          "en": "Too few features"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Il faut exponentiellement plus de données pour couvrir l'espace quand le nombre de variables augmente ; réduction de dimension et sélection de variables y répondent.",
+        "en": "Exponentially more data is needed to cover the space as the number of features grows; dimensionality reduction and feature selection address this."
+      }
+    },
+    {
+      "code": "MLE-017",
+      "difficulty": "hard",
+      "tags": [
+        "early-stopping"
+      ],
+      "text": {
+        "fr": "Qu'est-ce que l'arrêt précoce (early stopping) ?",
+        "en": "What is early stopping?"
+      },
+      "options": [
+        {
+          "fr": "Supprimer le jeu de validation",
+          "en": "Removing the validation set"
+        },
+        {
+          "fr": "Entraîner indéfiniment",
+          "en": "Training indefinitely"
+        },
+        {
+          "fr": "Arrêter l'ordinateur dès le début",
+          "en": "Shutting down the computer at the start"
+        },
+        {
+          "fr": "Interrompre l'entraînement quand l'erreur de validation cesse de s'améliorer, pour éviter le surapprentissage",
+          "en": "Stopping training when validation error stops improving, to avoid overfitting"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "On conserve les poids du meilleur point de validation ; c'est une forme implicite de régularisation.",
+        "en": "The weights from the best validation point are kept; it is an implicit form of regularization."
+      }
+    },
+    {
+      "code": "MLE-018",
+      "difficulty": "hard",
+      "tags": [
+        "hyperparameters"
+      ],
+      "text": {
+        "fr": "Quelle différence existe entre paramètres et hyperparamètres d'un modèle ?",
+        "en": "What is the difference between a model's parameters and hyperparameters?"
+      },
+      "options": [
+        {
+          "fr": "Les paramètres sont appris pendant l'entraînement (poids), les hyperparamètres sont fixés avant (taux d'apprentissage, profondeur)",
+          "en": "Parameters are learned during training (weights), hyperparameters are set before (learning rate, depth)"
+        },
+        {
+          "fr": "Les paramètres n'existent pas",
+          "en": "Parameters do not exist"
+        },
+        {
+          "fr": "Ce sont des synonymes",
+          "en": "They are synonyms"
+        },
+        {
+          "fr": "Les hyperparamètres sont appris par le modèle, les paramètres choisis à la main",
+          "en": "Hyperparameters are learned by the model, parameters chosen by hand"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Les hyperparamètres se règlent par recherche sur grille, recherche aléatoire ou optimisation bayésienne, évalués sur un jeu de validation.",
+        "en": "Hyperparameters are tuned by grid search, random search or Bayesian optimization, evaluated on a validation set."
+      }
+    },
+    {
+      "code": "MLE-019",
+      "difficulty": "hard",
+      "tags": [
+        "random-forest",
+        "variance"
+      ],
+      "text": {
+        "fr": "Quel effet principal la forêt aléatoire a-t-elle par rapport à un arbre unique ?",
+        "en": "What main effect does a random forest have compared to a single tree?"
+      },
+      "options": [
+        {
+          "fr": "Elle supprime tout biais",
+          "en": "It removes all bias"
+        },
+        {
+          "fr": "Elle réduit la variance en moyennant de nombreux arbres décorrélés",
+          "en": "It reduces variance by averaging many decorrelated trees"
+        },
+        {
+          "fr": "Elle ne change rien",
+          "en": "It changes nothing"
+        },
+        {
+          "fr": "Elle augmente systématiquement la variance",
+          "en": "It systematically increases variance"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Le bagging et le tirage aléatoire de variables décorrèlent les arbres ; un arbre profond isolé a un biais faible mais une variance élevée.",
+        "en": "Bagging and random feature selection decorrelate trees; a single deep tree has low bias but high variance."
+      }
+    },
+    {
+      "code": "MLE-020",
+      "difficulty": "hard",
+      "tags": [
+        "scaling",
+        "trees"
+      ],
+      "text": {
+        "fr": "Pourquoi les arbres de décision n'exigent-ils généralement pas de mise à l'échelle des variables ?",
+        "en": "Why do decision trees generally not require feature scaling?"
+      },
+      "options": [
+        {
+          "fr": "Parce qu'ils utilisent la distance euclidienne",
+          "en": "Because they use Euclidean distance"
+        },
+        {
+          "fr": "Parce qu'ils ignorent les variables",
+          "en": "Because they ignore the features"
+        },
+        {
+          "fr": "Leurs seuils de séparation sont invariants aux transformations monotones croissantes des variables",
+          "en": "Their split thresholds are invariant to monotonic increasing transformations of features"
+        },
+        {
+          "fr": "Parce qu'ils fonctionnent uniquement sur du texte",
+          "en": "Because they only work on text"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "À l'inverse, k-NN, SVM, réseaux de neurones et régressions régularisées sont sensibles à l'échelle.",
+        "en": "Conversely, k-NN, SVM, neural networks and regularized regressions are scale-sensitive."
+      }
+    }
+  ]
+}

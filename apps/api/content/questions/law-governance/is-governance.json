@@ -1,0 +1,1057 @@
+{
+  "category": "law-governance",
+  "subcategory": "is-governance",
+  "questions": [
+    {
+      "code": "GOV-001",
+      "difficulty": "easy",
+      "tags": [
+        "iso-27001",
+        "isms"
+      ],
+      "text": {
+        "fr": "Que spécifie la norme ISO/IEC 27001 ?",
+        "en": "What does the ISO/IEC 27001 standard specify?"
+      },
+      "options": [
+        {
+          "fr": "La gestion de la continuité d'activité",
+          "en": "Business continuity management"
+        },
+        {
+          "fr": "Les exigences de la qualité de service informatique",
+          "en": "IT service quality requirements"
+        },
+        {
+          "fr": "Les exigences d'un système de management de la sécurité de l'information (SMSI)",
+          "en": "Requirements for an information security management system (ISMS)"
+        },
+        {
+          "fr": "Le format des courriels",
+          "en": "Email formatting"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "ISO 27001 est la norme certifiable du SMSI : elle impose une démarche d'amélioration continue fondée sur l'analyse des risques.",
+        "en": "ISO 27001 is the certifiable ISMS standard: it requires a continual improvement approach based on risk analysis."
+      }
+    },
+    {
+      "code": "GOV-002",
+      "difficulty": "hard",
+      "tags": [
+        "iso-27002",
+        "controls"
+      ],
+      "text": {
+        "fr": "Combien de mesures de sécurité comporte la version 2022 de l'ISO/IEC 27002 ?",
+        "en": "How many security controls does the 2022 edition of ISO/IEC 27002 contain?"
+      },
+      "options": [
+        {
+          "fr": "133",
+          "en": "133"
+        },
+        {
+          "fr": "114",
+          "en": "114"
+        },
+        {
+          "fr": "87",
+          "en": "87"
+        },
+        {
+          "fr": "93",
+          "en": "93"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "La version 2022 regroupe 93 mesures en 4 thèmes (organisationnelles, humaines, physiques, technologiques). La version 2013 en comptait 114 dans 14 domaines.",
+        "en": "The 2022 edition groups 93 controls into 4 themes (organizational, people, physical, technological). The 2013 edition had 114 in 14 domains."
+      }
+    },
+    {
+      "code": "GOV-003",
+      "difficulty": "medium",
+      "tags": [
+        "iso-27005",
+        "risk"
+      ],
+      "text": {
+        "fr": "Quel est l'objet de la norme ISO/IEC 27005 ?",
+        "en": "What is the subject of ISO/IEC 27005?"
+      },
+      "options": [
+        {
+          "fr": "La gestion des risques liés à la sécurité de l'information",
+          "en": "Information security risk management"
+        },
+        {
+          "fr": "La gestion des projets",
+          "en": "Project management"
+        },
+        {
+          "fr": "Le management de l'énergie",
+          "en": "Energy management"
+        },
+        {
+          "fr": "Le management de la qualité",
+          "en": "Quality management"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "ISO 27005 fournit les lignes directrices d'appréciation et de traitement des risques, en appui à l'ISO 27001.",
+        "en": "ISO 27005 provides guidelines for risk assessment and treatment, supporting ISO 27001."
+      }
+    },
+    {
+      "code": "GOV-004",
+      "difficulty": "medium",
+      "tags": [
+        "iso-27701",
+        "privacy"
+      ],
+      "text": {
+        "fr": "Quelle norme étend l'ISO 27001 à la gestion de la protection de la vie privée (PIMS) ?",
+        "en": "Which standard extends ISO 27001 to privacy information management (PIMS)?"
+      },
+      "options": [
+        {
+          "fr": "ISO 14001",
+          "en": "ISO 14001"
+        },
+        {
+          "fr": "ISO/IEC 27701",
+          "en": "ISO/IEC 27701"
+        },
+        {
+          "fr": "ISO 9001",
+          "en": "ISO 9001"
+        },
+        {
+          "fr": "ISO 31000",
+          "en": "ISO 31000"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "ISO 27701 ajoute des exigences de protection des données personnelles aux normes 27001 et 27002.",
+        "en": "ISO 27701 adds personal data protection requirements to ISO 27001 and 27002."
+      }
+    },
+    {
+      "code": "GOV-005",
+      "difficulty": "medium",
+      "tags": [
+        "iso-22301",
+        "bcms"
+      ],
+      "text": {
+        "fr": "Quelle norme traite du management de la continuité d'activité ?",
+        "en": "Which standard deals with business continuity management?"
+      },
+      "options": [
+        {
+          "fr": "ISO 27001",
+          "en": "ISO 27001"
+        },
+        {
+          "fr": "ISO 20000-1",
+          "en": "ISO 20000-1"
+        },
+        {
+          "fr": "ISO 22301",
+          "en": "ISO 22301"
+        },
+        {
+          "fr": "ISO 9001",
+          "en": "ISO 9001"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "ISO 22301 définit les exigences d'un système de management de la continuité d'activité (SMCA).",
+        "en": "ISO 22301 defines the requirements for a business continuity management system (BCMS)."
+      }
+    },
+    {
+      "code": "GOV-006",
+      "difficulty": "medium",
+      "tags": [
+        "iso-20000",
+        "itsm"
+      ],
+      "text": {
+        "fr": "Quelle norme porte sur le management des services informatiques (ITSM) ?",
+        "en": "Which standard covers IT service management (ITSM)?"
+      },
+      "options": [
+        {
+          "fr": "ISO 14001",
+          "en": "ISO 14001"
+        },
+        {
+          "fr": "ISO 22301",
+          "en": "ISO 22301"
+        },
+        {
+          "fr": "ISO 27005",
+          "en": "ISO 27005"
+        },
+        {
+          "fr": "ISO/IEC 20000-1",
+          "en": "ISO/IEC 20000-1"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "ISO/IEC 20000-1 spécifie les exigences d'un système de management des services ; elle est cohérente avec ITIL.",
+        "en": "ISO/IEC 20000-1 specifies requirements for a service management system; it is consistent with ITIL."
+      }
+    },
+    {
+      "code": "GOV-007",
+      "difficulty": "medium",
+      "tags": [
+        "iso-9001",
+        "quality"
+      ],
+      "text": {
+        "fr": "Quel est le domaine de la norme ISO 9001 ?",
+        "en": "What is the scope of ISO 9001?"
+      },
+      "options": [
+        {
+          "fr": "Le management de la qualité",
+          "en": "Quality management"
+        },
+        {
+          "fr": "La sécurité de l'information",
+          "en": "Information security"
+        },
+        {
+          "fr": "La santé et la sécurité au travail",
+          "en": "Occupational health and safety"
+        },
+        {
+          "fr": "Le management environnemental",
+          "en": "Environmental management"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "ISO 9001 fixe les exigences d'un système de management de la qualité centré sur la satisfaction du client.",
+        "en": "ISO 9001 sets requirements for a quality management system focused on customer satisfaction."
+      }
+    },
+    {
+      "code": "GOV-008",
+      "difficulty": "easy",
+      "tags": [
+        "pdca",
+        "deming"
+      ],
+      "text": {
+        "fr": "Que désigne le cycle PDCA (roue de Deming) ?",
+        "en": "What does the PDCA cycle (Deming wheel) refer to?"
+      },
+      "options": [
+        {
+          "fr": "Prioriser, Documenter, Certifier, Auditer",
+          "en": "Prioritize, Document, Certify, Audit"
+        },
+        {
+          "fr": "Planifier, Faire, Contrôler, Agir",
+          "en": "Plan, Do, Check, Act"
+        },
+        {
+          "fr": "Programmer, Déployer, Corriger, Archiver",
+          "en": "Program, Deploy, Correct, Archive"
+        },
+        {
+          "fr": "Prévoir, Définir, Créer, Appliquer",
+          "en": "Predict, Define, Create, Apply"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "PDCA structure l'amélioration continue, notamment dans les systèmes de management ISO.",
+        "en": "PDCA structures continual improvement, notably in ISO management systems."
+      }
+    },
+    {
+      "code": "GOV-009",
+      "difficulty": "medium",
+      "tags": [
+        "itil",
+        "svs"
+      ],
+      "text": {
+        "fr": "Quel concept central ITIL 4 organise la création de valeur à partir des demandes et opportunités ?",
+        "en": "Which central ITIL 4 concept organizes value creation from demand and opportunity?"
+      },
+      "options": [
+        {
+          "fr": "Le cycle de vie en V",
+          "en": "The V-model lifecycle"
+        },
+        {
+          "fr": "Le modèle en cascade",
+          "en": "The waterfall model"
+        },
+        {
+          "fr": "Le système de valeur des services (SVS)",
+          "en": "The service value system (SVS)"
+        },
+        {
+          "fr": "Le modèle OSI",
+          "en": "The OSI model"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Le SVS inclut notamment la chaîne de valeur des services, les pratiques, les principes directeurs, la gouvernance et l'amélioration continue.",
+        "en": "The SVS includes the service value chain, practices, guiding principles, governance and continual improvement."
+      }
+    },
+    {
+      "code": "GOV-010",
+      "difficulty": "medium",
+      "tags": [
+        "cobit",
+        "isaca"
+      ],
+      "text": {
+        "fr": "Qu'est-ce que COBIT ?",
+        "en": "What is COBIT?"
+      },
+      "options": [
+        {
+          "fr": "Un langage de programmation",
+          "en": "A programming language"
+        },
+        {
+          "fr": "Un système de fichiers",
+          "en": "A file system"
+        },
+        {
+          "fr": "Un protocole de routage",
+          "en": "A routing protocol"
+        },
+        {
+          "fr": "Un référentiel de gouvernance et de management des SI de l'entreprise, édité par l'ISACA",
+          "en": "A framework for enterprise IT governance and management, published by ISACA"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "COBIT relie les objectifs de l'entreprise aux objectifs informatiques et fournit des processus, mesures et bonnes pratiques de gouvernance.",
+        "en": "COBIT links business goals to IT goals and provides processes, metrics and governance good practices."
+      }
+    },
+    {
+      "code": "GOV-011",
+      "difficulty": "hard",
+      "tags": [
+        "cobit",
+        "domains"
+      ],
+      "text": {
+        "fr": "Dans COBIT 2019, quel domaine relève de la gouvernance (et non du management) ?",
+        "en": "In COBIT 2019, which domain belongs to governance (rather than management)?"
+      },
+      "options": [
+        {
+          "fr": "EDM (Évaluer, Diriger et Surveiller)",
+          "en": "EDM (Evaluate, Direct and Monitor)"
+        },
+        {
+          "fr": "DSS (Livrer, Servir et Soutenir)",
+          "en": "DSS (Deliver, Service and Support)"
+        },
+        {
+          "fr": "BAI (Bâtir, Acquérir et Implémenter)",
+          "en": "BAI (Build, Acquire and Implement)"
+        },
+        {
+          "fr": "APO (Aligner, Planifier et Organiser)",
+          "en": "APO (Align, Plan and Organize)"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "EDM est le domaine de gouvernance ; APO, BAI, DSS et MEA sont des domaines de management.",
+        "en": "EDM is the governance domain; APO, BAI, DSS and MEA are management domains."
+      }
+    },
+    {
+      "code": "GOV-012",
+      "difficulty": "medium",
+      "tags": [
+        "togaf",
+        "enterprise-architecture"
+      ],
+      "text": {
+        "fr": "À quoi sert le cadre TOGAF ?",
+        "en": "What is the TOGAF framework used for?"
+      },
+      "options": [
+        {
+          "fr": "Superviser les serveurs",
+          "en": "Monitoring servers"
+        },
+        {
+          "fr": "Concevoir et gouverner l'architecture d'entreprise, via la méthode ADM",
+          "en": "Designing and governing enterprise architecture, via the ADM method"
+        },
+        {
+          "fr": "Chiffrer les communications réseau",
+          "en": "Encrypting network communications"
+        },
+        {
+          "fr": "Compiler du code C",
+          "en": "Compiling C code"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "TOGAF propose la méthode ADM (Architecture Development Method) pour développer les architectures métier, données, applications et technologie.",
+        "en": "TOGAF offers the ADM (Architecture Development Method) to develop business, data, application and technology architectures."
+      }
+    },
+    {
+      "code": "GOV-013",
+      "difficulty": "medium",
+      "tags": [
+        "rto",
+        "continuity"
+      ],
+      "text": {
+        "fr": "Que représente le RTO ?",
+        "en": "What does the RTO represent?"
+      },
+      "options": [
+        {
+          "fr": "Le coût total d'une reprise",
+          "en": "The total cost of a recovery"
+        },
+        {
+          "fr": "La quantité maximale de données perdues acceptable",
+          "en": "The maximum acceptable amount of data loss"
+        },
+        {
+          "fr": "La durée maximale acceptable d'interruption avant rétablissement du service",
+          "en": "The maximum acceptable downtime before service is restored"
+        },
+        {
+          "fr": "Le nombre de serveurs de secours",
+          "en": "The number of backup servers"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "RTO (Recovery Time Objective) est un délai ; la perte de données acceptable correspond au RPO.",
+        "en": "RTO (Recovery Time Objective) is a time limit; acceptable data loss is the RPO."
+      }
+    },
+    {
+      "code": "GOV-014",
+      "difficulty": "medium",
+      "tags": [
+        "rpo",
+        "continuity"
+      ],
+      "text": {
+        "fr": "Que mesure le RPO ?",
+        "en": "What does the RPO measure?"
+      },
+      "options": [
+        {
+          "fr": "Le débit du réseau",
+          "en": "Network throughput"
+        },
+        {
+          "fr": "Le temps de rétablissement du service",
+          "en": "The time to restore the service"
+        },
+        {
+          "fr": "Le nombre d'utilisateurs simultanés",
+          "en": "The number of concurrent users"
+        },
+        {
+          "fr": "La perte de données maximale acceptable, exprimée en durée",
+          "en": "The maximum acceptable data loss, expressed as a time span"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Un RPO de 1 heure signifie que l'on accepte de perdre au plus 1 heure de données, ce qui dicte la fréquence des sauvegardes ou de la réplication.",
+        "en": "An RPO of 1 hour means accepting at most 1 hour of data loss, which dictates backup or replication frequency."
+      }
+    },
+    {
+      "code": "GOV-015",
+      "difficulty": "medium",
+      "tags": [
+        "pca",
+        "pra"
+      ],
+      "text": {
+        "fr": "Quelle est la différence entre un PCA et un PRA ?",
+        "en": "What is the difference between a BCP (PCA) and a DRP (PRA)?"
+      },
+      "options": [
+        {
+          "fr": "Le PCA maintient les activités critiques pendant une crise, le PRA rétablit le SI après un sinistre",
+          "en": "The BCP keeps critical activities running during a crisis, the DRP restores IT after a disaster"
+        },
+        {
+          "fr": "Le PRA précède toujours la conception du SI",
+          "en": "The DRP always precedes IS design"
+        },
+        {
+          "fr": "Le PCA ne concerne que le matériel, le PRA que les logiciels",
+          "en": "The BCP covers only hardware, the DRP only software"
+        },
+        {
+          "fr": "Ils sont strictement identiques",
+          "en": "They are strictly identical"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Le plan de continuité d'activité est plus large (organisation, métiers) ; le plan de reprise d'activité traite la remise en état du système d'information.",
+        "en": "The business continuity plan is broader (organization, business); the disaster recovery plan deals with restoring the information system."
+      }
+    },
+    {
+      "code": "GOV-016",
+      "difficulty": "medium",
+      "tags": [
+        "sla",
+        "services"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'un SLA ?",
+        "en": "What is an SLA?"
+      },
+      "options": [
+        {
+          "fr": "Un type de base de données",
+          "en": "A type of database"
+        },
+        {
+          "fr": "Un accord de niveau de service définissant les engagements de qualité entre fournisseur et client",
+          "en": "A service level agreement defining quality commitments between provider and client"
+        },
+        {
+          "fr": "Un langage de modélisation",
+          "en": "A modeling language"
+        },
+        {
+          "fr": "Un protocole de sécurité",
+          "en": "A security protocol"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Le SLA fixe des indicateurs (disponibilité, délais de résolution) et souvent des pénalités en cas de non-respect.",
+        "en": "An SLA sets indicators (availability, resolution times) and often penalties for non-compliance."
+      }
+    },
+    {
+      "code": "GOV-017",
+      "difficulty": "medium",
+      "tags": [
+        "schema-directeur",
+        "strategy"
+      ],
+      "text": {
+        "fr": "À quoi sert un schéma directeur du système d'information ?",
+        "en": "What is an information systems master plan (schéma directeur) used for?"
+      },
+      "options": [
+        {
+          "fr": "À remplacer l'audit de sécurité",
+          "en": "Replacing the security audit"
+        },
+        {
+          "fr": "À configurer un routeur",
+          "en": "Configuring a router"
+        },
+        {
+          "fr": "À aligner le SI sur la stratégie de l'organisation et planifier les projets",
+          "en": "Aligning the IS with the organization's strategy and planning projects"
+        },
+        {
+          "fr": "À compresser une base de données",
+          "en": "Compressing a database"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Il formalise la vision cible, les priorités, la feuille de route et les budgets du SI sur plusieurs années.",
+        "en": "It formalizes the target vision, priorities, roadmap and budgets of the IS over several years."
+      }
+    },
+    {
+      "code": "GOV-018",
+      "difficulty": "medium",
+      "tags": [
+        "urbanization",
+        "architecture"
+      ],
+      "text": {
+        "fr": "Que désigne l'urbanisation du système d'information ?",
+        "en": "What does information system urbanization refer to?"
+      },
+      "options": [
+        {
+          "fr": "Le déploiement d'un réseau Wi-Fi urbain",
+          "en": "Deploying an urban Wi-Fi network"
+        },
+        {
+          "fr": "La suppression de tous les anciens logiciels",
+          "en": "Removing all legacy software"
+        },
+        {
+          "fr": "Le déménagement des serveurs en centre-ville",
+          "en": "Moving servers to the city center"
+        },
+        {
+          "fr": "L'organisation du SI en blocs cohérents, par analogie avec l'urbanisme d'une ville",
+          "en": "Organizing the IS into coherent blocks, by analogy with city planning"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "L'urbanisation structure le SI en couches (métier, fonctionnelle, applicative, technique) pour en maîtriser l'évolution.",
+        "en": "Urbanization structures the IS in layers (business, functional, application, technical) to control its evolution."
+      }
+    },
+    {
+      "code": "GOV-019",
+      "difficulty": "easy",
+      "tags": [
+        "is",
+        "basics"
+      ],
+      "text": {
+        "fr": "Que signifie l'acronyme SI en informatique de gestion ?",
+        "en": "What does the acronym SI stand for in business computing?"
+      },
+      "options": [
+        {
+          "fr": "Système d'information",
+          "en": "Information system (Système d'information)"
+        },
+        {
+          "fr": "Signal inversé",
+          "en": "Inverted signal"
+        },
+        {
+          "fr": "Sécurité intégrée",
+          "en": "Integrated security"
+        },
+        {
+          "fr": "Service interne",
+          "en": "Internal service"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Le système d'information regroupe les ressources (données, logiciels, matériels, personnes, procédures) qui collectent, traitent et diffusent l'information d'une organisation.",
+        "en": "The information system comprises the resources (data, software, hardware, people, procedures) that collect, process and distribute an organization's information."
+      }
+    },
+    {
+      "code": "GOV-020",
+      "difficulty": "hard",
+      "tags": [
+        "risk-treatment",
+        "iso-27005"
+      ],
+      "text": {
+        "fr": "Souscrire une cyber-assurance pour couvrir un risque correspond à quelle option de traitement du risque ?",
+        "en": "Taking out cyber insurance to cover a risk corresponds to which risk treatment option?"
+      },
+      "options": [
+        {
+          "fr": "La réduction du risque par des mesures techniques",
+          "en": "Risk reduction through technical measures"
+        },
+        {
+          "fr": "Le transfert (partage) du risque",
+          "en": "Risk transfer (sharing)"
+        },
+        {
+          "fr": "L'acceptation du risque sans action",
+          "en": "Risk acceptance with no action"
+        },
+        {
+          "fr": "L'évitement du risque",
+          "en": "Risk avoidance"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Les options sont : réduire, éviter, transférer (assurance, sous-traitance) ou accepter. L'assurance transfère l'impact financier sans supprimer la menace.",
+        "en": "The options are: reduce, avoid, transfer (insurance, outsourcing) or accept. Insurance transfers the financial impact without removing the threat."
+      }
+    },
+    {
+      "code": "GOV-021",
+      "difficulty": "hard",
+      "tags": [
+        "iso-27001",
+        "soa"
+      ],
+      "text": {
+        "fr": "Dans un SMSI ISO 27001, que contient la déclaration d'applicabilité (DdA / SoA) ?",
+        "en": "In an ISO 27001 ISMS, what does the Statement of Applicability (SoA) contain?"
+      },
+      "options": [
+        {
+          "fr": "Le code source des applications",
+          "en": "The source code of applications"
+        },
+        {
+          "fr": "La liste des salariés et leurs salaires",
+          "en": "The list of employees and their salaries"
+        },
+        {
+          "fr": "La liste des mesures de sécurité retenues ou exclues, avec leur justification",
+          "en": "The list of security controls selected or excluded, with their justification"
+        },
+        {
+          "fr": "Le plan comptable",
+          "en": "The chart of accounts"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "La DdA relie les risques identifiés aux mesures de l'annexe A : elle précise celles qui sont appliquées, leur état de mise en œuvre et pourquoi les autres sont exclues.",
+        "en": "The SoA links identified risks to Annex A controls: it states which are applied, their implementation status and why others are excluded."
+      }
+    },
+    {
+      "code": "GOV-022",
+      "difficulty": "medium",
+      "tags": [
+        "iso-27001",
+        "certification"
+      ],
+      "text": {
+        "fr": "Quelle est la durée de validité habituelle d'un certificat ISO 27001 ?",
+        "en": "What is the usual validity period of an ISO 27001 certificate?"
+      },
+      "options": [
+        {
+          "fr": "À vie",
+          "en": "For life"
+        },
+        {
+          "fr": "1 mois",
+          "en": "1 month"
+        },
+        {
+          "fr": "10 ans, sans audit",
+          "en": "10 years, with no audit"
+        },
+        {
+          "fr": "3 ans, avec des audits de surveillance annuels",
+          "en": "3 years, with annual surveillance audits"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Un organisme de certification accrédité délivre le certificat pour 3 ans ; des audits de surveillance annuels et un audit de renouvellement sont requis.",
+        "en": "An accredited certification body issues the certificate for 3 years; annual surveillance audits and a recertification audit are required."
+      }
+    },
+    {
+      "code": "GOV-023",
+      "difficulty": "medium",
+      "tags": [
+        "iso-27017",
+        "cloud"
+      ],
+      "text": {
+        "fr": "Quelle norme ISO/IEC fournit des mesures de sécurité spécifiques aux services cloud ?",
+        "en": "Which ISO/IEC standard provides security controls specific to cloud services?"
+      },
+      "options": [
+        {
+          "fr": "ISO 22301",
+          "en": "ISO 22301"
+        },
+        {
+          "fr": "ISO/IEC 27017",
+          "en": "ISO/IEC 27017"
+        },
+        {
+          "fr": "ISO 14001",
+          "en": "ISO 14001"
+        },
+        {
+          "fr": "ISO 9001",
+          "en": "ISO 9001"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "ISO/IEC 27017 complète la 27002 pour les fournisseurs et clients de services cloud ; la 27018 traite la protection des données personnelles dans le cloud public.",
+        "en": "ISO/IEC 27017 supplements 27002 for cloud service providers and customers; 27018 covers personal data protection in the public cloud."
+      }
+    },
+    {
+      "code": "GOV-024",
+      "difficulty": "medium",
+      "tags": [
+        "iso-27035",
+        "incident"
+      ],
+      "text": {
+        "fr": "Que traite la norme ISO/IEC 27035 ?",
+        "en": "What does ISO/IEC 27035 cover?"
+      },
+      "options": [
+        {
+          "fr": "La gestion de l'énergie",
+          "en": "Energy management"
+        },
+        {
+          "fr": "La gestion de la qualité",
+          "en": "Quality management"
+        },
+        {
+          "fr": "La gestion des incidents de sécurité de l'information",
+          "en": "Information security incident management"
+        },
+        {
+          "fr": "La gestion des ressources humaines",
+          "en": "Human resources management"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Elle décrit la préparation, la détection, l'évaluation, la réponse et le retour d'expérience après un incident de sécurité.",
+        "en": "It describes preparation, detection, assessment, response and lessons learned after a security incident."
+      }
+    },
+    {
+      "code": "GOV-025",
+      "difficulty": "medium",
+      "tags": [
+        "iso-31000",
+        "risk"
+      ],
+      "text": {
+        "fr": "Quel est l'objet de l'ISO 31000 ?",
+        "en": "What is the subject of ISO 31000?"
+      },
+      "options": [
+        {
+          "fr": "Les exigences d'un SMSI certifiable",
+          "en": "Requirements for a certifiable ISMS"
+        },
+        {
+          "fr": "Le chiffrement des communications",
+          "en": "Encryption of communications"
+        },
+        {
+          "fr": "La gestion des services informatiques",
+          "en": "IT service management"
+        },
+        {
+          "fr": "Des lignes directrices générales de management du risque, applicables à tout type d'organisme",
+          "en": "General risk management guidelines applicable to any type of organization"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "ISO 31000 est un cadre générique ; ISO 27005 le décline pour la sécurité de l'information.",
+        "en": "ISO 31000 is a generic framework; ISO 27005 applies it to information security."
+      }
+    },
+    {
+      "code": "GOV-026",
+      "difficulty": "medium",
+      "tags": [
+        "iso-38500",
+        "governance"
+      ],
+      "text": {
+        "fr": "Quelle norme définit des principes de gouvernance des technologies de l'information pour les dirigeants ?",
+        "en": "Which standard defines IT governance principles for senior management?"
+      },
+      "options": [
+        {
+          "fr": "ISO/IEC 38500",
+          "en": "ISO/IEC 38500"
+        },
+        {
+          "fr": "ISO 22301",
+          "en": "ISO 22301"
+        },
+        {
+          "fr": "ISO 9001",
+          "en": "ISO 9001"
+        },
+        {
+          "fr": "ISO/IEC 27001",
+          "en": "ISO/IEC 27001"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "ISO/IEC 38500 propose des principes (responsabilité, stratégie, acquisition, performance, conformité, comportement humain) et le modèle Évaluer-Diriger-Surveiller.",
+        "en": "ISO/IEC 38500 offers principles (responsibility, strategy, acquisition, performance, conformance, human behavior) and the Evaluate-Direct-Monitor model."
+      }
+    },
+    {
+      "code": "GOV-027",
+      "difficulty": "hard",
+      "tags": [
+        "cmmi",
+        "maturity"
+      ],
+      "text": {
+        "fr": "Dans CMMI, comment s'appelle le niveau de maturité 3 ?",
+        "en": "In CMMI, what is maturity level 3 called?"
+      },
+      "options": [
+        {
+          "fr": "Optimisé (Optimizing)",
+          "en": "Optimizing"
+        },
+        {
+          "fr": "Défini (Defined)",
+          "en": "Defined"
+        },
+        {
+          "fr": "Initial",
+          "en": "Initial"
+        },
+        {
+          "fr": "Géré (Managed)",
+          "en": "Managed"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Les niveaux sont : 1 Initial, 2 Géré, 3 Défini, 4 Géré quantitativement, 5 En optimisation.",
+        "en": "The levels are: 1 Initial, 2 Managed, 3 Defined, 4 Quantitatively Managed, 5 Optimizing."
+      }
+    },
+    {
+      "code": "GOV-028",
+      "difficulty": "medium",
+      "tags": [
+        "bia",
+        "continuity"
+      ],
+      "text": {
+        "fr": "À quoi sert un bilan d'impact sur l'activité (BIA) ?",
+        "en": "What is a business impact analysis (BIA) used for?"
+      },
+      "options": [
+        {
+          "fr": "Compiler le code source",
+          "en": "Compiling the source code"
+        },
+        {
+          "fr": "Calculer le salaire des employés",
+          "en": "Calculating employee salaries"
+        },
+        {
+          "fr": "Identifier les activités critiques et mesurer l'impact d'une interruption pour définir RTO, RPO et priorités de reprise",
+          "en": "Identifying critical activities and measuring the impact of disruption to set RTO, RPO and recovery priorities"
+        },
+        {
+          "fr": "Choisir la couleur de l'interface utilisateur",
+          "en": "Choosing the user interface color"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Le BIA précède l'élaboration du PCA/PRA : il détermine quelles fonctions doivent être rétablies en premier et dans quels délais.",
+        "en": "The BIA precedes building the BCP/DRP: it determines which functions must be restored first and within what timeframes."
+      }
+    },
+    {
+      "code": "GOV-029",
+      "difficulty": "medium",
+      "tags": [
+        "risk-methods",
+        "ebios"
+      ],
+      "text": {
+        "fr": "Lequel de ces noms désigne une méthode d'analyse de risques en sécurité de l'information ?",
+        "en": "Which of these names designates an information security risk analysis method?"
+      },
+      "options": [
+        {
+          "fr": "UML",
+          "en": "UML"
+        },
+        {
+          "fr": "Kanban",
+          "en": "Kanban"
+        },
+        {
+          "fr": "Scrum",
+          "en": "Scrum"
+        },
+        {
+          "fr": "EBIOS Risk Manager",
+          "en": "EBIOS Risk Manager"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "EBIOS Risk Manager (ANSSI, France) et MEHARI (CLUSIF) sont des méthodes d'analyse de risques ; Scrum et Kanban sont des méthodes de gestion de projet, UML un langage de modélisation.",
+        "en": "EBIOS Risk Manager (ANSSI, France) and MEHARI (CLUSIF) are risk analysis methods; Scrum and Kanban are project management methods, UML is a modeling language."
+      }
+    },
+    {
+      "code": "GOV-030",
+      "difficulty": "medium",
+      "tags": [
+        "itil",
+        "incident",
+        "problem"
+      ],
+      "text": {
+        "fr": "Dans ITIL, quelle est la différence entre la gestion des incidents et la gestion des problèmes ?",
+        "en": "In ITIL, what is the difference between incident management and problem management?"
+      },
+      "options": [
+        {
+          "fr": "L'incident vise à rétablir le service au plus vite, le problème recherche la cause racine",
+          "en": "Incident management aims to restore service as quickly as possible, problem management seeks the root cause"
+        },
+        {
+          "fr": "Le problème concerne uniquement le matériel",
+          "en": "Problem management only concerns hardware"
+        },
+        {
+          "fr": "L'incident recherche la cause racine, le problème rétablit le service",
+          "en": "Incident management seeks the root cause, problem management restores service"
+        },
+        {
+          "fr": "Les deux notions sont identiques",
+          "en": "The two notions are identical"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Un contournement peut clore l'incident ; l'analyse de cause racine du problème évite sa récurrence.",
+        "en": "A workaround can close the incident; root cause analysis of the problem prevents its recurrence."
+      }
+    }
+  ]
+}

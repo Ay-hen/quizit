@@ -1,0 +1,538 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// ------------------------------------------------------------------ enums
+
+enum Role {
+  USER
+  ADMIN
+}
+
+enum Theme {
+  LIGHT
+  DARK
+  SYSTEM
+}
+
+enum Locale {
+  fr
+  en
+}
+
+enum Difficulty {
+  EASY
+  MEDIUM
+  HARD
+}
+
+enum QuestionSource {
+  ORIGINAL
+  PAST_EXAM
+}
+
+enum ReviewStatus {
+  DRAFT
+  VALIDATED
+}
+
+enum ExamMode {
+  PRACTICE
+  EXAM
+}
+
+enum CorrectionMode {
+  IMMEDIATE
+  AFTER_SUBMISSION
+}
+
+enum AttemptStatus {
+  IN_PROGRESS
+  SUBMITTED
+  ABANDONED
+}
+
+enum ReportReason {
+  WRONG_ANSWER
+  TYPO
+  UNCLEAR
+  DUPLICATE
+  OTHER
+}
+
+enum ReportStatus {
+  OPEN
+  RESOLVED
+  DISMISSED
+}
+
+// Granularity of a learning-profile row (see UserTopicMastery).
+enum MasteryScope {
+  CATEGORY
+  SUBCATEGORY
+  TOPIC
+}
+
+enum OtpPurpose {
+  EMAIL_VERIFICATION
+  PASSWORD_RESET
+}
+
+enum AchievementMetric {
+  EXAMS_COMPLETED
+  QUESTIONS_ANSWERED
+  CORRECT_STREAK
+  STUDY_STREAK_DAYS
+}
+
+// ------------------------------------------------------------------ users
+
+model User {
+  id              String   @id @default(uuid()) @db.Uuid
+  email           String   @unique
+  passwordHash    String
+  // Null until the owner proved they control the address (6-digit code). Accounts created
+  // before email verification existed are backfilled by the email_otp migration.
+  emailVerifiedAt DateTime?
+  name            String
+  avatarUrl       String?
+  role            Role     @default(USER)
+  isDemo          Boolean  @default(false)
+  preferredLocale Locale   @default(fr)
+  theme           Theme    @default(SYSTEM)
+  dailyGoal       Int      @default(10)
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  refreshTokens       RefreshToken[]
+  passwordResetTokens PasswordResetToken[]
+  otpCodes            OtpCode[]
+  attempts            ExamAttempt[]
+  answers             UserAnswer[]
+  bookmarks           Bookmark[]
+  progress            UserProgress[]
+  masteries           UserTopicMastery[]
+  achievements        UserAchievement[]
+  reports             ReportedQuestion[]   @relation("ReportedBy")
+  resolvedReports     ReportedQuestion[]   @relation("ResolvedBy")
+}
+
+model RefreshToken {
+  id        String    @id @default(uuid()) @db.Uuid
+  userId    String    @db.Uuid
+  tokenHash String    @unique
+  expiresAt DateTime
+  revokedAt DateTime?
+  createdAt DateTime  @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+}
+
+model PasswordResetToken {
+  id        String    @id @default(uuid()) @db.Uuid
+  userId    String    @db.Uuid
+  tokenHash String    @unique
+  expiresAt DateTime
+  usedAt    DateTime?
+  createdAt DateTime  @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+}
+
+// One-time codes sent by email (account verification, password recovery).
+// Only an HMAC of the code is stored, never the code. At most one row per (user, purpose) is
+// "active" (not consumed, not invalidated): the email_otp migration enforces it with a partial
+// unique index, which Prisma cannot express.
+model OtpCode {
+  id            String     @id @default(uuid()) @db.Uuid
+  userId        String     @db.Uuid
+  purpose       OtpPurpose
+  codeHash      String
+  expiresAt     DateTime
+  attempts      Int        @default(0)
+  maxAttempts   Int
+  consumedAt    DateTime?
+  invalidatedAt DateTime?
+  createdAt     DateTime   @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, purpose, createdAt(sort: Desc)])
+  @@index([expiresAt])
+}
+
+// --------------------------------------------------------------- taxonomy
+
+model Category {
+  id        String @id @default(uuid()) @db.Uuid
+  slug      String @unique
+  icon      String
+  sortOrder Int    @default(0)
+
+  translations  CategoryTranslation[]
+  subcategories Subcategory[]
+  exams         Exam[]
+  masteries     UserTopicMastery[]
+}
+
+model CategoryTranslation {
+  id          String @id @default(uuid()) @db.Uuid
+  categoryId  String @db.Uuid
+  locale      Locale
+  name        String
+  description String
+
+  category Category @relation(fields: [categoryId], references: [id], onDelete: Cascade)
+
+  @@unique([categoryId, locale])
+}
+
+model Subcategory {
+  id         String @id @default(uuid()) @db.Uuid
+  categoryId String @db.Uuid
+  slug       String
+  sortOrder  Int    @default(0)
+
+  category     Category                 @relation(fields: [categoryId], references: [id], onDelete: Cascade)
+  translations SubcategoryTranslation[]
+  questions    Question[]
+  exams        Exam[]
+  masteries    UserTopicMastery[]
+
+  @@unique([categoryId, slug])
+}
+
+model SubcategoryTranslation {
+  id            String @id @default(uuid()) @db.Uuid
+  subcategoryId String @db.Uuid
+  locale        Locale
+  name          String
+
+  subcategory Subcategory @relation(fields: [subcategoryId], references: [id], onDelete: Cascade)
+
+  @@unique([subcategoryId, locale])
+}
+
+// -------------------------------------------------------------- questions
+
+model Question {
+  id              String         @id @default(uuid()) @db.Uuid
+  code            String         @unique
+  subcategoryId   String         @db.Uuid
+  difficulty      Difficulty
+  source          QuestionSource @default(ORIGINAL)
+  sourceReference String?
+  examYear        Int?
+  tags            String[]
+  reviewStatus    ReviewStatus   @default(DRAFT)
+  fingerprint     String         @unique
+  isActive        Boolean        @default(true)
+  createdAt       DateTime       @default(now())
+  updatedAt       DateTime       @updatedAt
+
+  subcategory      Subcategory           @relation(fields: [subcategoryId], references: [id], onDelete: Restrict)
+  translations     QuestionTranslation[]
+  options          AnswerOption[]
+  attemptQuestions ExamAttemptQuestion[]
+  answers          UserAnswer[]
+  bookmarks        Bookmark[]
+  progress         UserProgress[]
+  reports          ReportedQuestion[]
+
+  @@index([subcategoryId, difficulty, isActive])
+  @@index([tags], type: Gin)
+}
+
+model QuestionTranslation {
+  id          String @id @default(uuid()) @db.Uuid
+  questionId  String @db.Uuid
+  locale      Locale
+  text        String
+  explanation String
+
+  question Question @relation(fields: [questionId], references: [id], onDelete: Cascade)
+
+  @@unique([questionId, locale])
+  @@index([locale])
+}
+
+model AnswerOption {
+  id         String  @id @default(uuid()) @db.Uuid
+  questionId String  @db.Uuid
+  position   Int
+  isCorrect  Boolean @default(false)
+
+  question     Question                  @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  translations AnswerOptionTranslation[]
+  userAnswers  UserAnswer[]
+
+  @@unique([questionId, position])
+}
+
+model AnswerOptionTranslation {
+  id       String @id @default(uuid()) @db.Uuid
+  optionId String @db.Uuid
+  locale   Locale
+  text     String
+
+  option AnswerOption @relation(fields: [optionId], references: [id], onDelete: Cascade)
+
+  @@unique([optionId, locale])
+}
+
+// ------------------------------------------------------------------ exams
+
+model Exam {
+  id            String      @id @default(uuid()) @db.Uuid
+  slug          String      @unique
+  categoryId    String      @db.Uuid
+  questionCount Int
+  difficulty    Difficulty?
+  isActive      Boolean     @default(true)
+  sortOrder     Int         @default(0)
+
+  category      Category          @relation(fields: [categoryId], references: [id], onDelete: Cascade)
+  subcategories Subcategory[]
+  translations  ExamTranslation[]
+  attempts      ExamAttempt[]
+
+  @@index([categoryId])
+}
+
+model ExamTranslation {
+  id     String @id @default(uuid()) @db.Uuid
+  examId String @db.Uuid
+  locale Locale
+  title  String
+
+  exam Exam @relation(fields: [examId], references: [id], onDelete: Cascade)
+
+  @@unique([examId, locale])
+}
+
+model ExamAttempt {
+  id                 String         @id @default(uuid()) @db.Uuid
+  userId             String         @db.Uuid
+  examId             String?        @db.Uuid
+  locale             Locale
+  mode               ExamMode
+  correctionMode     CorrectionMode
+  difficulty         Difficulty?
+  randomOrder        Boolean        @default(true)
+  timeLimitSeconds   Int?
+  requestedQuestions Int
+  filters            Json?
+  status             AttemptStatus  @default(IN_PROGRESS)
+  startedAt          DateTime       @default(now())
+  submittedAt        DateTime?
+  durationSeconds    Int?
+  scoreOutOf20       Decimal?       @db.Decimal(4, 2)
+  correctCount       Int?
+  incorrectCount     Int?
+  unansweredCount    Int?
+
+  user      User                  @relation(fields: [userId], references: [id], onDelete: Cascade)
+  exam      Exam?                 @relation(fields: [examId], references: [id], onDelete: SetNull)
+  questions ExamAttemptQuestion[]
+  answers   UserAnswer[]
+
+  @@index([userId, startedAt(sort: Desc)])
+  @@index([userId, status])
+}
+
+// Snapshot of the questions drawn for one attempt, in order, with the
+// shuffled option order. This is what makes every attempt unique and lets the
+// backend validate answers without trusting the client.
+model ExamAttemptQuestion {
+  id          String   @id @default(uuid()) @db.Uuid
+  attemptId   String   @db.Uuid
+  questionId  String   @db.Uuid
+  position    Int
+  optionOrder String[]
+  // Why the adaptive engine picked this question (code, params, strategy bucket).
+  // Null for ordinary exams. Never contains answers.
+  recommendation Json?
+
+  attempt  ExamAttempt @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+  question Question    @relation(fields: [questionId], references: [id], onDelete: Restrict)
+
+  @@unique([attemptId, position])
+  @@unique([attemptId, questionId])
+  @@index([questionId])
+}
+
+model UserAnswer {
+  id               String   @id @default(uuid()) @db.Uuid
+  attemptId        String   @db.Uuid
+  userId           String   @db.Uuid
+  questionId       String   @db.Uuid
+  selectedOptionId String?  @db.Uuid
+  isCorrect        Boolean?
+  answeredAt       DateTime @default(now())
+  timeSpentSeconds Int?
+
+  attempt        ExamAttempt   @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+  user           User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  question       Question      @relation(fields: [questionId], references: [id], onDelete: Restrict)
+  selectedOption AnswerOption? @relation(fields: [selectedOptionId], references: [id], onDelete: SetNull)
+
+  @@unique([attemptId, questionId])
+  @@index([userId, answeredAt])
+  @@index([questionId])
+}
+
+// --------------------------------------------------------- user learning data
+
+model Bookmark {
+  id         String   @id @default(uuid()) @db.Uuid
+  userId     String   @db.Uuid
+  questionId String   @db.Uuid
+  createdAt  DateTime @default(now())
+
+  user     User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  question Question @relation(fields: [questionId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, questionId])
+  @@index([userId, createdAt])
+}
+
+// One row per (user, question). Powers "unseen first" exam generation,
+// the mistakes notebook (inMistakes) and smart revision.
+model UserProgress {
+  id             String    @id @default(uuid()) @db.Uuid
+  userId         String    @db.Uuid
+  questionId     String    @db.Uuid
+  timesSeen      Int       @default(0)
+  timesCorrect   Int       @default(0)
+  lastAnsweredAt DateTime?
+  lastWasCorrect Boolean?
+  inMistakes     Boolean   @default(false)
+
+  user     User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  question Question @relation(fields: [questionId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, questionId])
+  @@index([userId, inMistakes])
+  @@index([userId, lastAnsweredAt])
+}
+
+// Adaptive learning profile. One row per (user, category | subcategory | topic).
+// A topic is a question tag inside a subcategory (see modules/learning/topics.ts).
+//
+// This table holds the *estimates* (mastery, schedule, difficulty level). The raw
+// per-question counters stay in UserProgress, and answers stay in UserAnswer: nothing
+// here duplicates them. Rows are written in the same transaction that records an
+// answer as graded (recordProgress), so an answer is counted exactly once, in both
+// correction modes. `scripts/backfill-learning-profile.ts` rebuilds them from UserAnswer.
+model UserTopicMastery {
+  id            String       @id @default(uuid()) @db.Uuid
+  userId        String       @db.Uuid
+  scope         MasteryScope
+  // "category:<id>" | "subcategory:<id>" | "topic:<subcategoryId>:<tag>"
+  scopeKey      String
+  categoryId    String       @db.Uuid
+  subcategoryId String?      @db.Uuid
+  topic         String?
+
+  // Which estimator produced the row ("ewma-v1"; later "bkt-v1", ...).
+  model              String @default("ewma-v1")
+  mastery            Float  @default(0.5)
+  attempts           Int    @default(0)
+  correct            Int    @default(0)
+  consecutiveCorrect Int    @default(0)
+  // Last results, oldest first, "1" correct / "0" wrong, capped (see learning.config.ts).
+  recentOutcomes     String @default("")
+
+  easyAttempts   Int @default(0)
+  easyCorrect    Int @default(0)
+  mediumAttempts Int @default(0)
+  mediumCorrect  Int @default(0)
+  hardAttempts   Int @default(0)
+  hardCorrect    Int @default(0)
+  // 0 easy, 1 medium, 2 hard: the difficulty the engine currently aims for.
+  difficultyLevel Int @default(1)
+
+  // Only answers given in IMMEDIATE mode carry a trustworthy response time.
+  timedAttempts      Int @default(0)
+  responseTimeSeconds Int @default(0)
+
+  lastPracticedAt DateTime?
+  reviewStage     Int       @default(0)
+  stageChangedAt  DateTime?
+  nextReviewAt    DateTime?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  user        User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+  category    Category     @relation(fields: [categoryId], references: [id], onDelete: Cascade)
+  subcategory Subcategory? @relation(fields: [subcategoryId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, scopeKey])
+  @@index([userId, scope])
+  @@index([userId, nextReviewAt])
+}
+
+model Achievement {
+  id        String            @id @default(uuid()) @db.Uuid
+  code      String            @unique
+  icon      String
+  metric    AchievementMetric
+  threshold Int
+  sortOrder Int               @default(0)
+
+  translations AchievementTranslation[]
+  users        UserAchievement[]
+}
+
+model AchievementTranslation {
+  id            String @id @default(uuid()) @db.Uuid
+  achievementId String @db.Uuid
+  locale        Locale
+  name          String
+  description   String
+
+  achievement Achievement @relation(fields: [achievementId], references: [id], onDelete: Cascade)
+
+  @@unique([achievementId, locale])
+}
+
+model UserAchievement {
+  id            String   @id @default(uuid()) @db.Uuid
+  userId        String   @db.Uuid
+  achievementId String   @db.Uuid
+  unlockedAt    DateTime @default(now())
+
+  user        User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+  achievement Achievement @relation(fields: [achievementId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, achievementId])
+}
+
+model ReportedQuestion {
+  id           String       @id @default(uuid()) @db.Uuid
+  questionId   String       @db.Uuid
+  userId       String       @db.Uuid
+  reason       ReportReason
+  comment      String?
+  status       ReportStatus @default(OPEN)
+  createdAt    DateTime     @default(now())
+  resolvedAt   DateTime?
+  resolvedById String?      @db.Uuid
+
+  question   Question @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  user       User     @relation("ReportedBy", fields: [userId], references: [id], onDelete: Cascade)
+  resolvedBy User?    @relation("ResolvedBy", fields: [resolvedById], references: [id], onDelete: SetNull)
+
+  @@index([status, createdAt])
+  @@index([questionId])
+}

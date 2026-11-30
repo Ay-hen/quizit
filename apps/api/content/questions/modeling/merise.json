@@ -1,0 +1,288 @@
+{
+  "category": "modeling",
+  "subcategory": "merise",
+  "questions": [
+    {
+      "code": "MRS-001",
+      "difficulty": "easy",
+      "tags": [
+        "merise",
+        "levels"
+      ],
+      "text": {
+        "fr": "Quels sont les trois niveaux de modélisation des données de Merise ?",
+        "en": "What are Merise's three levels of data modeling?"
+      },
+      "options": [
+        {
+          "fr": "Analyse, test et déploiement",
+          "en": "Analysis, testing and deployment"
+        },
+        {
+          "fr": "Conceptuel (MCD), logique (MLD) et physique (MPD)",
+          "en": "Conceptual (MCD), logical (MLD) and physical (MPD)"
+        },
+        {
+          "fr": "Réseau, transport et application",
+          "en": "Network, transport and application"
+        },
+        {
+          "fr": "Entrée, traitement et sortie",
+          "en": "Input, processing and output"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Le MCD décrit le sens métier, le MLD l'organisation selon un modèle (relationnel) et le MPD l'implantation dans un SGBD.",
+        "en": "The MCD describes business meaning, the MLD the organization according to a model (relational) and the MPD the implementation in a DBMS."
+      }
+    },
+    {
+      "code": "MRS-002",
+      "difficulty": "medium",
+      "tags": [
+        "merise",
+        "mcd",
+        "identifier"
+      ],
+      "text": {
+        "fr": "Que doit posséder chaque entité d'un MCD Merise ?",
+        "en": "What must every entity of a Merise MCD have?"
+      },
+      "options": [
+        {
+          "fr": "Aucune propriété",
+          "en": "No property"
+        },
+        {
+          "fr": "Obligatoirement une association 1,1",
+          "en": "Necessarily a 1,1 association"
+        },
+        {
+          "fr": "Un identifiant (clé) unique pour distinguer ses occurrences",
+          "en": "A unique identifier (key) to distinguish its occurrences"
+        },
+        {
+          "fr": "Une clé étrangère",
+          "en": "A foreign key"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "L'identifiant, souligné dans le schéma, devient la clé primaire de la table au passage au MLD.",
+        "en": "The identifier, underlined in the diagram, becomes the table's primary key when moving to the MLD."
+      }
+    },
+    {
+      "code": "MRS-003",
+      "difficulty": "medium",
+      "tags": [
+        "merise",
+        "cardinality"
+      ],
+      "text": {
+        "fr": "Que signifie la cardinalité (0,n) côté d'une entité dans une association ?",
+        "en": "What does the cardinality (0,n) on an entity's side of an association mean?"
+      },
+      "options": [
+        {
+          "fr": "Elle participe exactement une fois",
+          "en": "It participates exactly once"
+        },
+        {
+          "fr": "Elle participe au moins une fois",
+          "en": "It participates at least once"
+        },
+        {
+          "fr": "Elle ne peut jamais participer",
+          "en": "It can never participate"
+        },
+        {
+          "fr": "Une occurrence de l'entité peut participer à l'association zéro, une ou plusieurs fois",
+          "en": "An occurrence of the entity may participate in the association zero, one or several times"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "La cardinalité minimale 0 rend la participation facultative ; le maximum n signifie « plusieurs ».",
+        "en": "The minimum cardinality 0 makes participation optional; the maximum n means \"several\"."
+      }
+    },
+    {
+      "code": "MRS-004",
+      "difficulty": "medium",
+      "tags": [
+        "merise",
+        "cardinality"
+      ],
+      "text": {
+        "fr": "Que signifie la cardinalité (1,1) ?",
+        "en": "What does the cardinality (1,1) mean?"
+      },
+      "options": [
+        {
+          "fr": "L'occurrence participe exactement une fois à l'association",
+          "en": "The occurrence participates exactly once in the association"
+        },
+        {
+          "fr": "Elle participe zéro ou plusieurs fois",
+          "en": "It participates zero or several times"
+        },
+        {
+          "fr": "Elle participe au moins une fois sans limite maximale",
+          "en": "It participates at least once with no upper limit"
+        },
+        {
+          "fr": "Elle ne participe pas",
+          "en": "It does not participate"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Exemple : une commande est passée par exactement un client (1,1).",
+        "en": "Example: an order is placed by exactly one customer (1,1)."
+      }
+    },
+    {
+      "code": "MRS-005",
+      "difficulty": "medium",
+      "tags": [
+        "merise",
+        "mct"
+      ],
+      "text": {
+        "fr": "Que décrit le modèle conceptuel des traitements (MCT) de Merise ?",
+        "en": "What does Merise's conceptual process model (MCT) describe?"
+      },
+      "options": [
+        {
+          "fr": "Le câblage du réseau",
+          "en": "The network cabling"
+        },
+        {
+          "fr": "L'enchaînement des opérations déclenchées par des événements, avec leurs règles d'émission et de synchronisation",
+          "en": "The sequence of operations triggered by events, with their emission and synchronization rules"
+        },
+        {
+          "fr": "Uniquement la structure des tables",
+          "en": "Only the table structure"
+        },
+        {
+          "fr": "Les droits d'accès des utilisateurs",
+          "en": "Users' access rights"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Le MCT, volet « traitements », complète le MCD, volet « données » : événement → opération → résultat.",
+        "en": "The MCT, the \"processes\" side, complements the MCD, the \"data\" side: event → operation → result."
+      }
+    },
+    {
+      "code": "MRS-006",
+      "difficulty": "medium",
+      "tags": [
+        "merise",
+        "uml"
+      ],
+      "text": {
+        "fr": "Quelle différence générale existe entre Merise et UML ?",
+        "en": "What is a general difference between Merise and UML?"
+      },
+      "options": [
+        {
+          "fr": "Ils sont identiques",
+          "en": "They are identical"
+        },
+        {
+          "fr": "Merise est un langage de programmation, UML un système d'exploitation",
+          "en": "Merise is a programming language, UML an operating system"
+        },
+        {
+          "fr": "Merise, méthode française, sépare modèles de données et de traitements ; UML est un langage de modélisation orienté objet",
+          "en": "Merise, a French method, separates data and process models; UML is an object-oriented modeling language"
+        },
+        {
+          "fr": "UML ne modélise jamais de classes",
+          "en": "UML never models classes"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Merise est très présente dans l'enseignement et les concours au Maghreb ; UML s'impose dans l'orienté objet.",
+        "en": "Merise is widely present in teaching and exams in the Maghreb; UML prevails in object-oriented design."
+      }
+    },
+    {
+      "code": "MRS-007",
+      "difficulty": "hard",
+      "tags": [
+        "merise",
+        "mcd",
+        "association-properties"
+      ],
+      "text": {
+        "fr": "Dans un MCD, où place-t-on la propriété « quantité commandée » entre Client et Produit (association n,n) ?",
+        "en": "In an MCD, where is the property \"ordered quantity\" placed between Customer and Product (n,n association)?"
+      },
+      "options": [
+        {
+          "fr": "Nulle part",
+          "en": "Nowhere"
+        },
+        {
+          "fr": "Dans l'entité Produit uniquement",
+          "en": "In the Product entity only"
+        },
+        {
+          "fr": "Dans l'entité Client uniquement",
+          "en": "In the Customer entity only"
+        },
+        {
+          "fr": "Sur l'association, car elle dépend à la fois du client et du produit",
+          "en": "On the association, since it depends on both the customer and the product"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Une propriété qui dépend de l'ensemble des identifiants des entités liées est portée par l'association ; elle devient une colonne de la table de liaison.",
+        "en": "A property that depends on all the identifiers of the linked entities is carried by the association; it becomes a column of the junction table."
+      }
+    },
+    {
+      "code": "MRS-008",
+      "difficulty": "hard",
+      "tags": [
+        "merise",
+        "mpd"
+      ],
+      "text": {
+        "fr": "Qu'ajoute-t-on au MLD pour obtenir le MPD ?",
+        "en": "What is added to the MLD to obtain the MPD?"
+      },
+      "options": [
+        {
+          "fr": "Les choix propres au SGBD : types de données, index, contraintes et organisation du stockage",
+          "en": "DBMS-specific choices: data types, indexes, constraints and storage organization"
+        },
+        {
+          "fr": "Le code de l'interface graphique",
+          "en": "The graphical interface code"
+        },
+        {
+          "fr": "De nouvelles entités métier sans lien",
+          "en": "New unrelated business entities"
+        },
+        {
+          "fr": "La liste des utilisateurs",
+          "en": "The list of users"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Le MPD est l'implantation concrète dans un SGBD donné (MySQL, PostgreSQL, Oracle), avec par exemple des types VARCHAR et des index.",
+        "en": "The MPD is the concrete implementation in a given DBMS (MySQL, PostgreSQL, Oracle), with, for example, VARCHAR types and indexes."
+      }
+    }
+  ]
+}

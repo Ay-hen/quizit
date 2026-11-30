@@ -1,0 +1,282 @@
+{
+  "category": "ai",
+  "subcategory": "generative-ai-llm",
+  "questions": [
+    {
+      "code": "LLM-001",
+      "difficulty": "easy",
+      "tags": [
+        "llm",
+        "basics"
+      ],
+      "text": {
+        "fr": "Sur quel principe de base un grand modèle de langage (LLM) est-il entraîné ?",
+        "en": "On what basic principle is a large language model (LLM) trained?"
+      },
+      "options": [
+        {
+          "fr": "Compresser des vidéos",
+          "en": "Compressing videos"
+        },
+        {
+          "fr": "Prédire le token suivant à partir du contexte, sur d'immenses corpus de texte",
+          "en": "Predicting the next token from context, over huge text corpora"
+        },
+        {
+          "fr": "Stocker des pages web telles quelles",
+          "en": "Storing web pages as they are"
+        },
+        {
+          "fr": "Exécuter des requêtes SQL",
+          "en": "Running SQL queries"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "À partir de cette tâche simple, le modèle acquiert des capacités de rédaction, de résumé, de traduction et de raisonnement.",
+        "en": "From this simple task, the model acquires abilities in writing, summarizing, translating and reasoning."
+      }
+    },
+    {
+      "code": "LLM-002",
+      "difficulty": "medium",
+      "tags": [
+        "prompt-engineering"
+      ],
+      "text": {
+        "fr": "Qu'est-ce que l'ingénierie de prompt (prompt engineering) ?",
+        "en": "What is prompt engineering?"
+      },
+      "options": [
+        {
+          "fr": "Modifier le matériel du serveur",
+          "en": "Modifying server hardware"
+        },
+        {
+          "fr": "Supprimer les données d'entraînement",
+          "en": "Deleting training data"
+        },
+        {
+          "fr": "Concevoir des instructions claires et contextualisées pour orienter la réponse du modèle",
+          "en": "Designing clear, contextualized instructions to steer the model's response"
+        },
+        {
+          "fr": "Réécrire les poids du modèle",
+          "en": "Rewriting the model's weights"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Rôle, contexte, exemples (few-shot), format de sortie attendu et contraintes améliorent généralement la qualité.",
+        "en": "Role, context, examples (few-shot), expected output format and constraints generally improve quality."
+      }
+    },
+    {
+      "code": "LLM-003",
+      "difficulty": "medium",
+      "tags": [
+        "hallucination"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'une hallucination d'un modèle de langage ?",
+        "en": "What is a language model hallucination?"
+      },
+      "options": [
+        {
+          "fr": "Une panne de courant",
+          "en": "A power outage"
+        },
+        {
+          "fr": "Un virus informatique",
+          "en": "A computer virus"
+        },
+        {
+          "fr": "Une erreur de compilation",
+          "en": "A compilation error"
+        },
+        {
+          "fr": "Une réponse plausible mais factuellement fausse ou inventée",
+          "en": "A plausible-sounding but factually false or invented answer"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Le modèle génère du texte vraisemblable sans vérifier la vérité ; vérification des sources et RAG réduisent le risque.",
+        "en": "The model generates likely-sounding text without checking truth; source verification and RAG reduce the risk."
+      }
+    },
+    {
+      "code": "LLM-004",
+      "difficulty": "medium",
+      "tags": [
+        "rag"
+      ],
+      "text": {
+        "fr": "Que signifie RAG (Retrieval-Augmented Generation) ?",
+        "en": "What does RAG (Retrieval-Augmented Generation) mean?"
+      },
+      "options": [
+        {
+          "fr": "Récupérer des documents pertinents puis les fournir au modèle comme contexte pour fonder sa réponse",
+          "en": "Retrieving relevant documents then giving them to the model as context to ground its answer"
+        },
+        {
+          "fr": "Générer uniquement des images",
+          "en": "Generating images only"
+        },
+        {
+          "fr": "Supprimer le contexte de la requête",
+          "en": "Removing context from the request"
+        },
+        {
+          "fr": "Réentraîner le modèle chaque seconde",
+          "en": "Retraining the model every second"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "On interroge souvent une base vectorielle ; cela permet d'utiliser des données récentes ou privées sans réentraîner le modèle.",
+        "en": "A vector database is often queried; this lets recent or private data be used without retraining the model."
+      }
+    },
+    {
+      "code": "LLM-005",
+      "difficulty": "hard",
+      "tags": [
+        "temperature",
+        "sampling"
+      ],
+      "text": {
+        "fr": "Quel est l'effet d'une température élevée lors de la génération de texte ?",
+        "en": "What is the effect of a high temperature during text generation?"
+      },
+      "options": [
+        {
+          "fr": "Des sorties toujours identiques",
+          "en": "Always identical outputs"
+        },
+        {
+          "fr": "Des sorties plus variées et plus aléatoires",
+          "en": "More varied and more random outputs"
+        },
+        {
+          "fr": "Un modèle qui s'éteint",
+          "en": "A model that shuts down"
+        },
+        {
+          "fr": "Un doublement de la mémoire",
+          "en": "A doubling of memory"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "La température aplatit la distribution des probabilités de tokens ; une valeur proche de 0 rend les réponses presque déterministes.",
+        "en": "Temperature flattens the token probability distribution; a value near 0 makes answers nearly deterministic."
+      }
+    },
+    {
+      "code": "LLM-006",
+      "difficulty": "medium",
+      "tags": [
+        "fine-tuning"
+      ],
+      "text": {
+        "fr": "En quoi consiste le fine-tuning (ajustement fin) d'un modèle ?",
+        "en": "What is fine-tuning a model?"
+      },
+      "options": [
+        {
+          "fr": "Remplacer le tokenizer par une base de données",
+          "en": "Replacing the tokenizer with a database"
+        },
+        {
+          "fr": "Réduire le modèle à zéro paramètre",
+          "en": "Reducing the model to zero parameters"
+        },
+        {
+          "fr": "Poursuivre l'entraînement d'un modèle pré-entraîné sur des données spécifiques à une tâche ou un domaine",
+          "en": "Continuing training of a pretrained model on task- or domain-specific data"
+        },
+        {
+          "fr": "Effacer le modèle",
+          "en": "Erasing the model"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Le fine-tuning coûte beaucoup moins cher qu'un pré-entraînement complet et spécialise le modèle (ton, jargon, format).",
+        "en": "Fine-tuning costs far less than full pretraining and specializes the model (tone, jargon, format)."
+      }
+    },
+    {
+      "code": "LLM-007",
+      "difficulty": "medium",
+      "tags": [
+        "tokens",
+        "context-window"
+      ],
+      "text": {
+        "fr": "Qu'est-ce que la fenêtre de contexte d'un LLM ?",
+        "en": "What is an LLM's context window?"
+      },
+      "options": [
+        {
+          "fr": "La durée de vie du modèle",
+          "en": "The model's lifespan"
+        },
+        {
+          "fr": "La taille de l'écran de l'utilisateur",
+          "en": "The user's screen size"
+        },
+        {
+          "fr": "Le nombre de serveurs utilisés",
+          "en": "The number of servers used"
+        },
+        {
+          "fr": "Le nombre maximal de tokens que le modèle peut prendre en compte en une seule fois, entrée et sortie comprises",
+          "en": "The maximum number of tokens the model can consider at once, input and output included"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Au-delà de cette limite, le texte doit être résumé, découpé ou récupéré à la demande.",
+        "en": "Beyond this limit, text must be summarized, chunked or retrieved on demand."
+      }
+    },
+    {
+      "code": "LLM-008",
+      "difficulty": "medium",
+      "tags": [
+        "gan",
+        "generative"
+      ],
+      "text": {
+        "fr": "Comment fonctionne un réseau antagoniste génératif (GAN) ?",
+        "en": "How does a generative adversarial network (GAN) work?"
+      },
+      "options": [
+        {
+          "fr": "Un générateur crée des données factices et un discriminateur tente de les distinguer des vraies, les deux s'entraînant en opposition",
+          "en": "A generator creates fake data and a discriminator tries to tell it from real data, both training against each other"
+        },
+        {
+          "fr": "Deux réseaux partagent la même sortie sans objectif",
+          "en": "Two networks share the same output with no objective"
+        },
+        {
+          "fr": "Un seul réseau classe des emails",
+          "en": "A single network classifies emails"
+        },
+        {
+          "fr": "Un réseau chiffre des fichiers",
+          "en": "A network encrypts files"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "À l'équilibre, le générateur produit des échantillons réalistes ; les GAN servent à générer des images, par exemple.",
+        "en": "At equilibrium, the generator produces realistic samples; GANs are used to generate images, for example."
+      }
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "category": "ai",
+  "subcategory": "computer-vision",
+  "questions": [
+    {
+      "code": "CVS-001",
+      "difficulty": "easy",
+      "tags": [
+        "images",
+        "rgb"
+      ],
+      "text": {
+        "fr": "Comment une image numérique en couleurs RGB est-elle représentée ?",
+        "en": "How is an RGB color digital image represented?"
+      },
+      "options": [
+        {
+          "fr": "Un fichier audio",
+          "en": "An audio file"
+        },
+        {
+          "fr": "Une grille de pixels avec 3 canaux (rouge, vert, bleu) par pixel",
+          "en": "A grid of pixels with 3 channels (red, green, blue) per pixel"
+        },
+        {
+          "fr": "Une liste de mots",
+          "en": "A list of words"
+        },
+        {
+          "fr": "Un seul nombre pour toute l'image",
+          "en": "A single number for the whole image"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Une image 100×100 en RGB correspond à un tenseur de dimensions 100×100×3.",
+        "en": "A 100×100 RGB image corresponds to a tensor of dimensions 100×100×3."
+      }
+    },
+    {
+      "code": "CVS-002",
+      "difficulty": "medium",
+      "tags": [
+        "detection",
+        "classification"
+      ],
+      "text": {
+        "fr": "Quelle différence existe entre classification d'image et détection d'objets ?",
+        "en": "What is the difference between image classification and object detection?"
+      },
+      "options": [
+        {
+          "fr": "La classification localise tous les objets",
+          "en": "Classification localizes all objects"
+        },
+        {
+          "fr": "La détection ne fonctionne que sur du texte",
+          "en": "Detection only works on text"
+        },
+        {
+          "fr": "La détection localise chaque objet par une boîte englobante et lui attribue une classe, alors que la classification donne une étiquette pour l'image",
+          "en": "Detection localizes each object with a bounding box and assigns a class, while classification gives one label for the image"
+        },
+        {
+          "fr": "Ils sont identiques",
+          "en": "They are identical"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "YOLO et Faster R-CNN sont des modèles de détection d'objets.",
+        "en": "YOLO and Faster R-CNN are object detection models."
+      }
+    },
+    {
+      "code": "CVS-003",
+      "difficulty": "medium",
+      "tags": [
+        "augmentation"
+      ],
+      "text": {
+        "fr": "À quoi sert l'augmentation de données en vision par ordinateur ?",
+        "en": "What is data augmentation used for in computer vision?"
+      },
+      "options": [
+        {
+          "fr": "Chiffrer les images",
+          "en": "Encrypting images"
+        },
+        {
+          "fr": "Supprimer toutes les images",
+          "en": "Deleting all images"
+        },
+        {
+          "fr": "Réduire la résolution à un pixel",
+          "en": "Reducing resolution to one pixel"
+        },
+        {
+          "fr": "Créer des variantes d'images (rotation, retournement, recadrage) pour enrichir le jeu et limiter le surapprentissage",
+          "en": "Creating image variants (rotation, flip, crop) to enrich the dataset and limit overfitting"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Le modèle devient plus robuste aux variations de point de vue et de lumière.",
+        "en": "The model becomes more robust to viewpoint and lighting variations."
+      }
+    },
+    {
+      "code": "CVS-004",
+      "difficulty": "hard",
+      "tags": [
+        "iou",
+        "detection"
+      ],
+      "text": {
+        "fr": "Deux boîtes ont une intersection d'aire 20 et une union d'aire 50. Quelle est leur IoU (Intersection over Union) ?",
+        "en": "Two boxes have an intersection area of 20 and a union area of 50. What is their IoU (Intersection over Union)?"
+      },
+      "options": [
+        {
+          "fr": "0,4",
+          "en": "0.4"
+        },
+        {
+          "fr": "2,5",
+          "en": "2.5"
+        },
+        {
+          "fr": "0,7",
+          "en": "0.7"
+        },
+        {
+          "fr": "0,2",
+          "en": "0.2"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "IoU = aire d'intersection ÷ aire d'union = 20 / 50 = 0,4. Elle varie entre 0 et 1 ; un seuil de 0,5 est courant pour valider une détection.",
+        "en": "IoU = intersection area ÷ union area = 20 / 50 = 0.4. It ranges from 0 to 1; a 0.5 threshold is common to validate a detection."
+      }
+    }
+  ]
+}

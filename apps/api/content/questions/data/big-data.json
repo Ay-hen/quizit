@@ -1,0 +1,281 @@
+{
+  "category": "data",
+  "subcategory": "big-data",
+  "questions": [
+    {
+      "code": "BGD-001",
+      "difficulty": "easy",
+      "tags": [
+        "3v"
+      ],
+      "text": {
+        "fr": "Quels sont les « 3 V » classiques du Big Data ?",
+        "en": "What are the classic \"3 Vs\" of Big Data?"
+      },
+      "options": [
+        {
+          "fr": "Virtuel, Vecteur, Valide",
+          "en": "Virtual, Vector, Valid"
+        },
+        {
+          "fr": "Vérité, Valeur, Visibilité",
+          "en": "Truth, Value, Visibility"
+        },
+        {
+          "fr": "Vitesse, Voltage, Vidéo",
+          "en": "Speed, Voltage, Video"
+        },
+        {
+          "fr": "Volume, Vélocité, Variété",
+          "en": "Volume, Velocity, Variety"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "On y ajoute souvent Véracité (qualité des données) et Valeur, pour former les « 5 V ».",
+        "en": "Veracity (data quality) and Value are often added to form the \"5 Vs\"."
+      }
+    },
+    {
+      "code": "BGD-002",
+      "difficulty": "medium",
+      "tags": [
+        "hdfs"
+      ],
+      "text": {
+        "fr": "Comment HDFS stocke-t-il les fichiers ?",
+        "en": "How does HDFS store files?"
+      },
+      "options": [
+        {
+          "fr": "Il les découpe en blocs répartis sur plusieurs nœuds et répliqués (par défaut 3 copies)",
+          "en": "It splits them into blocks spread across several nodes and replicated (3 copies by default)"
+        },
+        {
+          "fr": "Il les chiffre sans les répliquer",
+          "en": "It encrypts them without replicating"
+        },
+        {
+          "fr": "Il les convertit en tables SQL",
+          "en": "It converts them into SQL tables"
+        },
+        {
+          "fr": "Il les stocke tels quels sur un seul serveur",
+          "en": "It stores them whole on a single server"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "La réplication assure la tolérance aux pannes : la perte d'un nœud ne fait pas perdre les données.",
+        "en": "Replication ensures fault tolerance: losing a node does not lose data."
+      }
+    },
+    {
+      "code": "BGD-003",
+      "difficulty": "medium",
+      "tags": [
+        "mapreduce"
+      ],
+      "text": {
+        "fr": "Comment fonctionne le modèle MapReduce ?",
+        "en": "How does the MapReduce model work?"
+      },
+      "options": [
+        {
+          "fr": "Un seul serveur exécute tout séquentiellement",
+          "en": "A single server executes everything sequentially"
+        },
+        {
+          "fr": "Une phase map produit des paires clé-valeur, puis shuffle les regroupe par clé et reduce les agrège",
+          "en": "A map phase produces key-value pairs, then shuffle groups them by key and reduce aggregates them"
+        },
+        {
+          "fr": "Il ne s'applique qu'aux images",
+          "en": "It only applies to images"
+        },
+        {
+          "fr": "Les données sont supprimées après la phase map",
+          "en": "Data is deleted after the map phase"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Exemple classique : le comptage de mots (word count), où map émet (mot, 1) et reduce somme les valeurs par mot.",
+        "en": "Classic example: word count, where map emits (word, 1) and reduce sums values per word."
+      }
+    },
+    {
+      "code": "BGD-004",
+      "difficulty": "medium",
+      "tags": [
+        "hadoop",
+        "yarn"
+      ],
+      "text": {
+        "fr": "Quel est le rôle de YARN dans Hadoop ?",
+        "en": "What is YARN's role in Hadoop?"
+      },
+      "options": [
+        {
+          "fr": "Fournir un langage de requête SQL",
+          "en": "Providing an SQL query language"
+        },
+        {
+          "fr": "Stocker les fichiers sur disque",
+          "en": "Storing files on disk"
+        },
+        {
+          "fr": "Gérer les ressources du cluster et ordonnancer les applications",
+          "en": "Managing cluster resources and scheduling applications"
+        },
+        {
+          "fr": "Chiffrer les communications",
+          "en": "Encrypting communications"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "HDFS stocke, YARN gère les ressources, et MapReduce, Spark ou autres s'exécutent par-dessus.",
+        "en": "HDFS stores, YARN manages resources, and MapReduce, Spark or others run on top."
+      }
+    },
+    {
+      "code": "BGD-005",
+      "difficulty": "medium",
+      "tags": [
+        "cap"
+      ],
+      "text": {
+        "fr": "Que dit le théorème CAP ?",
+        "en": "What does the CAP theorem state?"
+      },
+      "options": [
+        {
+          "fr": "Le stockage cloud est toujours gratuit",
+          "en": "Cloud storage is always free"
+        },
+        {
+          "fr": "Un système peut garantir simultanément cohérence, disponibilité et tolérance au partitionnement dans tous les cas",
+          "en": "A system can simultaneously guarantee consistency, availability and partition tolerance in all cases"
+        },
+        {
+          "fr": "Les bases SQL sont toujours plus rapides",
+          "en": "SQL databases are always faster"
+        },
+        {
+          "fr": "En cas de partition réseau, un système distribué doit choisir entre cohérence et disponibilité",
+          "en": "During a network partition, a distributed system must choose between consistency and availability"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Les partitions réseau étant inévitables, on arbitre : systèmes CP (cohérence) ou AP (disponibilité).",
+        "en": "Since network partitions are unavoidable, a trade-off is made: CP (consistency) or AP (availability) systems."
+      }
+    },
+    {
+      "code": "BGD-006",
+      "difficulty": "medium",
+      "tags": [
+        "data-lake"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'un data lake ?",
+        "en": "What is a data lake?"
+      },
+      "options": [
+        {
+          "fr": "Un stockage de données brutes, structurées ou non, dans leur format natif, avec un schéma appliqué à la lecture",
+          "en": "A store of raw data, structured or not, in native format, with schema applied on read"
+        },
+        {
+          "fr": "Un tableau de bord uniquement",
+          "en": "A dashboard only"
+        },
+        {
+          "fr": "Une base relationnelle strictement normalisée",
+          "en": "A strictly normalized relational database"
+        },
+        {
+          "fr": "Un réseau Wi-Fi",
+          "en": "A Wi-Fi network"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Contrairement à l'entrepôt de données (schéma à l'écriture), le data lake conserve les données avant tout traitement.",
+        "en": "Unlike a data warehouse (schema on write), a data lake keeps data before any processing."
+      }
+    },
+    {
+      "code": "BGD-007",
+      "difficulty": "hard",
+      "tags": [
+        "kafka",
+        "streaming"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'Apache Kafka ?",
+        "en": "What is Apache Kafka?"
+      },
+      "options": [
+        {
+          "fr": "Un système de fichiers local",
+          "en": "A local file system"
+        },
+        {
+          "fr": "Une plateforme distribuée de streaming d'événements organisée en topics partitionnés",
+          "en": "A distributed event streaming platform organized into partitioned topics"
+        },
+        {
+          "fr": "Un langage de programmation",
+          "en": "A programming language"
+        },
+        {
+          "fr": "Un éditeur de texte",
+          "en": "A text editor"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Les producteurs publient des messages dans des topics ; les consommateurs les lisent, souvent en groupes pour partager la charge.",
+        "en": "Producers publish messages to topics; consumers read them, often in groups to share the load."
+      }
+    },
+    {
+      "code": "BGD-008",
+      "difficulty": "medium",
+      "tags": [
+        "nosql",
+        "graph"
+      ],
+      "text": {
+        "fr": "Lequel de ces SGBD est une base de données orientée graphes ?",
+        "en": "Which of these DBMSs is a graph database?"
+      },
+      "options": [
+        {
+          "fr": "MongoDB",
+          "en": "MongoDB"
+        },
+        {
+          "fr": "Cassandra",
+          "en": "Cassandra"
+        },
+        {
+          "fr": "Neo4j",
+          "en": "Neo4j"
+        },
+        {
+          "fr": "Redis",
+          "en": "Redis"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Redis est clé-valeur, Cassandra orienté colonnes, MongoDB orienté documents ; Neo4j modélise nœuds et relations.",
+        "en": "Redis is key-value, Cassandra column-oriented, MongoDB document-oriented; Neo4j models nodes and relationships."
+      }
+    }
+  ]
+}

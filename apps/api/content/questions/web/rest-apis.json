@@ -1,0 +1,358 @@
+{
+  "category": "web",
+  "subcategory": "rest-apis",
+  "questions": [
+    {
+      "code": "RST-001",
+      "difficulty": "easy",
+      "tags": [
+        "rest",
+        "basics"
+      ],
+      "text": {
+        "fr": "Que signifie REST ?",
+        "en": "What does REST stand for?"
+      },
+      "options": [
+        {
+          "fr": "Resource Encryption and Secure Transport",
+          "en": "Resource Encryption and Secure Transport"
+        },
+        {
+          "fr": "Remote Execution Standard Transfer",
+          "en": "Remote Execution Standard Transfer"
+        },
+        {
+          "fr": "Real-time Event Streaming Technology",
+          "en": "Real-time Event Streaming Technology"
+        },
+        {
+          "fr": "Representational State Transfer",
+          "en": "Representational State Transfer"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "REST est un style d'architecture, formalisé par Roy Fielding, qui s'appuie typiquement sur HTTP pour manipuler des ressources.",
+        "en": "REST is an architectural style, formalized by Roy Fielding, typically relying on HTTP to manipulate resources."
+      }
+    },
+    {
+      "code": "RST-002",
+      "difficulty": "easy",
+      "tags": [
+        "http",
+        "methods"
+      ],
+      "text": {
+        "fr": "Quelle méthode HTTP sert habituellement à créer une ressource dans une API REST ?",
+        "en": "Which HTTP method is usually used to create a resource in a REST API?"
+      },
+      "options": [
+        {
+          "fr": "POST",
+          "en": "POST"
+        },
+        {
+          "fr": "GET",
+          "en": "GET"
+        },
+        {
+          "fr": "DELETE",
+          "en": "DELETE"
+        },
+        {
+          "fr": "HEAD",
+          "en": "HEAD"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "POST envoie des données pour créer une nouvelle ressource ; GET lit, PUT remplace, PATCH modifie partiellement, DELETE supprime.",
+        "en": "POST sends data to create a new resource; GET reads, PUT replaces, PATCH partially updates, DELETE deletes."
+      }
+    },
+    {
+      "code": "RST-003",
+      "difficulty": "medium",
+      "tags": [
+        "http",
+        "idempotence"
+      ],
+      "text": {
+        "fr": "Laquelle de ces méthodes HTTP est idempotente et non sûre ?",
+        "en": "Which of these HTTP methods is idempotent and not safe?"
+      },
+      "options": [
+        {
+          "fr": "GET",
+          "en": "GET"
+        },
+        {
+          "fr": "PUT",
+          "en": "PUT"
+        },
+        {
+          "fr": "POST",
+          "en": "POST"
+        },
+        {
+          "fr": "HEAD",
+          "en": "HEAD"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Répéter un PUT donne le même état final ; GET et HEAD sont sûrs (aucune modification) ; POST n'est pas idempotent.",
+        "en": "Repeating a PUT yields the same final state; GET and HEAD are safe (no modification); POST is not idempotent."
+      }
+    },
+    {
+      "code": "RST-004",
+      "difficulty": "medium",
+      "tags": [
+        "http",
+        "status-codes"
+      ],
+      "text": {
+        "fr": "Quelle différence existe entre les codes HTTP 401 et 403 ?",
+        "en": "What is the difference between HTTP status codes 401 and 403?"
+      },
+      "options": [
+        {
+          "fr": "Ils sont strictement identiques",
+          "en": "They are strictly identical"
+        },
+        {
+          "fr": "401 signifie succès, 403 signifie erreur serveur",
+          "en": "401 means success, 403 means server error"
+        },
+        {
+          "fr": "401 signifie non authentifié, 403 signifie authentifié mais non autorisé",
+          "en": "401 means unauthenticated, 403 means authenticated but not authorized"
+        },
+        {
+          "fr": "401 signifie interdit, 403 signifie ressource introuvable",
+          "en": "401 means forbidden, 403 means resource not found"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "401 invite à s'authentifier ; 403 refuse l'accès même si l'identité est connue. 404 correspond à une ressource introuvable.",
+        "en": "401 prompts authentication; 403 denies access even though the identity is known. 404 means resource not found."
+      }
+    },
+    {
+      "code": "RST-005",
+      "difficulty": "medium",
+      "tags": [
+        "http",
+        "status-codes"
+      ],
+      "text": {
+        "fr": "Quel code de statut est généralement renvoyé après une suppression réussie sans corps de réponse ?",
+        "en": "Which status code is generally returned after a successful deletion with no response body?"
+      },
+      "options": [
+        {
+          "fr": "201 Created",
+          "en": "201 Created"
+        },
+        {
+          "fr": "500 Internal Server Error",
+          "en": "500 Internal Server Error"
+        },
+        {
+          "fr": "301 Moved Permanently",
+          "en": "301 Moved Permanently"
+        },
+        {
+          "fr": "204 No Content",
+          "en": "204 No Content"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "201 sert à la création d'une ressource ; 204 indique un succès sans contenu à renvoyer.",
+        "en": "201 is for resource creation; 204 indicates success with no content to return."
+      }
+    },
+    {
+      "code": "RST-006",
+      "difficulty": "medium",
+      "tags": [
+        "http",
+        "put-patch"
+      ],
+      "text": {
+        "fr": "Quelle différence existe entre PUT et PATCH ?",
+        "en": "What is the difference between PUT and PATCH?"
+      },
+      "options": [
+        {
+          "fr": "PUT remplace la ressource entière, PATCH applique une modification partielle",
+          "en": "PUT replaces the entire resource, PATCH applies a partial modification"
+        },
+        {
+          "fr": "PATCH remplace la ressource entière, PUT modifie un champ",
+          "en": "PATCH replaces the entire resource, PUT modifies one field"
+        },
+        {
+          "fr": "Ils sont strictement identiques",
+          "en": "They are strictly identical"
+        },
+        {
+          "fr": "PUT supprime la ressource",
+          "en": "PUT deletes the resource"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Avec PUT, un champ omis dans la requête est en principe vidé ; avec PATCH, seuls les champs envoyés changent.",
+        "en": "With PUT, a field omitted from the request is in principle cleared; with PATCH, only the fields sent change."
+      }
+    },
+    {
+      "code": "RST-007",
+      "difficulty": "hard",
+      "tags": [
+        "rest",
+        "stateless"
+      ],
+      "text": {
+        "fr": "Que signifie le caractère « sans état » (stateless) d'une API REST ?",
+        "en": "What does a REST API being \"stateless\" mean?"
+      },
+      "options": [
+        {
+          "fr": "Le client ne peut pas s'authentifier",
+          "en": "The client cannot authenticate"
+        },
+        {
+          "fr": "Chaque requête contient toutes les informations nécessaires, le serveur ne conservant pas d'état de session client entre deux requêtes",
+          "en": "Each request contains all the information needed, the server keeping no client session state between requests"
+        },
+        {
+          "fr": "L'API n'a aucune base de données",
+          "en": "The API has no database"
+        },
+        {
+          "fr": "L'API ne renvoie jamais de réponse",
+          "en": "The API never returns a response"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "C'est ce qui facilite la montée en charge horizontale, car n'importe quelle instance peut traiter la requête. L'authentification passe par un jeton transmis à chaque appel.",
+        "en": "This eases horizontal scaling, as any instance can handle the request. Authentication uses a token sent with each call."
+      }
+    },
+    {
+      "code": "RST-008",
+      "difficulty": "medium",
+      "tags": [
+        "rest",
+        "uri-design"
+      ],
+      "text": {
+        "fr": "Quelle URI respecte le mieux les bonnes pratiques REST pour obtenir les commandes de l'utilisateur 42 ?",
+        "en": "Which URI best follows REST best practices to get the orders of user 42?"
+      },
+      "options": [
+        {
+          "fr": "GET /getUserOrders?id=42",
+          "en": "GET /getUserOrders?id=42"
+        },
+        {
+          "fr": "POST /fetchOrdersForUser/42",
+          "en": "POST /fetchOrdersForUser/42"
+        },
+        {
+          "fr": "GET /users/42/orders",
+          "en": "GET /users/42/orders"
+        },
+        {
+          "fr": "GET /orders/delete/42",
+          "en": "GET /orders/delete/42"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Les URI désignent des ressources (noms, au pluriel) et le verbe HTTP exprime l'action, plutôt que des verbes dans l'URI.",
+        "en": "URIs identify resources (nouns, plural) and the HTTP verb expresses the action, rather than verbs in the URI."
+      }
+    },
+    {
+      "code": "RST-009",
+      "difficulty": "medium",
+      "tags": [
+        "http",
+        "headers",
+        "json"
+      ],
+      "text": {
+        "fr": "Quel en-tête HTTP indique qu'un corps de requête est au format JSON ?",
+        "en": "Which HTTP header indicates that a request body is in JSON format?"
+      },
+      "options": [
+        {
+          "fr": "Host: json",
+          "en": "Host: json"
+        },
+        {
+          "fr": "Cache-Control: no-store",
+          "en": "Cache-Control: no-store"
+        },
+        {
+          "fr": "Accept: text/html",
+          "en": "Accept: text/html"
+        },
+        {
+          "fr": "Content-Type: application/json",
+          "en": "Content-Type: application/json"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Content-Type décrit le format du corps envoyé ; Accept indique le format que le client souhaite recevoir.",
+        "en": "Content-Type describes the format of the body sent; Accept indicates the format the client wants to receive."
+      }
+    },
+    {
+      "code": "RST-010",
+      "difficulty": "hard",
+      "tags": [
+        "rest",
+        "hateoas",
+        "richardson"
+      ],
+      "text": {
+        "fr": "Que décrit HATEOAS dans une API REST ?",
+        "en": "What does HATEOAS describe in a REST API?"
+      },
+      "options": [
+        {
+          "fr": "Des réponses contenant des liens hypermédias vers les actions et ressources associées, le niveau 3 du modèle de maturité de Richardson",
+          "en": "Responses containing hypermedia links to related actions and resources, level 3 of the Richardson maturity model"
+        },
+        {
+          "fr": "Un format de compression des images",
+          "en": "An image compression format"
+        },
+        {
+          "fr": "Un protocole de chiffrement",
+          "en": "An encryption protocol"
+        },
+        {
+          "fr": "Une base de données relationnelle",
+          "en": "A relational database"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Le client découvre dynamiquement les actions possibles à partir des liens fournis, ce qui réduit le couplage avec les URI.",
+        "en": "The client dynamically discovers possible actions from the links provided, which reduces coupling to URIs."
+      }
+    }
+  ]
+}

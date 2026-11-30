@@ -1,0 +1,1058 @@
+{
+  "category": "general",
+  "subcategory": "general-it",
+  "questions": [
+    {
+      "code": "GEN-001",
+      "difficulty": "easy",
+      "tags": [
+        "units",
+        "binary"
+      ],
+      "text": {
+        "fr": "Combien de bits contient un octet ?",
+        "en": "How many bits are in a byte?"
+      },
+      "options": [
+        {
+          "fr": "8",
+          "en": "8"
+        },
+        {
+          "fr": "16",
+          "en": "16"
+        },
+        {
+          "fr": "10",
+          "en": "10"
+        },
+        {
+          "fr": "4",
+          "en": "4"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Un octet (byte) regroupe 8 bits et peut représenter 256 valeurs (0 à 255).",
+        "en": "A byte groups 8 bits and can represent 256 values (0 to 255)."
+      }
+    },
+    {
+      "code": "GEN-002",
+      "difficulty": "easy",
+      "tags": [
+        "binary",
+        "conversion"
+      ],
+      "text": {
+        "fr": "Quelle est la valeur décimale du nombre binaire 1011 ?",
+        "en": "What is the decimal value of the binary number 1011?"
+      },
+      "options": [
+        {
+          "fr": "9",
+          "en": "9"
+        },
+        {
+          "fr": "11",
+          "en": "11"
+        },
+        {
+          "fr": "10",
+          "en": "10"
+        },
+        {
+          "fr": "13",
+          "en": "13"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "1011 = 1×8 + 0×4 + 1×2 + 1×1 = 11.",
+        "en": "1011 = 1×8 + 0×4 + 1×2 + 1×1 = 11."
+      }
+    },
+    {
+      "code": "GEN-003",
+      "difficulty": "medium",
+      "tags": [
+        "binary",
+        "conversion"
+      ],
+      "text": {
+        "fr": "Comment s'écrit 25 (décimal) en binaire ?",
+        "en": "How is 25 (decimal) written in binary?"
+      },
+      "options": [
+        {
+          "fr": "11010",
+          "en": "11010"
+        },
+        {
+          "fr": "10101",
+          "en": "10101"
+        },
+        {
+          "fr": "11001",
+          "en": "11001"
+        },
+        {
+          "fr": "10011",
+          "en": "10011"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "25 = 16 + 8 + 1, soit 11001.",
+        "en": "25 = 16 + 8 + 1, i.e. 11001."
+      }
+    },
+    {
+      "code": "GEN-004",
+      "difficulty": "medium",
+      "tags": [
+        "hex",
+        "conversion"
+      ],
+      "text": {
+        "fr": "Quelle est la valeur décimale de l'hexadécimal 0x2F ?",
+        "en": "What is the decimal value of the hexadecimal 0x2F?"
+      },
+      "options": [
+        {
+          "fr": "31",
+          "en": "31"
+        },
+        {
+          "fr": "57",
+          "en": "57"
+        },
+        {
+          "fr": "37",
+          "en": "37"
+        },
+        {
+          "fr": "47",
+          "en": "47"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "0x2F = 2×16 + 15 = 47.",
+        "en": "0x2F = 2×16 + 15 = 47."
+      }
+    },
+    {
+      "code": "GEN-005",
+      "difficulty": "medium",
+      "tags": [
+        "memory",
+        "ram"
+      ],
+      "text": {
+        "fr": "Laquelle de ces mémoires est volatile ?",
+        "en": "Which of these memories is volatile?"
+      },
+      "options": [
+        {
+          "fr": "La RAM",
+          "en": "RAM"
+        },
+        {
+          "fr": "La ROM",
+          "en": "ROM"
+        },
+        {
+          "fr": "La clé USB",
+          "en": "The USB flash drive"
+        },
+        {
+          "fr": "Le disque SSD",
+          "en": "The SSD"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "La mémoire vive perd son contenu lorsqu'elle n'est plus alimentée, contrairement aux mémoires de stockage non volatiles.",
+        "en": "RAM loses its content when power is removed, unlike non-volatile storage memories."
+      }
+    },
+    {
+      "code": "GEN-006",
+      "difficulty": "easy",
+      "tags": [
+        "cpu",
+        "architecture"
+      ],
+      "text": {
+        "fr": "Quels éléments composent principalement un processeur (CPU) ?",
+        "en": "Which elements mainly make up a processor (CPU)?"
+      },
+      "options": [
+        {
+          "fr": "Une carte réseau et un routeur",
+          "en": "A network card and a router"
+        },
+        {
+          "fr": "Une unité arithmétique et logique, une unité de contrôle et des registres",
+          "en": "An arithmetic logic unit, a control unit and registers"
+        },
+        {
+          "fr": "Un disque dur et une alimentation",
+          "en": "A hard drive and a power supply"
+        },
+        {
+          "fr": "Un écran, un clavier et une souris",
+          "en": "A screen, a keyboard and a mouse"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "L'UAL effectue les calculs, l'unité de contrôle orchestre l'exécution et les registres stockent les données immédiates.",
+        "en": "The ALU performs calculations, the control unit orchestrates execution and registers hold immediate data."
+      }
+    },
+    {
+      "code": "GEN-007",
+      "difficulty": "medium",
+      "tags": [
+        "bios",
+        "uefi",
+        "boot"
+      ],
+      "text": {
+        "fr": "Quel est le rôle du BIOS ou de l'UEFI au démarrage d'un ordinateur ?",
+        "en": "What is the role of the BIOS or UEFI when a computer starts?"
+      },
+      "options": [
+        {
+          "fr": "Installer les applications utilisateur",
+          "en": "Installing user applications"
+        },
+        {
+          "fr": "Compiler le noyau à chaque démarrage",
+          "en": "Compiling the kernel at each boot"
+        },
+        {
+          "fr": "Initialiser le matériel et lancer le chargeur du système d'exploitation",
+          "en": "Initializing hardware and launching the operating system loader"
+        },
+        {
+          "fr": "Gérer les fichiers du réseau",
+          "en": "Managing network files"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Ce micrologiciel exécute le test POST, détecte les périphériques puis passe la main au chargeur d'amorçage.",
+        "en": "This firmware runs the POST test, detects devices then hands over to the bootloader."
+      }
+    },
+    {
+      "code": "GEN-008",
+      "difficulty": "medium",
+      "tags": [
+        "units",
+        "memory"
+      ],
+      "text": {
+        "fr": "Combien d'octets représente 1 Kio (kibioctet) ?",
+        "en": "How many bytes is 1 KiB (kibibyte)?"
+      },
+      "options": [
+        {
+          "fr": "1048576",
+          "en": "1048576"
+        },
+        {
+          "fr": "512",
+          "en": "512"
+        },
+        {
+          "fr": "1000",
+          "en": "1000"
+        },
+        {
+          "fr": "1024",
+          "en": "1024"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "1 Kio = 2^10 = 1024 octets ; 1 Ko (kilooctet SI) = 1000 octets.",
+        "en": "1 KiB = 2^10 = 1024 bytes; 1 kB (SI kilobyte) = 1000 bytes."
+      }
+    },
+    {
+      "code": "GEN-009",
+      "difficulty": "medium",
+      "tags": [
+        "ip",
+        "addressing"
+      ],
+      "text": {
+        "fr": "Quelle est la taille d'une adresse IPv4 et d'une adresse IPv6 ?",
+        "en": "What is the size of an IPv4 and an IPv6 address?"
+      },
+      "options": [
+        {
+          "fr": "32 bits et 128 bits",
+          "en": "32 bits and 128 bits"
+        },
+        {
+          "fr": "64 bits et 256 bits",
+          "en": "64 bits and 256 bits"
+        },
+        {
+          "fr": "128 bits et 32 bits",
+          "en": "128 bits and 32 bits"
+        },
+        {
+          "fr": "16 bits et 64 bits",
+          "en": "16 bits and 64 bits"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "IPv4 offre environ 4,3 milliards d'adresses ; IPv6 en offre un nombre astronomique (2^128).",
+        "en": "IPv4 offers about 4.3 billion addresses; IPv6 offers an astronomical number (2^128)."
+      }
+    },
+    {
+      "code": "GEN-010",
+      "difficulty": "easy",
+      "tags": [
+        "hardware",
+        "io"
+      ],
+      "text": {
+        "fr": "Lequel de ces périphériques est un périphérique de sortie ?",
+        "en": "Which of these devices is an output device?"
+      },
+      "options": [
+        {
+          "fr": "Le clavier",
+          "en": "The keyboard"
+        },
+        {
+          "fr": "L'imprimante",
+          "en": "The printer"
+        },
+        {
+          "fr": "La souris",
+          "en": "The mouse"
+        },
+        {
+          "fr": "Le scanner",
+          "en": "The scanner"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Une imprimante restitue des informations ; clavier, souris et scanner sont des périphériques d'entrée.",
+        "en": "A printer outputs information; keyboard, mouse and scanner are input devices."
+      }
+    },
+    {
+      "code": "GEN-011",
+      "difficulty": "medium",
+      "tags": [
+        "cache",
+        "memory"
+      ],
+      "text": {
+        "fr": "À quoi sert la mémoire cache du processeur ?",
+        "en": "What is the CPU cache memory used for?"
+      },
+      "options": [
+        {
+          "fr": "Remplacer la carte graphique",
+          "en": "Replacing the graphics card"
+        },
+        {
+          "fr": "Gérer le réseau Wi-Fi",
+          "en": "Managing the Wi-Fi network"
+        },
+        {
+          "fr": "Stocker les données et instructions fréquemment utilisées pour accélérer l'accès",
+          "en": "Storing frequently used data and instructions to speed up access"
+        },
+        {
+          "fr": "Conserver les fichiers de l'utilisateur à long terme",
+          "en": "Keeping user files long term"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Placée entre le CPU et la RAM, très rapide mais de petite taille, elle réduit les temps d'attente (niveaux L1, L2, L3).",
+        "en": "Placed between the CPU and RAM, very fast but small, it reduces wait times (L1, L2, L3 levels)."
+      }
+    },
+    {
+      "code": "GEN-012",
+      "difficulty": "medium",
+      "tags": [
+        "raid"
+      ],
+      "text": {
+        "fr": "Que réalise un RAID 1 ?",
+        "en": "What does RAID 1 do?"
+      },
+      "options": [
+        {
+          "fr": "La suppression des données anciennes",
+          "en": "Deleting old data"
+        },
+        {
+          "fr": "La répartition des données sans redondance",
+          "en": "Striping data with no redundancy"
+        },
+        {
+          "fr": "La compression des fichiers",
+          "en": "File compression"
+        },
+        {
+          "fr": "Le miroir : les données sont dupliquées sur deux disques",
+          "en": "Mirroring: data is duplicated on two disks"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "RAID 1 tolère la panne d'un disque ; RAID 0 répartit sans redondance, et la capacité utile du RAID 1 est celle d'un seul disque.",
+        "en": "RAID 1 tolerates one disk failure; RAID 0 stripes without redundancy, and RAID 1's usable capacity equals that of a single disk."
+      }
+    },
+    {
+      "code": "GEN-013",
+      "difficulty": "hard",
+      "tags": [
+        "raid",
+        "parity"
+      ],
+      "text": {
+        "fr": "Combien de disques minimum faut-il pour un RAID 5, et quelle panne tolère-t-il ?",
+        "en": "What is the minimum number of disks for RAID 5, and which failure does it tolerate?"
+      },
+      "options": [
+        {
+          "fr": "3 disques, la panne d'un seul disque grâce à la parité répartie",
+          "en": "3 disks, the failure of a single disk thanks to distributed parity"
+        },
+        {
+          "fr": "2 disques, la panne de deux disques",
+          "en": "2 disks, the failure of two disks"
+        },
+        {
+          "fr": "4 disques, aucune panne",
+          "en": "4 disks, no failure"
+        },
+        {
+          "fr": "1 disque, toutes les pannes",
+          "en": "1 disk, any failure"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "La parité est répartie sur tous les disques ; la capacité utile équivaut à N-1 disques.",
+        "en": "Parity is distributed across all disks; usable capacity equals N-1 disks."
+      }
+    },
+    {
+      "code": "GEN-014",
+      "difficulty": "medium",
+      "tags": [
+        "compiler",
+        "interpreter"
+      ],
+      "text": {
+        "fr": "Quelle différence existe entre un compilateur et un interpréteur ?",
+        "en": "What is the difference between a compiler and an interpreter?"
+      },
+      "options": [
+        {
+          "fr": "Il n'y a aucune différence",
+          "en": "There is no difference"
+        },
+        {
+          "fr": "Le compilateur traduit tout le code source avant l'exécution, l'interpréteur l'exécute instruction par instruction",
+          "en": "A compiler translates the whole source before execution, an interpreter executes it statement by statement"
+        },
+        {
+          "fr": "L'interpréteur produit toujours un fichier exécutable",
+          "en": "An interpreter always produces an executable file"
+        },
+        {
+          "fr": "Le compilateur ne traduit que les commentaires",
+          "en": "A compiler only translates comments"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "C est généralement compilé ; Python est généralement interprété, avec une compilation intermédiaire en bytecode.",
+        "en": "C is generally compiled; Python is generally interpreted, with intermediate bytecode compilation."
+      }
+    },
+    {
+      "code": "GEN-015",
+      "difficulty": "medium",
+      "tags": [
+        "encoding",
+        "ascii",
+        "utf-8"
+      ],
+      "text": {
+        "fr": "Quelle affirmation sur ASCII et UTF-8 est correcte ?",
+        "en": "Which statement about ASCII and UTF-8 is correct?"
+      },
+      "options": [
+        {
+          "fr": "UTF-8 code uniquement 128 caractères",
+          "en": "UTF-8 only encodes 128 characters"
+        },
+        {
+          "fr": "ASCII code tous les caractères Unicode",
+          "en": "ASCII encodes all Unicode characters"
+        },
+        {
+          "fr": "ASCII code 128 caractères sur 7 bits ; UTF-8 est un codage à longueur variable de 1 à 4 octets",
+          "en": "ASCII encodes 128 characters on 7 bits; UTF-8 is a variable-length encoding of 1 to 4 bytes"
+        },
+        {
+          "fr": "UTF-8 utilise toujours 8 octets",
+          "en": "UTF-8 always uses 8 bytes"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "UTF-8 est compatible avec ASCII pour les 128 premiers caractères et permet de représenter tout Unicode, dont l'arabe et les caractères accentués.",
+        "en": "UTF-8 is ASCII-compatible for the first 128 characters and can represent all of Unicode, including Arabic and accented characters."
+      }
+    },
+    {
+      "code": "GEN-016",
+      "difficulty": "hard",
+      "tags": [
+        "binary",
+        "bits"
+      ],
+      "text": {
+        "fr": "Combien de bits faut-il au minimum pour représenter 1 000 000 de valeurs distinctes ?",
+        "en": "What is the minimum number of bits needed to represent 1,000,000 distinct values?"
+      },
+      "options": [
+        {
+          "fr": "16",
+          "en": "16"
+        },
+        {
+          "fr": "19",
+          "en": "19"
+        },
+        {
+          "fr": "32",
+          "en": "32"
+        },
+        {
+          "fr": "20",
+          "en": "20"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "n bits permettent 2^n valeurs. 2^19 = 524 288 est insuffisant, alors que 2^20 = 1 048 576 couvre 1 000 000 de valeurs : il faut 20 bits.",
+        "en": "n bits give 2^n values. 2^19 = 524,288 is not enough, whereas 2^20 = 1,048,576 covers 1,000,000 values: 20 bits are needed."
+      }
+    },
+    {
+      "code": "GEN-017",
+      "difficulty": "medium",
+      "tags": [
+        "boolean",
+        "absorption"
+      ],
+      "text": {
+        "fr": "Que vaut l'expression booléenne A + A·B ?",
+        "en": "What is the value of the Boolean expression A + A·B?"
+      },
+      "options": [
+        {
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "fr": "1",
+          "en": "1"
+        },
+        {
+          "fr": "A·B",
+          "en": "A·B"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Loi d'absorption : A + A·B = A(1 + B) = A.",
+        "en": "Absorption law: A + A·B = A(1 + B) = A."
+      }
+    },
+    {
+      "code": "GEN-018",
+      "difficulty": "medium",
+      "tags": [
+        "boolean",
+        "de-morgan"
+      ],
+      "text": {
+        "fr": "Que vaut, selon De Morgan, NON(A ET B) ?",
+        "en": "According to De Morgan, what is NOT(A AND B)?"
+      },
+      "options": [
+        {
+          "fr": "A ET B",
+          "en": "A AND B"
+        },
+        {
+          "fr": "(NON A) OU (NON B)",
+          "en": "(NOT A) OR (NOT B)"
+        },
+        {
+          "fr": "A OU B",
+          "en": "A OR B"
+        },
+        {
+          "fr": "(NON A) ET (NON B)",
+          "en": "(NOT A) AND (NOT B)"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "De Morgan : ¬(A·B) = ¬A + ¬B et ¬(A+B) = ¬A·¬B.",
+        "en": "De Morgan: ¬(A·B) = ¬A + ¬B and ¬(A+B) = ¬A·¬B."
+      }
+    },
+    {
+      "code": "GEN-019",
+      "difficulty": "medium",
+      "tags": [
+        "storage",
+        "ssd",
+        "hdd"
+      ],
+      "text": {
+        "fr": "Quel est le principal avantage d'un SSD sur un disque dur HDD ?",
+        "en": "What is the main advantage of an SSD over an HDD?"
+      },
+      "options": [
+        {
+          "fr": "Il stocke toujours plus de données à moindre coût",
+          "en": "It always stores more data at lower cost"
+        },
+        {
+          "fr": "Il fonctionne sans aucune alimentation",
+          "en": "It works with no power at all"
+        },
+        {
+          "fr": "Pas de pièces mécaniques mobiles, donc un accès plus rapide et une meilleure résistance aux chocs",
+          "en": "No moving mechanical parts, hence faster access and better shock resistance"
+        },
+        {
+          "fr": "Il ne s'use jamais",
+          "en": "It never wears out"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Un SSD utilise de la mémoire flash ; il a un nombre limité de cycles d'écriture, mais bien moins de latence qu'un HDD.",
+        "en": "An SSD uses flash memory; it has a limited number of write cycles, but far lower latency than an HDD."
+      }
+    },
+    {
+      "code": "GEN-020",
+      "difficulty": "easy",
+      "tags": [
+        "cpu",
+        "frequency"
+      ],
+      "text": {
+        "fr": "Dans quelle unité exprime-t-on la fréquence d'un processeur ?",
+        "en": "In which unit is a processor's frequency expressed?"
+      },
+      "options": [
+        {
+          "fr": "Le watt (W)",
+          "en": "The watt (W)"
+        },
+        {
+          "fr": "Le gigaoctet (Go)",
+          "en": "The gigabyte (GB)"
+        },
+        {
+          "fr": "Le pixel (px)",
+          "en": "The pixel (px)"
+        },
+        {
+          "fr": "Le gigahertz (GHz)",
+          "en": "The gigahertz (GHz)"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Le hertz mesure le nombre de cycles par seconde ; 3 GHz correspond à 3 milliards de cycles par seconde.",
+        "en": "The hertz measures cycles per second; 3 GHz equals 3 billion cycles per second."
+      }
+    },
+    {
+      "code": "GEN-021",
+      "difficulty": "easy",
+      "tags": [
+        "files",
+        "extensions"
+      ],
+      "text": {
+        "fr": "Quelle extension correspond habituellement à une archive compressée ?",
+        "en": "Which extension usually corresponds to a compressed archive?"
+      },
+      "options": [
+        {
+          "fr": ".zip",
+          "en": ".zip"
+        },
+        {
+          "fr": ".txt",
+          "en": ".txt"
+        },
+        {
+          "fr": ".mp3",
+          "en": ".mp3"
+        },
+        {
+          "fr": ".html",
+          "en": ".html"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Les formats .zip, .rar, .7z et .tar.gz regroupent et compressent des fichiers.",
+        "en": "The .zip, .rar, .7z and .tar.gz formats bundle and compress files."
+      }
+    },
+    {
+      "code": "GEN-022",
+      "difficulty": "medium",
+      "tags": [
+        "bandwidth",
+        "units"
+      ],
+      "text": {
+        "fr": "Une liaison de 80 Mbit/s permet de transférer au maximum combien de Mo par seconde ?",
+        "en": "A link of 80 Mbit/s can transfer at most how many MB per second?"
+      },
+      "options": [
+        {
+          "fr": "80 Mo/s",
+          "en": "80 MB/s"
+        },
+        {
+          "fr": "10 Mo/s",
+          "en": "10 MB/s"
+        },
+        {
+          "fr": "1 Mo/s",
+          "en": "1 MB/s"
+        },
+        {
+          "fr": "640 Mo/s",
+          "en": "640 MB/s"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "1 octet = 8 bits : 80 Mbit/s ÷ 8 = 10 Mo/s, en conditions idéales.",
+        "en": "1 byte = 8 bits: 80 Mbit/s ÷ 8 = 10 MB/s, under ideal conditions."
+      }
+    },
+    {
+      "code": "GEN-023",
+      "difficulty": "hard",
+      "tags": [
+        "bandwidth",
+        "calculation"
+      ],
+      "text": {
+        "fr": "En conditions idéales, combien de temps faut-il pour transférer un fichier de 500 Mo sur une liaison de 100 Mbit/s ?",
+        "en": "Under ideal conditions, how long does it take to transfer a 500 MB file over a 100 Mbit/s link?"
+      },
+      "options": [
+        {
+          "fr": "400 secondes",
+          "en": "400 seconds"
+        },
+        {
+          "fr": "50 secondes",
+          "en": "50 seconds"
+        },
+        {
+          "fr": "40 secondes",
+          "en": "40 seconds"
+        },
+        {
+          "fr": "5 secondes",
+          "en": "5 seconds"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "500 Mo = 4000 Mbit ; 4000 ÷ 100 = 40 s. Oublier de convertir octets en bits donne l'erreur de 5 s.",
+        "en": "500 MB = 4000 Mbit; 4000 ÷ 100 = 40 s. Forgetting to convert bytes to bits gives the error of 5 s."
+      }
+    },
+    {
+      "code": "GEN-024",
+      "difficulty": "medium",
+      "tags": [
+        "virtualization",
+        "hypervisor"
+      ],
+      "text": {
+        "fr": "Que permet un hyperviseur ?",
+        "en": "What does a hypervisor allow?"
+      },
+      "options": [
+        {
+          "fr": "Chiffrer le disque dur",
+          "en": "Encrypting the hard drive"
+        },
+        {
+          "fr": "Remplacer le système de fichiers",
+          "en": "Replacing the file system"
+        },
+        {
+          "fr": "Augmenter la vitesse du réseau Wi-Fi",
+          "en": "Increasing Wi-Fi speed"
+        },
+        {
+          "fr": "Exécuter plusieurs machines virtuelles isolées sur un même serveur physique",
+          "en": "Running several isolated virtual machines on a single physical server"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "VMware ESXi, Hyper-V et KVM sont des hyperviseurs ; la virtualisation optimise l'usage du matériel.",
+        "en": "VMware ESXi, Hyper-V and KVM are hypervisors; virtualization optimizes hardware usage."
+      }
+    },
+    {
+      "code": "GEN-025",
+      "difficulty": "medium",
+      "tags": [
+        "data",
+        "information"
+      ],
+      "text": {
+        "fr": "Quelle est la différence entre une donnée et une information ?",
+        "en": "What is the difference between data and information?"
+      },
+      "options": [
+        {
+          "fr": "Une information est une donnée traitée et mise en contexte, qui a du sens",
+          "en": "Information is processed, contextualized data that has meaning"
+        },
+        {
+          "fr": "Une donnée est toujours plus utile qu'une information",
+          "en": "Data is always more useful than information"
+        },
+        {
+          "fr": "Ce sont deux mots sans différence",
+          "en": "They are two words with no difference"
+        },
+        {
+          "fr": "L'information est seulement un fichier image",
+          "en": "Information is only an image file"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Ex. : « 38,5 » est une donnée ; « le patient a 38,5 °C de fièvre » est une information.",
+        "en": "E.g. \"38.5\" is data; \"the patient has a 38.5 °C fever\" is information."
+      }
+    },
+    {
+      "code": "GEN-026",
+      "difficulty": "medium",
+      "tags": [
+        "os",
+        "basics"
+      ],
+      "text": {
+        "fr": "Quel est le rôle principal d'un système d'exploitation ?",
+        "en": "What is the main role of an operating system?"
+      },
+      "options": [
+        {
+          "fr": "Fabriquer le processeur",
+          "en": "Manufacturing the processor"
+        },
+        {
+          "fr": "Stocker uniquement des images",
+          "en": "Storing images only"
+        },
+        {
+          "fr": "Gérer les ressources matérielles et fournir des services aux applications",
+          "en": "Managing hardware resources and providing services to applications"
+        },
+        {
+          "fr": "Remplacer tous les logiciels applicatifs",
+          "en": "Replacing all application software"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Il gère processus, mémoire, fichiers et périphériques, et offre une interface à l'utilisateur.",
+        "en": "It manages processes, memory, files and devices, and provides a user interface."
+      }
+    },
+    {
+      "code": "GEN-027",
+      "difficulty": "medium",
+      "tags": [
+        "gpu",
+        "hardware"
+      ],
+      "text": {
+        "fr": "Pour quel type de calcul un GPU est-il particulièrement efficace ?",
+        "en": "For which type of computation is a GPU particularly efficient?"
+      },
+      "options": [
+        {
+          "fr": "La gestion du réseau",
+          "en": "Network management"
+        },
+        {
+          "fr": "Les tâches purement séquentielles",
+          "en": "Purely sequential tasks"
+        },
+        {
+          "fr": "Le stockage de fichiers",
+          "en": "File storage"
+        },
+        {
+          "fr": "Les calculs massivement parallèles, comme le rendu graphique et l'entraînement de réseaux de neurones",
+          "en": "Massively parallel computations, such as graphics rendering and neural network training"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Un GPU contient des milliers de cœurs simples, bien adaptés aux opérations matricielles du deep learning.",
+        "en": "A GPU contains thousands of simple cores, well suited to deep learning's matrix operations."
+      }
+    },
+    {
+      "code": "GEN-028",
+      "difficulty": "medium",
+      "tags": [
+        "cloud",
+        "saas"
+      ],
+      "text": {
+        "fr": "Parmi ces exemples, lequel illustre le modèle SaaS du cloud ?",
+        "en": "Among these examples, which illustrates the cloud SaaS model?"
+      },
+      "options": [
+        {
+          "fr": "Une messagerie web utilisée via le navigateur",
+          "en": "A web mail service used through the browser"
+        },
+        {
+          "fr": "Un câble réseau",
+          "en": "A network cable"
+        },
+        {
+          "fr": "Un disque dur interne",
+          "en": "An internal hard drive"
+        },
+        {
+          "fr": "La location d'une machine virtuelle nue",
+          "en": "Renting a bare virtual machine"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "IaaS fournit l'infrastructure (machines virtuelles), PaaS une plateforme de développement, SaaS une application prête à l'emploi.",
+        "en": "IaaS provides infrastructure (virtual machines), PaaS a development platform, SaaS a ready-to-use application."
+      }
+    },
+    {
+      "code": "GEN-029",
+      "difficulty": "medium",
+      "tags": [
+        "latency",
+        "throughput"
+      ],
+      "text": {
+        "fr": "Quelle différence existe entre latence et débit ?",
+        "en": "What is the difference between latency and throughput?"
+      },
+      "options": [
+        {
+          "fr": "La latence est le débit maximal",
+          "en": "Latency is the maximum throughput"
+        },
+        {
+          "fr": "La latence est le délai d'acheminement d'une donnée, le débit la quantité de données transférée par seconde",
+          "en": "Latency is the delay for data to arrive, throughput the amount of data transferred per second"
+        },
+        {
+          "fr": "Le débit se mesure en millisecondes",
+          "en": "Throughput is measured in milliseconds"
+        },
+        {
+          "fr": "Ce sont deux unités de stockage",
+          "en": "They are two storage units"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Une liaison peut avoir un fort débit mais une latence élevée (par exemple par satellite).",
+        "en": "A link can have high throughput but high latency (for example by satellite)."
+      }
+    },
+    {
+      "code": "GEN-030",
+      "difficulty": "medium",
+      "tags": [
+        "open-source",
+        "licenses"
+      ],
+      "text": {
+        "fr": "Que garantit un logiciel open source ?",
+        "en": "What does open-source software guarantee?"
+      },
+      "options": [
+        {
+          "fr": "Que son code ne peut pas être lu",
+          "en": "That its code cannot be read"
+        },
+        {
+          "fr": "Qu'il est exempt de bugs",
+          "en": "That it is free of bugs"
+        },
+        {
+          "fr": "L'accès au code source et le droit de l'étudier, le modifier et le redistribuer selon sa licence",
+          "en": "Access to the source code and the right to study, modify and redistribute it under its license"
+        },
+        {
+          "fr": "Qu'il est toujours gratuit pour tous les usages sans condition",
+          "en": "That it is always free for all uses without condition"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Des licences comme GPL, MIT ou Apache fixent les conditions ; « open source » ne signifie pas absence de règles.",
+        "en": "Licenses such as GPL, MIT or Apache set the conditions; \"open source\" does not mean no rules."
+      }
+    }
+  ]
+}

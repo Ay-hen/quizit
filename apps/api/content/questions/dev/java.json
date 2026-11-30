@@ -1,0 +1,1834 @@
+{
+  "category": "dev",
+  "subcategory": "java",
+  "questions": [
+    {
+      "code": "JAVA-001",
+      "difficulty": "easy",
+      "tags": [
+        "java",
+        "oop",
+        "inheritance"
+      ],
+      "text": {
+        "fr": "Quel mot-clé Java empêche une classe d'être étendue (héritée) ?",
+        "en": "Which Java keyword prevents a class from being extended (inherited)?"
+      },
+      "options": [
+        {
+          "fr": "static",
+          "en": "static"
+        },
+        {
+          "fr": "final",
+          "en": "final"
+        },
+        {
+          "fr": "abstract",
+          "en": "abstract"
+        },
+        {
+          "fr": "private",
+          "en": "private"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Une classe déclarée `final` ne peut pas avoir de sous-classes (par exemple `String`). `abstract` impose au contraire d'être étendue, `static` s'applique aux membres et aux classes imbriquées, et `private` ne fait que restreindre la visibilité.",
+        "en": "A class declared `final` cannot be subclassed (for example `String`). `abstract` requires the opposite, since it must be extended; `static` applies to members and nested classes, and `private` only restricts visibility."
+      }
+    },
+    {
+      "code": "JAVA-002",
+      "difficulty": "medium",
+      "tags": [
+        "java",
+        "operators",
+        "integer-division"
+      ],
+      "text": {
+        "fr": "Qu'affiche l'instruction `System.out.println(10 / 4);` ?",
+        "en": "What does the statement `System.out.println(10 / 4);` print?"
+      },
+      "options": [
+        {
+          "fr": "2",
+          "en": "2"
+        },
+        {
+          "fr": "2.5",
+          "en": "2.5"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "Erreur de compilation",
+          "en": "Compilation error"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Les deux opérandes sont des `int` : Java effectue une division entière et tronque la partie décimale, donc le résultat est 2. Pour obtenir 2.5, il faut qu'au moins un opérande soit un `double`, par exemple `10 / 4.0`.",
+        "en": "Both operands are `int`, so Java performs integer division and truncates the fractional part, giving 2. To get 2.5, at least one operand must be a `double`, for example `10 / 4.0`."
+      }
+    },
+    {
+      "code": "JAVA-003",
+      "difficulty": "easy",
+      "tags": [
+        "java",
+        "collections",
+        "set"
+      ],
+      "text": {
+        "fr": "Laquelle de ces collections n'accepte pas les éléments en double ?",
+        "en": "Which of these collections does not allow duplicate elements?"
+      },
+      "options": [
+        {
+          "fr": "ArrayList",
+          "en": "ArrayList"
+        },
+        {
+          "fr": "LinkedList",
+          "en": "LinkedList"
+        },
+        {
+          "fr": "Vector",
+          "en": "Vector"
+        },
+        {
+          "fr": "HashSet",
+          "en": "HashSet"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "`HashSet` implémente l'interface `Set`, qui interdit les doublons. `ArrayList`, `LinkedList` et `Vector` implémentent `List`, qui autorise les éléments répétés.",
+        "en": "`HashSet` implements the `Set` interface, which forbids duplicates. `ArrayList`, `LinkedList` and `Vector` implement `List`, which allows repeated elements."
+      }
+    },
+    {
+      "code": "JAVA-004",
+      "difficulty": "medium",
+      "tags": [
+        "java",
+        "strings",
+        "equality"
+      ],
+      "text": {
+        "fr": "Soit `String s1 = \"hello\"; String s2 = new String(\"hello\");`. Quelle est la valeur de `s1 == s2` ?",
+        "en": "Given `String s1 = \"hello\"; String s2 = new String(\"hello\");`, what is the value of `s1 == s2`?"
+      },
+      "options": [
+        {
+          "fr": "true",
+          "en": "true"
+        },
+        {
+          "fr": "false",
+          "en": "false"
+        },
+        {
+          "fr": "Erreur de compilation",
+          "en": "Compilation error"
+        },
+        {
+          "fr": "Exception à l'exécution",
+          "en": "Runtime exception"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "L'opérateur `==` compare les références, pas le contenu. `new String(\"hello\")` crée un nouvel objet distinct du littéral du pool de chaînes, donc le résultat est `false`. Pour comparer le contenu, on utilise `s1.equals(s2)`.",
+        "en": "The `==` operator compares references, not content. `new String(\"hello\")` creates a new object distinct from the string-pool literal, so the result is `false`. To compare content, use `s1.equals(s2)`."
+      }
+    },
+    {
+      "code": "JAVA-005",
+      "difficulty": "easy",
+      "tags": [
+        "java",
+        "types",
+        "primitives"
+      ],
+      "text": {
+        "fr": "Lequel de ces types n'est PAS un type primitif en Java ?",
+        "en": "Which of these types is NOT a primitive type in Java?"
+      },
+      "options": [
+        {
+          "fr": "int",
+          "en": "int"
+        },
+        {
+          "fr": "boolean",
+          "en": "boolean"
+        },
+        {
+          "fr": "String",
+          "en": "String"
+        },
+        {
+          "fr": "double",
+          "en": "double"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "`String` est une classe (un type référence). Les huit types primitifs de Java sont `byte`, `short`, `int`, `long`, `float`, `double`, `char` et `boolean`.",
+        "en": "`String` is a class (a reference type). Java's eight primitive types are `byte`, `short`, `int`, `long`, `float`, `double`, `char` and `boolean`."
+      }
+    },
+    {
+      "code": "JAVA-006",
+      "difficulty": "easy",
+      "tags": [
+        "java",
+        "jvm",
+        "bytecode"
+      ],
+      "text": {
+        "fr": "Quel composant exécute le bytecode Java ?",
+        "en": "Which component executes Java bytecode?"
+      },
+      "options": [
+        {
+          "fr": "Le compilateur `javac`",
+          "en": "The `javac` compiler"
+        },
+        {
+          "fr": "La JVM (Java Virtual Machine)",
+          "en": "The JVM (Java Virtual Machine)"
+        },
+        {
+          "fr": "Le ramasse-miettes (garbage collector)",
+          "en": "The garbage collector"
+        },
+        {
+          "fr": "L'éditeur de code (IDE)",
+          "en": "The code editor (IDE)"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "La JVM interprète et compile à la volée le bytecode produit par `javac`. Le compilateur ne fait que traduire le code source en bytecode, et le ramasse-miettes n'est qu'un service de la JVM qui libère la mémoire.",
+        "en": "The JVM interprets and just-in-time compiles the bytecode produced by `javac`. The compiler only translates source code into bytecode, and the garbage collector is merely a JVM service that frees memory."
+      }
+    },
+    {
+      "code": "JAVA-007",
+      "difficulty": "easy",
+      "tags": [
+        "java",
+        "compilation",
+        "bytecode"
+      ],
+      "text": {
+        "fr": "Quelle extension portent les fichiers contenant le bytecode Java compilé ?",
+        "en": "Which extension do files containing compiled Java bytecode have?"
+      },
+      "options": [
+        {
+          "fr": ".txt",
+          "en": ".txt"
+        },
+        {
+          "fr": ".java",
+          "en": ".java"
+        },
+        {
+          "fr": ".exe",
+          "en": ".exe"
+        },
+        {
+          "fr": ".class",
+          "en": ".class"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Le compilateur `javac` transforme chaque fichier source `.java` en un ou plusieurs fichiers `.class` contenant du bytecode. Le fichier `.java` est le code source, et `.exe` est un format d'exécutable propre à Windows.",
+        "en": "The `javac` compiler turns each `.java` source file into one or more `.class` files containing bytecode. The `.java` file is the source code, and `.exe` is an executable format specific to Windows."
+      }
+    },
+    {
+      "code": "JAVA-008",
+      "difficulty": "easy",
+      "tags": [
+        "java",
+        "fields",
+        "default-values"
+      ],
+      "text": {
+        "fr": "Quelle est la valeur par défaut d'un attribut `int` non initialisé dans une classe ?",
+        "en": "What is the default value of an uninitialized `int` field in a class?"
+      },
+      "options": [
+        {
+          "fr": "null",
+          "en": "null"
+        },
+        {
+          "fr": "Elle est aléatoire",
+          "en": "It is random"
+        },
+        {
+          "fr": "0",
+          "en": "0"
+        },
+        {
+          "fr": "-1",
+          "en": "-1"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Les attributs d'instance reçoivent automatiquement une valeur par défaut : 0 pour les types numériques entiers, `false` pour `boolean` et `null` pour les références. Seules les variables locales doivent être initialisées explicitement.",
+        "en": "Instance fields automatically receive a default value: 0 for integer numeric types, `false` for `boolean` and `null` for references. Only local variables must be initialized explicitly."
+      }
+    },
+    {
+      "code": "JAVA-009",
+      "difficulty": "easy",
+      "tags": [
+        "java",
+        "fields",
+        "default-values",
+        "strings"
+      ],
+      "text": {
+        "fr": "Quelle est la valeur par défaut d'un attribut `String` non initialisé dans une classe ?",
+        "en": "What is the default value of an uninitialized `String` field in a class?"
+      },
+      "options": [
+        {
+          "fr": "null",
+          "en": "null"
+        },
+        {
+          "fr": "0",
+          "en": "0"
+        },
+        {
+          "fr": "Erreur de compilation",
+          "en": "Compilation error"
+        },
+        {
+          "fr": "\"\" (chaîne vide)",
+          "en": "\"\" (empty string)"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "`String` est un type référence : sans initialisation, l'attribut vaut `null` et non la chaîne vide. Appeler une méthode dessus provoquerait alors une `NullPointerException`.",
+        "en": "`String` is a reference type: without initialization the field is `null`, not the empty string. Calling a method on it would then throw a `NullPointerException`."
+      }
+    },
+    {
+      "code": "JAVA-010",
+      "difficulty": "easy",
+      "tags": [
+        "java",
+        "arrays",
+        "indexes"
+      ],
+      "text": {
+        "fr": "Quel est l'indice du premier élément d'un tableau en Java ?",
+        "en": "What is the index of the first element of an array in Java?"
+      },
+      "options": [
+        {
+          "fr": "0",
+          "en": "0"
+        },
+        {
+          "fr": "1",
+          "en": "1"
+        },
+        {
+          "fr": "Il dépend du type du tableau",
+          "en": "It depends on the array type"
+        },
+        {
+          "fr": "-1",
+          "en": "-1"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Les indices des tableaux Java commencent à 0 : un tableau de taille n a des indices de 0 à n - 1. Accéder à l'indice n lève une `ArrayIndexOutOfBoundsException`.",
+        "en": "Java array indexes start at 0: an array of size n has indexes from 0 to n - 1. Accessing index n throws an `ArrayIndexOutOfBoundsException`."
+      }
+    },
+    {
+      "code": "JAVA-011",
+      "difficulty": "easy",
+      "tags": [
+        "java",
+        "arrays",
+        "length"
+      ],
+      "text": {
+        "fr": "Comment obtient-on le nombre d'éléments d'un tableau `int[] t` ?",
+        "en": "How do you get the number of elements of an array `int[] t`?"
+      },
+      "options": [
+        {
+          "fr": "`t.length()`",
+          "en": "`t.length()`"
+        },
+        {
+          "fr": "`t.size()`",
+          "en": "`t.size()`"
+        },
+        {
+          "fr": "`t.length`",
+          "en": "`t.length`"
+        },
+        {
+          "fr": "`t.count`",
+          "en": "`t.count`"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "La taille d'un tableau est donnée par l'attribut `length`, sans parenthèses. `length()` existe pour les `String` et `size()` pour les collections comme `ArrayList`.",
+        "en": "An array's size is given by the `length` field, without parentheses. `length()` exists for `String` and `size()` for collections such as `ArrayList`."
+      }
+    },
+    {
+      "code": "JAVA-012",
+      "difficulty": "easy",
+      "tags": [
+        "java",
+        "strings",
+        "stringbuilder"
+      ],
+      "text": {
+        "fr": "Quelle classe permet de modifier un texte sans créer un nouvel objet à chaque modification ?",
+        "en": "Which class lets you modify text without creating a new object at every change?"
+      },
+      "options": [
+        {
+          "fr": "String",
+          "en": "String"
+        },
+        {
+          "fr": "Character",
+          "en": "Character"
+        },
+        {
+          "fr": "Object",
+          "en": "Object"
+        },
+        {
+          "fr": "StringBuilder",
+          "en": "StringBuilder"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "`StringBuilder` est une séquence de caractères modifiable (`append`, `insert`, `reverse`). `String` est immuable : chaque opération qui semble la modifier crée en réalité un nouvel objet.",
+        "en": "`StringBuilder` is a mutable sequence of characters (`append`, `insert`, `reverse`). `String` is immutable: every operation that seems to modify it actually creates a new object."
+      }
+    },
+    {
+      "code": "JAVA-013",
+      "difficulty": "easy",
+      "tags": [
+        "java",
+        "inheritance",
+        "classes"
+      ],
+      "text": {
+        "fr": "Combien de classes une classe Java peut-elle étendre directement ?",
+        "en": "How many classes can a Java class directly extend?"
+      },
+      "options": [
+        {
+          "fr": "Autant que nécessaire",
+          "en": "As many as needed"
+        },
+        {
+          "fr": "Une seule",
+          "en": "Only one"
+        },
+        {
+          "fr": "Aucune, seules les interfaces sont permises",
+          "en": "None, only interfaces are allowed"
+        },
+        {
+          "fr": "Deux au maximum",
+          "en": "At most two"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Java n'autorise que l'héritage simple entre classes : `extends` ne prend qu'une classe. En revanche, une classe peut implémenter plusieurs interfaces avec `implements`, ce qui contourne cette limite.",
+        "en": "Java only allows single inheritance between classes: `extends` takes a single class. A class can, however, implement several interfaces with `implements`, which works around this limit."
+      }
+    },
+    {
+      "code": "JAVA-014",
+      "difficulty": "easy",
+      "tags": [
+        "java",
+        "interfaces",
+        "keywords"
+      ],
+      "text": {
+        "fr": "Quel mot-clé permet à une classe de réaliser le contrat d'une interface ?",
+        "en": "Which keyword lets a class fulfil the contract of an interface?"
+      },
+      "options": [
+        {
+          "fr": "extends",
+          "en": "extends"
+        },
+        {
+          "fr": "inherits",
+          "en": "inherits"
+        },
+        {
+          "fr": "implements",
+          "en": "implements"
+        },
+        {
+          "fr": "interface",
+          "en": "interface"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Une classe utilise `implements` pour fournir le code des méthodes d'une interface. `extends` sert à hériter d'une classe (ou d'une interface par une autre interface), et `inherits` n'existe pas en Java.",
+        "en": "A class uses `implements` to provide the code of an interface's methods. `extends` is used to inherit from a class (or an interface from another interface), and `inherits` does not exist in Java."
+      }
+    },
+    {
+      "code": "JAVA-015",
+      "difficulty": "easy",
+      "tags": [
+        "java",
+        "main",
+        "entry-point"
+      ],
+      "text": {
+        "fr": "Quelle signature correspond au point d'entrée classique d'un programme Java ?",
+        "en": "Which signature is the classic entry point of a Java program?"
+      },
+      "options": [
+        {
+          "fr": "`public static int main(String[] args)`",
+          "en": "`public static int main(String[] args)`"
+        },
+        {
+          "fr": "`public static void main(String[] args)`",
+          "en": "`public static void main(String[] args)`"
+        },
+        {
+          "fr": "`public static void main(String args)`",
+          "en": "`public static void main(String args)`"
+        },
+        {
+          "fr": "`static public void Main(String[] args)`",
+          "en": "`static public void Main(String[] args)`"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "La méthode doit être `static`, ne rien retourner (`void`), s'appeler exactement `main` (Java distingue majuscules et minuscules) et recevoir un tableau de `String`.",
+        "en": "The method must be `static`, return nothing (`void`), be named exactly `main` (Java is case-sensitive) and receive an array of `String`."
+      }
+    },
+    {
+      "code": "JAVA-016",
+      "difficulty": "easy",
+      "tags": [
+        "java",
+        "static",
+        "keywords"
+      ],
+      "text": {
+        "fr": "Que signifie le mot-clé `static` appliqué à un attribut ?",
+        "en": "What does the `static` keyword mean when applied to a field?"
+      },
+      "options": [
+        {
+          "fr": "Sa valeur ne peut jamais être modifiée",
+          "en": "Its value can never be changed"
+        },
+        {
+          "fr": "Il n'est visible que dans le même package",
+          "en": "It is only visible inside the same package"
+        },
+        {
+          "fr": "Chaque objet en possède sa propre copie",
+          "en": "Each object has its own copy"
+        },
+        {
+          "fr": "Il appartient à la classe et il est partagé par toutes ses instances",
+          "en": "It belongs to the class and is shared by all its instances"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Un attribut `static` existe une seule fois, au niveau de la classe, et tous les objets le partagent. L'interdiction de modification relève de `final`, et la visibilité est réglée par les modificateurs d'accès.",
+        "en": "A `static` field exists only once, at class level, and every object shares it. Forbidding modification is the role of `final`, and visibility is controlled by access modifiers."
+      }
+    },
+    {
+      "code": "JAVA-017",
+      "difficulty": "easy",
+      "tags": [
+        "java",
+        "final",
+        "compilation"
+      ],
+      "text": {
+        "fr": "Que se passe-t-il à la compilation du code suivant ? `final int x = 5;\nx = 6;\nSystem.out.println(x);`",
+        "en": "What happens when the following code is compiled? `final int x = 5;\nx = 6;\nSystem.out.println(x);`"
+      },
+      "options": [
+        {
+          "fr": "Erreur de compilation",
+          "en": "Compilation error"
+        },
+        {
+          "fr": "Il affiche 6",
+          "en": "It prints 6"
+        },
+        {
+          "fr": "Il affiche 5",
+          "en": "It prints 5"
+        },
+        {
+          "fr": "Exception à l'exécution",
+          "en": "Runtime exception"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Une variable déclarée `final` ne peut être affectée qu'une fois. La seconde affectation est détectée par le compilateur, qui refuse de produire le bytecode : le programme ne s'exécute donc jamais.",
+        "en": "A variable declared `final` can only be assigned once. The second assignment is detected by the compiler, which refuses to produce the bytecode: the program therefore never runs."
+      }
+    },
+    {
+      "code": "JAVA-018",
+      "difficulty": "easy",
+      "tags": [
+        "java",
+        "access-modifiers",
+        "encapsulation"
+      ],
+      "text": {
+        "fr": "Quel modificateur d'accès limite la visibilité d'un membre à sa propre classe ?",
+        "en": "Which access modifier limits the visibility of a member to its own class?"
+      },
+      "options": [
+        {
+          "fr": "protected",
+          "en": "protected"
+        },
+        {
+          "fr": "public",
+          "en": "public"
+        },
+        {
+          "fr": "private",
+          "en": "private"
+        },
+        {
+          "fr": "Aucun modificateur (visibilité par défaut)",
+          "en": "No modifier (default visibility)"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "`private` rend le membre invisible en dehors de la classe, ce qui permet l'encapsulation. `protected` ouvre aussi aux sous-classes et au package, et l'absence de modificateur ouvre à tout le package.",
+        "en": "`private` makes the member invisible outside the class, which enables encapsulation. `protected` also opens it to subclasses and the package, and no modifier opens it to the whole package."
+      }
+    },
+    {
+      "code": "JAVA-019",
+      "difficulty": "easy",
+      "tags": [
+        "java",
+        "constructors",
+        "classes"
+      ],
+      "text": {
+        "fr": "Comment se nomme le constructeur d'une classe `Voiture` ?",
+        "en": "What is the name of the constructor of a class `Voiture`?"
+      },
+      "options": [
+        {
+          "fr": "`Voiture`",
+          "en": "`Voiture`"
+        },
+        {
+          "fr": "`init`",
+          "en": "`init`"
+        },
+        {
+          "fr": "`new`",
+          "en": "`new`"
+        },
+        {
+          "fr": "`constructor`",
+          "en": "`constructor`"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Un constructeur porte exactement le même nom que sa classe et n'a pas de type de retour. `new` est l'opérateur qui l'appelle (`new Voiture()`), pas son nom.",
+        "en": "A constructor has exactly the same name as its class and no return type. `new` is the operator that calls it (`new Voiture()`), not its name."
+      }
+    },
+    {
+      "code": "JAVA-020",
+      "difficulty": "easy",
+      "tags": [
+        "java",
+        "object",
+        "classes"
+      ],
+      "text": {
+        "fr": "Quelle classe est la superclasse de toutes les classes Java ?",
+        "en": "Which class is the superclass of all Java classes?"
+      },
+      "options": [
+        {
+          "fr": "Main",
+          "en": "Main"
+        },
+        {
+          "fr": "Object",
+          "en": "Object"
+        },
+        {
+          "fr": "Class",
+          "en": "Class"
+        },
+        {
+          "fr": "System",
+          "en": "System"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Toute classe qui ne déclare pas de `extends` hérite implicitement de `java.lang.Object`, d'où la présence de méthodes comme `toString()`, `equals()` et `hashCode()` partout.",
+        "en": "Every class that does not declare an `extends` implicitly inherits from `java.lang.Object`, which is why methods such as `toString()`, `equals()` and `hashCode()` are available everywhere."
+      }
+    },
+    {
+      "code": "JAVA-021",
+      "difficulty": "easy",
+      "tags": [
+        "java",
+        "exceptions",
+        "throws"
+      ],
+      "text": {
+        "fr": "Quel mot-clé déclare dans la signature d'une méthode qu'elle peut lever une exception ?",
+        "en": "Which keyword declares in a method signature that it may throw an exception?"
+      },
+      "options": [
+        {
+          "fr": "throw",
+          "en": "throw"
+        },
+        {
+          "fr": "raise",
+          "en": "raise"
+        },
+        {
+          "fr": "catch",
+          "en": "catch"
+        },
+        {
+          "fr": "throws",
+          "en": "throws"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "`throws` figure dans la signature et liste les exceptions possibles. `throw` sert à lever une exception dans le corps de la méthode, et `catch` à la traiter. `raise` n'existe pas en Java.",
+        "en": "`throws` appears in the signature and lists the possible exceptions. `throw` is used to raise an exception inside the method body, and `catch` to handle it. `raise` does not exist in Java."
+      }
+    },
+    {
+      "code": "JAVA-022",
+      "difficulty": "medium",
+      "tags": [
+        "java",
+        "exceptions",
+        "checked"
+      ],
+      "text": {
+        "fr": "Laquelle de ces exceptions est une exception vérifiée (checked) ?",
+        "en": "Which of these exceptions is a checked exception?"
+      },
+      "options": [
+        {
+          "fr": "ArrayIndexOutOfBoundsException",
+          "en": "ArrayIndexOutOfBoundsException"
+        },
+        {
+          "fr": "IOException",
+          "en": "IOException"
+        },
+        {
+          "fr": "ArithmeticException",
+          "en": "ArithmeticException"
+        },
+        {
+          "fr": "NullPointerException",
+          "en": "NullPointerException"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "`IOException` est vérifiée : le compilateur impose de l'attraper ou de la déclarer avec `throws`. Les trois autres héritent de `RuntimeException` et sont non vérifiées.",
+        "en": "`IOException` is checked: the compiler requires you to catch it or declare it with `throws`. The other three extend `RuntimeException` and are unchecked."
+      }
+    },
+    {
+      "code": "JAVA-023",
+      "difficulty": "medium",
+      "tags": [
+        "java",
+        "exceptions",
+        "finally"
+      ],
+      "text": {
+        "fr": "Quand le bloc `finally` d'une structure try/catch/finally s'exécute-t-il ?",
+        "en": "When does the `finally` block of a try/catch/finally structure run?"
+      },
+      "options": [
+        {
+          "fr": "Uniquement si aucune exception n'est levée",
+          "en": "Only if no exception is thrown"
+        },
+        {
+          "fr": "Jamais si le bloc try contient un return",
+          "en": "Never if the try block contains a return"
+        },
+        {
+          "fr": "Qu'une exception soit levée ou non",
+          "en": "Whether or not an exception is thrown"
+        },
+        {
+          "fr": "Uniquement si une exception est levée",
+          "en": "Only if an exception is thrown"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "`finally` s'exécute dans tous les cas, même après un `return` ou une exception, ce qui en fait l'endroit idéal pour libérer des ressources. Seul un arrêt brutal de la JVM (par exemple `System.exit`) l'en empêche.",
+        "en": "`finally` runs in every case, even after a `return` or an exception, which makes it the ideal place to release resources. Only an abrupt JVM shutdown (for example `System.exit`) prevents it."
+      }
+    },
+    {
+      "code": "JAVA-024",
+      "difficulty": "medium",
+      "tags": [
+        "java",
+        "oop",
+        "overriding"
+      ],
+      "text": {
+        "fr": "Comment appelle-t-on le fait de redéfinir dans une sous-classe une méthode héritée avec la même signature ?",
+        "en": "What is it called when a subclass redefines an inherited method with the same signature?"
+      },
+      "options": [
+        {
+          "fr": "L'abstraction",
+          "en": "Abstraction"
+        },
+        {
+          "fr": "La surcharge (overloading)",
+          "en": "Overloading"
+        },
+        {
+          "fr": "L'encapsulation",
+          "en": "Encapsulation"
+        },
+        {
+          "fr": "La redéfinition (overriding)",
+          "en": "Overriding"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "La redéfinition remplace le comportement d'une méthode héritée et permet le polymorphisme. La surcharge, elle, consiste à définir dans une même classe plusieurs méthodes de même nom mais de paramètres différents.",
+        "en": "Overriding replaces the behaviour of an inherited method and enables polymorphism. Overloading, on the other hand, means defining several methods with the same name but different parameters in the same class."
+      }
+    },
+    {
+      "code": "JAVA-025",
+      "difficulty": "hard",
+      "tags": [
+        "java",
+        "overloading",
+        "boxing",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le programme suivant ? `class Main {\n  static void f(long x) { System.out.println(\"long\"); }\n  static void f(Integer x) { System.out.println(\"Integer\"); }\n  public static void main(String[] args) { f(5); }\n}`",
+        "en": "What does the following program print? `class Main {\n  static void f(long x) { System.out.println(\"long\"); }\n  static void f(Integer x) { System.out.println(\"Integer\"); }\n  public static void main(String[] args) { f(5); }\n}`"
+      },
+      "options": [
+        {
+          "fr": "long",
+          "en": "long"
+        },
+        {
+          "fr": "5",
+          "en": "5"
+        },
+        {
+          "fr": "Erreur de compilation (appel ambigu)",
+          "en": "Compilation error (ambiguous call)"
+        },
+        {
+          "fr": "Integer",
+          "en": "Integer"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Pour résoudre l'appel, Java essaie d'abord les conversions élargissantes sans boxing : `int` vers `long` convient, donc `f(long)` est choisie. Le boxing en `Integer` n'est envisagé qu'en dernier recours, et l'appel n'est pas ambigu.",
+        "en": "To resolve the call, Java first tries widening conversions without boxing: `int` to `long` works, so `f(long)` is chosen. Boxing to `Integer` is only considered as a last resort, and the call is not ambiguous."
+      }
+    },
+    {
+      "code": "JAVA-026",
+      "difficulty": "medium",
+      "tags": [
+        "java",
+        "polymorphism",
+        "overriding",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le programme suivant ? `class Animal { void sound() { System.out.println(\"Animal\"); } }\nclass Dog extends Animal { void sound() { System.out.println(\"Dog\"); } }\nclass Main { public static void main(String[] args) { Animal x = new Dog(); x.sound(); } }`",
+        "en": "What does the following program print? `class Animal { void sound() { System.out.println(\"Animal\"); } }\nclass Dog extends Animal { void sound() { System.out.println(\"Dog\"); } }\nclass Main { public static void main(String[] args) { Animal x = new Dog(); x.sound(); } }`"
+      },
+      "options": [
+        {
+          "fr": "Erreur de compilation",
+          "en": "Compilation error"
+        },
+        {
+          "fr": "Dog",
+          "en": "Dog"
+        },
+        {
+          "fr": "Animal puis Dog",
+          "en": "Animal then Dog"
+        },
+        {
+          "fr": "Animal",
+          "en": "Animal"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Le type déclaré est `Animal`, mais la méthode appelée est choisie à l'exécution d'après le type réel de l'objet, `Dog` : c'est le polymorphisme (liaison dynamique). La redéfinition est donc prise en compte.",
+        "en": "The declared type is `Animal`, but the method called is chosen at run time from the object's real type, `Dog`: this is polymorphism (dynamic binding). The override is therefore used."
+      }
+    },
+    {
+      "code": "JAVA-027",
+      "difficulty": "hard",
+      "tags": [
+        "java",
+        "inheritance",
+        "fields",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le programme suivant ? `class A { String name = \"A\"; }\nclass B extends A { String name = \"B\"; }\nclass Main { public static void main(String[] args) { A x = new B(); System.out.println(x.name); } }`",
+        "en": "What does the following program print? `class A { String name = \"A\"; }\nclass B extends A { String name = \"B\"; }\nclass Main { public static void main(String[] args) { A x = new B(); System.out.println(x.name); } }`"
+      },
+      "options": [
+        {
+          "fr": "null",
+          "en": "null"
+        },
+        {
+          "fr": "Erreur de compilation",
+          "en": "Compilation error"
+        },
+        {
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "fr": "A",
+          "en": "A"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Contrairement aux méthodes, les attributs ne sont pas polymorphes : l'accès `x.name` est résolu à la compilation d'après le type déclaré `A`. L'attribut de `B` ne fait que masquer celui de `A` pour les références de type `B`.",
+        "en": "Unlike methods, fields are not polymorphic: the access `x.name` is resolved at compile time from the declared type `A`. The field in `B` only hides the one in `A` for references of type `B`."
+      }
+    },
+    {
+      "code": "JAVA-028",
+      "difficulty": "medium",
+      "tags": [
+        "java",
+        "constructors",
+        "inheritance",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le programme suivant ? `class A { A() { System.out.print(\"A\"); } }\nclass B extends A { B() { System.out.print(\"B\"); } }\nclass Main { public static void main(String[] args) { new B(); } }`",
+        "en": "What does the following program print? `class A { A() { System.out.print(\"A\"); } }\nclass B extends A { B() { System.out.print(\"B\"); } }\nclass Main { public static void main(String[] args) { new B(); } }`"
+      },
+      "options": [
+        {
+          "fr": "AB",
+          "en": "AB"
+        },
+        {
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "fr": "BA",
+          "en": "BA"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Le constructeur d'une sous-classe appelle d'abord, implicitement, celui de sa superclasse via `super()`. `A` est donc construite avant `B` : le programme affiche A puis B.",
+        "en": "A subclass constructor first implicitly calls its superclass constructor through `super()`. `A` is therefore built before `B`: the program prints A then B."
+      }
+    },
+    {
+      "code": "JAVA-029",
+      "difficulty": "medium",
+      "tags": [
+        "java",
+        "strings",
+        "immutability",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `String s = \"Java\";\ns.concat(\" 21\");\nSystem.out.println(s);`",
+        "en": "What does the following code print? `String s = \"Java\";\ns.concat(\" 21\");\nSystem.out.println(s);`"
+      },
+      "options": [
+        {
+          "fr": "Erreur de compilation",
+          "en": "Compilation error"
+        },
+        {
+          "fr": "Java 21",
+          "en": "Java 21"
+        },
+        {
+          "fr": "Java",
+          "en": "Java"
+        },
+        {
+          "fr": "null",
+          "en": "null"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Les `String` sont immuables : `concat` renvoie une nouvelle chaîne sans modifier `s`. Comme le résultat n'est pas récupéré, `s` vaut toujours « Java ». Il aurait fallu écrire `s = s.concat(...)`.",
+        "en": "`String`s are immutable: `concat` returns a new string without modifying `s`. Since the result is not kept, `s` still holds \"Java\". You would have to write `s = s.concat(...)`."
+      }
+    },
+    {
+      "code": "JAVA-030",
+      "difficulty": "medium",
+      "tags": [
+        "java",
+        "integers",
+        "overflow",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `int x = Integer.MAX_VALUE;\nx++;\nSystem.out.println(x);`",
+        "en": "What does the following code print? `int x = Integer.MAX_VALUE;\nx++;\nSystem.out.println(x);`"
+      },
+      "options": [
+        {
+          "fr": "Erreur de compilation",
+          "en": "Compilation error"
+        },
+        {
+          "fr": "-2147483648",
+          "en": "-2147483648"
+        },
+        {
+          "fr": "ArithmeticException",
+          "en": "ArithmeticException"
+        },
+        {
+          "fr": "2147483648",
+          "en": "2147483648"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Un `int` occupe 32 bits et déborde sans erreur : après la valeur maximale 2147483647, l'incrémentation revient à la valeur minimale -2147483648. Aucune exception n'est levée pour un dépassement d'entier.",
+        "en": "An `int` uses 32 bits and overflows silently: after the maximum value 2147483647, the increment wraps around to the minimum value -2147483648. No exception is thrown on integer overflow."
+      }
+    },
+    {
+      "code": "JAVA-031",
+      "difficulty": "medium",
+      "tags": [
+        "java",
+        "strings",
+        "operators",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche l'instruction suivante ? `System.out.println(1 + 2 + \"a\" + 1 + 2);`",
+        "en": "What does the following statement print? `System.out.println(1 + 2 + \"a\" + 1 + 2);`"
+      },
+      "options": [
+        {
+          "fr": "6",
+          "en": "6"
+        },
+        {
+          "fr": "3a3",
+          "en": "3a3"
+        },
+        {
+          "fr": "3a12",
+          "en": "3a12"
+        },
+        {
+          "fr": "12a12",
+          "en": "12a12"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "L'expression est évaluée de gauche à droite : 1 + 2 donne 3 (addition d'entiers), puis 3 + \"a\" donne la chaîne \"3a\". À partir de là, chaque + concatène : « 3a1 » puis « 3a12 ».",
+        "en": "The expression is evaluated from left to right: 1 + 2 gives 3 (integer addition), then 3 + \"a\" gives the string \"3a\". From there on, each + concatenates: \"3a1\" then \"3a12\"."
+      }
+    },
+    {
+      "code": "JAVA-032",
+      "difficulty": "medium",
+      "tags": [
+        "java",
+        "char",
+        "operators",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `char c = 'a';\nc += 2;\nSystem.out.println(c);`",
+        "en": "What does the following code print? `char c = 'a';\nc += 2;\nSystem.out.println(c);`"
+      },
+      "options": [
+        {
+          "fr": "99",
+          "en": "99"
+        },
+        {
+          "fr": "Erreur de compilation",
+          "en": "Compilation error"
+        },
+        {
+          "fr": "b",
+          "en": "b"
+        },
+        {
+          "fr": "c",
+          "en": "c"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "L'opérateur composé `+=` inclut une conversion implicite vers le type de la variable : `'a' + 2` vaut 99, reconverti en `char`, donc 'c'. Ecrire `c = c + 2` aurait provoqué une erreur de compilation.",
+        "en": "The compound operator `+=` includes an implicit cast to the variable's type: `'a' + 2` is 99, converted back to `char`, hence 'c'. Writing `c = c + 2` would have caused a compilation error."
+      }
+    },
+    {
+      "code": "JAVA-033",
+      "difficulty": "medium",
+      "tags": [
+        "java",
+        "operators",
+        "precedence",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche l'instruction suivante ? `System.out.println(5 / 2 * 2.0);`",
+        "en": "What does the following statement print? `System.out.println(5 / 2 * 2.0);`"
+      },
+      "options": [
+        {
+          "fr": "4.0",
+          "en": "4.0"
+        },
+        {
+          "fr": "4",
+          "en": "4"
+        },
+        {
+          "fr": "5.0",
+          "en": "5.0"
+        },
+        {
+          "fr": "5.5",
+          "en": "5.5"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Les opérateurs `/` et `*` ont la même priorité et sont évalués de gauche à droite. D'abord 5 / 2 est une division entière qui donne 2, puis 2 * 2.0 donne le double 4.0.",
+        "en": "The `/` and `*` operators have the same precedence and are evaluated from left to right. First 5 / 2 is an integer division giving 2, then 2 * 2.0 gives the double 4.0."
+      }
+    },
+    {
+      "code": "JAVA-034",
+      "difficulty": "medium",
+      "tags": [
+        "java",
+        "operators",
+        "modulo",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche l'instruction suivante ? `System.out.println(-7 % 3);`",
+        "en": "What does the following statement print? `System.out.println(-7 % 3);`"
+      },
+      "options": [
+        {
+          "fr": "-2",
+          "en": "-2"
+        },
+        {
+          "fr": "1",
+          "en": "1"
+        },
+        {
+          "fr": "2",
+          "en": "2"
+        },
+        {
+          "fr": "-1",
+          "en": "-1"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "En Java, le reste d'une division entière prend le signe du dividende. Comme -7 = 3 × (-2) + (-1), le résultat est -1 et non 2 : ce n'est pas un modulo mathématique.",
+        "en": "In Java, the remainder of an integer division takes the sign of the dividend. Since -7 = 3 × (-2) + (-1), the result is -1 and not 2: it is not a mathematical modulo."
+      }
+    },
+    {
+      "code": "JAVA-035",
+      "difficulty": "hard",
+      "tags": [
+        "java",
+        "math",
+        "rounding",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche l'instruction suivante ? `System.out.println(Math.round(-2.5));`",
+        "en": "What does the following statement print? `System.out.println(Math.round(-2.5));`"
+      },
+      "options": [
+        {
+          "fr": "-2.5",
+          "en": "-2.5"
+        },
+        {
+          "fr": "-2",
+          "en": "-2"
+        },
+        {
+          "fr": "-2.0",
+          "en": "-2.0"
+        },
+        {
+          "fr": "-3",
+          "en": "-3"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "`Math.round(x)` calcule le plus grand entier inférieur ou égal à x + 0,5 : ici -2,5 + 0,5 = -2, donc le résultat est -2. Les demi-valeurs sont arrondies vers l'infini positif, d'où une différence avec 2,5 qui donne 3.",
+        "en": "`Math.round(x)` computes the largest integer less than or equal to x + 0.5: here -2.5 + 0.5 = -2, so the result is -2. Halves are rounded towards positive infinity, hence the difference with 2.5, which gives 3."
+      }
+    },
+    {
+      "code": "JAVA-036",
+      "difficulty": "medium",
+      "tags": [
+        "java",
+        "casting",
+        "types",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche l'instruction suivante ? `System.out.println((int) -3.99);`",
+        "en": "What does the following statement print? `System.out.println((int) -3.99);`"
+      },
+      "options": [
+        {
+          "fr": "-4",
+          "en": "-4"
+        },
+        {
+          "fr": "-3.99",
+          "en": "-3.99"
+        },
+        {
+          "fr": "-3",
+          "en": "-3"
+        },
+        {
+          "fr": "-3.0",
+          "en": "-3.0"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "La conversion d'un `double` en `int` tronque la partie décimale (vers zéro) au lieu d'arrondir. -3,99 devient donc -3, alors que `Math.floor` aurait donné -4.",
+        "en": "Converting a `double` to an `int` truncates the fractional part (towards zero) instead of rounding. -3.99 therefore becomes -3, whereas `Math.floor` would have given -4."
+      }
+    },
+    {
+      "code": "JAVA-037",
+      "difficulty": "hard",
+      "tags": [
+        "java",
+        "operators",
+        "increment",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Quelle valeur affiche le code suivant ? `int i = 1;\nint r = i++ + ++i;\nSystem.out.println(r);`",
+        "en": "What value does the following code print? `int i = 1;\nint r = i++ + ++i;\nSystem.out.println(r);`"
+      },
+      "options": [
+        {
+          "fr": "4",
+          "en": "4"
+        },
+        {
+          "fr": "2",
+          "en": "2"
+        },
+        {
+          "fr": "5",
+          "en": "5"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Avec `i++`, l'expression vaut 1 puis i passe à 2. Avec `++i`, i passe à 3 avant d'être utilisé. Le calcul est donc 1 + 3 = 4. L'évaluation se fait de gauche à droite.",
+        "en": "With `i++` the expression is 1 and then i becomes 2. With `++i`, i becomes 3 before being used. The computation is therefore 1 + 3 = 4. Evaluation goes from left to right."
+      }
+    },
+    {
+      "code": "JAVA-038",
+      "difficulty": "medium",
+      "tags": [
+        "java",
+        "collections",
+        "arraylist",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `List<Integer> l = new ArrayList<>(List.of(10, 20, 30));\nl.remove(1);\nSystem.out.println(l);`",
+        "en": "What does the following code print? `List<Integer> l = new ArrayList<>(List.of(10, 20, 30));\nl.remove(1);\nSystem.out.println(l);`"
+      },
+      "options": [
+        {
+          "fr": "[10, 30]",
+          "en": "[10, 30]"
+        },
+        {
+          "fr": "[10, 20]",
+          "en": "[10, 20]"
+        },
+        {
+          "fr": "[10, 20, 30]",
+          "en": "[10, 20, 30]"
+        },
+        {
+          "fr": "[20, 30]",
+          "en": "[20, 30]"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Avec un argument `int`, `remove(1)` supprime l'élément à l'indice 1, c'est-à-dire 20. Pour supprimer la valeur 1 il faudrait appeler `remove(Integer.valueOf(1))`, car `remove(Object)` est alors utilisée.",
+        "en": "With an `int` argument, `remove(1)` removes the element at index 1, that is 20. To remove the value 1 you would have to call `remove(Integer.valueOf(1))`, since `remove(Object)` is then used."
+      }
+    },
+    {
+      "code": "JAVA-039",
+      "difficulty": "easy",
+      "tags": [
+        "java",
+        "collections",
+        "set",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `Set<String> s = new HashSet<>();\ns.add(\"a\");\ns.add(\"b\");\ns.add(\"a\");\nSystem.out.println(s.size());`",
+        "en": "What does the following code print? `Set<String> s = new HashSet<>();\ns.add(\"a\");\ns.add(\"b\");\ns.add(\"a\");\nSystem.out.println(s.size());`"
+      },
+      "options": [
+        {
+          "fr": "1",
+          "en": "1"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "Exception à l'exécution",
+          "en": "Runtime exception"
+        },
+        {
+          "fr": "2",
+          "en": "2"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Un `Set` n'accepte pas les doublons : le second ajout de \"a\" est ignoré (`add` renvoie `false`) et ne lève aucune exception. L'ensemble contient donc deux éléments.",
+        "en": "A `Set` does not accept duplicates: the second addition of \"a\" is ignored (`add` returns `false`) and throws no exception. The set therefore contains two elements."
+      }
+    },
+    {
+      "code": "JAVA-040",
+      "difficulty": "hard",
+      "tags": [
+        "java",
+        "wrapper-classes",
+        "equality",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `Integer a = 128, b = 128;\nSystem.out.println(a == b);`",
+        "en": "What does the following code print? `Integer a = 128, b = 128;\nSystem.out.println(a == b);`"
+      },
+      "options": [
+        {
+          "fr": "true",
+          "en": "true"
+        },
+        {
+          "fr": "128",
+          "en": "128"
+        },
+        {
+          "fr": "false",
+          "en": "false"
+        },
+        {
+          "fr": "Erreur de compilation",
+          "en": "Compilation error"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "`==` compare les références des objets `Integer`. Java met en cache les entiers de -128 à 127 pour le boxing, mais pas 128 : deux objets distincts sont créés, donc `false`. Il faut comparer avec `equals`.",
+        "en": "`==` compares the references of `Integer` objects. Java caches integers from -128 to 127 for boxing, but not 128: two distinct objects are created, hence `false`. You must compare with `equals`."
+      }
+    },
+    {
+      "code": "JAVA-041",
+      "difficulty": "medium",
+      "tags": [
+        "java",
+        "strings",
+        "string-pool",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `String a = \"hi\";\nString b = \"hi\";\nSystem.out.println(a == b);`",
+        "en": "What does the following code print? `String a = \"hi\";\nString b = \"hi\";\nSystem.out.println(a == b);`"
+      },
+      "options": [
+        {
+          "fr": "false",
+          "en": "false"
+        },
+        {
+          "fr": "true",
+          "en": "true"
+        },
+        {
+          "fr": "Erreur de compilation",
+          "en": "Compilation error"
+        },
+        {
+          "fr": "hi",
+          "en": "hi"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Les littéraux identiques sont mis en commun dans le pool de chaînes : `a` et `b` désignent le même objet, donc `==` renvoie `true`. Ce n'est plus vrai pour des chaînes créées avec `new String(...)`.",
+        "en": "Identical literals are shared in the string pool: `a` and `b` refer to the same object, so `==` returns `true`. This is no longer true for strings created with `new String(...)`."
+      }
+    },
+    {
+      "code": "JAVA-042",
+      "difficulty": "hard",
+      "tags": [
+        "java",
+        "exceptions",
+        "finally",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le programme suivant ? `class Main {\n  static int f() {\n    try { return 1; } finally { System.out.print(\"F\"); }\n  }\n  public static void main(String[] args) { System.out.println(f()); }\n}`",
+        "en": "What does the following program print? `class Main {\n  static int f() {\n    try { return 1; } finally { System.out.print(\"F\"); }\n  }\n  public static void main(String[] args) { System.out.println(f()); }\n}`"
+      },
+      "options": [
+        {
+          "fr": "1",
+          "en": "1"
+        },
+        {
+          "fr": "F1",
+          "en": "F1"
+        },
+        {
+          "fr": "F",
+          "en": "F"
+        },
+        {
+          "fr": "1F",
+          "en": "1F"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "La valeur du `return` est calculée, puis le bloc `finally` s'exécute avant que la méthode ne rende la main : « F » est affiché pendant l'exécution de `f()`, puis `println` affiche 1. La sortie est donc « F1 ».",
+        "en": "The value of the `return` is computed, then the `finally` block runs before the method actually returns: \"F\" is printed while `f()` executes, then `println` prints 1. The output is therefore \"F1\"."
+      }
+    },
+    {
+      "code": "JAVA-043",
+      "difficulty": "medium",
+      "tags": [
+        "java",
+        "control-flow",
+        "switch",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `int x = 2;\nswitch (x) {\n  case 1: System.out.print(\"A\");\n  case 2: System.out.print(\"B\");\n  case 3: System.out.print(\"C\"); break;\n  default: System.out.print(\"D\");\n}`",
+        "en": "What does the following code print? `int x = 2;\nswitch (x) {\n  case 1: System.out.print(\"A\");\n  case 2: System.out.print(\"B\");\n  case 3: System.out.print(\"C\"); break;\n  default: System.out.print(\"D\");\n}`"
+      },
+      "options": [
+        {
+          "fr": "ABC",
+          "en": "ABC"
+        },
+        {
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "fr": "BCD",
+          "en": "BCD"
+        },
+        {
+          "fr": "BC",
+          "en": "BC"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "L'exécution entre dans le `case 2`, puis continue dans le `case 3` car il n'y a pas de `break` après le `case 2` (fall-through). Le `break` du `case 3` l'arrête avant `default` : le résultat est BC.",
+        "en": "Execution enters `case 2`, then continues into `case 3` because there is no `break` after `case 2` (fall-through). The `break` in `case 3` stops it before `default`: the result is BC."
+      }
+    },
+    {
+      "code": "JAVA-044",
+      "difficulty": "hard",
+      "tags": [
+        "java",
+        "classes",
+        "static-initializer",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le programme suivant ? `class A {\n  static { System.out.print(\"S\"); }\n  A() { System.out.print(\"C\"); }\n}\nclass Main { public static void main(String[] args) { new A(); new A(); } }`",
+        "en": "What does the following program print? `class A {\n  static { System.out.print(\"S\"); }\n  A() { System.out.print(\"C\"); }\n}\nclass Main { public static void main(String[] args) { new A(); new A(); } }`"
+      },
+      "options": [
+        {
+          "fr": "SCC",
+          "en": "SCC"
+        },
+        {
+          "fr": "CCS",
+          "en": "CCS"
+        },
+        {
+          "fr": "CC",
+          "en": "CC"
+        },
+        {
+          "fr": "SCSC",
+          "en": "SCSC"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Le bloc `static` s'exécute une seule fois, au premier chargement de la classe, avant le premier constructeur. Le programme affiche donc S une fois, puis C à chaque création d'objet : SCC.",
+        "en": "The `static` block runs only once, when the class is first loaded, before the first constructor. The program therefore prints S once, then C for each object created: SCC."
+      }
+    },
+    {
+      "code": "JAVA-045",
+      "difficulty": "easy",
+      "tags": [
+        "java",
+        "loops",
+        "control-flow",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `int s = 0;\nfor (int i = 1; i <= 4; i++) s += i;\nSystem.out.println(s);`",
+        "en": "What does the following code print? `int s = 0;\nfor (int i = 1; i <= 4; i++) s += i;\nSystem.out.println(s);`"
+      },
+      "options": [
+        {
+          "fr": "6",
+          "en": "6"
+        },
+        {
+          "fr": "4",
+          "en": "4"
+        },
+        {
+          "fr": "10",
+          "en": "10"
+        },
+        {
+          "fr": "15",
+          "en": "15"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "La boucle additionne les entiers de 1 à 4 inclus : 1 + 2 + 3 + 4 = 10. La condition `i <= 4` inclut la valeur 4. Avec `i < 4`, le résultat serait 6.",
+        "en": "The loop adds the integers from 1 to 4 inclusive: 1 + 2 + 3 + 4 = 10. The condition `i <= 4` includes the value 4. With `i < 4`, the result would be 6."
+      }
+    },
+    {
+      "code": "JAVA-046",
+      "difficulty": "medium",
+      "tags": [
+        "java",
+        "loops",
+        "control-flow",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `for (int i = 0; i < 5; i++) {\n  if (i == 2) continue;\n  if (i == 4) break;\n  System.out.print(i);\n}`",
+        "en": "What does the following code print? `for (int i = 0; i < 5; i++) {\n  if (i == 2) continue;\n  if (i == 4) break;\n  System.out.print(i);\n}`"
+      },
+      "options": [
+        {
+          "fr": "01",
+          "en": "01"
+        },
+        {
+          "fr": "0134",
+          "en": "0134"
+        },
+        {
+          "fr": "013",
+          "en": "013"
+        },
+        {
+          "fr": "0123",
+          "en": "0123"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "`continue` saute l'itération i = 2 (rien n'est affiché pour 2) et `break` interrompt la boucle dès que i vaut 4, avant l'affichage. Les valeurs affichées sont donc 0, 1 et 3.",
+        "en": "`continue` skips the iteration i = 2 (nothing is printed for 2) and `break` stops the loop as soon as i is 4, before printing. The values printed are therefore 0, 1 and 3."
+      }
+    },
+    {
+      "code": "JAVA-047",
+      "difficulty": "medium",
+      "tags": [
+        "java",
+        "arrays",
+        "exceptions",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Que provoque l'exécution du code suivant ? `int[] t = new int[3];\nt[3] = 1;`",
+        "en": "What does running the following code cause? `int[] t = new int[3];\nt[3] = 1;`"
+      },
+      "options": [
+        {
+          "fr": "ArrayIndexOutOfBoundsException",
+          "en": "ArrayIndexOutOfBoundsException"
+        },
+        {
+          "fr": "NullPointerException",
+          "en": "NullPointerException"
+        },
+        {
+          "fr": "Erreur de compilation",
+          "en": "Compilation error"
+        },
+        {
+          "fr": "ArithmeticException",
+          "en": "ArithmeticException"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Un tableau de taille 3 a les indices 0, 1 et 2. Écrire à l'indice 3 sort des bornes : le compilateur ne le détecte pas, mais la JVM lève une `ArrayIndexOutOfBoundsException` à l'exécution.",
+        "en": "An array of size 3 has indexes 0, 1 and 2. Writing at index 3 is out of bounds: the compiler does not detect it, but the JVM throws an `ArrayIndexOutOfBoundsException` at run time."
+      }
+    },
+    {
+      "code": "JAVA-048",
+      "difficulty": "easy",
+      "tags": [
+        "java",
+        "exceptions",
+        "null",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Que provoque l'exécution du code suivant ? `String s = null;\nSystem.out.println(s.length());`",
+        "en": "What does running the following code cause? `String s = null;\nSystem.out.println(s.length());`"
+      },
+      "options": [
+        {
+          "fr": "ArithmeticException",
+          "en": "ArithmeticException"
+        },
+        {
+          "fr": "NullPointerException",
+          "en": "NullPointerException"
+        },
+        {
+          "fr": "Il affiche 0",
+          "en": "It prints 0"
+        },
+        {
+          "fr": "Erreur de compilation",
+          "en": "Compilation error"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "`s` ne référence aucun objet : appeler `length()` dessus lève une `NullPointerException` à l'exécution. Le code compile sans problème, car le compilateur ne suit pas la valeur des références.",
+        "en": "`s` does not reference any object: calling `length()` on it throws a `NullPointerException` at run time. The code compiles without problem, since the compiler does not track the value of references."
+      }
+    },
+    {
+      "code": "JAVA-049",
+      "difficulty": "hard",
+      "tags": [
+        "java",
+        "strings",
+        "stringbuilder",
+        "equality",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code suivant ? `StringBuilder a = new StringBuilder(\"x\");\nStringBuilder b = new StringBuilder(\"x\");\nSystem.out.println(a.equals(b));`",
+        "en": "What does the following code print? `StringBuilder a = new StringBuilder(\"x\");\nStringBuilder b = new StringBuilder(\"x\");\nSystem.out.println(a.equals(b));`"
+      },
+      "options": [
+        {
+          "fr": "true",
+          "en": "true"
+        },
+        {
+          "fr": "Erreur de compilation",
+          "en": "Compilation error"
+        },
+        {
+          "fr": "x",
+          "en": "x"
+        },
+        {
+          "fr": "false",
+          "en": "false"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "`StringBuilder` ne redéfinit pas `equals` : la méthode héritée d'`Object` compare les références, et `a` et `b` sont deux objets distincts. Pour comparer le contenu, on utilise `a.toString().equals(b.toString())`.",
+        "en": "`StringBuilder` does not override `equals`: the method inherited from `Object` compares references, and `a` and `b` are two distinct objects. To compare content, use `a.toString().equals(b.toString())`."
+      }
+    },
+    {
+      "code": "JAVA-050",
+      "difficulty": "medium",
+      "tags": [
+        "java",
+        "floating-point",
+        "operators",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche l'instruction suivante ? `System.out.println(0.1 + 0.2 == 0.3);`",
+        "en": "What does the following statement print? `System.out.println(0.1 + 0.2 == 0.3);`"
+      },
+      "options": [
+        {
+          "fr": "0.3",
+          "en": "0.3"
+        },
+        {
+          "fr": "false",
+          "en": "false"
+        },
+        {
+          "fr": "Erreur de compilation",
+          "en": "Compilation error"
+        },
+        {
+          "fr": "true",
+          "en": "true"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Les nombres décimaux sont stockés en binaire de façon approchée : 0.1 + 0.2 vaut 0.30000000000000004, différent de 0.3. On compare donc des `double` avec une tolérance, pas avec `==`.",
+        "en": "Decimal numbers are stored approximately in binary: 0.1 + 0.2 is 0.30000000000000004, different from 0.3. `double` values are therefore compared with a tolerance, not with `==`."
+      }
+    }
+  ]
+}

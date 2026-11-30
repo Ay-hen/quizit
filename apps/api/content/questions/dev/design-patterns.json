@@ -1,0 +1,356 @@
+{
+  "category": "dev",
+  "subcategory": "design-patterns",
+  "questions": [
+    {
+      "code": "DSP-001",
+      "difficulty": "easy",
+      "tags": [
+        "singleton",
+        "creational"
+      ],
+      "text": {
+        "fr": "Que garantit le patron Singleton ?",
+        "en": "What does the Singleton pattern guarantee?"
+      },
+      "options": [
+        {
+          "fr": "Chaque appel crée une nouvelle copie",
+          "en": "Each call creates a new copy"
+        },
+        {
+          "fr": "Une classe peut hériter de toutes les autres",
+          "en": "A class can inherit from all others"
+        },
+        {
+          "fr": "Une classe ne peut pas être instanciée",
+          "en": "A class cannot be instantiated"
+        },
+        {
+          "fr": "Une classe n'a qu'une seule instance, accessible globalement",
+          "en": "A class has only one instance, globally accessible"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Il est souvent utilisé pour une configuration ou un journal partagés, avec un constructeur privé et une méthode d'accès statique.",
+        "en": "It is often used for shared configuration or logging, with a private constructor and a static access method."
+      }
+    },
+    {
+      "code": "DSP-002",
+      "difficulty": "medium",
+      "tags": [
+        "factory",
+        "creational"
+      ],
+      "text": {
+        "fr": "À quoi sert le patron Fabrique (Factory Method) ?",
+        "en": "What is the Factory Method pattern used for?"
+      },
+      "options": [
+        {
+          "fr": "Créer des objets sans lier le code client à leurs classes concrètes",
+          "en": "Creating objects without tying client code to their concrete classes"
+        },
+        {
+          "fr": "Observer les changements d'un objet",
+          "en": "Observing changes of an object"
+        },
+        {
+          "fr": "Convertir une interface en une autre",
+          "en": "Converting one interface into another"
+        },
+        {
+          "fr": "Ajouter dynamiquement des comportements",
+          "en": "Dynamically adding behaviors"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Une méthode de création, redéfinie par les sous-classes, décide quelle classe instancier.",
+        "en": "A creation method, overridden by subclasses, decides which class to instantiate."
+      }
+    },
+    {
+      "code": "DSP-003",
+      "difficulty": "medium",
+      "tags": [
+        "observer",
+        "behavioral"
+      ],
+      "text": {
+        "fr": "Que décrit le patron Observateur (Observer) ?",
+        "en": "What does the Observer pattern describe?"
+      },
+      "options": [
+        {
+          "fr": "L'emballage d'un objet pour changer son interface",
+          "en": "Wrapping an object to change its interface"
+        },
+        {
+          "fr": "Une dépendance un-à-plusieurs : quand le sujet change, ses observateurs sont notifiés",
+          "en": "A one-to-many dependency: when the subject changes, its observers are notified"
+        },
+        {
+          "fr": "Une classe avec une seule instance",
+          "en": "A class with a single instance"
+        },
+        {
+          "fr": "La construction d'un objet étape par étape",
+          "en": "Building an object step by step"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Il est à la base des systèmes d'événements et des mécanismes de publication-abonnement.",
+        "en": "It underlies event systems and publish-subscribe mechanisms."
+      }
+    },
+    {
+      "code": "DSP-004",
+      "difficulty": "medium",
+      "tags": [
+        "strategy",
+        "behavioral"
+      ],
+      "text": {
+        "fr": "Quel est l'objectif du patron Stratégie (Strategy) ?",
+        "en": "What is the goal of the Strategy pattern?"
+      },
+      "options": [
+        {
+          "fr": "Cloner des objets",
+          "en": "Cloning objects"
+        },
+        {
+          "fr": "Limiter une classe à une instance",
+          "en": "Restricting a class to one instance"
+        },
+        {
+          "fr": "Encapsuler des algorithmes interchangeables pour les choisir à l'exécution",
+          "en": "Encapsulating interchangeable algorithms to choose at runtime"
+        },
+        {
+          "fr": "Créer des familles d'objets liés",
+          "en": "Creating families of related objects"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Exemple : plusieurs algorithmes de tri ou de calcul de remise, injectés dans un contexte selon le besoin.",
+        "en": "Example: several sorting or discount-calculation algorithms injected into a context as needed."
+      }
+    },
+    {
+      "code": "DSP-005",
+      "difficulty": "medium",
+      "tags": [
+        "decorator",
+        "structural"
+      ],
+      "text": {
+        "fr": "Que permet le patron Décorateur (Decorator) ?",
+        "en": "What does the Decorator pattern allow?"
+      },
+      "options": [
+        {
+          "fr": "Garantir une instance unique",
+          "en": "Guaranteeing a single instance"
+        },
+        {
+          "fr": "Notifier plusieurs abonnés",
+          "en": "Notifying several subscribers"
+        },
+        {
+          "fr": "Parcourir une collection",
+          "en": "Traversing a collection"
+        },
+        {
+          "fr": "Ajouter des responsabilités à un objet dynamiquement en l'enveloppant",
+          "en": "Adding responsibilities to an object dynamically by wrapping it"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Plutôt que de créer de nombreuses sous-classes, on combine des décorateurs ; les flux d'entrée/sortie Java en sont un exemple.",
+        "en": "Instead of creating many subclasses, decorators are combined; Java I/O streams are an example."
+      }
+    },
+    {
+      "code": "DSP-006",
+      "difficulty": "medium",
+      "tags": [
+        "adapter",
+        "structural"
+      ],
+      "text": {
+        "fr": "À quoi sert le patron Adaptateur (Adapter) ?",
+        "en": "What is the Adapter pattern used for?"
+      },
+      "options": [
+        {
+          "fr": "Faire collaborer des classes aux interfaces incompatibles en convertissant l'une vers l'autre",
+          "en": "Making classes with incompatible interfaces work together by converting one to the other"
+        },
+        {
+          "fr": "Choisir un algorithme à l'exécution",
+          "en": "Choosing an algorithm at runtime"
+        },
+        {
+          "fr": "Mémoriser l'état d'un objet",
+          "en": "Saving an object's state"
+        },
+        {
+          "fr": "Créer des objets complexes étape par étape",
+          "en": "Building complex objects step by step"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "L'adaptateur enveloppe un composant existant pour lui donner l'interface attendue par le client, par exemple pour intégrer une bibliothèque tierce.",
+        "en": "The adapter wraps an existing component to give it the interface the client expects, for example to integrate a third-party library."
+      }
+    },
+    {
+      "code": "DSP-007",
+      "difficulty": "hard",
+      "tags": [
+        "classification",
+        "structural"
+      ],
+      "text": {
+        "fr": "Lequel de ces patrons est un patron de structure (structural) ?",
+        "en": "Which of these patterns is a structural pattern?"
+      },
+      "options": [
+        {
+          "fr": "Observateur",
+          "en": "Observer"
+        },
+        {
+          "fr": "Adaptateur",
+          "en": "Adapter"
+        },
+        {
+          "fr": "Singleton",
+          "en": "Singleton"
+        },
+        {
+          "fr": "Stratégie",
+          "en": "Strategy"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Singleton est créationnel ; Observateur et Stratégie sont comportementaux. Adaptateur, Décorateur, Façade et Proxy sont structurels.",
+        "en": "Singleton is creational; Observer and Strategy are behavioral. Adapter, Decorator, Facade and Proxy are structural."
+      }
+    },
+    {
+      "code": "DSP-008",
+      "difficulty": "hard",
+      "tags": [
+        "singleton",
+        "drawbacks"
+      ],
+      "text": {
+        "fr": "Quels sont des inconvénients courants du Singleton ?",
+        "en": "What are common drawbacks of the Singleton?"
+      },
+      "options": [
+        {
+          "fr": "Il crée une infinité d'instances",
+          "en": "It creates infinite instances"
+        },
+        {
+          "fr": "Il ne fonctionne qu'en langage C",
+          "en": "It only works in the C language"
+        },
+        {
+          "fr": "État global difficile à tester et problèmes de concurrence si l'initialisation n'est pas thread-safe",
+          "en": "Global state that is hard to test and concurrency issues if initialization is not thread-safe"
+        },
+        {
+          "fr": "Il interdit toute lecture de données",
+          "en": "It forbids any data reading"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "L'accès global masque les dépendances et complique les tests unitaires ; on lui préfère souvent l'injection de dépendances.",
+        "en": "Global access hides dependencies and complicates unit tests; dependency injection is often preferred."
+      }
+    },
+    {
+      "code": "DSP-009",
+      "difficulty": "medium",
+      "tags": [
+        "builder",
+        "creational"
+      ],
+      "text": {
+        "fr": "Quand le patron Monteur (Builder) est-il pertinent ?",
+        "en": "When is the Builder pattern relevant?"
+      },
+      "options": [
+        {
+          "fr": "Pour notifier des écouteurs",
+          "en": "To notify listeners"
+        },
+        {
+          "fr": "Pour limiter une classe à une instance",
+          "en": "To limit a class to one instance"
+        },
+        {
+          "fr": "Pour adapter une interface",
+          "en": "To adapt an interface"
+        },
+        {
+          "fr": "Pour construire pas à pas des objets complexes comportant de nombreux paramètres optionnels",
+          "en": "To build complex objects step by step with many optional parameters"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Il évite les constructeurs « télescopiques » et permet une construction lisible : `new Pizza.Builder().taille(...).fromage(...).build()`.",
+        "en": "It avoids \"telescoping\" constructors and enables readable construction: `new Pizza.Builder().size(...).cheese(...).build()`."
+      }
+    },
+    {
+      "code": "DSP-010",
+      "difficulty": "medium",
+      "tags": [
+        "dependency-injection",
+        "ioc"
+      ],
+      "text": {
+        "fr": "En quoi consiste l'injection de dépendances ?",
+        "en": "What is dependency injection?"
+      },
+      "options": [
+        {
+          "fr": "Fournir à un objet ses dépendances de l'extérieur plutôt que de les créer lui-même",
+          "en": "Supplying an object's dependencies from outside rather than having it create them"
+        },
+        {
+          "fr": "Copier une classe dans une autre",
+          "en": "Copying one class into another"
+        },
+        {
+          "fr": "Injecter du code SQL dans une requête",
+          "en": "Injecting SQL code into a query"
+        },
+        {
+          "fr": "Supprimer toutes les dépendances d'un projet",
+          "en": "Removing all dependencies from a project"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Elle réduit le couplage et facilite les tests, car on peut substituer une implémentation factice. Spring et Angular s'appuient dessus.",
+        "en": "It reduces coupling and eases testing, as a mock implementation can be substituted. Spring and Angular rely on it."
+      }
+    }
+  ]
+}

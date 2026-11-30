@@ -1,0 +1,526 @@
+{
+  "category": "ai",
+  "subcategory": "deep-learning",
+  "questions": [
+    {
+      "code": "DLN-001",
+      "difficulty": "easy",
+      "tags": [
+        "neuron"
+      ],
+      "text": {
+        "fr": "Que calcule un neurone artificiel ?",
+        "en": "What does an artificial neuron compute?"
+      },
+      "options": [
+        {
+          "fr": "Un hachage cryptographique",
+          "en": "A cryptographic hash"
+        },
+        {
+          "fr": "Uniquement la moyenne des entrées sans paramètre",
+          "en": "Only the average of inputs with no parameter"
+        },
+        {
+          "fr": "Une somme pondérée de ses entrées plus un biais, passée dans une fonction d'activation",
+          "en": "A weighted sum of its inputs plus a bias, passed through an activation function"
+        },
+        {
+          "fr": "Le produit de toutes les valeurs du disque",
+          "en": "The product of all disk values"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Formule : a = f(w·x + b), où w sont les poids, b le biais et f la fonction d'activation.",
+        "en": "Formula: a = f(w·x + b), where w are weights, b the bias and f the activation function."
+      }
+    },
+    {
+      "code": "DLN-002",
+      "difficulty": "easy",
+      "tags": [
+        "activation",
+        "non-linearity"
+      ],
+      "text": {
+        "fr": "Pourquoi utilise-t-on des fonctions d'activation non linéaires dans un réseau de neurones ?",
+        "en": "Why are non-linear activation functions used in a neural network?"
+      },
+      "options": [
+        {
+          "fr": "Pour supprimer la phase d'entraînement",
+          "en": "To remove the training phase"
+        },
+        {
+          "fr": "Pour réduire le nombre de neurones à zéro",
+          "en": "To reduce the number of neurons to zero"
+        },
+        {
+          "fr": "Pour chiffrer les poids",
+          "en": "To encrypt the weights"
+        },
+        {
+          "fr": "Pour que le réseau puisse apprendre des relations non linéaires",
+          "en": "So the network can learn non-linear relationships"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Sans non-linéarité, un empilement de couches linéaires équivaut à une seule transformation linéaire.",
+        "en": "Without non-linearity, a stack of linear layers is equivalent to a single linear transformation."
+      }
+    },
+    {
+      "code": "DLN-003",
+      "difficulty": "medium",
+      "tags": [
+        "relu"
+      ],
+      "text": {
+        "fr": "Quelle est la définition de la fonction ReLU ?",
+        "en": "What is the definition of the ReLU function?"
+      },
+      "options": [
+        {
+          "fr": "f(x) = max(0, x)",
+          "en": "f(x) = max(0, x)"
+        },
+        {
+          "fr": "f(x) = x²",
+          "en": "f(x) = x²"
+        },
+        {
+          "fr": "f(x) = 1 / (1 + e^(−x))",
+          "en": "f(x) = 1 / (1 + e^(−x))"
+        },
+        {
+          "fr": "f(x) = −x",
+          "en": "f(x) = −x"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "ReLU renvoie 0 pour les valeurs négatives et x pour les positives ; elle est simple et atténue le problème du gradient évanescent.",
+        "en": "ReLU returns 0 for negative values and x for positive ones; it is simple and eases the vanishing gradient problem."
+      }
+    },
+    {
+      "code": "DLN-004",
+      "difficulty": "medium",
+      "tags": [
+        "softmax",
+        "sigmoid"
+      ],
+      "text": {
+        "fr": "Que produit la fonction softmax en sortie d'un réseau de classification multiclasse ?",
+        "en": "What does the softmax function produce at the output of a multiclass classification network?"
+      },
+      "options": [
+        {
+          "fr": "Un nombre aléatoire",
+          "en": "A random number"
+        },
+        {
+          "fr": "Une distribution de probabilités dont la somme vaut 1",
+          "en": "A probability distribution that sums to 1"
+        },
+        {
+          "fr": "Une valeur unique toujours égale à 0",
+          "en": "A single value always equal to 0"
+        },
+        {
+          "fr": "Un tableau de nombres négatifs uniquement",
+          "en": "An array of negative numbers only"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "La sigmoïde convient à une sortie binaire ; softmax généralise à plusieurs classes en normalisant les scores.",
+        "en": "Sigmoid suits a binary output; softmax generalizes to several classes by normalizing scores."
+      }
+    },
+    {
+      "code": "DLN-005",
+      "difficulty": "medium",
+      "tags": [
+        "backpropagation"
+      ],
+      "text": {
+        "fr": "À quoi sert la rétropropagation (backpropagation) ?",
+        "en": "What is backpropagation used for?"
+      },
+      "options": [
+        {
+          "fr": "Supprimer des couches du réseau",
+          "en": "Removing layers from the network"
+        },
+        {
+          "fr": "Compresser le jeu de données",
+          "en": "Compressing the dataset"
+        },
+        {
+          "fr": "Calculer les gradients de l'erreur par rapport aux poids, grâce à la règle de dérivation en chaîne",
+          "en": "Computing the error gradients with respect to the weights, using the chain rule"
+        },
+        {
+          "fr": "Envoyer les données du serveur vers le client",
+          "en": "Sending data from server to client"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Les gradients obtenus servent à la descente de gradient pour mettre à jour les poids.",
+        "en": "The resulting gradients are used by gradient descent to update the weights."
+      }
+    },
+    {
+      "code": "DLN-006",
+      "difficulty": "medium",
+      "tags": [
+        "epoch",
+        "batch"
+      ],
+      "text": {
+        "fr": "Que désigne une époque (epoch) pendant l'entraînement d'un réseau ?",
+        "en": "What does an epoch designate during neural network training?"
+      },
+      "options": [
+        {
+          "fr": "La taille du fichier de poids",
+          "en": "The size of the weights file"
+        },
+        {
+          "fr": "Le traitement d'un seul exemple",
+          "en": "The processing of a single example"
+        },
+        {
+          "fr": "Le nombre de couches du réseau",
+          "en": "The number of layers in the network"
+        },
+        {
+          "fr": "Un passage complet sur l'ensemble des données d'entraînement",
+          "en": "One complete pass over the whole training dataset"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Une époque comprend plusieurs mini-lots (batchs) ; la taille de lot est un hyperparamètre distinct.",
+        "en": "An epoch comprises several mini-batches; batch size is a separate hyperparameter."
+      }
+    },
+    {
+      "code": "DLN-007",
+      "difficulty": "medium",
+      "tags": [
+        "cnn",
+        "convolution"
+      ],
+      "text": {
+        "fr": "Pourquoi les réseaux convolutifs (CNN) conviennent-ils aux images ?",
+        "en": "Why are convolutional networks (CNNs) suited to images?"
+      },
+      "options": [
+        {
+          "fr": "Leurs filtres partagés détectent des motifs locaux (bords, textures) où qu'ils se trouvent dans l'image",
+          "en": "Their shared filters detect local patterns (edges, textures) wherever they appear in the image"
+        },
+        {
+          "fr": "Ils remplacent le processeur graphique",
+          "en": "They replace the graphics processor"
+        },
+        {
+          "fr": "Ils ne fonctionnent qu'avec du texte",
+          "en": "They only work with text"
+        },
+        {
+          "fr": "Ils ignorent complètement les pixels",
+          "en": "They completely ignore pixels"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Le partage de poids réduit fortement le nombre de paramètres par rapport à des couches entièrement connectées.",
+        "en": "Weight sharing greatly reduces the number of parameters compared to fully connected layers."
+      }
+    },
+    {
+      "code": "DLN-008",
+      "difficulty": "medium",
+      "tags": [
+        "rnn",
+        "lstm"
+      ],
+      "text": {
+        "fr": "Quel problème les cellules LSTM atténuent-elles dans les réseaux récurrents ?",
+        "en": "Which problem do LSTM cells mitigate in recurrent networks?"
+      },
+      "options": [
+        {
+          "fr": "La lenteur du disque",
+          "en": "Disk slowness"
+        },
+        {
+          "fr": "Le gradient évanescent sur les longues séquences, grâce à des portes contrôlant la mémoire",
+          "en": "The vanishing gradient on long sequences, thanks to gates controlling memory"
+        },
+        {
+          "fr": "Les erreurs de syntaxe",
+          "en": "Syntax errors"
+        },
+        {
+          "fr": "Le manque de pixels",
+          "en": "The lack of pixels"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Les portes d'entrée, d'oubli et de sortie décident quelles informations conserver ou oublier au fil de la séquence.",
+        "en": "Input, forget and output gates decide what information to keep or discard along the sequence."
+      }
+    },
+    {
+      "code": "DLN-009",
+      "difficulty": "hard",
+      "tags": [
+        "vanishing-gradient"
+      ],
+      "text": {
+        "fr": "En quoi consiste le problème du gradient évanescent ?",
+        "en": "What is the vanishing gradient problem?"
+      },
+      "options": [
+        {
+          "fr": "Les données disparaissent du disque",
+          "en": "Data disappears from the disk"
+        },
+        {
+          "fr": "Les gradients deviennent infinis dès la première couche",
+          "en": "Gradients become infinite at the first layer"
+        },
+        {
+          "fr": "Dans un réseau profond, les gradients deviennent très petits en remontant, et les premières couches apprennent très lentement",
+          "en": "In a deep network, gradients become very small when propagated back, and early layers learn very slowly"
+        },
+        {
+          "fr": "Le réseau n'a aucun poids",
+          "en": "The network has no weights"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Les activations saturantes (sigmoïde, tanh) y contribuent ; ReLU, les connexions résiduelles et la normalisation par lots aident à le réduire.",
+        "en": "Saturating activations (sigmoid, tanh) contribute; ReLU, residual connections and batch normalization help reduce it."
+      }
+    },
+    {
+      "code": "DLN-010",
+      "difficulty": "medium",
+      "tags": [
+        "dropout",
+        "regularization"
+      ],
+      "text": {
+        "fr": "Quel est l'effet du dropout pendant l'entraînement ?",
+        "en": "What is the effect of dropout during training?"
+      },
+      "options": [
+        {
+          "fr": "Doubler la taille du réseau",
+          "en": "Doubling the network's size"
+        },
+        {
+          "fr": "Augmenter le taux d'apprentissage",
+          "en": "Increasing the learning rate"
+        },
+        {
+          "fr": "Supprimer définitivement des données",
+          "en": "Permanently deleting data"
+        },
+        {
+          "fr": "Désactiver aléatoirement des neurones pour limiter le surapprentissage",
+          "en": "Randomly deactivating neurons to limit overfitting"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "À l'inférence, tous les neurones sont utilisés ; le dropout agit comme un ensemble implicite de sous-réseaux.",
+        "en": "At inference all neurons are used; dropout acts as an implicit ensemble of sub-networks."
+      }
+    },
+    {
+      "code": "DLN-011",
+      "difficulty": "hard",
+      "tags": [
+        "parameters",
+        "dense"
+      ],
+      "text": {
+        "fr": "Une couche dense reçoit 100 entrées et possède 50 neurones, chacun avec un biais. Combien de paramètres entraînables comporte-t-elle ?",
+        "en": "A dense layer receives 100 inputs and has 50 neurons, each with a bias. How many trainable parameters does it have?"
+      },
+      "options": [
+        {
+          "fr": "5050",
+          "en": "5050"
+        },
+        {
+          "fr": "5000",
+          "en": "5000"
+        },
+        {
+          "fr": "150",
+          "en": "150"
+        },
+        {
+          "fr": "100",
+          "en": "100"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "100 × 50 poids = 5000, plus 50 biais = 5050.",
+        "en": "100 × 50 weights = 5000, plus 50 biases = 5050."
+      }
+    },
+    {
+      "code": "DLN-012",
+      "difficulty": "medium",
+      "tags": [
+        "batch-norm"
+      ],
+      "text": {
+        "fr": "À quoi sert la normalisation par lots (batch normalization) ?",
+        "en": "What is batch normalization used for?"
+      },
+      "options": [
+        {
+          "fr": "Chiffrer les lots de données",
+          "en": "Encrypting data batches"
+        },
+        {
+          "fr": "Normaliser les entrées d'une couche sur chaque mini-lot pour stabiliser et accélérer l'entraînement",
+          "en": "Normalizing a layer's inputs on each mini-batch to stabilize and speed up training"
+        },
+        {
+          "fr": "Supprimer les lots invalides du disque",
+          "en": "Deleting invalid batches from the disk"
+        },
+        {
+          "fr": "Réduire le nombre de classes",
+          "en": "Reducing the number of classes"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Elle réduit la sensibilité à l'initialisation et permet souvent des taux d'apprentissage plus élevés.",
+        "en": "It reduces sensitivity to initialization and often allows higher learning rates."
+      }
+    },
+    {
+      "code": "DLN-013",
+      "difficulty": "medium",
+      "tags": [
+        "transformer",
+        "attention"
+      ],
+      "text": {
+        "fr": "Quelle innovation caractérise l'architecture Transformer ?",
+        "en": "Which innovation characterizes the Transformer architecture?"
+      },
+      "options": [
+        {
+          "fr": "Le stockage des poids en base SQL",
+          "en": "Storing weights in a SQL database"
+        },
+        {
+          "fr": "L'utilisation exclusive de filtres de convolution",
+          "en": "The exclusive use of convolution filters"
+        },
+        {
+          "fr": "Le mécanisme d'auto-attention, sans récurrence, permettant un traitement parallèle des séquences",
+          "en": "The self-attention mechanism, without recurrence, enabling parallel sequence processing"
+        },
+        {
+          "fr": "L'absence totale de couches",
+          "en": "The complete absence of layers"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Introduit en 2017 (« Attention Is All You Need »), il est à la base de BERT et des grands modèles de langage.",
+        "en": "Introduced in 2017 (\"Attention Is All You Need\"), it underlies BERT and large language models."
+      }
+    },
+    {
+      "code": "DLN-014",
+      "difficulty": "hard",
+      "tags": [
+        "cnn",
+        "output-size"
+      ],
+      "text": {
+        "fr": "Une image 32×32 est convoluée par un filtre 5×5 avec un pas (stride) de 1 et sans remplissage (padding). Quelle est la taille de la sortie ?",
+        "en": "A 32×32 image is convolved with a 5×5 filter with stride 1 and no padding. What is the output size?"
+      },
+      "options": [
+        {
+          "fr": "27×27",
+          "en": "27×27"
+        },
+        {
+          "fr": "32×32",
+          "en": "32×32"
+        },
+        {
+          "fr": "29×29",
+          "en": "29×29"
+        },
+        {
+          "fr": "28×28",
+          "en": "28×28"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Taille = (32 − 5)/1 + 1 = 28.",
+        "en": "Size = (32 − 5)/1 + 1 = 28."
+      }
+    },
+    {
+      "code": "DLN-015",
+      "difficulty": "medium",
+      "tags": [
+        "optimizer",
+        "adam"
+      ],
+      "text": {
+        "fr": "Que fait l'optimiseur Adam ?",
+        "en": "What does the Adam optimizer do?"
+      },
+      "options": [
+        {
+          "fr": "Il adapte le pas d'apprentissage de chaque paramètre à l'aide d'estimations des moments du gradient",
+          "en": "It adapts each parameter's learning step using estimates of the gradient's moments"
+        },
+        {
+          "fr": "Il convertit les images en texte",
+          "en": "It converts images to text"
+        },
+        {
+          "fr": "Il choisit le nombre de classes",
+          "en": "It chooses the number of classes"
+        },
+        {
+          "fr": "Il supprime les poids nuls",
+          "en": "It removes zero weights"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Adam combine momentum et mise à l'échelle adaptative (type RMSProp) et reste l'un des optimiseurs les plus utilisés.",
+        "en": "Adam combines momentum and adaptive scaling (RMSProp-style) and remains one of the most widely used optimizers."
+      }
+    }
+  ]
+}

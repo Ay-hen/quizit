@@ -1,0 +1,350 @@
+{
+  "category": "general",
+  "subcategory": "digital-transformation",
+  "questions": [
+    {
+      "code": "DGT-001",
+      "difficulty": "easy",
+      "tags": [
+        "definition"
+      ],
+      "text": {
+        "fr": "Qu'est-ce que la transformation digitale d'une organisation ?",
+        "en": "What is the digital transformation of an organization?"
+      },
+      "options": [
+        {
+          "fr": "La création d'un site vitrine uniquement",
+          "en": "Creating a showcase website only"
+        },
+        {
+          "fr": "La suppression de tous les employés",
+          "en": "Removing all employees"
+        },
+        {
+          "fr": "L'intégration des technologies numériques dans toutes ses activités, qui change son fonctionnement et la valeur délivrée",
+          "en": "The integration of digital technologies into all its activities, changing how it operates and the value it delivers"
+        },
+        {
+          "fr": "L'achat d'un seul ordinateur",
+          "en": "Buying a single computer"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Elle dépasse l'outillage : elle touche aux processus, à l'organisation et à la culture, avec l'usager ou le client au centre.",
+        "en": "It goes beyond tooling: it touches processes, organization and culture, with the user or customer at the center."
+      }
+    },
+    {
+      "code": "DGT-002",
+      "difficulty": "medium",
+      "tags": [
+        "add",
+        "law-61-16"
+      ],
+      "text": {
+        "fr": "Quelle loi marocaine a créé l'Agence de développement du digital (ADD) ?",
+        "en": "Which Moroccan law created the Digital Development Agency (ADD)?"
+      },
+      "options": [
+        {
+          "fr": "La loi 05-20",
+          "en": "Law 05-20"
+        },
+        {
+          "fr": "La loi 43-20",
+          "en": "Law 43-20"
+        },
+        {
+          "fr": "La loi 09-08",
+          "en": "Law 09-08"
+        },
+        {
+          "fr": "La loi 61-16",
+          "en": "Law 61-16"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "La loi 61-16 (dahir n° 1-17-27 du 30 août 2017) charge l'ADD de mettre en œuvre la stratégie de l'État en matière de développement du digital.",
+        "en": "Law 61-16 (Dahir No. 1-17-27 of 30 August 2017) tasks the ADD with implementing the State's digital development strategy."
+      }
+    },
+    {
+      "code": "DGT-003",
+      "difficulty": "medium",
+      "tags": [
+        "digital-morocco-2030"
+      ],
+      "text": {
+        "fr": "En quelle année la stratégie « Digital Morocco 2030 » a-t-elle été lancée ?",
+        "en": "In which year was the \"Digital Morocco 2030\" strategy launched?"
+      },
+      "options": [
+        {
+          "fr": "2024",
+          "en": "2024"
+        },
+        {
+          "fr": "2016",
+          "en": "2016"
+        },
+        {
+          "fr": "2010",
+          "en": "2010"
+        },
+        {
+          "fr": "2030",
+          "en": "2030"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Lancée en 2024, elle vise notamment la formation des jeunes, la création d'emplois numériques et la digitalisation des services publics.",
+        "en": "Launched in 2024, it notably targets training young people, creating digital jobs and digitalizing public services."
+      }
+    },
+    {
+      "code": "DGT-004",
+      "difficulty": "medium",
+      "tags": [
+        "digital-morocco-2030",
+        "targets"
+      ],
+      "text": {
+        "fr": "Quel objectif d'emplois directs la stratégie Digital Morocco 2030 annonce-t-elle dans le numérique à l'horizon 2030 ?",
+        "en": "What direct jobs target does the Digital Morocco 2030 strategy announce for the digital sector by 2030?"
+      },
+      "options": [
+        {
+          "fr": "24 000 emplois",
+          "en": "24,000 jobs"
+        },
+        {
+          "fr": "240 000 emplois",
+          "en": "240,000 jobs"
+        },
+        {
+          "fr": "2 400 000 emplois",
+          "en": "2,400,000 jobs"
+        },
+        {
+          "fr": "2 400 emplois",
+          "en": "2,400 jobs"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "La stratégie annonce aussi une contribution de 100 milliards de dirhams au PIB à l'horizon 2030.",
+        "en": "The strategy also announces a contribution of 100 billion dirhams to GDP by 2030."
+      }
+    },
+    {
+      "code": "DGT-005",
+      "difficulty": "medium",
+      "tags": [
+        "add",
+        "status"
+      ],
+      "text": {
+        "fr": "Quel est le statut juridique de l'ADD selon la loi 61-16 ?",
+        "en": "What is the ADD's legal status under Law 61-16?"
+      },
+      "options": [
+        {
+          "fr": "Une association sans lien avec l'État",
+          "en": "An association unrelated to the State"
+        },
+        {
+          "fr": "Un parti politique",
+          "en": "A political party"
+        },
+        {
+          "fr": "Un établissement public doté de la personnalité morale et de l'autonomie financière",
+          "en": "A public establishment with legal personality and financial autonomy"
+        },
+        {
+          "fr": "Une société privée cotée en bourse",
+          "en": "A private listed company"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Elle est placée sous la tutelle de l'État et exerce ses missions dans le cadre de la stratégie nationale du digital.",
+        "en": "It operates under State supervision and carries out its missions within the national digital strategy."
+      }
+    },
+    {
+      "code": "DGT-006",
+      "difficulty": "medium",
+      "tags": [
+        "interoperability",
+        "e-government"
+      ],
+      "text": {
+        "fr": "Que signifie l'interopérabilité entre systèmes d'information de l'administration ?",
+        "en": "What does interoperability between public administration information systems mean?"
+      },
+      "options": [
+        {
+          "fr": "L'utilisation d'un seul logiciel partout",
+          "en": "Using a single software everywhere"
+        },
+        {
+          "fr": "La suppression de toutes les bases de données",
+          "en": "Removing all databases"
+        },
+        {
+          "fr": "L'impression systématique des documents",
+          "en": "Systematically printing documents"
+        },
+        {
+          "fr": "La capacité de systèmes différents à échanger et à exploiter des données de façon cohérente",
+          "en": "The ability of different systems to exchange and use data consistently"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Elle évite de redemander à l'usager des pièces que l'administration possède déjà, un principe de la simplification des procédures.",
+        "en": "It avoids asking users again for documents the administration already holds, a principle of procedure simplification."
+      }
+    },
+    {
+      "code": "DGT-007",
+      "difficulty": "medium",
+      "tags": [
+        "e-government"
+      ],
+      "text": {
+        "fr": "Qu'est-ce que l'administration électronique (e-gouvernement) ?",
+        "en": "What is e-government?"
+      },
+      "options": [
+        {
+          "fr": "L'usage des technologies numériques pour fournir des services publics et interagir avec les citoyens et les entreprises",
+          "en": "The use of digital technologies to deliver public services and interact with citizens and businesses"
+        },
+        {
+          "fr": "La fermeture des administrations",
+          "en": "Closing administrations"
+        },
+        {
+          "fr": "Le vote obligatoire par courrier",
+          "en": "Mandatory postal voting"
+        },
+        {
+          "fr": "Un réseau social privé",
+          "en": "A private social network"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Exemples : déclarations fiscales en ligne, portails de démarches, signature électronique, paiement en ligne.",
+        "en": "Examples: online tax filing, procedure portals, electronic signatures, online payment."
+      }
+    },
+    {
+      "code": "DGT-008",
+      "difficulty": "medium",
+      "tags": [
+        "iot"
+      ],
+      "text": {
+        "fr": "Qu'est-ce que l'Internet des objets (IoT) ?",
+        "en": "What is the Internet of Things (IoT)?"
+      },
+      "options": [
+        {
+          "fr": "Un virus",
+          "en": "A virus"
+        },
+        {
+          "fr": "Des objets physiques équipés de capteurs et connectés, qui collectent et échangent des données",
+          "en": "Physical objects equipped with sensors and connected, collecting and exchanging data"
+        },
+        {
+          "fr": "Un type de câble",
+          "en": "A type of cable"
+        },
+        {
+          "fr": "Un langage de requête",
+          "en": "A query language"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Exemples : compteurs intelligents, capteurs agricoles, véhicules connectés ; les enjeux majeurs sont la sécurité et la protection des données.",
+        "en": "Examples: smart meters, agricultural sensors, connected vehicles; major issues are security and data protection."
+      }
+    },
+    {
+      "code": "DGT-009",
+      "difficulty": "medium",
+      "tags": [
+        "blockchain"
+      ],
+      "text": {
+        "fr": "Quelle est la caractéristique de la blockchain ?",
+        "en": "What is the characteristic of a blockchain?"
+      },
+      "options": [
+        {
+          "fr": "Un type de pare-feu",
+          "en": "A type of firewall"
+        },
+        {
+          "fr": "Un registre modifiable librement par un seul administrateur",
+          "en": "A ledger freely editable by a single administrator"
+        },
+        {
+          "fr": "Un registre distribué dont les blocs sont chaînés par des empreintes cryptographiques, ce qui le rend difficile à falsifier",
+          "en": "A distributed ledger whose blocks are chained by cryptographic hashes, making it hard to tamper with"
+        },
+        {
+          "fr": "Un tableur en ligne",
+          "en": "An online spreadsheet"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Chaque bloc contient l'empreinte du précédent : modifier un bloc invaliderait toute la suite de la chaîne.",
+        "en": "Each block contains the previous block's hash: altering one block would invalidate the rest of the chain."
+      }
+    },
+    {
+      "code": "DGT-010",
+      "difficulty": "medium",
+      "tags": [
+        "digital-divide"
+      ],
+      "text": {
+        "fr": "Que désigne la fracture numérique ?",
+        "en": "What does the digital divide refer to?"
+      },
+      "options": [
+        {
+          "fr": "Une fracture d'un écran",
+          "en": "A cracked screen"
+        },
+        {
+          "fr": "Une coupure de l'électricité",
+          "en": "A power cut"
+        },
+        {
+          "fr": "Une panne générale d'Internet",
+          "en": "A general Internet outage"
+        },
+        {
+          "fr": "L'inégalité d'accès et d'usage des technologies numériques selon les territoires, revenus ou compétences",
+          "en": "Unequal access to and use of digital technologies across regions, incomes or skills"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Réduire cette fracture, notamment en zones rurales, est un axe de la stratégie nationale (dispositifs d'accompagnement numérique).",
+        "en": "Reducing this divide, notably in rural areas, is a pillar of the national strategy (digital support schemes)."
+      }
+    }
+  ]
+}

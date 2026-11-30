@@ -1,0 +1,1054 @@
+{
+  "categories": [
+    {
+      "slug": "dev",
+      "icon": "Code2",
+      "name": {
+        "fr": "Développement informatique",
+        "en": "Software development"
+      },
+      "description": {
+        "fr": "Programmation, langages, frameworks, génie logiciel et bonnes pratiques.",
+        "en": "Programming, languages, frameworks, software engineering and best practices."
+      },
+      "subcategories": [
+        {
+          "slug": "programming-fundamentals",
+          "name": {
+            "fr": "Bases de la programmation",
+            "en": "Programming fundamentals"
+          }
+        },
+        {
+          "slug": "oop",
+          "name": {
+            "fr": "Programmation orientée objet (POO)",
+            "en": "Object-Oriented Programming (OOP)"
+          }
+        },
+        {
+          "slug": "java",
+          "name": {
+            "fr": "Java",
+            "en": "Java"
+          }
+        },
+        {
+          "slug": "python",
+          "name": {
+            "fr": "Python",
+            "en": "Python"
+          }
+        },
+        {
+          "slug": "javascript-typescript",
+          "name": {
+            "fr": "JavaScript / TypeScript",
+            "en": "JavaScript / TypeScript"
+          }
+        },
+        {
+          "slug": "c-cpp",
+          "name": {
+            "fr": "C / C++",
+            "en": "C / C++"
+          }
+        },
+        {
+          "slug": "php",
+          "name": {
+            "fr": "PHP",
+            "en": "PHP"
+          }
+        },
+        {
+          "slug": "react",
+          "name": {
+            "fr": "React",
+            "en": "React"
+          }
+        },
+        {
+          "slug": "angular",
+          "name": {
+            "fr": "Angular",
+            "en": "Angular"
+          }
+        },
+        {
+          "slug": "nodejs",
+          "name": {
+            "fr": "Node.js",
+            "en": "Node.js"
+          }
+        },
+        {
+          "slug": "spring-boot",
+          "name": {
+            "fr": "Spring Boot",
+            "en": "Spring Boot"
+          }
+        },
+        {
+          "slug": "software-engineering",
+          "name": {
+            "fr": "Génie logiciel",
+            "en": "Software engineering"
+          }
+        },
+        {
+          "slug": "design-patterns",
+          "name": {
+            "fr": "Design patterns",
+            "en": "Design patterns"
+          }
+        },
+        {
+          "slug": "clean-code",
+          "name": {
+            "fr": "Clean code",
+            "en": "Clean code"
+          }
+        },
+        {
+          "slug": "git",
+          "name": {
+            "fr": "Git et GitHub",
+            "en": "Git and GitHub"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "ai",
+      "icon": "Brain",
+      "name": {
+        "fr": "Intelligence artificielle",
+        "en": "Artificial intelligence"
+      },
+      "description": {
+        "fr": "Fondamentaux de l'IA, machine learning, deep learning, NLP, vision et IA générative.",
+        "en": "AI fundamentals, machine learning, deep learning, NLP, vision and generative AI."
+      },
+      "subcategories": [
+        {
+          "slug": "ai-fundamentals",
+          "name": {
+            "fr": "Fondamentaux de l'IA",
+            "en": "AI fundamentals"
+          }
+        },
+        {
+          "slug": "machine-learning",
+          "name": {
+            "fr": "Machine Learning",
+            "en": "Machine Learning"
+          }
+        },
+        {
+          "slug": "learning-paradigms",
+          "name": {
+            "fr": "Apprentissage supervisé et non supervisé",
+            "en": "Supervised and unsupervised learning"
+          }
+        },
+        {
+          "slug": "deep-learning",
+          "name": {
+            "fr": "Deep Learning et réseaux de neurones",
+            "en": "Deep Learning and neural networks"
+          }
+        },
+        {
+          "slug": "nlp",
+          "name": {
+            "fr": "Traitement du langage naturel (NLP)",
+            "en": "Natural Language Processing (NLP)"
+          }
+        },
+        {
+          "slug": "computer-vision",
+          "name": {
+            "fr": "Vision par ordinateur",
+            "en": "Computer Vision"
+          }
+        },
+        {
+          "slug": "generative-ai-llm",
+          "name": {
+            "fr": "IA générative et LLM",
+            "en": "Generative AI and LLMs"
+          }
+        },
+        {
+          "slug": "data-preprocessing",
+          "name": {
+            "fr": "Prétraitement des données",
+            "en": "Data preprocessing"
+          }
+        },
+        {
+          "slug": "model-evaluation",
+          "name": {
+            "fr": "Évaluation de modèles",
+            "en": "Model evaluation"
+          }
+        },
+        {
+          "slug": "ml-algorithms",
+          "name": {
+            "fr": "Algorithmes (KNN, SVM, arbres, forêts)",
+            "en": "Algorithms (KNN, SVM, trees, forests)"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "data",
+      "icon": "BarChart3",
+      "name": {
+        "fr": "Data Science & Data Engineering",
+        "en": "Data Science & Data Engineering"
+      },
+      "description": {
+        "fr": "Analyse de données, statistiques, ETL, entrepôts de données, Big Data, Spark et BI.",
+        "en": "Data analysis, statistics, ETL, data warehousing, Big Data, Spark and BI."
+      },
+      "subcategories": [
+        {
+          "slug": "data-analysis",
+          "name": {
+            "fr": "Analyse de données",
+            "en": "Data analysis"
+          }
+        },
+        {
+          "slug": "statistics-probability",
+          "name": {
+            "fr": "Statistiques et probabilités",
+            "en": "Statistics and probability"
+          }
+        },
+        {
+          "slug": "etl",
+          "name": {
+            "fr": "ETL",
+            "en": "ETL"
+          }
+        },
+        {
+          "slug": "data-warehousing",
+          "name": {
+            "fr": "Entrepôts de données",
+            "en": "Data warehousing"
+          }
+        },
+        {
+          "slug": "big-data",
+          "name": {
+            "fr": "Big Data",
+            "en": "Big Data"
+          }
+        },
+        {
+          "slug": "spark",
+          "name": {
+            "fr": "Apache Spark",
+            "en": "Apache Spark"
+          }
+        },
+        {
+          "slug": "data-engineering",
+          "name": {
+            "fr": "Data engineering",
+            "en": "Data engineering"
+          }
+        },
+        {
+          "slug": "business-intelligence",
+          "name": {
+            "fr": "Business Intelligence",
+            "en": "Business Intelligence"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "databases",
+      "icon": "Database",
+      "name": {
+        "fr": "Bases de données",
+        "en": "Databases"
+      },
+      "description": {
+        "fr": "SQL, systèmes relationnels et NoSQL, normalisation, transactions et optimisation.",
+        "en": "SQL, relational and NoSQL systems, normalization, transactions and optimization."
+      },
+      "subcategories": [
+        {
+          "slug": "sql",
+          "name": {
+            "fr": "SQL",
+            "en": "SQL"
+          }
+        },
+        {
+          "slug": "postgresql",
+          "name": {
+            "fr": "PostgreSQL",
+            "en": "PostgreSQL"
+          }
+        },
+        {
+          "slug": "mysql",
+          "name": {
+            "fr": "MySQL",
+            "en": "MySQL"
+          }
+        },
+        {
+          "slug": "mongodb",
+          "name": {
+            "fr": "MongoDB",
+            "en": "MongoDB"
+          }
+        },
+        {
+          "slug": "normalization",
+          "name": {
+            "fr": "Normalisation des bases de données",
+            "en": "Database normalization"
+          }
+        },
+        {
+          "slug": "transactions-acid",
+          "name": {
+            "fr": "Transactions et ACID",
+            "en": "Transactions and ACID"
+          }
+        },
+        {
+          "slug": "optimization",
+          "name": {
+            "fr": "Optimisation des bases de données",
+            "en": "Database optimization"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "networks",
+      "icon": "Network",
+      "name": {
+        "fr": "Réseaux informatiques",
+        "en": "Computer networks"
+      },
+      "description": {
+        "fr": "Modèles OSI et TCP/IP, adressage IP, DNS, DHCP, routage et protocoles courants.",
+        "en": "OSI and TCP/IP models, IP addressing, DNS, DHCP, routing and common protocols."
+      },
+      "subcategories": [
+        {
+          "slug": "fundamentals",
+          "name": {
+            "fr": "Fondamentaux des réseaux",
+            "en": "Networking fundamentals"
+          }
+        },
+        {
+          "slug": "tcp-ip-osi",
+          "name": {
+            "fr": "TCP/IP et modèle OSI",
+            "en": "TCP/IP and OSI model"
+          }
+        },
+        {
+          "slug": "ip-addressing",
+          "name": {
+            "fr": "IPv4 et IPv6",
+            "en": "IPv4 and IPv6"
+          }
+        },
+        {
+          "slug": "dns-dhcp",
+          "name": {
+            "fr": "DNS et DHCP",
+            "en": "DNS and DHCP"
+          }
+        },
+        {
+          "slug": "routing-switching",
+          "name": {
+            "fr": "Routage et commutation",
+            "en": "Routing and switching"
+          }
+        },
+        {
+          "slug": "http-https",
+          "name": {
+            "fr": "HTTP / HTTPS",
+            "en": "HTTP / HTTPS"
+          }
+        },
+        {
+          "slug": "network-protocols",
+          "name": {
+            "fr": "Protocoles réseau courants",
+            "en": "Common network protocols"
+          }
+        },
+        {
+          "slug": "linux-networking",
+          "name": {
+            "fr": "Réseau sous Linux",
+            "en": "Linux networking"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "cybersecurity",
+      "icon": "ShieldCheck",
+      "name": {
+        "fr": "Cybersécurité",
+        "en": "Cybersecurity"
+      },
+      "description": {
+        "fr": "Cryptographie, authentification, pare-feu et sécurité des réseaux et des systèmes.",
+        "en": "Cryptography, authentication, firewalls and network and systems security."
+      },
+      "subcategories": [
+        {
+          "slug": "cybersecurity-fundamentals",
+          "name": {
+            "fr": "Fondamentaux de la cybersécurité",
+            "en": "Cybersecurity fundamentals"
+          }
+        },
+        {
+          "slug": "cryptography",
+          "name": {
+            "fr": "Cryptographie",
+            "en": "Cryptography"
+          }
+        },
+        {
+          "slug": "authn-authz",
+          "name": {
+            "fr": "Authentification et autorisation",
+            "en": "Authentication and authorization"
+          }
+        },
+        {
+          "slug": "firewalls",
+          "name": {
+            "fr": "Pare-feu",
+            "en": "Firewalls"
+          }
+        },
+        {
+          "slug": "network-security",
+          "name": {
+            "fr": "Sécurité des réseaux",
+            "en": "Network security"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "os",
+      "icon": "Terminal",
+      "name": {
+        "fr": "Systèmes d'exploitation",
+        "en": "Operating systems"
+      },
+      "description": {
+        "fr": "Fonctionnement des systèmes d'exploitation et utilisation de Linux.",
+        "en": "How operating systems work and how to use Linux."
+      },
+      "subcategories": [
+        {
+          "slug": "os-fundamentals",
+          "name": {
+            "fr": "Fondamentaux des systèmes d'exploitation",
+            "en": "Operating systems fundamentals"
+          }
+        },
+        {
+          "slug": "linux",
+          "name": {
+            "fr": "Linux",
+            "en": "Linux"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "algorithms",
+      "icon": "Binary",
+      "name": {
+        "fr": "Algorithmique",
+        "en": "Algorithms"
+      },
+      "description": {
+        "fr": "Algorithmique, complexité et structures de données.",
+        "en": "Algorithms, complexity and data structures."
+      },
+      "subcategories": [
+        {
+          "slug": "algorithms-complexity",
+          "name": {
+            "fr": "Algorithmes et complexité",
+            "en": "Algorithms and complexity"
+          }
+        },
+        {
+          "slug": "data-structures",
+          "name": {
+            "fr": "Structures de données",
+            "en": "Data structures"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "math",
+      "icon": "Sigma",
+      "name": {
+        "fr": "Mathématiques",
+        "en": "Mathematics"
+      },
+      "description": {
+        "fr": "Mathématiques, logique, raisonnement et mathématiques discrètes.",
+        "en": "Mathematics, logic, reasoning and discrete mathematics."
+      },
+      "subcategories": [
+        {
+          "slug": "general-math",
+          "name": {
+            "fr": "Mathématiques générales",
+            "en": "General mathematics"
+          }
+        },
+        {
+          "slug": "logic-reasoning",
+          "name": {
+            "fr": "Logique et raisonnement",
+            "en": "Logic and reasoning"
+          }
+        },
+        {
+          "slug": "discrete-math",
+          "name": {
+            "fr": "Mathématiques discrètes",
+            "en": "Discrete mathematics"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "french",
+      "icon": "BookText",
+      "name": {
+        "fr": "Français",
+        "en": "French"
+      },
+      "description": {
+        "fr": "Grammaire, conjugaison, vocabulaire et compréhension en français.",
+        "en": "French grammar, conjugation, vocabulary and comprehension."
+      },
+      "subcategories": [
+        {
+          "slug": "grammar",
+          "name": {
+            "fr": "Grammaire et conjugaison",
+            "en": "Grammar and conjugation"
+          }
+        },
+        {
+          "slug": "vocabulary",
+          "name": {
+            "fr": "Vocabulaire",
+            "en": "Vocabulary"
+          }
+        },
+        {
+          "slug": "comprehension",
+          "name": {
+            "fr": "Compréhension et expression",
+            "en": "Comprehension and expression"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "english",
+      "icon": "Languages",
+      "name": {
+        "fr": "Anglais",
+        "en": "English"
+      },
+      "description": {
+        "fr": "Grammaire, vocabulaire et compréhension en anglais.",
+        "en": "English grammar, vocabulary and comprehension."
+      },
+      "subcategories": [
+        {
+          "slug": "grammar",
+          "name": {
+            "fr": "Grammaire",
+            "en": "Grammar"
+          }
+        },
+        {
+          "slug": "vocabulary",
+          "name": {
+            "fr": "Vocabulaire",
+            "en": "Vocabulary"
+          }
+        },
+        {
+          "slug": "comprehension",
+          "name": {
+            "fr": "Compréhension",
+            "en": "Comprehension"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "general",
+      "icon": "Globe",
+      "name": {
+        "fr": "Culture générale",
+        "en": "General knowledge"
+      },
+      "description": {
+        "fr": "Culture informatique, transformation digitale, institutions marocaines et culture générale.",
+        "en": "IT knowledge, digital transformation, Moroccan institutions and general knowledge."
+      },
+      "subcategories": [
+        {
+          "slug": "general-it",
+          "name": {
+            "fr": "Culture informatique générale",
+            "en": "General IT knowledge"
+          }
+        },
+        {
+          "slug": "digital-transformation",
+          "name": {
+            "fr": "Transformation digitale",
+            "en": "Digital transformation"
+          }
+        },
+        {
+          "slug": "moroccan-institutions",
+          "name": {
+            "fr": "Administration publique et institutions marocaines",
+            "en": "Moroccan public administration and institutions"
+          }
+        },
+        {
+          "slug": "general-knowledge",
+          "name": {
+            "fr": "Culture générale",
+            "en": "General knowledge"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "law-governance",
+      "icon": "Scale",
+      "name": {
+        "fr": "Droit du numérique & gouvernance SI",
+        "en": "Digital law & IS governance"
+      },
+      "description": {
+        "fr": "Textes juridiques marocains applicables à l'informatique (09-08, 07-03, 05-20, 43-20...) et gouvernance des systèmes d'information (ISO, ITIL, COBIT).",
+        "en": "Moroccan legal texts applicable to IT (09-08, 07-03, 05-20, 43-20...) and information systems governance (ISO, ITIL, COBIT)."
+      },
+      "subcategories": [
+        {
+          "slug": "moroccan-it-law",
+          "name": {
+            "fr": "Droit informatique marocain",
+            "en": "Moroccan IT law"
+          }
+        },
+        {
+          "slug": "is-governance",
+          "name": {
+            "fr": "Gouvernance SI et normes (ISO, ITIL, COBIT)",
+            "en": "IS governance and standards (ISO, ITIL, COBIT)"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "web",
+      "icon": "Globe",
+      "name": {
+        "fr": "Web & API",
+        "en": "Web & APIs"
+      },
+      "description": {
+        "fr": "HTML, CSS, services web et API REST.",
+        "en": "HTML, CSS, web services and REST APIs."
+      },
+      "subcategories": [
+        {
+          "slug": "html-css",
+          "name": {
+            "fr": "HTML et CSS",
+            "en": "HTML and CSS"
+          }
+        },
+        {
+          "slug": "rest-apis",
+          "name": {
+            "fr": "API REST",
+            "en": "REST APIs"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "cloud-devops",
+      "icon": "Cloud",
+      "name": {
+        "fr": "Cloud & DevOps",
+        "en": "Cloud & DevOps"
+      },
+      "description": {
+        "fr": "Cloud computing, conteneurs, Docker, Kubernetes et infrastructure as code.",
+        "en": "Cloud computing, containers, Docker, Kubernetes and infrastructure as code."
+      },
+      "subcategories": [
+        {
+          "slug": "cloud-computing",
+          "name": {
+            "fr": "Cloud computing",
+            "en": "Cloud computing"
+          }
+        },
+        {
+          "slug": "docker-devops",
+          "name": {
+            "fr": "Docker et DevOps",
+            "en": "Docker and DevOps"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "modeling",
+      "icon": "Workflow",
+      "name": {
+        "fr": "Modélisation (UML & Merise)",
+        "en": "Modeling (UML & Merise)"
+      },
+      "description": {
+        "fr": "Modélisation orientée objet avec UML et modélisation des données et traitements avec Merise.",
+        "en": "Object-oriented modeling with UML and data and process modeling with Merise."
+      },
+      "subcategories": [
+        {
+          "slug": "uml",
+          "name": {
+            "fr": "UML",
+            "en": "UML"
+          }
+        },
+        {
+          "slug": "merise",
+          "name": {
+            "fr": "Merise",
+            "en": "Merise"
+          }
+        }
+      ]
+    }
+  ],
+  "exams": [
+    {
+      "slug": "ai-fundamentals",
+      "category": "ai",
+      "subcategories": [
+        "ai/ai-fundamentals"
+      ],
+      "questionCount": 25,
+      "title": {
+        "fr": "IA — Fondamentaux",
+        "en": "AI — Fundamentals"
+      }
+    },
+    {
+      "slug": "ai-machine-learning",
+      "category": "ai",
+      "subcategories": [
+        "ai/machine-learning",
+        "ai/ml-algorithms"
+      ],
+      "questionCount": 50,
+      "title": {
+        "fr": "IA — Machine Learning",
+        "en": "AI — Machine Learning"
+      }
+    },
+    {
+      "slug": "ai-deep-learning",
+      "category": "ai",
+      "subcategories": [
+        "ai/deep-learning"
+      ],
+      "questionCount": 25,
+      "title": {
+        "fr": "IA — Deep Learning",
+        "en": "AI — Deep Learning"
+      }
+    },
+    {
+      "slug": "ai-nlp",
+      "category": "ai",
+      "subcategories": [
+        "ai/nlp"
+      ],
+      "questionCount": 25,
+      "title": {
+        "fr": "IA — NLP",
+        "en": "AI — NLP"
+      }
+    },
+    {
+      "slug": "ai-advanced",
+      "category": "ai",
+      "subcategories": [
+        "ai/deep-learning",
+        "ai/nlp",
+        "ai/computer-vision",
+        "ai/generative-ai-llm"
+      ],
+      "questionCount": 50,
+      "title": {
+        "fr": "IA — Concepts avancés",
+        "en": "AI — Advanced concepts"
+      }
+    },
+    {
+      "slug": "net-fundamentals",
+      "category": "networks",
+      "subcategories": [
+        "networks/fundamentals"
+      ],
+      "questionCount": 25,
+      "title": {
+        "fr": "Réseaux — Fondamentaux",
+        "en": "Networking — Fundamentals"
+      }
+    },
+    {
+      "slug": "net-tcpip-osi",
+      "category": "networks",
+      "subcategories": [
+        "networks/tcp-ip-osi"
+      ],
+      "questionCount": 25,
+      "title": {
+        "fr": "Réseaux — TCP/IP et OSI",
+        "en": "Networking — TCP/IP and OSI"
+      }
+    },
+    {
+      "slug": "net-routing-switching",
+      "category": "networks",
+      "subcategories": [
+        "networks/routing-switching"
+      ],
+      "questionCount": 25,
+      "title": {
+        "fr": "Réseaux — Routage et commutation",
+        "en": "Networking — Routing and switching"
+      }
+    },
+    {
+      "slug": "net-security",
+      "category": "networks",
+      "subcategories": [
+        "cybersecurity/network-security"
+      ],
+      "questionCount": 25,
+      "title": {
+        "fr": "Réseaux — Sécurité",
+        "en": "Networking — Security"
+      }
+    },
+    {
+      "slug": "dev-algorithms",
+      "category": "dev",
+      "subcategories": [
+        "algorithms/algorithms-complexity",
+        "algorithms/data-structures"
+      ],
+      "questionCount": 25,
+      "title": {
+        "fr": "Développement — Algorithmes",
+        "en": "Development — Algorithms"
+      }
+    },
+    {
+      "slug": "dev-java",
+      "category": "dev",
+      "subcategories": [
+        "dev/java"
+      ],
+      "questionCount": 25,
+      "title": {
+        "fr": "Développement — Java",
+        "en": "Development — Java"
+      }
+    },
+    {
+      "slug": "dev-python",
+      "category": "dev",
+      "subcategories": [
+        "dev/python"
+      ],
+      "questionCount": 25,
+      "title": {
+        "fr": "Développement — Python",
+        "en": "Development — Python"
+      }
+    },
+    {
+      "slug": "dev-oop",
+      "category": "dev",
+      "subcategories": [
+        "dev/oop"
+      ],
+      "questionCount": 25,
+      "title": {
+        "fr": "Développement — POO",
+        "en": "Development — OOP"
+      }
+    },
+    {
+      "slug": "dev-software-engineering",
+      "category": "dev",
+      "subcategories": [
+        "dev/software-engineering",
+        "dev/design-patterns",
+        "dev/clean-code",
+        "dev/git"
+      ],
+      "questionCount": 25,
+      "title": {
+        "fr": "Développement — Génie logiciel",
+        "en": "Development — Software engineering"
+      }
+    },
+    {
+      "slug": "dev-web",
+      "category": "dev",
+      "subcategories": [
+        "dev/javascript-typescript",
+        "dev/react",
+        "dev/angular",
+        "dev/nodejs",
+        "dev/php"
+      ],
+      "questionCount": 50,
+      "title": {
+        "fr": "Développement — Web",
+        "en": "Development — Web"
+      }
+    }
+  ],
+  "achievements": [
+    {
+      "code": "first-exam",
+      "icon": "Trophy",
+      "metric": "EXAMS_COMPLETED",
+      "threshold": 1,
+      "name": {
+        "fr": "Premier examen",
+        "en": "First exam"
+      },
+      "description": {
+        "fr": "Terminez votre premier examen.",
+        "en": "Complete your first exam."
+      }
+    },
+    {
+      "code": "answered-100",
+      "icon": "Target",
+      "metric": "QUESTIONS_ANSWERED",
+      "threshold": 100,
+      "name": {
+        "fr": "100 questions",
+        "en": "100 questions"
+      },
+      "description": {
+        "fr": "Répondez à 100 questions.",
+        "en": "Answer 100 questions."
+      }
+    },
+    {
+      "code": "answered-500",
+      "icon": "Target",
+      "metric": "QUESTIONS_ANSWERED",
+      "threshold": 500,
+      "name": {
+        "fr": "500 questions",
+        "en": "500 questions"
+      },
+      "description": {
+        "fr": "Répondez à 500 questions.",
+        "en": "Answer 500 questions."
+      }
+    },
+    {
+      "code": "answered-1000",
+      "icon": "Award",
+      "metric": "QUESTIONS_ANSWERED",
+      "threshold": 1000,
+      "name": {
+        "fr": "1000 questions",
+        "en": "1000 questions"
+      },
+      "description": {
+        "fr": "Répondez à 1000 questions.",
+        "en": "Answer 1000 questions."
+      }
+    },
+    {
+      "code": "correct-streak-10",
+      "icon": "Zap",
+      "metric": "CORRECT_STREAK",
+      "threshold": 10,
+      "name": {
+        "fr": "Série de 10",
+        "en": "Streak of 10"
+      },
+      "description": {
+        "fr": "Donnez 10 bonnes réponses d'affilée.",
+        "en": "Give 10 correct answers in a row."
+      }
+    },
+    {
+      "code": "study-streak-7",
+      "icon": "Flame",
+      "metric": "STUDY_STREAK_DAYS",
+      "threshold": 7,
+      "name": {
+        "fr": "7 jours de suite",
+        "en": "7-day streak"
+      },
+      "description": {
+        "fr": "Étudiez 7 jours consécutifs.",
+        "en": "Study 7 days in a row."
+      }
+    }
+  ]
+}

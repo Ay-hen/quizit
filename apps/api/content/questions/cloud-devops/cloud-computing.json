@@ -1,0 +1,284 @@
+{
+  "category": "cloud-devops",
+  "subcategory": "cloud-computing",
+  "questions": [
+    {
+      "code": "CLD-001",
+      "difficulty": "easy",
+      "tags": [
+        "iaas",
+        "models"
+      ],
+      "text": {
+        "fr": "Un service comme Amazon EC2 (machines virtuelles à la demande) relève de quel modèle ?",
+        "en": "A service such as Amazon EC2 (on-demand virtual machines) belongs to which model?"
+      },
+      "options": [
+        {
+          "fr": "SaaS",
+          "en": "SaaS"
+        },
+        {
+          "fr": "IaaS",
+          "en": "IaaS"
+        },
+        {
+          "fr": "DaaS uniquement",
+          "en": "DaaS only"
+        },
+        {
+          "fr": "PaaS",
+          "en": "PaaS"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "IaaS fournit l'infrastructure (calcul, stockage, réseau) ; l'utilisateur gère l'OS et les applications.",
+        "en": "IaaS provides infrastructure (compute, storage, network); the user manages the OS and applications."
+      }
+    },
+    {
+      "code": "CLD-002",
+      "difficulty": "medium",
+      "tags": [
+        "elasticity"
+      ],
+      "text": {
+        "fr": "Qu'est-ce que l'élasticité dans le cloud ?",
+        "en": "What is elasticity in the cloud?"
+      },
+      "options": [
+        {
+          "fr": "La résistance physique des serveurs",
+          "en": "The physical resistance of servers"
+        },
+        {
+          "fr": "La possibilité de ne jamais payer",
+          "en": "The ability to never pay"
+        },
+        {
+          "fr": "La capacité d'augmenter ou de réduire automatiquement les ressources selon la demande",
+          "en": "The ability to automatically increase or decrease resources according to demand"
+        },
+        {
+          "fr": "L'impossibilité de changer la capacité",
+          "en": "The inability to change capacity"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "L'élasticité permet de s'adapter aux pics de charge et de ne payer que ce qui est consommé.",
+        "en": "Elasticity allows adapting to load peaks and paying only for what is consumed."
+      }
+    },
+    {
+      "code": "CLD-003",
+      "difficulty": "medium",
+      "tags": [
+        "deployment-models"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'un cloud hybride ?",
+        "en": "What is a hybrid cloud?"
+      },
+      "options": [
+        {
+          "fr": "Un cloud sans serveur physique",
+          "en": "A cloud with no physical server"
+        },
+        {
+          "fr": "Un cloud réservé à un pays",
+          "en": "A cloud reserved for one country"
+        },
+        {
+          "fr": "Un cloud uniquement gratuit",
+          "en": "A cloud that is only free"
+        },
+        {
+          "fr": "La combinaison d'une infrastructure privée ou sur site et d'un cloud public, reliées entre elles",
+          "en": "A combination of private or on-premises infrastructure and a public cloud, connected together"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Il permet par exemple de garder les données sensibles en interne tout en utilisant le public pour les pics de charge.",
+        "en": "For example, it keeps sensitive data in-house while using the public cloud for load peaks."
+      }
+    },
+    {
+      "code": "CLD-004",
+      "difficulty": "medium",
+      "tags": [
+        "regions",
+        "availability-zones"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'une zone de disponibilité (availability zone) chez un fournisseur cloud ?",
+        "en": "What is an availability zone at a cloud provider?"
+      },
+      "options": [
+        {
+          "fr": "Un ou plusieurs centres de données isolés au sein d'une région, conçus pour limiter l'impact d'une panne",
+          "en": "One or more isolated data centers within a region, designed to limit a failure's impact"
+        },
+        {
+          "fr": "Un langage de configuration",
+          "en": "A configuration language"
+        },
+        {
+          "fr": "Un pays entier",
+          "en": "An entire country"
+        },
+        {
+          "fr": "Un type de câble",
+          "en": "A type of cable"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Répartir une application sur plusieurs zones améliore sa disponibilité.",
+        "en": "Spreading an application across several zones improves its availability."
+      }
+    },
+    {
+      "code": "CLD-005",
+      "difficulty": "medium",
+      "tags": [
+        "security",
+        "shared-responsibility"
+      ],
+      "text": {
+        "fr": "Que dit le modèle de responsabilité partagée du cloud ?",
+        "en": "What does the cloud shared responsibility model state?"
+      },
+      "options": [
+        {
+          "fr": "Le fournisseur est responsable de tout dans tous les cas",
+          "en": "The provider is responsible for everything in all cases"
+        },
+        {
+          "fr": "Le fournisseur sécurise l'infrastructure du cloud, le client reste responsable de ses données, accès et configurations",
+          "en": "The provider secures the cloud infrastructure, the customer remains responsible for its data, access and configurations"
+        },
+        {
+          "fr": "Seul le gouvernement est responsable",
+          "en": "Only the government is responsible"
+        },
+        {
+          "fr": "Le client n'a aucune responsabilité",
+          "en": "The customer has no responsibility"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "La répartition exacte dépend du modèle : en IaaS le client gère davantage qu'en SaaS.",
+        "en": "The exact split depends on the model: in IaaS the customer manages more than in SaaS."
+      }
+    },
+    {
+      "code": "CLD-006",
+      "difficulty": "medium",
+      "tags": [
+        "storage",
+        "object-storage"
+      ],
+      "text": {
+        "fr": "Pour quel type de données le stockage objet (de type S3) est-il adapté ?",
+        "en": "For which type of data is object storage (S3-style) suited?"
+      },
+      "options": [
+        {
+          "fr": "Uniquement le code compilé en mémoire",
+          "en": "Only compiled code in memory"
+        },
+        {
+          "fr": "Uniquement les tables relationnelles transactionnelles",
+          "en": "Only transactional relational tables"
+        },
+        {
+          "fr": "Les données non structurées volumineuses (fichiers, images, sauvegardes), accessibles via une API HTTP",
+          "en": "Large unstructured data (files, images, backups), accessed via an HTTP API"
+        },
+        {
+          "fr": "Aucune donnée",
+          "en": "No data"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Chaque objet comprend les données, des métadonnées et un identifiant ; le stockage bloc convient mieux aux disques de machines virtuelles.",
+        "en": "Each object includes data, metadata and an identifier; block storage better suits virtual machine disks."
+      }
+    },
+    {
+      "code": "CLD-007",
+      "difficulty": "hard",
+      "tags": [
+        "serverless",
+        "faas"
+      ],
+      "text": {
+        "fr": "Quelle est la caractéristique d'une architecture serverless (FaaS) ?",
+        "en": "What is the characteristic of a serverless (FaaS) architecture?"
+      },
+      "options": [
+        {
+          "fr": "Il n'y a physiquement aucun serveur dans le monde",
+          "en": "There is physically no server in the world"
+        },
+        {
+          "fr": "Le client doit gérer le système d'exploitation",
+          "en": "The customer must manage the operating system"
+        },
+        {
+          "fr": "Les fonctions s'exécutent en permanence, même sans appel",
+          "en": "Functions run permanently, even without calls"
+        },
+        {
+          "fr": "Le code s'exécute en réponse à des événements, le fournisseur gère les serveurs et la facturation se fait à l'exécution",
+          "en": "Code runs in response to events, the provider manages servers and billing is per execution"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "« Serverless » signifie que l'on n'administre pas les serveurs ; AWS Lambda ou Azure Functions en sont des exemples. Le démarrage à froid est une limite connue.",
+        "en": "\"Serverless\" means servers are not administered by the user; AWS Lambda and Azure Functions are examples. Cold start is a known limitation."
+      }
+    },
+    {
+      "code": "CLD-008",
+      "difficulty": "hard",
+      "tags": [
+        "scaling",
+        "horizontal"
+      ],
+      "text": {
+        "fr": "Quelle différence existe entre la montée en charge verticale et horizontale ?",
+        "en": "What is the difference between vertical and horizontal scaling?"
+      },
+      "options": [
+        {
+          "fr": "Verticale : augmenter les ressources d'une machine ; horizontale : ajouter des instances supplémentaires",
+          "en": "Vertical: increasing a single machine's resources; horizontal: adding more instances"
+        },
+        {
+          "fr": "Les deux notions sont identiques",
+          "en": "The two notions are identical"
+        },
+        {
+          "fr": "Verticale concerne les écrans, horizontale les claviers",
+          "en": "Vertical concerns screens, horizontal keyboards"
+        },
+        {
+          "fr": "Verticale : ajouter des machines ; horizontale : agrandir une seule machine",
+          "en": "Vertical: adding machines; horizontal: enlarging a single machine"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "La montée horizontale favorise la tolérance aux pannes et l'élasticité, mais exige une application conçue sans état local.",
+        "en": "Horizontal scaling favors fault tolerance and elasticity, but requires an application designed without local state."
+      }
+    }
+  ]
+}

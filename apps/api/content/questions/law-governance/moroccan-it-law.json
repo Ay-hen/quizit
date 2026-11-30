@@ -1,0 +1,1412 @@
+{
+  "category": "law-governance",
+  "subcategory": "moroccan-it-law",
+  "questions": [
+    {
+      "code": "LAW-001",
+      "difficulty": "easy",
+      "tags": [
+        "09-08",
+        "data-protection"
+      ],
+      "text": {
+        "fr": "Que régit la loi marocaine n° 09-08 ?",
+        "en": "What does Moroccan Law No. 09-08 govern?"
+      },
+      "options": [
+        {
+          "fr": "Les infractions relatives aux systèmes de traitement automatisé des données",
+          "en": "Offences relating to automated data processing systems"
+        },
+        {
+          "fr": "La cybersécurité des infrastructures d'importance vitale",
+          "en": "The cybersecurity of critical infrastructures"
+        },
+        {
+          "fr": "La protection des personnes physiques à l'égard du traitement des données à caractère personnel",
+          "en": "The protection of individuals with regard to the processing of personal data"
+        },
+        {
+          "fr": "Les services de confiance pour les transactions électroniques",
+          "en": "Trust services for electronic transactions"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "La loi 09-08 (dahir n° 1-09-15 du 18 février 2009) est le texte marocain de protection des données personnelles. Les trois autres thèmes relèvent respectivement des lois 05-20, 43-20 et 07-03.",
+        "en": "Law 09-08 (Dahir No. 1-09-15 of 18 February 2009) is Morocco's personal data protection statute. The other three topics fall under Laws 05-20, 43-20 and 07-03 respectively."
+      }
+    },
+    {
+      "code": "LAW-002",
+      "difficulty": "easy",
+      "tags": [
+        "09-08",
+        "cndp"
+      ],
+      "text": {
+        "fr": "Quel organisme veille à l'application de la loi 09-08 ?",
+        "en": "Which body oversees the application of Law 09-08?"
+      },
+      "options": [
+        {
+          "fr": "L'ANRT",
+          "en": "The ANRT"
+        },
+        {
+          "fr": "La DGSSI",
+          "en": "The DGSSI"
+        },
+        {
+          "fr": "La CNSS",
+          "en": "The CNSS"
+        },
+        {
+          "fr": "La CNDP",
+          "en": "The CNDP"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "La Commission nationale de contrôle de la protection des données à caractère personnel (CNDP) reçoit les déclarations, délivre les autorisations et contrôle les traitements. La DGSSI relève de la défense nationale et l'ANRT régule les télécommunications.",
+        "en": "The National Commission for the Control of Personal Data Protection (CNDP) receives declarations, grants authorizations and audits processing. The DGSSI is under national defense and the ANRT regulates telecommunications."
+      }
+    },
+    {
+      "code": "LAW-003",
+      "difficulty": "easy",
+      "tags": [
+        "09-08",
+        "dates"
+      ],
+      "text": {
+        "fr": "En quelle année la loi 09-08 a-t-elle été promulguée ?",
+        "en": "In which year was Law 09-08 promulgated?"
+      },
+      "options": [
+        {
+          "fr": "2009",
+          "en": "2009"
+        },
+        {
+          "fr": "2003",
+          "en": "2003"
+        },
+        {
+          "fr": "2020",
+          "en": "2020"
+        },
+        {
+          "fr": "2007",
+          "en": "2007"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Elle a été promulguée par le dahir n° 1-09-15 du 18 février 2009 et publiée au Bulletin officiel le 5 mars 2009.",
+        "en": "It was promulgated by Dahir No. 1-09-15 of 18 February 2009 and published in the Official Gazette on 5 March 2009."
+      }
+    },
+    {
+      "code": "LAW-004",
+      "difficulty": "medium",
+      "tags": [
+        "09-08",
+        "authorization",
+        "sensitive-data"
+      ],
+      "text": {
+        "fr": "Selon la loi 09-08, quel traitement nécessite une autorisation préalable de la CNDP plutôt qu'une simple déclaration ?",
+        "en": "Under Law 09-08, which processing requires prior authorization from the CNDP rather than a simple declaration?"
+      },
+      "options": [
+        {
+          "fr": "L'envoi d'un e-mail professionnel",
+          "en": "Sending a business email"
+        },
+        {
+          "fr": "Le traitement de données sensibles (santé, opinions, origine, etc.)",
+          "en": "Processing of sensitive data (health, opinions, origin, etc.)"
+        },
+        {
+          "fr": "La gestion d'une liste de clients ordinaire",
+          "en": "Managing an ordinary customer list"
+        },
+        {
+          "fr": "La tenue d'un annuaire interne du personnel",
+          "en": "Keeping an internal staff directory"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "La loi soumet à déclaration les traitements courants, mais exige une autorisation pour les données sensibles, les numéros de CIN, l'interconnexion de fichiers à finalités différentes et certains transferts vers l'étranger.",
+        "en": "The law subjects ordinary processing to declaration, but requires authorization for sensitive data, national ID numbers, interconnection of files with different purposes and certain transfers abroad."
+      }
+    },
+    {
+      "code": "LAW-005",
+      "difficulty": "medium",
+      "tags": [
+        "09-08",
+        "transfer"
+      ],
+      "text": {
+        "fr": "À quelle condition principale des données personnelles peuvent-elles être transférées à l'étranger selon la loi 09-08 ?",
+        "en": "What is the main condition under Law 09-08 for transferring personal data abroad?"
+      },
+      "options": [
+        {
+          "fr": "Le transfert est interdit dans tous les cas",
+          "en": "Transfers are prohibited in all cases"
+        },
+        {
+          "fr": "Aucune condition, le transfert est libre",
+          "en": "None, transfers are free"
+        },
+        {
+          "fr": "Le pays destinataire doit assurer un niveau de protection suffisant, sinon l'autorisation de la CNDP est requise",
+          "en": "The recipient country must ensure an adequate level of protection, otherwise CNDP authorization is required"
+        },
+        {
+          "fr": "Il suffit d'informer le destinataire par e-mail",
+          "en": "It is enough to inform the recipient by email"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Les transferts sont encadrés (articles 43 et 44) : niveau de protection adéquat du pays tiers, et à défaut, autorisation préalable de la CNDP avec garanties appropriées.",
+        "en": "Transfers are regulated (Articles 43 and 44): adequate protection level in the third country, and failing that, prior CNDP authorization with appropriate safeguards."
+      }
+    },
+    {
+      "code": "LAW-006",
+      "difficulty": "medium",
+      "tags": [
+        "09-08",
+        "rights"
+      ],
+      "text": {
+        "fr": "Quels droits la loi 09-08 reconnaît-elle à la personne dont les données sont traitées ?",
+        "en": "Which rights does Law 09-08 grant to the person whose data is processed?"
+      },
+      "options": [
+        {
+          "fr": "Aucun, seul le responsable du traitement décide",
+          "en": "None, only the controller decides"
+        },
+        {
+          "fr": "Uniquement le droit de rectification",
+          "en": "Only the right of rectification"
+        },
+        {
+          "fr": "Uniquement le droit d'accès",
+          "en": "Only the right of access"
+        },
+        {
+          "fr": "Information, accès, rectification et opposition",
+          "en": "Information, access, rectification and objection"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "La personne concernée doit être informée de la collecte (art. 5) et dispose des droits d'accès, de rectification et d'opposition pour motifs légitimes.",
+        "en": "The data subject must be informed of the collection (Art. 5) and has the rights of access, rectification and objection on legitimate grounds."
+      }
+    },
+    {
+      "code": "LAW-007",
+      "difficulty": "hard",
+      "tags": [
+        "09-08",
+        "principles"
+      ],
+      "text": {
+        "fr": "Parmi ces énoncés, lequel correspond à un principe de qualité des données de la loi 09-08 ?",
+        "en": "Which of these statements matches a data quality principle of Law 09-08?"
+      },
+      "options": [
+        {
+          "fr": "Les données doivent être collectées pour des finalités déterminées et légitimes, et être adéquates, pertinentes et non excessives",
+          "en": "Data must be collected for specified and legitimate purposes, and be adequate, relevant and not excessive"
+        },
+        {
+          "fr": "Les données peuvent être conservées indéfiniment",
+          "en": "Data may be kept indefinitely"
+        },
+        {
+          "fr": "Les données peuvent servir à toute autre finalité sans limite",
+          "en": "Data may be used for any other purpose without limit"
+        },
+        {
+          "fr": "Il faut collecter le maximum de données au cas où",
+          "en": "Collect as much data as possible just in case"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Finalité, proportionnalité, exactitude et durée de conservation limitée sont les principes de base : on ne collecte que ce qui est nécessaire à la finalité annoncée.",
+        "en": "Purpose, proportionality, accuracy and limited retention are the core principles: only what is necessary for the stated purpose is collected."
+      }
+    },
+    {
+      "code": "LAW-008",
+      "difficulty": "medium",
+      "tags": [
+        "09-08",
+        "convention-108"
+      ],
+      "text": {
+        "fr": "Quelle convention du Conseil de l'Europe sur le traitement automatisé des données personnelles le Maroc a-t-il ratifiée en 2019 ?",
+        "en": "Which Council of Europe convention on automated processing of personal data did Morocco ratify in 2019?"
+      },
+      "options": [
+        {
+          "fr": "La Convention de Vienne",
+          "en": "The Vienna Convention"
+        },
+        {
+          "fr": "La Convention 108",
+          "en": "Convention 108"
+        },
+        {
+          "fr": "La Convention de Genève",
+          "en": "The Geneva Convention"
+        },
+        {
+          "fr": "La Convention de Montréal",
+          "en": "The Montreal Convention"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Le Maroc a adhéré à la Convention 108 le 28 mai 2019, ce qui renforce la cohérence de sa loi 09-08 avec les standards européens.",
+        "en": "Morocco acceded to Convention 108 on 28 May 2019, strengthening Law 09-08's alignment with European standards."
+      }
+    },
+    {
+      "code": "LAW-009",
+      "difficulty": "easy",
+      "tags": [
+        "07-03",
+        "cybercrime"
+      ],
+      "text": {
+        "fr": "Que complète la loi marocaine 07-03 ?",
+        "en": "What does Moroccan Law 07-03 supplement?"
+      },
+      "options": [
+        {
+          "fr": "Le Code du travail sur le télétravail",
+          "en": "The Labor Code on remote work"
+        },
+        {
+          "fr": "Le Code du commerce en matière de signature électronique",
+          "en": "The Commercial Code on electronic signatures"
+        },
+        {
+          "fr": "Le Code pénal, en matière d'infractions relatives aux systèmes de traitement automatisé des données",
+          "en": "The Penal Code, regarding offences relating to automated data processing systems"
+        },
+        {
+          "fr": "La loi sur la presse",
+          "en": "The press law"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "La loi 07-03 (dahir n° 1-03-197 du 11 novembre 2003) a ajouté au Code pénal les articles 607-3 à 607-11 sur la criminalité informatique (STAD).",
+        "en": "Law 07-03 (Dahir No. 1-03-197 of 11 November 2003) added Articles 607-3 to 607-11 on computer crime (STAD) to the Penal Code."
+      }
+    },
+    {
+      "code": "LAW-010",
+      "difficulty": "medium",
+      "tags": [
+        "07-03",
+        "unauthorized-access"
+      ],
+      "text": {
+        "fr": "Que sanctionne l'article 607-3 du Code pénal marocain ?",
+        "en": "What does Article 607-3 of the Moroccan Penal Code punish?"
+      },
+      "options": [
+        {
+          "fr": "Le retard de déclaration fiscale",
+          "en": "Late tax filing"
+        },
+        {
+          "fr": "La vente de matériel informatique d'occasion",
+          "en": "Selling second-hand computer hardware"
+        },
+        {
+          "fr": "L'utilisation d'un logiciel libre",
+          "en": "Using free software"
+        },
+        {
+          "fr": "L'accès ou le maintien frauduleux dans tout ou partie d'un système de traitement automatisé de données",
+          "en": "Fraudulent access or remaining in all or part of an automated data processing system"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Pénétrer sans droit dans un STAD, ou s'y maintenir après y être entré par erreur, constitue un délit, sans qu'il soit nécessaire que des données aient été endommagées.",
+        "en": "Entering a STAD without right, or staying in it after entering by mistake, is an offence, without any need for data to have been damaged."
+      }
+    },
+    {
+      "code": "LAW-011",
+      "difficulty": "hard",
+      "tags": [
+        "07-03",
+        "penalties"
+      ],
+      "text": {
+        "fr": "Que prévoit l'article 607-3 lorsque l'accès frauduleux entraîne la modification ou la suppression de données, ou une altération du fonctionnement du système ?",
+        "en": "What does Article 607-3 provide when fraudulent access results in modification or deletion of data, or an alteration of the system's operation?"
+      },
+      "options": [
+        {
+          "fr": "La peine est portée au double",
+          "en": "The penalty is doubled"
+        },
+        {
+          "fr": "La peine est réduite de moitié",
+          "en": "The penalty is halved"
+        },
+        {
+          "fr": "Aucun changement de peine",
+          "en": "No change in penalty"
+        },
+        {
+          "fr": "La peine est supprimée",
+          "en": "The penalty is waived"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Les conséquences sur les données ou sur le fonctionnement du système sont une circonstance aggravante : la peine initiale est doublée.",
+        "en": "Consequences for data or system operation are an aggravating circumstance: the initial penalty is doubled."
+      }
+    },
+    {
+      "code": "LAW-012",
+      "difficulty": "medium",
+      "tags": [
+        "07-03",
+        "system-integrity"
+      ],
+      "text": {
+        "fr": "Que réprime l'article 607-5 du Code pénal ?",
+        "en": "What does Article 607-5 of the Penal Code punish?"
+      },
+      "options": [
+        {
+          "fr": "Le simple fait de consulter un site web",
+          "en": "Merely visiting a website"
+        },
+        {
+          "fr": "Le fait d'entraver ou de fausser intentionnellement le fonctionnement d'un système de traitement automatisé de données",
+          "en": "Intentionally hindering or distorting the operation of an automated data processing system"
+        },
+        {
+          "fr": "La copie privée d'un CD",
+          "en": "Private copying of a CD"
+        },
+        {
+          "fr": "L'achat d'un nom de domaine",
+          "en": "Buying a domain name"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Cette infraction vise les atteintes à l'intégrité ou à la disponibilité d'un système, par exemple un déni de service.",
+        "en": "This offence targets attacks on a system's integrity or availability, such as a denial of service."
+      }
+    },
+    {
+      "code": "LAW-013",
+      "difficulty": "medium",
+      "tags": [
+        "07-03",
+        "data-integrity"
+      ],
+      "text": {
+        "fr": "Quel acte relève de l'article 607-6 du Code pénal ?",
+        "en": "Which act falls under Article 607-6 of the Penal Code?"
+      },
+      "options": [
+        {
+          "fr": "Changer son mot de passe",
+          "en": "Changing one's password"
+        },
+        {
+          "fr": "Éteindre son propre ordinateur",
+          "en": "Turning off one's own computer"
+        },
+        {
+          "fr": "Introduire, modifier ou supprimer frauduleusement des données dans un système de traitement automatisé",
+          "en": "Fraudulently introducing, modifying or deleting data in an automated processing system"
+        },
+        {
+          "fr": "Installer un antivirus",
+          "en": "Installing an antivirus"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "L'article 607-6 protège l'intégrité des données contenues dans un système et réprime leur altération frauduleuse.",
+        "en": "Article 607-6 protects the integrity of data held in a system and punishes its fraudulent alteration."
+      }
+    },
+    {
+      "code": "LAW-014",
+      "difficulty": "hard",
+      "tags": [
+        "07-03",
+        "attempt"
+      ],
+      "text": {
+        "fr": "Comment la tentative des délits prévus aux articles 607-3 à 607-7 est-elle punie ?",
+        "en": "How is attempt of the offences in Articles 607-3 to 607-7 punished?"
+      },
+      "options": [
+        {
+          "fr": "De la moitié des peines seulement",
+          "en": "By half the penalties only"
+        },
+        {
+          "fr": "Elle n'est pas punissable",
+          "en": "It is not punishable"
+        },
+        {
+          "fr": "D'une simple amende administrative",
+          "en": "By a simple administrative fine"
+        },
+        {
+          "fr": "Des mêmes peines que le délit lui-même",
+          "en": "By the same penalties as the offence itself"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Le texte assimile la tentative au délit consommé, ce qui permet de réprimer les intrusions même lorsqu'elles échouent.",
+        "en": "The text treats attempt like the completed offence, allowing intrusions to be punished even when they fail."
+      }
+    },
+    {
+      "code": "LAW-015",
+      "difficulty": "medium",
+      "tags": [
+        "53-05",
+        "e-signature"
+      ],
+      "text": {
+        "fr": "Quelle loi marocaine de 2007 a reconnu la valeur juridique de l'écrit et de la signature électroniques ?",
+        "en": "Which 2007 Moroccan law recognized the legal value of electronic writing and signatures?"
+      },
+      "options": [
+        {
+          "fr": "La loi 53-05 relative à l'échange électronique de données juridiques",
+          "en": "Law 53-05 on electronic exchange of legal data"
+        },
+        {
+          "fr": "La loi 09-08",
+          "en": "Law 09-08"
+        },
+        {
+          "fr": "La loi 31-08",
+          "en": "Law 31-08"
+        },
+        {
+          "fr": "La loi 05-20",
+          "en": "Law 05-20"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "La loi 53-05 a posé le cadre de l'écrit électronique et de la signature électronique sécurisée ; elle a été complétée et en partie abrogée par la loi 43-20.",
+        "en": "Law 53-05 set the framework for electronic writing and secure electronic signatures; it was supplemented and partly repealed by Law 43-20."
+      }
+    },
+    {
+      "code": "LAW-016",
+      "difficulty": "medium",
+      "tags": [
+        "43-20",
+        "trust-services"
+      ],
+      "text": {
+        "fr": "Quel est l'objet de la loi 43-20 ?",
+        "en": "What is the subject of Law 43-20?"
+      },
+      "options": [
+        {
+          "fr": "Le droit d'auteur",
+          "en": "Copyright"
+        },
+        {
+          "fr": "Les services de confiance pour les transactions électroniques",
+          "en": "Trust services for electronic transactions"
+        },
+        {
+          "fr": "La lutte contre le blanchiment de capitaux",
+          "en": "Anti-money laundering"
+        },
+        {
+          "fr": "La protection des données personnelles",
+          "en": "Personal data protection"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "La loi 43-20 (dahir n° 1-20-100 du 31 décembre 2020) encadre signature, cachet, horodatage et envoi recommandé électroniques.",
+        "en": "Law 43-20 (Dahir No. 1-20-100 of 31 December 2020) regulates electronic signatures, seals, timestamps and registered electronic delivery."
+      }
+    },
+    {
+      "code": "LAW-017",
+      "difficulty": "medium",
+      "tags": [
+        "43-20",
+        "e-signature"
+      ],
+      "text": {
+        "fr": "Quels types de signature électronique la loi 43-20 distingue-t-elle ?",
+        "en": "Which types of electronic signature does Law 43-20 distinguish?"
+      },
+      "options": [
+        {
+          "fr": "Locale, nationale et internationale",
+          "en": "Local, national and international"
+        },
+        {
+          "fr": "Publique, privée et hybride",
+          "en": "Public, private and hybrid"
+        },
+        {
+          "fr": "Simple, avancée et qualifiée",
+          "en": "Simple, advanced and qualified"
+        },
+        {
+          "fr": "Manuscrite, scannée et imprimée",
+          "en": "Handwritten, scanned and printed"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "La signature simple est la plus légère ; l'avancée exige un lien univoque avec le signataire ; la qualifiée repose sur un certificat qualifié et un dispositif qualifié.",
+        "en": "A simple signature is the lightest; an advanced one requires a unique link to the signatory; a qualified one relies on a qualified certificate and a qualified device."
+      }
+    },
+    {
+      "code": "LAW-018",
+      "difficulty": "hard",
+      "tags": [
+        "43-20",
+        "legal-effect"
+      ],
+      "text": {
+        "fr": "Quel effet juridique la loi 43-20 attache-t-elle à une signature électronique qualifiée ?",
+        "en": "What legal effect does Law 43-20 attach to a qualified electronic signature?"
+      },
+      "options": [
+        {
+          "fr": "Aucune valeur probante",
+          "en": "No evidential value"
+        },
+        {
+          "fr": "Une valeur supérieure à un acte authentique dans tous les cas",
+          "en": "Greater value than an authentic deed in all cases"
+        },
+        {
+          "fr": "Une valeur uniquement indicative, jamais opposable",
+          "en": "Merely indicative value, never enforceable"
+        },
+        {
+          "fr": "Le même effet qu'une signature manuscrite, avec présomption de fiabilité",
+          "en": "The same effect as a handwritten signature, with a presumption of reliability"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "La signature qualifiée bénéficie d'une présomption de fiabilité équivalente à la signature manuscrite, sans que sa fiabilité ait à être prouvée.",
+        "en": "A qualified signature enjoys a presumption of reliability equivalent to a handwritten signature, without its reliability having to be proven."
+      }
+    },
+    {
+      "code": "LAW-019",
+      "difficulty": "medium",
+      "tags": [
+        "43-20",
+        "trust-services"
+      ],
+      "text": {
+        "fr": "Lequel de ces services est un service de confiance au sens de la loi 43-20 ?",
+        "en": "Which of these services is a trust service under Law 43-20?"
+      },
+      "options": [
+        {
+          "fr": "L'horodatage électronique",
+          "en": "Electronic timestamping"
+        },
+        {
+          "fr": "La location de nom de domaine",
+          "en": "Domain name rental"
+        },
+        {
+          "fr": "L'hébergement de sites web",
+          "en": "Website hosting"
+        },
+        {
+          "fr": "La sauvegarde de fichiers dans le cloud",
+          "en": "Cloud file backup"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Les services de confiance couvrent la signature électronique, le cachet électronique, l'horodatage électronique et l'envoi recommandé électronique.",
+        "en": "Trust services cover electronic signatures, electronic seals, electronic timestamping and registered electronic delivery."
+      }
+    },
+    {
+      "code": "LAW-020",
+      "difficulty": "medium",
+      "tags": [
+        "43-20",
+        "dgssi"
+      ],
+      "text": {
+        "fr": "Quelle entité est l'autorité nationale des services de confiance au sens de la loi 43-20 ?",
+        "en": "Which entity is the national trust services authority under Law 43-20?"
+      },
+      "options": [
+        {
+          "fr": "La CNSS",
+          "en": "The CNSS"
+        },
+        {
+          "fr": "La DGSSI",
+          "en": "The DGSSI"
+        },
+        {
+          "fr": "La CNDP",
+          "en": "The CNDP"
+        },
+        {
+          "fr": "Bank Al-Maghrib",
+          "en": "Bank Al-Maghrib"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Le décret n° 2-22-687 désigne la Direction générale de la sécurité des systèmes d'information, relevant de l'Administration de la défense nationale.",
+        "en": "Decree No. 2-22-687 designates the General Directorate of Information Systems Security, under the National Defense Administration."
+      }
+    },
+    {
+      "code": "LAW-021",
+      "difficulty": "easy",
+      "tags": [
+        "05-20",
+        "cybersecurity"
+      ],
+      "text": {
+        "fr": "Quel est le thème de la loi marocaine 05-20 ?",
+        "en": "What is the subject of Moroccan Law 05-20?"
+      },
+      "options": [
+        {
+          "fr": "Le commerce électronique",
+          "en": "E-commerce"
+        },
+        {
+          "fr": "La protection des données personnelles",
+          "en": "Personal data protection"
+        },
+        {
+          "fr": "La cybersécurité",
+          "en": "Cybersecurity"
+        },
+        {
+          "fr": "Les télécommunications",
+          "en": "Telecommunications"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "La loi 05-20 (dahir du 25 juillet 2020) fixe les règles de sécurité des systèmes d'information des entités publiques et des infrastructures d'importance vitale.",
+        "en": "Law 05-20 (Dahir of 25 July 2020) sets security rules for the information systems of public entities and critical infrastructures."
+      }
+    },
+    {
+      "code": "LAW-022",
+      "difficulty": "medium",
+      "tags": [
+        "05-20",
+        "dgssi"
+      ],
+      "text": {
+        "fr": "Quelle est l'autorité nationale de la cybersécurité au Maroc ?",
+        "en": "What is Morocco's national cybersecurity authority?"
+      },
+      "options": [
+        {
+          "fr": "Le ministère de l'Éducation nationale",
+          "en": "The Ministry of National Education"
+        },
+        {
+          "fr": "La CNDP",
+          "en": "The CNDP"
+        },
+        {
+          "fr": "L'ANRT",
+          "en": "The ANRT"
+        },
+        {
+          "fr": "La DGSSI, relevant de l'Administration de la défense nationale",
+          "en": "The DGSSI, under the National Defense Administration"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Le décret d'application n° 2-21-406 (15 juillet 2021) désigne la DGSSI comme autorité nationale de la cybersécurité.",
+        "en": "Implementing Decree No. 2-21-406 (15 July 2021) designates the DGSSI as the national cybersecurity authority."
+      }
+    },
+    {
+      "code": "LAW-023",
+      "difficulty": "hard",
+      "tags": [
+        "05-20",
+        "scope"
+      ],
+      "text": {
+        "fr": "Quels acteurs la loi 05-20 vise-t-elle ?",
+        "en": "Which actors does Law 05-20 target?"
+      },
+      "options": [
+        {
+          "fr": "Les administrations, collectivités, établissements publics et les infrastructures d'importance vitale",
+          "en": "Administrations, local authorities, public bodies and critical infrastructures"
+        },
+        {
+          "fr": "Uniquement les opérateurs télécoms",
+          "en": "Telecom operators only"
+        },
+        {
+          "fr": "Uniquement les particuliers",
+          "en": "Individuals only"
+        },
+        {
+          "fr": "Uniquement les entreprises étrangères",
+          "en": "Foreign companies only"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Le champ couvre les systèmes d'information de l'État, des collectivités territoriales, des établissements et entreprises publics, ainsi que des infrastructures d'importance vitale, publiques ou privées.",
+        "en": "The scope covers the information systems of the State, local authorities, public bodies and enterprises, and critical infrastructures, public or private."
+      }
+    },
+    {
+      "code": "LAW-024",
+      "difficulty": "hard",
+      "tags": [
+        "05-20",
+        "obligations"
+      ],
+      "text": {
+        "fr": "Parmi ces obligations, laquelle incombe aux entités soumises à la loi 05-20 ?",
+        "en": "Which of these obligations applies to entities subject to Law 05-20?"
+      },
+      "options": [
+        {
+          "fr": "Publier leurs mots de passe administrateur",
+          "en": "Publish their administrator passwords"
+        },
+        {
+          "fr": "Déclarer à l'autorité nationale les incidents affectant la sécurité de leurs systèmes d'information",
+          "en": "Report to the national authority incidents affecting the security of their information systems"
+        },
+        {
+          "fr": "Supprimer leurs journaux d'événements chaque jour",
+          "en": "Delete their event logs daily"
+        },
+        {
+          "fr": "Désactiver toutes les sauvegardes",
+          "en": "Disable all backups"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Elles doivent notamment classifier leurs actifs, appliquer les directives nationales, désigner un responsable de la sécurité, auditer leurs systèmes et déclarer les incidents.",
+        "en": "They must notably classify their assets, apply national directives, appoint a security officer, audit their systems and report incidents."
+      }
+    },
+    {
+      "code": "LAW-025",
+      "difficulty": "hard",
+      "tags": [
+        "05-20",
+        "cloud",
+        "data-residency"
+      ],
+      "text": {
+        "fr": "Que prévoit le cadre de la loi 05-20 pour l'hébergement des données sensibles des entités et infrastructures d'importance vitale ?",
+        "en": "What does the Law 05-20 framework provide for hosting sensitive data of entities and critical infrastructures?"
+      },
+      "options": [
+        {
+          "fr": "Hébergement libre dans n'importe quel pays",
+          "en": "Hosting freely in any country"
+        },
+        {
+          "fr": "Interdiction totale de tout hébergement externe",
+          "en": "A total ban on any external hosting"
+        },
+        {
+          "fr": "Résidence sur le territoire national et recours à des prestataires cloud qualifiés",
+          "en": "Residence on national territory and use of qualified cloud providers"
+        },
+        {
+          "fr": "Chiffrement facultatif sans contrôle",
+          "en": "Optional encryption without oversight"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Les données sensibles doivent en principe résider au Maroc, et un décret encadre le recours à des prestataires cloud qualifiés par la DGSSI.",
+        "en": "Sensitive data must in principle reside in Morocco, and a decree governs the use of cloud providers qualified by the DGSSI."
+      }
+    },
+    {
+      "code": "LAW-026",
+      "difficulty": "medium",
+      "tags": [
+        "05-20",
+        "dnssi"
+      ],
+      "text": {
+        "fr": "Que définit la DNSSI (Directive nationale de la sécurité des systèmes d'information) ?",
+        "en": "What does the DNSSI (National Information Systems Security Directive) define?"
+      },
+      "options": [
+        {
+          "fr": "Les règles de la comptabilité publique",
+          "en": "Public accounting rules"
+        },
+        {
+          "fr": "Les tarifs de l'accès Internet",
+          "en": "Internet access pricing"
+        },
+        {
+          "fr": "Le programme des concours de recrutement",
+          "en": "The recruitment exam syllabus"
+        },
+        {
+          "fr": "Les règles et mesures de sécurité que doivent appliquer les entités et infrastructures concernées",
+          "en": "The security rules and measures that the concerned entities and infrastructures must apply"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Fixée par l'autorité nationale, elle décrit les mesures organisationnelles et techniques à mettre en œuvre.",
+        "en": "Set by the national authority, it describes the organizational and technical measures to be implemented."
+      }
+    },
+    {
+      "code": "LAW-027",
+      "difficulty": "medium",
+      "tags": [
+        "31-08",
+        "consumer"
+      ],
+      "text": {
+        "fr": "Quelle loi marocaine édicte les mesures de protection du consommateur, y compris pour les contrats conclus à distance ?",
+        "en": "Which Moroccan law sets consumer protection measures, including for distance contracts?"
+      },
+      "options": [
+        {
+          "fr": "La loi 31-08",
+          "en": "Law 31-08"
+        },
+        {
+          "fr": "La loi 07-03",
+          "en": "Law 07-03"
+        },
+        {
+          "fr": "La loi 05-20",
+          "en": "Law 05-20"
+        },
+        {
+          "fr": "La loi 43-20",
+          "en": "Law 43-20"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "La loi 31-08 protège le consommateur et encadre notamment la vente à distance, applicable au commerce électronique.",
+        "en": "Law 31-08 protects consumers and notably regulates distance selling, applicable to e-commerce."
+      }
+    },
+    {
+      "code": "LAW-028",
+      "difficulty": "medium",
+      "tags": [
+        "2-00",
+        "copyright",
+        "software"
+      ],
+      "text": {
+        "fr": "Quelle loi régit le droit d'auteur et les droits voisins au Maroc, y compris la protection des logiciels ?",
+        "en": "Which law governs copyright and related rights in Morocco, including software protection?"
+      },
+      "options": [
+        {
+          "fr": "La loi 05-20",
+          "en": "Law 05-20"
+        },
+        {
+          "fr": "La loi 2-00, modifiée par la loi 34-05",
+          "en": "Law 2-00, amended by Law 34-05"
+        },
+        {
+          "fr": "La loi 53-05",
+          "en": "Law 53-05"
+        },
+        {
+          "fr": "La loi 09-08",
+          "en": "Law 09-08"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Les programmes d'ordinateur sont protégés comme œuvres par la loi 2-00 relative aux droits d'auteur et droits voisins, modifiée par la loi 34-05.",
+        "en": "Computer programs are protected as works under Law 2-00 on copyright and related rights, amended by Law 34-05."
+      }
+    },
+    {
+      "code": "LAW-029",
+      "difficulty": "easy",
+      "tags": [
+        "31-13",
+        "access-information"
+      ],
+      "text": {
+        "fr": "Que garantit la loi marocaine 31-13 ?",
+        "en": "What does Moroccan Law 31-13 guarantee?"
+      },
+      "options": [
+        {
+          "fr": "La protection des données personnelles des consommateurs",
+          "en": "Consumer personal data protection"
+        },
+        {
+          "fr": "La validité de la signature électronique",
+          "en": "The validity of electronic signatures"
+        },
+        {
+          "fr": "La sécurité des infrastructures vitales",
+          "en": "The security of vital infrastructures"
+        },
+        {
+          "fr": "Le droit d'accès à l'information détenue par les administrations et organismes publics",
+          "en": "The right of access to information held by administrations and public bodies"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "La loi 31-13 (dahir n° 1-18-15 du 22 février 2018) concrétise l'article 27 de la Constitution et permet aux citoyens et aux étrangers résidant légalement au Maroc de demander des informations.",
+        "en": "Law 31-13 (Dahir No. 1-18-15 of 22 February 2018) implements Article 27 of the Constitution and lets citizens and legally resident foreigners request information."
+      }
+    },
+    {
+      "code": "LAW-030",
+      "difficulty": "medium",
+      "tags": [
+        "31-13",
+        "deadline"
+      ],
+      "text": {
+        "fr": "Quel est le délai légal de réponse à une demande d'accès à l'information selon la loi 31-13 ?",
+        "en": "What is the legal deadline for responding to an access-to-information request under Law 31-13?"
+      },
+      "options": [
+        {
+          "fr": "20 jours ouvrables, prolongeables de 20 jours dans certains cas",
+          "en": "20 working days, extendable by 20 days in some cases"
+        },
+        {
+          "fr": "Aucun délai n'est fixé",
+          "en": "No deadline is set"
+        },
+        {
+          "fr": "24 heures dans tous les cas",
+          "en": "24 hours in all cases"
+        },
+        {
+          "fr": "6 mois",
+          "en": "6 months"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Le délai ordinaire est de 20 jours ouvrables, prolongeable de 20 jours si la demande est complexe ; en cas d'urgence liée à la vie, la sécurité ou la liberté, il est de 3 jours.",
+        "en": "The ordinary deadline is 20 working days, extendable by 20 days for complex requests; in urgent cases concerning life, safety or liberty, it is 3 days."
+      }
+    },
+    {
+      "code": "LAW-031",
+      "difficulty": "medium",
+      "tags": [
+        "31-13",
+        "constitution"
+      ],
+      "text": {
+        "fr": "Quel article de la Constitution marocaine de 2011 consacre le droit d'accès à l'information ?",
+        "en": "Which article of the 2011 Moroccan Constitution enshrines the right of access to information?"
+      },
+      "options": [
+        {
+          "fr": "L'article 100",
+          "en": "Article 100"
+        },
+        {
+          "fr": "L'article 27",
+          "en": "Article 27"
+        },
+        {
+          "fr": "L'article 7",
+          "en": "Article 7"
+        },
+        {
+          "fr": "L'article 160",
+          "en": "Article 160"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "L'article 27 reconnaît aux citoyennes et citoyens le droit d'accéder à l'information détenue par l'administration publique et les institutions élues ; la loi 31-13 en fixe les conditions.",
+        "en": "Article 27 recognizes citizens' right to access information held by public administration and elected institutions; Law 31-13 sets the conditions."
+      }
+    },
+    {
+      "code": "LAW-032",
+      "difficulty": "medium",
+      "tags": [
+        "31-13",
+        "cdai"
+      ],
+      "text": {
+        "fr": "Quel organe supervise l'application de la loi 31-13 ?",
+        "en": "Which body supervises the application of Law 31-13?"
+      },
+      "options": [
+        {
+          "fr": "La CNDP",
+          "en": "The CNDP"
+        },
+        {
+          "fr": "La DGSSI",
+          "en": "The DGSSI"
+        },
+        {
+          "fr": "La Commission du droit d'accès à l'information (CDAI)",
+          "en": "The Commission on the Right of Access to Information (CDAI)"
+        },
+        {
+          "fr": "L'ANRT",
+          "en": "The ANRT"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "La CDAI est créée auprès du Chef du gouvernement pour veiller à l'application de la loi et peut être saisie en cas de refus ou de non-réponse.",
+        "en": "The CDAI is established under the Head of Government to oversee the law's application and can be referred to in case of refusal or non-response."
+      }
+    },
+    {
+      "code": "LAW-033",
+      "difficulty": "medium",
+      "tags": [
+        "31-13",
+        "pndai",
+        "e-government"
+      ],
+      "text": {
+        "fr": "À quoi sert le portail PNDAI ?",
+        "en": "What is the PNDAI portal used for?"
+      },
+      "options": [
+        {
+          "fr": "Obtenir un certificat de signature électronique qualifiée",
+          "en": "Obtaining a qualified e-signature certificate"
+        },
+        {
+          "fr": "Déclarer ses traitements de données à la CNDP",
+          "en": "Declaring data processing to the CNDP"
+        },
+        {
+          "fr": "Passer des examens en ligne",
+          "en": "Taking online exams"
+        },
+        {
+          "fr": "Déposer, suivre et contester des demandes d'accès à l'information auprès des administrations",
+          "en": "Submitting, tracking and contesting access-to-information requests to administrations"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Le Portail national du droit d'accès à l'information centralise les demandes prévues par la loi 31-13.",
+        "en": "The National Portal for the Right of Access to Information centralizes requests provided for by Law 31-13."
+      }
+    },
+    {
+      "code": "LAW-034",
+      "difficulty": "medium",
+      "tags": [
+        "55-19",
+        "administrative-simplification"
+      ],
+      "text": {
+        "fr": "Quel est l'objet de la loi marocaine 55-19 ?",
+        "en": "What is the subject of Moroccan Law 55-19?"
+      },
+      "options": [
+        {
+          "fr": "La simplification des procédures et formalités administratives",
+          "en": "Simplification of administrative procedures and formalities"
+        },
+        {
+          "fr": "La cybercriminalité",
+          "en": "Cybercrime"
+        },
+        {
+          "fr": "La régulation des télécommunications",
+          "en": "Telecommunications regulation"
+        },
+        {
+          "fr": "Le droit d'auteur",
+          "en": "Copyright"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "La loi 55-19 (dahir n° 1-20-06 de 2020) fixe les principes de simplification et encourage la dématérialisation des démarches administratives.",
+        "en": "Law 55-19 (Dahir No. 1-20-06 of 2020) sets simplification principles and promotes digitalization of administrative procedures."
+      }
+    },
+    {
+      "code": "LAW-035",
+      "difficulty": "hard",
+      "tags": [
+        "55-19",
+        "portal"
+      ],
+      "text": {
+        "fr": "Quel dispositif la loi 55-19 prévoit-elle pour informer les usagers sur les démarches administratives ?",
+        "en": "Which mechanism does Law 55-19 provide to inform users about administrative procedures?"
+      },
+      "options": [
+        {
+          "fr": "Un registre secret réservé aux fonctionnaires",
+          "en": "A secret register reserved for civil servants"
+        },
+        {
+          "fr": "Un portail national des procédures et formalités administratives, avec des répertoires par administration",
+          "en": "A national portal of administrative procedures and formalities, with registers per administration"
+        },
+        {
+          "fr": "Un simple affichage papier à l'entrée des services",
+          "en": "Simple paper notices at service entrances"
+        },
+        {
+          "fr": "Aucun dispositif d'information",
+          "en": "No information mechanism"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Les administrations établissent des répertoires de leurs procédures (pièces, délais, coûts), publiés sur le portail national, sous le contrôle d'une Commission nationale de simplification.",
+        "en": "Administrations draw up registers of their procedures (documents, deadlines, costs), published on the national portal, under a National Simplification Commission."
+      }
+    },
+    {
+      "code": "LAW-036",
+      "difficulty": "medium",
+      "tags": [
+        "55-19",
+        "dematerialization"
+      ],
+      "text": {
+        "fr": "Quel est l'un des apports de la loi 55-19 pour l'usager ?",
+        "en": "What is one benefit of Law 55-19 for users?"
+      },
+      "options": [
+        {
+          "fr": "L'obligation de fournir davantage de pièces papier",
+          "en": "An obligation to provide more paper documents"
+        },
+        {
+          "fr": "La fermeture des services publics en ligne",
+          "en": "Closure of online public services"
+        },
+        {
+          "fr": "La réduction des pièces et justificatifs exigés, comme la légalisation de documents, au profit de procédures simplifiées et dématérialisées",
+          "en": "Fewer required documents and proofs, such as document legalization, in favor of simplified and digital procedures"
+        },
+        {
+          "fr": "La suppression de tout recours contre l'administration",
+          "en": "Removal of all appeals against the administration"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "L'objectif est de supprimer les formalités injustifiées, d'uniformiser les procédures et de les digitaliser.",
+        "en": "The goal is to remove unjustified formalities, standardize procedures and digitalize them."
+      }
+    },
+    {
+      "code": "LAW-037",
+      "difficulty": "medium",
+      "tags": [
+        "24-96",
+        "121-12",
+        "anrt"
+      ],
+      "text": {
+        "fr": "Quelle loi a modifié et complété la loi 24-96 relative à la poste et aux télécommunications, publiée au B.O. en février 2019 ?",
+        "en": "Which law amended and supplemented Law 24-96 on post and telecommunications, published in the Official Gazette in February 2019?"
+      },
+      "options": [
+        {
+          "fr": "La loi 43-20",
+          "en": "Law 43-20"
+        },
+        {
+          "fr": "La loi 09-08",
+          "en": "Law 09-08"
+        },
+        {
+          "fr": "La loi 55-19",
+          "en": "Law 55-19"
+        },
+        {
+          "fr": "La loi 121-12",
+          "en": "Law 121-12"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "La loi 121-12 a renforcé les pouvoirs de l'ANRT (sanctions, dégroupage, protection du consommateur) dans le cadre de la loi 24-96.",
+        "en": "Law 121-12 strengthened the ANRT's powers (sanctions, unbundling, consumer protection) within the framework of Law 24-96."
+      }
+    },
+    {
+      "code": "LAW-038",
+      "difficulty": "easy",
+      "tags": [
+        "anrt",
+        "telecom"
+      ],
+      "text": {
+        "fr": "Quel organisme régule le secteur des télécommunications au Maroc ?",
+        "en": "Which body regulates the telecommunications sector in Morocco?"
+      },
+      "options": [
+        {
+          "fr": "L'ANRT",
+          "en": "The ANRT"
+        },
+        {
+          "fr": "La CNSS",
+          "en": "The CNSS"
+        },
+        {
+          "fr": "La CNDP",
+          "en": "The CNDP"
+        },
+        {
+          "fr": "La DGSSI",
+          "en": "The DGSSI"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "L'Agence nationale de réglementation des télécommunications (ANRT) régule les opérateurs, l'interconnexion et l'attribution des fréquences.",
+        "en": "The National Telecommunications Regulatory Agency (ANRT) regulates operators, interconnection and frequency allocation."
+      }
+    },
+    {
+      "code": "LAW-039",
+      "difficulty": "hard",
+      "tags": [
+        "53-05",
+        "evidence",
+        "doc"
+      ],
+      "text": {
+        "fr": "Selon les dispositions introduites dans le Code des obligations et contrats par la loi 53-05, quand un écrit électronique a-t-il la même force probante qu'un écrit papier ?",
+        "en": "Under the provisions introduced into the Code of Obligations and Contracts by Law 53-05, when does an electronic document have the same evidential force as a paper document?"
+      },
+      "options": [
+        {
+          "fr": "Seulement s'il est envoyé par courrier recommandé papier",
+          "en": "Only if sent by paper registered mail"
+        },
+        {
+          "fr": "Jamais, l'écrit électronique n'a aucune valeur",
+          "en": "Never, electronic documents have no value"
+        },
+        {
+          "fr": "Uniquement s'il est imprimé et signé à la main",
+          "en": "Only if it is printed and handwritten-signed"
+        },
+        {
+          "fr": "Lorsque la personne dont il émane peut être identifiée et qu'il est conservé dans des conditions garantissant son intégrité",
+          "en": "When the person it comes from can be identified and it is kept under conditions guaranteeing its integrity"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "L'article 417-1 du DOC admet l'écrit électronique en preuve sous réserve de l'identification de l'auteur et de la garantie d'intégrité du document.",
+        "en": "Article 417-1 of the DOC admits electronic writing as evidence provided the author is identified and the document's integrity is guaranteed."
+      }
+    },
+    {
+      "code": "LAW-040",
+      "difficulty": "medium",
+      "tags": [
+        "05-20",
+        "strategic-committee"
+      ],
+      "text": {
+        "fr": "Quelle instance prévue par la loi 05-20 est chargée de définir les orientations stratégiques de la cybersécurité nationale ?",
+        "en": "Which body provided for by Law 05-20 is responsible for defining national cybersecurity strategic orientations?"
+      },
+      "options": [
+        {
+          "fr": "Le Comité stratégique de la cybersécurité",
+          "en": "The Strategic Committee for Cybersecurity"
+        },
+        {
+          "fr": "La Cour des comptes",
+          "en": "The Court of Audit"
+        },
+        {
+          "fr": "Le Conseil de la concurrence",
+          "en": "The Competition Council"
+        },
+        {
+          "fr": "La Commission du droit d'accès à l'information",
+          "en": "The Commission on the Right of Access to Information"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Le Comité stratégique de la cybersécurité définit les orientations et valide les plans d'action ; la DGSSI assure la mise en œuvre opérationnelle en tant qu'autorité nationale.",
+        "en": "The Strategic Committee for Cybersecurity defines orientations and validates action plans; the DGSSI handles operational implementation as the national authority."
+      }
+    }
+  ]
+}

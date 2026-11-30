@@ -1,0 +1,799 @@
+{
+  "category": "networks",
+  "subcategory": "ip-addressing",
+  "questions": [
+    {
+      "code": "NET-004",
+      "difficulty": "medium",
+      "tags": [
+        "ipv4",
+        "subnet-mask",
+        "cidr"
+      ],
+      "text": {
+        "fr": "Quel est le masque de sous-réseau correspondant à la notation CIDR /24 ?",
+        "en": "Which subnet mask corresponds to the CIDR notation /24?"
+      },
+      "options": [
+        {
+          "fr": "255.255.0.0",
+          "en": "255.255.0.0"
+        },
+        {
+          "fr": "255.255.255.128",
+          "en": "255.255.255.128"
+        },
+        {
+          "fr": "255.255.255.252",
+          "en": "255.255.255.252"
+        },
+        {
+          "fr": "255.255.255.0",
+          "en": "255.255.255.0"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "/24 signifie que les 24 premiers bits sont à 1, soit trois octets complets : 255.255.255.0. Le masque 255.255.0.0 correspond à /16, 255.255.255.128 à /25 et 255.255.255.252 à /30.",
+        "en": "/24 means the first 24 bits are set to 1, which is three full octets: 255.255.255.0. The mask 255.255.0.0 is /16, 255.255.255.128 is /25 and 255.255.255.252 is /30."
+      }
+    },
+    {
+      "code": "NET-005",
+      "difficulty": "easy",
+      "tags": [
+        "ipv6",
+        "addressing"
+      ],
+      "text": {
+        "fr": "Quelle est la longueur d'une adresse IPv6 ?",
+        "en": "What is the length of an IPv6 address?"
+      },
+      "options": [
+        {
+          "fr": "32 bits",
+          "en": "32 bits"
+        },
+        {
+          "fr": "64 bits",
+          "en": "64 bits"
+        },
+        {
+          "fr": "128 bits",
+          "en": "128 bits"
+        },
+        {
+          "fr": "256 bits",
+          "en": "256 bits"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Une adresse IPv6 fait 128 bits, généralement écrits en huit groupes de quatre chiffres hexadécimaux. Les adresses IPv4 font 32 bits.",
+        "en": "An IPv6 address is 128 bits long, usually written as eight groups of four hexadecimal digits. IPv4 addresses are 32 bits."
+      }
+    },
+    {
+      "code": "IP-001",
+      "difficulty": "easy",
+      "tags": [
+        "ipv4",
+        "subnetting",
+        "hosts"
+      ],
+      "text": {
+        "fr": "Combien d'adresses d'hôtes utilisables offre un réseau IPv4 en /24 ?",
+        "en": "How many usable host addresses does an IPv4 /24 network offer?"
+      },
+      "options": [
+        {
+          "fr": "255",
+          "en": "255"
+        },
+        {
+          "fr": "256",
+          "en": "256"
+        },
+        {
+          "fr": "253",
+          "en": "253"
+        },
+        {
+          "fr": "254",
+          "en": "254"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Un /24 laisse 8 bits pour les hôtes, soit 2^8 = 256 adresses. Deux sont réservées : l'adresse du réseau (tous les bits d'hôte à 0) et l'adresse de diffusion (tous à 1). Il reste 254 adresses utilisables.",
+        "en": "A /24 leaves 8 bits for hosts, that is 2^8 = 256 addresses. Two are reserved: the network address (all host bits 0) and the broadcast address (all 1). That leaves 254 usable addresses."
+      }
+    },
+    {
+      "code": "IP-002",
+      "difficulty": "easy",
+      "tags": [
+        "ipv4",
+        "subnetting",
+        "hosts",
+        "point-to-point"
+      ],
+      "text": {
+        "fr": "Combien d'hôtes utilisables comporte un sous-réseau /30, souvent utilisé entre deux routeurs ?",
+        "en": "How many usable hosts does a /30 subnet have, often used between two routers?"
+      },
+      "options": [
+        {
+          "fr": "2",
+          "en": "2"
+        },
+        {
+          "fr": "4",
+          "en": "4"
+        },
+        {
+          "fr": "1",
+          "en": "1"
+        },
+        {
+          "fr": "6",
+          "en": "6"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Un /30 laisse 2 bits d'hôte, soit 4 adresses, dont une pour le réseau et une pour la diffusion. Il reste 2 adresses utilisables, exactement ce qu'il faut pour relier deux équipements.",
+        "en": "A /30 leaves 2 host bits, that is 4 addresses, one of which is for the network and one for broadcast. 2 usable addresses remain, exactly what is needed to link two devices."
+      }
+    },
+    {
+      "code": "IP-003",
+      "difficulty": "medium",
+      "tags": [
+        "ipv4",
+        "subnet-mask",
+        "cidr"
+      ],
+      "text": {
+        "fr": "Quel masque de sous-réseau correspond à la notation /26 ?",
+        "en": "Which subnet mask corresponds to the /26 notation?"
+      },
+      "options": [
+        {
+          "fr": "255.255.255.224",
+          "en": "255.255.255.224"
+        },
+        {
+          "fr": "255.255.255.128",
+          "en": "255.255.255.128"
+        },
+        {
+          "fr": "255.255.255.192",
+          "en": "255.255.255.192"
+        },
+        {
+          "fr": "255.255.255.240",
+          "en": "255.255.255.240"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "/26 signifie 26 bits à 1, soit les trois premiers octets pleins et 2 bits dans le dernier : 11000000 en binaire, c'est-à-dire 192. Le masque est donc 255.255.255.192.",
+        "en": "/26 means 26 bits set to 1, that is the first three octets full and 2 bits in the last one: 11000000 in binary, which is 192. The mask is therefore 255.255.255.192."
+      }
+    },
+    {
+      "code": "IP-004",
+      "difficulty": "medium",
+      "tags": [
+        "ipv4",
+        "subnetting",
+        "network-address"
+      ],
+      "text": {
+        "fr": "Quelle est l'adresse réseau de l'hôte 192.168.10.77/26 ?",
+        "en": "What is the network address of the host 192.168.10.77/26?"
+      },
+      "options": [
+        {
+          "fr": "192.168.10.0",
+          "en": "192.168.10.0"
+        },
+        {
+          "fr": "192.168.10.64",
+          "en": "192.168.10.64"
+        },
+        {
+          "fr": "192.168.10.76",
+          "en": "192.168.10.76"
+        },
+        {
+          "fr": "192.168.10.128",
+          "en": "192.168.10.128"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Un /26 découpe le dernier octet en blocs de 64 : 0, 64, 128 et 192. L'hôte 77 se trouve dans le bloc commençant à 64, donc l'adresse réseau est 192.168.10.64.",
+        "en": "A /26 splits the last octet into blocks of 64: 0, 64, 128 and 192. Host 77 lies in the block starting at 64, so the network address is 192.168.10.64."
+      }
+    },
+    {
+      "code": "IP-005",
+      "difficulty": "hard",
+      "tags": [
+        "ipv4",
+        "subnetting",
+        "broadcast"
+      ],
+      "text": {
+        "fr": "Quelle est l'adresse de diffusion (broadcast) du réseau contenant l'hôte 172.16.45.100/20 ?",
+        "en": "What is the broadcast address of the network containing the host 172.16.45.100/20?"
+      },
+      "options": [
+        {
+          "fr": "172.16.255.255",
+          "en": "172.16.255.255"
+        },
+        {
+          "fr": "172.16.47.255",
+          "en": "172.16.47.255"
+        },
+        {
+          "fr": "172.16.45.255",
+          "en": "172.16.45.255"
+        },
+        {
+          "fr": "172.16.32.255",
+          "en": "172.16.32.255"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Un /20 laisse 12 bits d'hôte : le troisième octet varie par blocs de 16 (0, 16, 32, 48...). L'hôte 45 est dans le bloc 32 à 47, donc le réseau est 172.16.32.0/20 et sa diffusion 172.16.47.255.",
+        "en": "A /20 leaves 12 host bits: the third octet varies in blocks of 16 (0, 16, 32, 48...). Host 45 is in the block 32 to 47, so the network is 172.16.32.0/20 and its broadcast is 172.16.47.255."
+      }
+    },
+    {
+      "code": "IP-006",
+      "difficulty": "medium",
+      "tags": [
+        "ipv4",
+        "subnetting",
+        "hosts"
+      ],
+      "text": {
+        "fr": "Combien d'hôtes utilisables comporte un sous-réseau /27 ?",
+        "en": "How many usable hosts does a /27 subnet have?"
+      },
+      "options": [
+        {
+          "fr": "32",
+          "en": "32"
+        },
+        {
+          "fr": "62",
+          "en": "62"
+        },
+        {
+          "fr": "31",
+          "en": "31"
+        },
+        {
+          "fr": "30",
+          "en": "30"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Un /27 laisse 5 bits pour les hôtes : 2^5 = 32 adresses, moins l'adresse du réseau et celle de diffusion, soit 30 hôtes utilisables. Le nombre 62 correspond à un /26.",
+        "en": "A /27 leaves 5 bits for hosts: 2^5 = 32 addresses, minus the network and broadcast addresses, that is 30 usable hosts. The number 62 corresponds to a /26."
+      }
+    },
+    {
+      "code": "IP-007",
+      "difficulty": "medium",
+      "tags": [
+        "ipv4",
+        "subnet-mask",
+        "cidr"
+      ],
+      "text": {
+        "fr": "Quel masque de sous-réseau correspond à la notation /28 ?",
+        "en": "Which subnet mask corresponds to the /28 notation?"
+      },
+      "options": [
+        {
+          "fr": "255.255.255.240",
+          "en": "255.255.255.240"
+        },
+        {
+          "fr": "255.255.255.252",
+          "en": "255.255.255.252"
+        },
+        {
+          "fr": "255.255.255.224",
+          "en": "255.255.255.224"
+        },
+        {
+          "fr": "255.255.255.248",
+          "en": "255.255.255.248"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "/28 donne 4 bits à 1 dans le dernier octet : 11110000, soit 240. Le masque est 255.255.255.240, qui laisse 4 bits d'hôte et donc 14 adresses utilisables.",
+        "en": "/28 gives 4 bits set to 1 in the last octet: 11110000, which is 240. The mask is 255.255.255.240, which leaves 4 host bits and therefore 14 usable addresses."
+      }
+    },
+    {
+      "code": "IP-008",
+      "difficulty": "easy",
+      "tags": [
+        "ipv4",
+        "private-addresses",
+        "rfc1918"
+      ],
+      "text": {
+        "fr": "Laquelle de ces adresses IPv4 est une adresse privée ?",
+        "en": "Which of these IPv4 addresses is a private address?"
+      },
+      "options": [
+        {
+          "fr": "11.0.0.1",
+          "en": "11.0.0.1"
+        },
+        {
+          "fr": "172.32.0.1",
+          "en": "172.32.0.1"
+        },
+        {
+          "fr": "192.168.1.10",
+          "en": "192.168.1.10"
+        },
+        {
+          "fr": "8.8.8.8",
+          "en": "8.8.8.8"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "192.168.0.0/16 est une plage privée. 8.8.8.8 et 11.0.0.1 sont publiques, et 172.32.0.1 se trouve juste au-dessus de la plage privée 172.16.0.0 à 172.31.255.255 : c'est donc une adresse publique.",
+        "en": "192.168.0.0/16 is a private range. 8.8.8.8 and 11.0.0.1 are public, and 172.32.0.1 lies just above the private range 172.16.0.0 to 172.31.255.255: it is therefore a public address."
+      }
+    },
+    {
+      "code": "IP-009",
+      "difficulty": "medium",
+      "tags": [
+        "ipv4",
+        "private-addresses",
+        "rfc1918"
+      ],
+      "text": {
+        "fr": "Quelle est la dernière adresse de la plage privée 172.16.0.0/12 ?",
+        "en": "What is the last address of the private range 172.16.0.0/12?"
+      },
+      "options": [
+        {
+          "fr": "172.20.0.0",
+          "en": "172.20.0.0"
+        },
+        {
+          "fr": "172.255.255.255",
+          "en": "172.255.255.255"
+        },
+        {
+          "fr": "172.31.255.255",
+          "en": "172.31.255.255"
+        },
+        {
+          "fr": "172.16.255.255",
+          "en": "172.16.255.255"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Un /12 fixe les 12 premiers bits, donc le deuxième octet varie de 16 à 31. La plage privée va de 172.16.0.0 à 172.31.255.255. Les adresses à partir de 172.32.0.0 sont publiques.",
+        "en": "A /12 fixes the first 12 bits, so the second octet runs from 16 to 31. The private range goes from 172.16.0.0 to 172.31.255.255. Addresses from 172.32.0.0 onwards are public."
+      }
+    },
+    {
+      "code": "IP-010",
+      "difficulty": "easy",
+      "tags": [
+        "ipv4",
+        "loopback",
+        "special-addresses"
+      ],
+      "text": {
+        "fr": "Quelle adresse IPv4 désigne la machine locale (adresse de bouclage) ?",
+        "en": "Which IPv4 address designates the local machine (loopback address)?"
+      },
+      "options": [
+        {
+          "fr": "255.255.255.255",
+          "en": "255.255.255.255"
+        },
+        {
+          "fr": "127.0.0.1",
+          "en": "127.0.0.1"
+        },
+        {
+          "fr": "192.168.0.1",
+          "en": "192.168.0.1"
+        },
+        {
+          "fr": "0.0.0.0",
+          "en": "0.0.0.0"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "127.0.0.1 (réseau 127.0.0.0/8) renvoie les paquets vers la machine elle-même, utile pour tester la pile réseau. 0.0.0.0 signifie « toute adresse », 255.255.255.255 est la diffusion limitée.",
+        "en": "127.0.0.1 (network 127.0.0.0/8) sends packets back to the machine itself, which is useful to test the network stack. 0.0.0.0 means \"any address\", and 255.255.255.255 is the limited broadcast."
+      }
+    },
+    {
+      "code": "IP-011",
+      "difficulty": "medium",
+      "tags": [
+        "ipv4",
+        "apipa",
+        "dhcp",
+        "link-local"
+      ],
+      "text": {
+        "fr": "Un poste Windows ne trouve aucun serveur DHCP. Avec quel début d'adresse s'auto-configure-t-il ?",
+        "en": "A Windows PC finds no DHCP server. Which address prefix does it configure itself with?"
+      },
+      "options": [
+        {
+          "fr": "169.254",
+          "en": "169.254"
+        },
+        {
+          "fr": "127.0",
+          "en": "127.0"
+        },
+        {
+          "fr": "192.168",
+          "en": "192.168"
+        },
+        {
+          "fr": "10.0",
+          "en": "10.0"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Sans réponse DHCP, le système s'attribue une adresse APIPA dans la plage link-local 169.254.0.0/16. Elle permet seulement de dialoguer avec les machines du même réseau local, sans passerelle.",
+        "en": "With no DHCP answer, the system gives itself an APIPA address in the link-local range 169.254.0.0/16. It only allows talking to machines on the same local network, with no gateway."
+      }
+    },
+    {
+      "code": "IP-012",
+      "difficulty": "easy",
+      "tags": [
+        "ipv4",
+        "classes",
+        "default-mask"
+      ],
+      "text": {
+        "fr": "Quel est le masque par défaut d'une adresse IPv4 de classe B ?",
+        "en": "What is the default mask of a class B IPv4 address?"
+      },
+      "options": [
+        {
+          "fr": "255.255.255.255",
+          "en": "255.255.255.255"
+        },
+        {
+          "fr": "255.255.255.0",
+          "en": "255.255.255.0"
+        },
+        {
+          "fr": "255.0.0.0",
+          "en": "255.0.0.0"
+        },
+        {
+          "fr": "255.255.0.0",
+          "en": "255.255.0.0"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Dans l'adressage par classes, la classe A utilise 255.0.0.0 (/8), la classe B 255.255.0.0 (/16) et la classe C 255.255.255.0 (/24). Aujourd'hui on emploie plutôt le CIDR, sans classes.",
+        "en": "In classful addressing, class A uses 255.0.0.0 (/8), class B 255.255.0.0 (/16) and class C 255.255.255.0 (/24). Today CIDR, without classes, is used instead."
+      }
+    },
+    {
+      "code": "IP-013",
+      "difficulty": "easy",
+      "tags": [
+        "ipv4",
+        "classes"
+      ],
+      "text": {
+        "fr": "À quelle classe appartient l'adresse 130.10.1.1 ?",
+        "en": "Which class does the address 130.10.1.1 belong to?"
+      },
+      "options": [
+        {
+          "fr": "Classe C",
+          "en": "Class C"
+        },
+        {
+          "fr": "Classe B",
+          "en": "Class B"
+        },
+        {
+          "fr": "Classe D",
+          "en": "Class D"
+        },
+        {
+          "fr": "Classe A",
+          "en": "Class A"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "La classe se lit sur le premier octet : A de 1 à 126, B de 128 à 191, C de 192 à 223, D de 224 à 239 (multicast). Le premier octet 130 place l'adresse en classe B.",
+        "en": "The class is read from the first octet: A from 1 to 126, B from 128 to 191, C from 192 to 223, D from 224 to 239 (multicast). The first octet 130 puts the address in class B."
+      }
+    },
+    {
+      "code": "IP-014",
+      "difficulty": "medium",
+      "tags": [
+        "ipv4",
+        "subnetting",
+        "subnets"
+      ],
+      "text": {
+        "fr": "On emprunte 3 bits d'hôte pour créer des sous-réseaux. Combien de sous-réseaux obtient-on ?",
+        "en": "3 host bits are borrowed to create subnets. How many subnets do you get?"
+      },
+      "options": [
+        {
+          "fr": "8",
+          "en": "8"
+        },
+        {
+          "fr": "16",
+          "en": "16"
+        },
+        {
+          "fr": "6",
+          "en": "6"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Chaque bit emprunté double le nombre de sous-réseaux : 2^3 = 8. Par exemple, un /24 découpé avec 3 bits empruntés devient 8 sous-réseaux /27.",
+        "en": "Each borrowed bit doubles the number of subnets: 2^3 = 8. For example, a /24 split with 3 borrowed bits becomes 8 /27 subnets."
+      }
+    },
+    {
+      "code": "IP-015",
+      "difficulty": "medium",
+      "tags": [
+        "ipv4",
+        "subnetting",
+        "vlsm"
+      ],
+      "text": {
+        "fr": "Combien de sous-réseaux /26 peut-on obtenir en découpant le réseau 192.168.1.0/24 ?",
+        "en": "How many /26 subnets can you get by splitting the network 192.168.1.0/24?"
+      },
+      "options": [
+        {
+          "fr": "2",
+          "en": "2"
+        },
+        {
+          "fr": "6",
+          "en": "6"
+        },
+        {
+          "fr": "4",
+          "en": "4"
+        },
+        {
+          "fr": "8",
+          "en": "8"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Passer de /24 à /26 emprunte 2 bits, soit 2^2 = 4 sous-réseaux de 64 adresses : .0, .64, .128 et .192. Chacun offre 62 hôtes utilisables.",
+        "en": "Going from /24 to /26 borrows 2 bits, that is 2^2 = 4 subnets of 64 addresses: .0, .64, .128 and .192. Each offers 62 usable hosts."
+      }
+    },
+    {
+      "code": "IP-016",
+      "difficulty": "hard",
+      "tags": [
+        "ipv4",
+        "subnetting",
+        "valid-host"
+      ],
+      "text": {
+        "fr": "Laquelle de ces adresses est une adresse d'hôte valide dans le réseau 192.168.1.0/28 ?",
+        "en": "Which of these addresses is a valid host address in the network 192.168.1.0/28?"
+      },
+      "options": [
+        {
+          "fr": "192.168.1.0",
+          "en": "192.168.1.0"
+        },
+        {
+          "fr": "192.168.1.15",
+          "en": "192.168.1.15"
+        },
+        {
+          "fr": "192.168.1.16",
+          "en": "192.168.1.16"
+        },
+        {
+          "fr": "192.168.1.14",
+          "en": "192.168.1.14"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Le /28 couvre 192.168.1.0 à 192.168.1.15. Les adresses .0 (réseau) et .15 (diffusion) ne sont pas attribuables, et .16 appartient au sous-réseau suivant. Seule .14 est un hôte valide.",
+        "en": "The /28 covers 192.168.1.0 to 192.168.1.15. The addresses .0 (network) and .15 (broadcast) cannot be assigned, and .16 belongs to the next subnet. Only .14 is a valid host."
+      }
+    },
+    {
+      "code": "IP-017",
+      "difficulty": "hard",
+      "tags": [
+        "ipv4",
+        "subnetting",
+        "routing",
+        "same-network"
+      ],
+      "text": {
+        "fr": "Deux postes en /25, 192.168.1.20 et 192.168.1.130, peuvent-ils communiquer directement sans routeur ?",
+        "en": "Can two hosts in /25, 192.168.1.20 and 192.168.1.130, communicate directly without a router?"
+      },
+      "options": [
+        {
+          "fr": "Oui, grâce à la passerelle par défaut",
+          "en": "Yes, thanks to the default gateway"
+        },
+        {
+          "fr": "Oui, ils sont dans le même sous-réseau",
+          "en": "Yes, they are in the same subnet"
+        },
+        {
+          "fr": "Oui, car ils ont le même premier octet",
+          "en": "Yes, because they share the same first octet"
+        },
+        {
+          "fr": "Non, ils sont dans des sous-réseaux différents",
+          "en": "No, they are in different subnets"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Un /25 découpe le dernier octet en deux blocs de 128 : 0 à 127 et 128 à 255. L'hôte .20 est dans le premier, l'hôte .130 dans le second. Il leur faut un routeur pour dialoguer.",
+        "en": "A /25 splits the last octet into two blocks of 128: 0 to 127 and 128 to 255. Host .20 is in the first, host .130 in the second. They need a router to talk to each other."
+      }
+    },
+    {
+      "code": "IP-018",
+      "difficulty": "easy",
+      "tags": [
+        "ipv6",
+        "loopback",
+        "special-addresses"
+      ],
+      "text": {
+        "fr": "Quelle est l'adresse de bouclage (loopback) en IPv6 ?",
+        "en": "What is the loopback address in IPv6?"
+      },
+      "options": [
+        {
+          "fr": "fe80::1",
+          "en": "fe80::1"
+        },
+        {
+          "fr": "ff02::1",
+          "en": "ff02::1"
+        },
+        {
+          "fr": "::1",
+          "en": "::1"
+        },
+        {
+          "fr": "::",
+          "en": "::"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "L'adresse IPv6 de bouclage est ::1, équivalent de 127.0.0.1 en IPv4. `::` seule est l'adresse non spécifiée, `fe80::/10` désigne le link-local et `ff02::1` un groupe multicast.",
+        "en": "The IPv6 loopback address is ::1, the equivalent of 127.0.0.1 in IPv4. `::` alone is the unspecified address, `fe80::/10` designates link-local and `ff02::1` a multicast group."
+      }
+    },
+    {
+      "code": "IP-019",
+      "difficulty": "medium",
+      "tags": [
+        "ipv6",
+        "link-local",
+        "prefixes"
+      ],
+      "text": {
+        "fr": "Quel préfixe désigne les adresses IPv6 link-local ?",
+        "en": "Which prefix designates IPv6 link-local addresses?"
+      },
+      "options": [
+        {
+          "fr": "2000::/3",
+          "en": "2000::/3"
+        },
+        {
+          "fr": "fe80::/10",
+          "en": "fe80::/10"
+        },
+        {
+          "fr": "fc00::/7",
+          "en": "fc00::/7"
+        },
+        {
+          "fr": "ff00::/8",
+          "en": "ff00::/8"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Les adresses link-local fe80::/10 ne sont valables que sur le lien local et ne sont jamais routées. 2000::/3 est l'unicast global, fc00::/7 l'unicast local unique et ff00::/8 le multicast.",
+        "en": "Link-local addresses fe80::/10 are only valid on the local link and are never routed. 2000::/3 is global unicast, fc00::/7 unique local unicast and ff00::/8 multicast."
+      }
+    },
+    {
+      "code": "IP-020",
+      "difficulty": "medium",
+      "tags": [
+        "ipv6",
+        "notation",
+        "compression"
+      ],
+      "text": {
+        "fr": "Quelle est la forme abrégée de l'adresse 2001:0db8:0000:0000:0000:0000:0000:0001 ?",
+        "en": "What is the shortened form of the address 2001:0db8:0000:0000:0000:0000:0000:0001?"
+      },
+      "options": [
+        {
+          "fr": "2001:db8::1",
+          "en": "2001:db8::1"
+        },
+        {
+          "fr": "2001::db8::1",
+          "en": "2001::db8::1"
+        },
+        {
+          "fr": "2001:db8:1",
+          "en": "2001:db8:1"
+        },
+        {
+          "fr": "2001:db8:1::",
+          "en": "2001:db8:1::"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "On supprime les zéros de tête de chaque groupe (0db8 devient db8), puis on remplace une seule suite de groupes nuls consécutifs par `::`. Le résultat est 2001:db8::1. `::` ne peut apparaître qu'une fois par adresse.",
+        "en": "Leading zeros are removed from each group (0db8 becomes db8), then a single run of consecutive zero groups is replaced by `::`. The result is 2001:db8::1. `::` can only appear once per address."
+      }
+    }
+  ]
+}

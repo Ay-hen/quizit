@@ -1,0 +1,887 @@
+{
+  "category": "os",
+  "subcategory": "os-fundamentals",
+  "questions": [
+    {
+      "code": "OSF-001",
+      "difficulty": "easy",
+      "tags": [
+        "process",
+        "basics"
+      ],
+      "text": {
+        "fr": "Quelle est la différence essentielle entre un programme et un processus ?",
+        "en": "What is the essential difference between a program and a process?"
+      },
+      "options": [
+        {
+          "fr": "Il n'y a aucune différence",
+          "en": "There is no difference"
+        },
+        {
+          "fr": "Un processus est un programme en cours d'exécution",
+          "en": "A process is a program being executed"
+        },
+        {
+          "fr": "Un processus est stocké uniquement sur le disque",
+          "en": "A process is stored only on disk"
+        },
+        {
+          "fr": "Un programme s'exécute toujours plus vite qu'un processus",
+          "en": "A program always runs faster than a process"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Un programme est une entité passive (fichier exécutable) ; un processus est son instance active, avec son contexte (compteur ordinal, registres, mémoire, ressources).",
+        "en": "A program is a passive entity (executable file); a process is its active instance, with its context (program counter, registers, memory, resources)."
+      }
+    },
+    {
+      "code": "OSF-002",
+      "difficulty": "easy",
+      "tags": [
+        "scheduling",
+        "fcfs"
+      ],
+      "text": {
+        "fr": "Quel algorithme d'ordonnancement sert les processus dans leur ordre d'arrivée ?",
+        "en": "Which scheduling algorithm serves processes in order of arrival?"
+      },
+      "options": [
+        {
+          "fr": "Round Robin",
+          "en": "Round Robin"
+        },
+        {
+          "fr": "Par priorité",
+          "en": "Priority scheduling"
+        },
+        {
+          "fr": "FCFS (premier arrivé, premier servi)",
+          "en": "FCFS (first come, first served)"
+        },
+        {
+          "fr": "SJF",
+          "en": "SJF"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "FCFS place les processus dans une file FIFO et les exécute dans l'ordre d'arrivée, sans préemption. Il peut provoquer l'effet de convoi.",
+        "en": "FCFS places processes in a FIFO queue and runs them in arrival order, non-preemptively. It can cause the convoy effect."
+      }
+    },
+    {
+      "code": "OSF-003",
+      "difficulty": "medium",
+      "tags": [
+        "scheduling",
+        "round-robin"
+      ],
+      "text": {
+        "fr": "Quel paramètre influence fortement les performances de l'ordonnancement Round Robin ?",
+        "en": "Which parameter strongly affects Round Robin scheduling performance?"
+      },
+      "options": [
+        {
+          "fr": "La taille de la mémoire cache",
+          "en": "The cache size"
+        },
+        {
+          "fr": "Le nombre de fichiers ouverts",
+          "en": "The number of open files"
+        },
+        {
+          "fr": "La taille du disque",
+          "en": "The disk size"
+        },
+        {
+          "fr": "Le quantum de temps",
+          "en": "The time quantum"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Un quantum trop grand rapproche Round Robin de FCFS ; trop petit, il multiplie les commutations de contexte et fait perdre du temps CPU.",
+        "en": "A quantum that is too large makes Round Robin behave like FCFS; too small, it multiplies context switches and wastes CPU time."
+      }
+    },
+    {
+      "code": "OSF-004",
+      "difficulty": "medium",
+      "tags": [
+        "process",
+        "states"
+      ],
+      "text": {
+        "fr": "Dans quel état passe un processus en exécution qui demande une opération d'entrée/sortie ?",
+        "en": "Which state does a running process enter when it requests an I/O operation?"
+      },
+      "options": [
+        {
+          "fr": "Bloqué (en attente)",
+          "en": "Blocked (waiting)"
+        },
+        {
+          "fr": "Nouveau",
+          "en": "New"
+        },
+        {
+          "fr": "Prêt",
+          "en": "Ready"
+        },
+        {
+          "fr": "Terminé",
+          "en": "Terminated"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Le processus quitte le CPU et attend la fin de l'E/S : il est bloqué, puis repasse à l'état prêt quand l'événement survient.",
+        "en": "The process leaves the CPU and waits for the I/O to complete: it is blocked, then returns to ready when the event occurs."
+      }
+    },
+    {
+      "code": "OSF-005",
+      "difficulty": "medium",
+      "tags": [
+        "deadlock",
+        "coffman"
+      ],
+      "text": {
+        "fr": "Laquelle de ces propositions n'est PAS l'une des quatre conditions nécessaires à un interblocage ?",
+        "en": "Which of these is NOT one of the four necessary conditions for a deadlock?"
+      },
+      "options": [
+        {
+          "fr": "L'attente circulaire",
+          "en": "Circular wait"
+        },
+        {
+          "fr": "La préemption des ressources",
+          "en": "Resource preemption"
+        },
+        {
+          "fr": "L'exclusion mutuelle",
+          "en": "Mutual exclusion"
+        },
+        {
+          "fr": "La détention et l'attente",
+          "en": "Hold and wait"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Les conditions de Coffman sont : exclusion mutuelle, détention et attente, absence de préemption et attente circulaire. La préemption elle-même casse l'interblocage.",
+        "en": "Coffman's conditions are: mutual exclusion, hold and wait, no preemption and circular wait. Preemption itself breaks deadlock."
+      }
+    },
+    {
+      "code": "OSF-006",
+      "difficulty": "medium",
+      "tags": [
+        "memory",
+        "page-fault"
+      ],
+      "text": {
+        "fr": "Quand se produit un défaut de page (page fault) ?",
+        "en": "When does a page fault occur?"
+      },
+      "options": [
+        {
+          "fr": "Lorsque le CPU dépasse sa fréquence maximale",
+          "en": "When the CPU exceeds its maximum frequency"
+        },
+        {
+          "fr": "Lorsque le disque est plein",
+          "en": "When the disk is full"
+        },
+        {
+          "fr": "Lorsqu'un processus accède à une page absente de la mémoire physique",
+          "en": "When a process accesses a page not present in physical memory"
+        },
+        {
+          "fr": "Lorsque deux processus ont le même identifiant",
+          "en": "When two processes have the same ID"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Le MMU lève une exception ; le système charge la page depuis le disque (swap ou fichier), met à jour la table des pages et relance l'instruction.",
+        "en": "The MMU raises an exception; the OS loads the page from disk (swap or file), updates the page table and restarts the instruction."
+      }
+    },
+    {
+      "code": "OSF-007",
+      "difficulty": "hard",
+      "tags": [
+        "memory",
+        "page-replacement",
+        "belady"
+      ],
+      "text": {
+        "fr": "Avec quel algorithme de remplacement de pages l'anomalie de Belady peut-elle se produire ?",
+        "en": "With which page replacement algorithm can Belady's anomaly occur?"
+      },
+      "options": [
+        {
+          "fr": "LRU",
+          "en": "LRU"
+        },
+        {
+          "fr": "Aucun",
+          "en": "None"
+        },
+        {
+          "fr": "Optimal",
+          "en": "Optimal"
+        },
+        {
+          "fr": "FIFO",
+          "en": "FIFO"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Avec FIFO, augmenter le nombre de cadres peut parfois accroître les défauts de page. LRU et l'algorithme optimal sont des algorithmes à pile, exempts de cette anomalie.",
+        "en": "With FIFO, increasing the number of frames can sometimes increase page faults. LRU and the optimal algorithm are stack algorithms and are free of this anomaly."
+      }
+    },
+    {
+      "code": "OSF-008",
+      "difficulty": "hard",
+      "tags": [
+        "scheduling",
+        "sjf",
+        "calculation"
+      ],
+      "text": {
+        "fr": "Trois processus arrivent : P1 (arrivée 0, durée 8), P2 (arrivée 1, durée 4), P3 (arrivée 2, durée 2). Quel est le temps d'attente moyen avec SJF non préemptif ?",
+        "en": "Three processes arrive: P1 (arrival 0, burst 8), P2 (arrival 1, burst 4), P3 (arrival 2, burst 2). What is the average waiting time with non-preemptive SJF?"
+      },
+      "options": [
+        {
+          "fr": "5",
+          "en": "5"
+        },
+        {
+          "fr": "2,67",
+          "en": "2.67"
+        },
+        {
+          "fr": "5,67",
+          "en": "5.67"
+        },
+        {
+          "fr": "4",
+          "en": "4"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "P1 s'exécute seul de 0 à 8, puis P3 (8-10) et P2 (10-14). Attentes : P1 = 0, P2 = 10-1 = 9, P3 = 8-2 = 6, soit 15/3 = 5. (5,67 correspond à FCFS, 2,67 à SRTF.)",
+        "en": "P1 runs alone from 0 to 8, then P3 (8-10) and P2 (10-14). Waiting times: P1 = 0, P2 = 10-1 = 9, P3 = 8-2 = 6, i.e. 15/3 = 5. (5.67 is FCFS, 2.67 is SRTF.)"
+      }
+    },
+    {
+      "code": "OSF-009",
+      "difficulty": "medium",
+      "tags": [
+        "synchronization",
+        "mutex"
+      ],
+      "text": {
+        "fr": "Quel problème les mutex et les sémaphores binaires permettent-ils de résoudre ?",
+        "en": "Which problem do mutexes and binary semaphores solve?"
+      },
+      "options": [
+        {
+          "fr": "La fragmentation de la mémoire",
+          "en": "Memory fragmentation"
+        },
+        {
+          "fr": "L'exclusion mutuelle sur une section critique",
+          "en": "Mutual exclusion on a critical section"
+        },
+        {
+          "fr": "La résolution des adresses IP",
+          "en": "IP address resolution"
+        },
+        {
+          "fr": "La compression des fichiers",
+          "en": "File compression"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Ils garantissent qu'un seul thread à la fois exécute la section critique, ce qui évite les accès concurrents incohérents aux données partagées.",
+        "en": "They ensure only one thread at a time executes the critical section, preventing inconsistent concurrent access to shared data."
+      }
+    },
+    {
+      "code": "OSF-010",
+      "difficulty": "medium",
+      "tags": [
+        "threads",
+        "processes"
+      ],
+      "text": {
+        "fr": "Que partagent les threads d'un même processus ?",
+        "en": "What do threads of the same process share?"
+      },
+      "options": [
+        {
+          "fr": "Leurs registres",
+          "en": "Their registers"
+        },
+        {
+          "fr": "Leur pile d'exécution",
+          "en": "Their execution stack"
+        },
+        {
+          "fr": "L'espace d'adressage (code, tas, données globales)",
+          "en": "The address space (code, heap, global data)"
+        },
+        {
+          "fr": "Leur compteur ordinal",
+          "en": "Their program counter"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Les threads partagent code, tas et données globales, mais chacun possède sa propre pile, son compteur ordinal et ses registres.",
+        "en": "Threads share code, heap and global data, but each has its own stack, program counter and registers."
+      }
+    },
+    {
+      "code": "OSF-011",
+      "difficulty": "medium",
+      "tags": [
+        "synchronization",
+        "race-condition"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'une condition de concurrence (race condition) ?",
+        "en": "What is a race condition?"
+      },
+      "options": [
+        {
+          "fr": "Une panne matérielle du processeur",
+          "en": "A CPU hardware failure"
+        },
+        {
+          "fr": "Une erreur de compilation",
+          "en": "A compilation error"
+        },
+        {
+          "fr": "Un processus qui s'exécute plus vite que prévu",
+          "en": "A process running faster than expected"
+        },
+        {
+          "fr": "Un résultat qui dépend de l'ordre d'exécution d'accès concurrents à des données partagées",
+          "en": "An outcome depending on the order of concurrent accesses to shared data"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Sans synchronisation, deux threads qui lisent puis modifient la même variable peuvent produire des résultats différents selon l'entrelacement.",
+        "en": "Without synchronization, two threads that read then modify the same variable can produce different results depending on interleaving."
+      }
+    },
+    {
+      "code": "OSF-012",
+      "difficulty": "medium",
+      "tags": [
+        "memory",
+        "paging",
+        "fragmentation"
+      ],
+      "text": {
+        "fr": "Quel type de fragmentation la pagination peut-elle engendrer ?",
+        "en": "Which type of fragmentation can paging cause?"
+      },
+      "options": [
+        {
+          "fr": "Une fragmentation interne, dans la dernière page de chaque processus",
+          "en": "Internal fragmentation, in each process's last page"
+        },
+        {
+          "fr": "Une fragmentation du processeur",
+          "en": "CPU fragmentation"
+        },
+        {
+          "fr": "Une fragmentation externe importante",
+          "en": "Significant external fragmentation"
+        },
+        {
+          "fr": "Aucune fragmentation possible",
+          "en": "No fragmentation is possible"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Les pages ont une taille fixe : la dernière page d'un processus est rarement remplie, d'où un gaspillage interne. La pagination supprime pratiquement la fragmentation externe.",
+        "en": "Pages have a fixed size: a process's last page is rarely full, causing internal waste. Paging virtually eliminates external fragmentation."
+      }
+    },
+    {
+      "code": "OSF-013",
+      "difficulty": "hard",
+      "tags": [
+        "memory",
+        "paging",
+        "calculation"
+      ],
+      "text": {
+        "fr": "Avec des adresses virtuelles de 32 bits et des pages de 4 Ko, combien de bits compose le numéro de page ?",
+        "en": "With 32-bit virtual addresses and 4 KB pages, how many bits make up the page number?"
+      },
+      "options": [
+        {
+          "fr": "10",
+          "en": "10"
+        },
+        {
+          "fr": "20",
+          "en": "20"
+        },
+        {
+          "fr": "22",
+          "en": "22"
+        },
+        {
+          "fr": "12",
+          "en": "12"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "4 Ko = 2^12 octets : l'offset occupe 12 bits. Il reste 32 - 12 = 20 bits pour le numéro de page, soit 2^20 entrées possibles.",
+        "en": "4 KB = 2^12 bytes: the offset takes 12 bits. That leaves 32 - 12 = 20 bits for the page number, i.e. 2^20 possible entries."
+      }
+    },
+    {
+      "code": "OSF-014",
+      "difficulty": "medium",
+      "tags": [
+        "syscall",
+        "kernel"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'un appel système (system call) ?",
+        "en": "What is a system call?"
+      },
+      "options": [
+        {
+          "fr": "Un appel téléphonique via le réseau",
+          "en": "A telephone call over the network"
+        },
+        {
+          "fr": "Une commande tapée dans un terminal",
+          "en": "A command typed in a terminal"
+        },
+        {
+          "fr": "Une interface par laquelle un programme demande un service au noyau",
+          "en": "An interface through which a program requests a service from the kernel"
+        },
+        {
+          "fr": "Une instruction réservée au matériel",
+          "en": "An instruction reserved for hardware"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Les appels système (open, read, fork, etc.) font passer le processus du mode utilisateur au mode noyau pour accéder aux ressources protégées.",
+        "en": "System calls (open, read, fork, etc.) switch the process from user mode to kernel mode to access protected resources."
+      }
+    },
+    {
+      "code": "OSF-015",
+      "difficulty": "easy",
+      "tags": [
+        "kernel",
+        "modes"
+      ],
+      "text": {
+        "fr": "Quelles instructions ne sont exécutables qu'en mode noyau ?",
+        "en": "Which instructions can only be executed in kernel mode?"
+      },
+      "options": [
+        {
+          "fr": "Les additions entières",
+          "en": "Integer additions"
+        },
+        {
+          "fr": "Les comparaisons",
+          "en": "Comparisons"
+        },
+        {
+          "fr": "Les affectations de variables",
+          "en": "Variable assignments"
+        },
+        {
+          "fr": "Les instructions privilégiées (gestion des E/S, de la mémoire)",
+          "en": "Privileged instructions (I/O, memory management)"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Le mode noyau protège le système : seules les instructions privilégiées exigent ce mode, ce qui empêche un programme utilisateur de contrôler le matériel directement.",
+        "en": "Kernel mode protects the system: only privileged instructions require it, preventing user programs from directly controlling hardware."
+      }
+    },
+    {
+      "code": "OSF-016",
+      "difficulty": "medium",
+      "tags": [
+        "process",
+        "zombie"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'un processus zombie sous Unix ?",
+        "en": "What is a zombie process in Unix?"
+      },
+      "options": [
+        {
+          "fr": "Un processus terminé dont le parent n'a pas encore lu le code de sortie",
+          "en": "A terminated process whose parent has not yet collected its exit status"
+        },
+        {
+          "fr": "Un processus bloqué indéfiniment sur un verrou",
+          "en": "A process blocked forever on a lock"
+        },
+        {
+          "fr": "Un processus qui consomme 100 % du CPU",
+          "en": "A process using 100% of the CPU"
+        },
+        {
+          "fr": "Un processus sans mémoire allouée",
+          "en": "A process with no allocated memory"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Il ne consomme plus de ressources, mais garde une entrée dans la table des processus jusqu'à l'appel de wait() par le parent.",
+        "en": "It no longer uses resources, but keeps an entry in the process table until the parent calls wait()."
+      }
+    },
+    {
+      "code": "OSF-017",
+      "difficulty": "medium",
+      "tags": [
+        "interrupts",
+        "io"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'une interruption matérielle ?",
+        "en": "What is a hardware interrupt?"
+      },
+      "options": [
+        {
+          "fr": "Une boucle d'attente active du processeur",
+          "en": "A CPU busy-wait loop"
+        },
+        {
+          "fr": "Un signal asynchrone envoyé au CPU par un périphérique",
+          "en": "An asynchronous signal sent to the CPU by a device"
+        },
+        {
+          "fr": "Un arrêt définitif du système",
+          "en": "A permanent system shutdown"
+        },
+        {
+          "fr": "Une erreur de syntaxe du noyau",
+          "en": "A kernel syntax error"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Le CPU suspend son travail, exécute le gestionnaire d'interruption associé, puis reprend. Cela évite le polling coûteux.",
+        "en": "The CPU suspends its work, runs the associated interrupt handler, then resumes. This avoids costly polling."
+      }
+    },
+    {
+      "code": "OSF-018",
+      "difficulty": "medium",
+      "tags": [
+        "memory",
+        "lru"
+      ],
+      "text": {
+        "fr": "Quelle page l'algorithme LRU remplace-t-il ?",
+        "en": "Which page does the LRU algorithm replace?"
+      },
+      "options": [
+        {
+          "fr": "La page la plus ancienne chargée en mémoire",
+          "en": "The page loaded earliest in memory"
+        },
+        {
+          "fr": "La page la moins volumineuse",
+          "en": "The smallest page"
+        },
+        {
+          "fr": "La page non utilisée depuis le plus longtemps",
+          "en": "The page unused for the longest time"
+        },
+        {
+          "fr": "Une page choisie au hasard",
+          "en": "A randomly chosen page"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "LRU (Least Recently Used) suppose que le passé récent prédit le futur proche. Remplacer la plus ancienne chargée correspond à FIFO.",
+        "en": "LRU (Least Recently Used) assumes the recent past predicts the near future. Replacing the earliest loaded page is FIFO."
+      }
+    },
+    {
+      "code": "OSF-019",
+      "difficulty": "hard",
+      "tags": [
+        "memory",
+        "fifo",
+        "calculation"
+      ],
+      "text": {
+        "fr": "Combien de défauts de page FIFO produit-il avec 3 cadres pour la chaîne 1,2,3,4,1,2,5,1,2,3,4,5 ?",
+        "en": "How many page faults does FIFO produce with 3 frames for the reference string 1,2,3,4,1,2,5,1,2,3,4,5?"
+      },
+      "options": [
+        {
+          "fr": "8",
+          "en": "8"
+        },
+        {
+          "fr": "10",
+          "en": "10"
+        },
+        {
+          "fr": "7",
+          "en": "7"
+        },
+        {
+          "fr": "9",
+          "en": "9"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Avec FIFO et 3 cadres, les références 1,2,3,4,1,2,5,3,4 sont des défauts, tandis que 1,2 (après 5) et 5 (final) sont des succès : 9 défauts. Avec 4 cadres on en obtient 10, d'où l'anomalie de Belady.",
+        "en": "With FIFO and 3 frames, references 1,2,3,4,1,2,5,3,4 fault while the repeated 1,2 (after 5) and the final 5 hit: 9 faults. With 4 frames there are 10, which is Belady's anomaly."
+      }
+    },
+    {
+      "code": "OSF-020",
+      "difficulty": "medium",
+      "tags": [
+        "memory",
+        "thrashing"
+      ],
+      "text": {
+        "fr": "Qu'appelle-t-on l'écroulement (thrashing) en gestion de la mémoire ?",
+        "en": "What is thrashing in memory management?"
+      },
+      "options": [
+        {
+          "fr": "Une pagination excessive qui fait chuter l'utilisation utile du CPU",
+          "en": "Excessive paging that drives useful CPU utilization down"
+        },
+        {
+          "fr": "Un dépassement de la taille de la pile",
+          "en": "A stack overflow"
+        },
+        {
+          "fr": "La suppression des pages inutilisées",
+          "en": "Removal of unused pages"
+        },
+        {
+          "fr": "Une surchauffe de la mémoire vive",
+          "en": "RAM overheating"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Quand les processus n'ont pas assez de cadres, ils passent leur temps à charger des pages au lieu de s'exécuter. On le corrige en réduisant le degré de multiprogrammation.",
+        "en": "When processes lack enough frames, they spend their time loading pages instead of running. It is fixed by reducing the degree of multiprogramming."
+      }
+    },
+    {
+      "code": "OSF-021",
+      "difficulty": "medium",
+      "tags": [
+        "scheduling",
+        "starvation",
+        "aging"
+      ],
+      "text": {
+        "fr": "Quelle technique remédie à la famine (starvation) dans l'ordonnancement par priorités ?",
+        "en": "Which technique remedies starvation in priority scheduling?"
+      },
+      "options": [
+        {
+          "fr": "La désactivation du noyau",
+          "en": "Disabling the kernel"
+        },
+        {
+          "fr": "Le vieillissement (aging) des priorités",
+          "en": "Priority aging"
+        },
+        {
+          "fr": "La suppression du quantum",
+          "en": "Removing the quantum"
+        },
+        {
+          "fr": "L'augmentation de la taille de la RAM",
+          "en": "Increasing RAM size"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Le vieillissement augmente progressivement la priorité des processus en attente, garantissant qu'ils finissent par s'exécuter.",
+        "en": "Aging gradually raises the priority of waiting processes, guaranteeing they eventually run."
+      }
+    },
+    {
+      "code": "OSF-022",
+      "difficulty": "easy",
+      "tags": [
+        "os",
+        "basics"
+      ],
+      "text": {
+        "fr": "Lequel de ces logiciels n'est PAS un système d'exploitation ?",
+        "en": "Which of these is NOT an operating system?"
+      },
+      "options": [
+        {
+          "fr": "Android",
+          "en": "Android"
+        },
+        {
+          "fr": "Linux",
+          "en": "Linux"
+        },
+        {
+          "fr": "MySQL",
+          "en": "MySQL"
+        },
+        {
+          "fr": "FreeBSD",
+          "en": "FreeBSD"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "MySQL est un système de gestion de bases de données ; il s'exécute au-dessus d'un système d'exploitation.",
+        "en": "MySQL is a database management system; it runs on top of an operating system."
+      }
+    },
+    {
+      "code": "OSF-023",
+      "difficulty": "medium",
+      "tags": [
+        "process",
+        "context-switch"
+      ],
+      "text": {
+        "fr": "Que fait le système lors d'une commutation de contexte ?",
+        "en": "What does the system do during a context switch?"
+      },
+      "options": [
+        {
+          "fr": "Il redémarre l'ordinateur",
+          "en": "It reboots the computer"
+        },
+        {
+          "fr": "Il ferme tous les fichiers ouverts",
+          "en": "It closes all open files"
+        },
+        {
+          "fr": "Il vide le disque dur",
+          "en": "It wipes the hard disk"
+        },
+        {
+          "fr": "Il sauvegarde l'état du processus courant (PCB) et charge celui du suivant",
+          "en": "It saves the current process's state (PCB) and loads the next one's"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "La commutation est un temps perdu (surcoût) : registres, compteur ordinal et informations mémoire sont sauvegardés dans le PCB puis restaurés pour le processus élu.",
+        "en": "A context switch is overhead: registers, program counter and memory information are saved in the PCB and restored for the chosen process."
+      }
+    },
+    {
+      "code": "OSF-024",
+      "difficulty": "hard",
+      "tags": [
+        "unix",
+        "fork"
+      ],
+      "text": {
+        "fr": "Un programme exécute successivement `fork(); fork(); printf(\"X\");` sans condition. Combien de fois « X » est-il affiché au total ?",
+        "en": "A program successively runs `fork(); fork(); printf(\"X\");` with no condition. How many times is \"X\" printed in total?"
+      },
+      "options": [
+        {
+          "fr": "4",
+          "en": "4"
+        },
+        {
+          "fr": "8",
+          "en": "8"
+        },
+        {
+          "fr": "2",
+          "en": "2"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Le premier fork donne 2 processus ; chacun exécute le second fork, ce qui donne 4 processus, chacun affichant « X » une fois : 2^2 = 4.",
+        "en": "The first fork yields 2 processes; each runs the second fork, giving 4 processes, each printing \"X\" once: 2^2 = 4."
+      }
+    },
+    {
+      "code": "OSF-025",
+      "difficulty": "medium",
+      "tags": [
+        "deadlock",
+        "banker"
+      ],
+      "text": {
+        "fr": "À quoi sert l'algorithme du banquier ?",
+        "en": "What is the banker's algorithm used for?"
+      },
+      "options": [
+        {
+          "fr": "Ordonner les processus par durée",
+          "en": "Ordering processes by burst time"
+        },
+        {
+          "fr": "Éviter l'interblocage en n'accordant les ressources que si l'état reste sûr",
+          "en": "Avoiding deadlock by granting resources only if the state remains safe"
+        },
+        {
+          "fr": "Chiffrer les données en mémoire",
+          "en": "Encrypting data in memory"
+        },
+        {
+          "fr": "Calculer les intérêts d'un compte",
+          "en": "Computing account interest"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Avant chaque allocation, l'algorithme vérifie qu'il existe une séquence d'exécution permettant à tous les processus de terminer (état sûr).",
+        "en": "Before each allocation, the algorithm checks that a sequence exists letting all processes finish (a safe state)."
+      }
+    }
+  ]
+}

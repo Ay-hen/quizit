@@ -1,0 +1,286 @@
+{
+  "category": "cybersecurity",
+  "subcategory": "firewalls",
+  "questions": [
+    {
+      "code": "FWL-001",
+      "difficulty": "easy",
+      "tags": [
+        "firewall",
+        "basics"
+      ],
+      "text": {
+        "fr": "Quel est le rôle principal d'un pare-feu ?",
+        "en": "What is the main role of a firewall?"
+      },
+      "options": [
+        {
+          "fr": "Sauvegarder les données des utilisateurs",
+          "en": "Backing up users' data"
+        },
+        {
+          "fr": "Filtrer le trafic réseau selon des règles de sécurité",
+          "en": "Filtering network traffic according to security rules"
+        },
+        {
+          "fr": "Accélérer la connexion Internet",
+          "en": "Speeding up the Internet connection"
+        },
+        {
+          "fr": "Attribuer des adresses IP",
+          "en": "Assigning IP addresses"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Un pare-feu autorise ou bloque les flux selon des critères (adresses, ports, protocoles, états) pour séparer des zones de confiance différentes.",
+        "en": "A firewall allows or blocks flows based on criteria (addresses, ports, protocols, states) to separate different trust zones."
+      }
+    },
+    {
+      "code": "FWL-002",
+      "difficulty": "medium",
+      "tags": [
+        "firewall",
+        "stateful"
+      ],
+      "text": {
+        "fr": "Quelle différence existe entre un pare-feu à états (stateful) et sans état (stateless) ?",
+        "en": "What is the difference between a stateful and a stateless firewall?"
+      },
+      "options": [
+        {
+          "fr": "Il n'y a aucune différence",
+          "en": "There is no difference"
+        },
+        {
+          "fr": "Le pare-feu sans état suit toutes les connexions en mémoire",
+          "en": "A stateless firewall tracks all connections in memory"
+        },
+        {
+          "fr": "Le pare-feu à états suit l'état des connexions et autorise automatiquement le trafic retour associé",
+          "en": "A stateful firewall tracks connection state and automatically allows the associated return traffic"
+        },
+        {
+          "fr": "Le pare-feu à états ne filtre que les adresses MAC",
+          "en": "A stateful firewall filters only MAC addresses"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Un filtre sans état évalue chaque paquet isolément ; un pare-feu à états maintient une table des connexions, ce qui simplifie les règles et améliore la sécurité.",
+        "en": "A stateless filter evaluates each packet in isolation; a stateful firewall keeps a connection table, simplifying rules and improving security."
+      }
+    },
+    {
+      "code": "FWL-003",
+      "difficulty": "medium",
+      "tags": [
+        "dmz",
+        "architecture"
+      ],
+      "text": {
+        "fr": "À quoi sert une DMZ ?",
+        "en": "What is a DMZ used for?"
+      },
+      "options": [
+        {
+          "fr": "Remplacer le routeur d'accès",
+          "en": "Replacing the access router"
+        },
+        {
+          "fr": "Chiffrer le trafic interne",
+          "en": "Encrypting internal traffic"
+        },
+        {
+          "fr": "Stocker les sauvegardes hors site",
+          "en": "Storing off-site backups"
+        },
+        {
+          "fr": "Héberger les serveurs accessibles depuis Internet dans une zone isolée du réseau interne",
+          "en": "Hosting Internet-facing servers in a zone isolated from the internal network"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Si un serveur de la DMZ (web, messagerie) est compromis, l'attaquant n'a pas d'accès direct au LAN, car le pare-feu contrôle les flux entre les zones.",
+        "en": "If a DMZ server (web, mail) is compromised, the attacker has no direct access to the LAN, as the firewall controls flows between zones."
+      }
+    },
+    {
+      "code": "FWL-004",
+      "difficulty": "medium",
+      "tags": [
+        "firewall",
+        "default-deny"
+      ],
+      "text": {
+        "fr": "Que signifie une politique « deny all by default » (refus par défaut) ?",
+        "en": "What does a \"deny all by default\" policy mean?"
+      },
+      "options": [
+        {
+          "fr": "Tout est bloqué sauf ce qui est explicitement autorisé",
+          "en": "Everything is blocked except what is explicitly allowed"
+        },
+        {
+          "fr": "Seuls les administrateurs peuvent se connecter",
+          "en": "Only administrators can connect"
+        },
+        {
+          "fr": "Tout est autorisé sauf ce qui est explicitement interdit",
+          "en": "Everything is allowed except what is explicitly forbidden"
+        },
+        {
+          "fr": "Les règles ne sont jamais appliquées",
+          "en": "Rules are never applied"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "C'est la posture la plus sûre : on ouvre seulement les flux nécessaires, ce qui réduit la surface d'attaque.",
+        "en": "This is the safest posture: only necessary flows are opened, reducing the attack surface."
+      }
+    },
+    {
+      "code": "FWL-005",
+      "difficulty": "hard",
+      "tags": [
+        "firewall",
+        "rule-order"
+      ],
+      "text": {
+        "fr": "Un pare-feu applique la liste suivante, du haut vers le bas, avec la première correspondance retenue : (1) deny any → any ; (2) permit tcp any → serveur-web port 80. Que devient une requête HTTP vers le serveur web ?",
+        "en": "A firewall applies the following list top to bottom, keeping the first match: (1) deny any → any; (2) permit tcp any → web-server port 80. What happens to an HTTP request to the web server?"
+      },
+      "options": [
+        {
+          "fr": "Elle est autorisée car le port 80 est connu",
+          "en": "It is allowed because port 80 is well known"
+        },
+        {
+          "fr": "Elle est bloquée par la règle 1",
+          "en": "It is blocked by rule 1"
+        },
+        {
+          "fr": "Elle est mise en attente indéfiniment",
+          "en": "It is held indefinitely"
+        },
+        {
+          "fr": "Elle est autorisée par la règle 2",
+          "en": "It is allowed by rule 2"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "L'ordre des règles est déterminant : la règle 1 correspond à tout le trafic, donc la règle 2 n'est jamais évaluée. Il faut placer les règles spécifiques avant les règles générales.",
+        "en": "Rule order is decisive: rule 1 matches all traffic, so rule 2 is never evaluated. Specific rules must come before general ones."
+      }
+    },
+    {
+      "code": "FWL-006",
+      "difficulty": "medium",
+      "tags": [
+        "waf",
+        "web"
+      ],
+      "text": {
+        "fr": "Contre quel type d'attaque un WAF (Web Application Firewall) protège-t-il principalement ?",
+        "en": "Which type of attack does a WAF (Web Application Firewall) mainly protect against?"
+      },
+      "options": [
+        {
+          "fr": "Les pannes de disque dur",
+          "en": "Hard drive failures"
+        },
+        {
+          "fr": "Les coupures d'électricité",
+          "en": "Power outages"
+        },
+        {
+          "fr": "Les attaques ciblant les applications web, comme l'injection SQL et le XSS",
+          "en": "Attacks targeting web applications, such as SQL injection and XSS"
+        },
+        {
+          "fr": "Les erreurs de câblage",
+          "en": "Cabling errors"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Un WAF inspecte le trafic HTTP/HTTPS au niveau applicatif, là où un pare-feu réseau classique ne voit que des adresses et des ports.",
+        "en": "A WAF inspects HTTP/HTTPS traffic at the application layer, where a classic network firewall only sees addresses and ports."
+      }
+    },
+    {
+      "code": "FWL-007",
+      "difficulty": "medium",
+      "tags": [
+        "ngfw",
+        "dpi"
+      ],
+      "text": {
+        "fr": "Qu'apporte un pare-feu nouvelle génération (NGFW) par rapport à un pare-feu classique ?",
+        "en": "What does a next-generation firewall (NGFW) add compared to a classic firewall?"
+      },
+      "options": [
+        {
+          "fr": "Le remplacement du protocole IP",
+          "en": "Replacing the IP protocol"
+        },
+        {
+          "fr": "Un fonctionnement uniquement en couche physique",
+          "en": "Operating only at the physical layer"
+        },
+        {
+          "fr": "L'élimination de tout besoin de mises à jour",
+          "en": "Eliminating the need for updates"
+        },
+        {
+          "fr": "L'inspection approfondie des paquets et la reconnaissance des applications, souvent avec IPS intégré",
+          "en": "Deep packet inspection and application awareness, often with integrated IPS"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Un NGFW identifie les applications et les utilisateurs au-delà des ports et peut bloquer des menaces grâce à l'IPS et au filtrage de contenu.",
+        "en": "An NGFW identifies applications and users beyond ports and can block threats through IPS and content filtering."
+      }
+    },
+    {
+      "code": "FWL-008",
+      "difficulty": "hard",
+      "tags": [
+        "iptables",
+        "linux"
+      ],
+      "text": {
+        "fr": "Sous Linux avec iptables, par quelle chaîne passe un paquet qui traverse la machine pour aller vers un autre hôte ?",
+        "en": "On Linux with iptables, which chain does a packet pass through when it traverses the machine to reach another host?"
+      },
+      "options": [
+        {
+          "fr": "FORWARD",
+          "en": "FORWARD"
+        },
+        {
+          "fr": "INPUT",
+          "en": "INPUT"
+        },
+        {
+          "fr": "OUTPUT",
+          "en": "OUTPUT"
+        },
+        {
+          "fr": "LOCAL",
+          "en": "LOCAL"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "INPUT traite le trafic destiné à la machine, OUTPUT celui qu'elle génère, et FORWARD celui qu'elle route entre deux autres hôtes.",
+        "en": "INPUT handles traffic destined to the machine, OUTPUT traffic it generates, and FORWARD traffic it routes between two other hosts."
+      }
+    }
+  ]
+}

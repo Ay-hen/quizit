@@ -1,0 +1,530 @@
+{
+  "category": "dev",
+  "subcategory": "software-engineering",
+  "questions": [
+    {
+      "code": "SWE-001",
+      "difficulty": "easy",
+      "tags": [
+        "scrum",
+        "roles"
+      ],
+      "text": {
+        "fr": "Lequel de ces rôles n'existe PAS dans Scrum ?",
+        "en": "Which of these roles does NOT exist in Scrum?"
+      },
+      "options": [
+        {
+          "fr": "Chef de projet",
+          "en": "Project Manager"
+        },
+        {
+          "fr": "Scrum Master",
+          "en": "Scrum Master"
+        },
+        {
+          "fr": "Développeurs",
+          "en": "Developers"
+        },
+        {
+          "fr": "Product Owner",
+          "en": "Product Owner"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Scrum définit trois responsabilités : Product Owner, Scrum Master et Développeurs ; il ne prévoit pas de chef de projet.",
+        "en": "Scrum defines three accountabilities: Product Owner, Scrum Master and Developers; it has no project manager."
+      }
+    },
+    {
+      "code": "SWE-002",
+      "difficulty": "medium",
+      "tags": [
+        "scrum",
+        "sprint"
+      ],
+      "text": {
+        "fr": "Quelle est la durée maximale d'un sprint Scrum ?",
+        "en": "What is the maximum length of a Scrum sprint?"
+      },
+      "options": [
+        {
+          "fr": "Six mois",
+          "en": "Six months"
+        },
+        {
+          "fr": "Un mois",
+          "en": "One month"
+        },
+        {
+          "fr": "Une journée",
+          "en": "One day"
+        },
+        {
+          "fr": "Un an",
+          "en": "One year"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Un sprint dure au plus un mois (typiquement 1 à 4 semaines) et produit un incrément potentiellement livrable.",
+        "en": "A sprint lasts at most one month (typically 1 to 4 weeks) and produces a potentially releasable increment."
+      }
+    },
+    {
+      "code": "SWE-003",
+      "difficulty": "medium",
+      "tags": [
+        "waterfall",
+        "v-model"
+      ],
+      "text": {
+        "fr": "Quelle caractéristique distingue le cycle en V du modèle en cascade ?",
+        "en": "What distinguishes the V-model from the waterfall model?"
+      },
+      "options": [
+        {
+          "fr": "Les phases se déroulent en parallèle sans ordre",
+          "en": "Phases run in parallel with no order"
+        },
+        {
+          "fr": "Il n'y a aucun test",
+          "en": "There is no testing"
+        },
+        {
+          "fr": "Chaque phase de conception est associée à une phase de test correspondante",
+          "en": "Each design phase is paired with a corresponding test phase"
+        },
+        {
+          "fr": "Il supprime la phase d'analyse",
+          "en": "It removes the analysis phase"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Spécifications → tests d'acceptation, conception générale → tests d'intégration, conception détaillée → tests unitaires.",
+        "en": "Requirements → acceptance tests, architecture → integration tests, detailed design → unit tests."
+      }
+    },
+    {
+      "code": "SWE-004",
+      "difficulty": "medium",
+      "tags": [
+        "uml",
+        "sequence"
+      ],
+      "text": {
+        "fr": "Quel diagramme UML représente les échanges de messages entre objets dans l'ordre chronologique ?",
+        "en": "Which UML diagram shows message exchanges between objects in chronological order?"
+      },
+      "options": [
+        {
+          "fr": "Le diagramme de classes",
+          "en": "The class diagram"
+        },
+        {
+          "fr": "Le diagramme de composants",
+          "en": "The component diagram"
+        },
+        {
+          "fr": "Le diagramme de déploiement",
+          "en": "The deployment diagram"
+        },
+        {
+          "fr": "Le diagramme de séquence",
+          "en": "The sequence diagram"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Le diagramme de séquence place les participants en colonnes et le temps de haut en bas.",
+        "en": "The sequence diagram places participants in columns and time from top to bottom."
+      }
+    },
+    {
+      "code": "SWE-005",
+      "difficulty": "medium",
+      "tags": [
+        "uml",
+        "use-case"
+      ],
+      "text": {
+        "fr": "Que montre un diagramme de cas d'utilisation ?",
+        "en": "What does a use case diagram show?"
+      },
+      "options": [
+        {
+          "fr": "Les acteurs et les fonctionnalités du système qu'ils utilisent",
+          "en": "The actors and the system functionalities they use"
+        },
+        {
+          "fr": "La structure des tables de la base",
+          "en": "The structure of database tables"
+        },
+        {
+          "fr": "L'ordre des instructions d'un algorithme",
+          "en": "The order of an algorithm's instructions"
+        },
+        {
+          "fr": "Le câblage du réseau",
+          "en": "The network cabling"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Il capture les besoins fonctionnels du point de vue des utilisateurs, avec les relations « include » et « extend ».",
+        "en": "It captures functional needs from the users' viewpoint, with \"include\" and \"extend\" relationships."
+      }
+    },
+    {
+      "code": "SWE-006",
+      "difficulty": "medium",
+      "tags": [
+        "uml",
+        "composition"
+      ],
+      "text": {
+        "fr": "En UML, quelle différence existe entre composition et agrégation ?",
+        "en": "In UML, what is the difference between composition and aggregation?"
+      },
+      "options": [
+        {
+          "fr": "La composition ne concerne que les interfaces",
+          "en": "Composition only concerns interfaces"
+        },
+        {
+          "fr": "Avec la composition, la partie ne peut pas exister sans le tout ; avec l'agrégation, elle le peut",
+          "en": "With composition, the part cannot exist without the whole; with aggregation, it can"
+        },
+        {
+          "fr": "Elles sont identiques",
+          "en": "They are identical"
+        },
+        {
+          "fr": "L'agrégation est plus forte que la composition",
+          "en": "Aggregation is stronger than composition"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Exemple : une Maison et ses Pièces (composition) contre une Équipe et ses Joueurs (agrégation). Le losange est plein pour la composition, vide pour l'agrégation.",
+        "en": "Example: a House and its Rooms (composition) versus a Team and its Players (aggregation). The diamond is filled for composition, empty for aggregation."
+      }
+    },
+    {
+      "code": "SWE-007",
+      "difficulty": "hard",
+      "tags": [
+        "testing",
+        "integration"
+      ],
+      "text": {
+        "fr": "Quel niveau de test vérifie l'interaction entre plusieurs modules ou composants ?",
+        "en": "Which test level checks the interaction between several modules or components?"
+      },
+      "options": [
+        {
+          "fr": "Le test de recette utilisateur seulement",
+          "en": "User acceptance testing only"
+        },
+        {
+          "fr": "Le test de charge uniquement",
+          "en": "Load testing only"
+        },
+        {
+          "fr": "Le test d'intégration",
+          "en": "Integration testing"
+        },
+        {
+          "fr": "Le test unitaire",
+          "en": "Unit testing"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Les tests unitaires isolent une unité, les tests d'intégration vérifient les interfaces entre unités, puis viennent les tests système et d'acceptation.",
+        "en": "Unit tests isolate a unit, integration tests check interfaces between units, followed by system and acceptance tests."
+      }
+    },
+    {
+      "code": "SWE-008",
+      "difficulty": "medium",
+      "tags": [
+        "testing",
+        "black-box"
+      ],
+      "text": {
+        "fr": "En quoi consiste un test « boîte noire » ?",
+        "en": "What is a \"black-box\" test?"
+      },
+      "options": [
+        {
+          "fr": "Tester uniquement le code source ligne par ligne",
+          "en": "Testing only the source code line by line"
+        },
+        {
+          "fr": "Tester uniquement le matériel",
+          "en": "Testing hardware only"
+        },
+        {
+          "fr": "Tester dans une pièce sans lumière",
+          "en": "Testing in a room without light"
+        },
+        {
+          "fr": "Tester les entrées et sorties sans connaître le code interne",
+          "en": "Testing inputs and outputs without knowing the internal code"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Il se fonde sur les spécifications (classes d'équivalence, valeurs limites), à l'opposé du test « boîte blanche ».",
+        "en": "It is based on specifications (equivalence classes, boundary values), as opposed to \"white-box\" testing."
+      }
+    },
+    {
+      "code": "SWE-009",
+      "difficulty": "medium",
+      "tags": [
+        "ci-cd",
+        "devops"
+      ],
+      "text": {
+        "fr": "Que fait l'intégration continue (CI) ?",
+        "en": "What does continuous integration (CI) do?"
+      },
+      "options": [
+        {
+          "fr": "Elle compile et teste automatiquement le code à chaque modification poussée",
+          "en": "It automatically builds and tests code on each pushed change"
+        },
+        {
+          "fr": "Elle remplace le contrôle de version",
+          "en": "It replaces version control"
+        },
+        {
+          "fr": "Elle déploie toujours en production sans contrôle",
+          "en": "It always deploys to production with no checks"
+        },
+        {
+          "fr": "Elle supprime les tests",
+          "en": "It removes tests"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "La CI détecte tôt les régressions ; la livraison ou le déploiement continu (CD) automatise ensuite la mise à disposition.",
+        "en": "CI detects regressions early; continuous delivery or deployment (CD) then automates release."
+      }
+    },
+    {
+      "code": "SWE-010",
+      "difficulty": "hard",
+      "tags": [
+        "complexity",
+        "cyclomatic"
+      ],
+      "text": {
+        "fr": "Un graphe de flot de contrôle a E = 9 arêtes, N = 8 nœuds et P = 1 composante connexe. Quelle est la complexité cyclomatique ?",
+        "en": "A control flow graph has E = 9 edges, N = 8 nodes and P = 1 connected component. What is the cyclomatic complexity?"
+      },
+      "options": [
+        {
+          "fr": "4",
+          "en": "4"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "2",
+          "en": "2"
+        },
+        {
+          "fr": "17",
+          "en": "17"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "M = E - N + 2P = 9 - 8 + 2 = 3, soit 3 chemins linéairement indépendants à tester.",
+        "en": "M = E - N + 2P = 9 - 8 + 2 = 3, i.e. 3 linearly independent paths to test."
+      }
+    },
+    {
+      "code": "SWE-011",
+      "difficulty": "medium",
+      "tags": [
+        "solid",
+        "srp"
+      ],
+      "text": {
+        "fr": "Que signifie le « S » de SOLID ?",
+        "en": "What does the \"S\" in SOLID stand for?"
+      },
+      "options": [
+        {
+          "fr": "Simple Resource Pattern",
+          "en": "Simple Resource Pattern"
+        },
+        {
+          "fr": "Static Reference Principle",
+          "en": "Static Reference Principle"
+        },
+        {
+          "fr": "Single Responsibility Principle : une classe ne doit avoir qu'une seule raison de changer",
+          "en": "Single Responsibility Principle: a class should have only one reason to change"
+        },
+        {
+          "fr": "Secure Remote Protocol",
+          "en": "Secure Remote Protocol"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Les cinq principes sont SRP, OCP, LSP, ISP et DIP.",
+        "en": "The five principles are SRP, OCP, LSP, ISP and DIP."
+      }
+    },
+    {
+      "code": "SWE-012",
+      "difficulty": "hard",
+      "tags": [
+        "solid",
+        "dip"
+      ],
+      "text": {
+        "fr": "Que dit le principe d'inversion des dépendances (DIP) de SOLID ?",
+        "en": "What does the Dependency Inversion Principle (DIP) of SOLID state?"
+      },
+      "options": [
+        {
+          "fr": "Une classe doit dépendre uniquement de classes concrètes",
+          "en": "A class must depend only on concrete classes"
+        },
+        {
+          "fr": "Les modules de bas niveau doivent appeler directement ceux de haut niveau",
+          "en": "Low-level modules must directly call high-level ones"
+        },
+        {
+          "fr": "Toute dépendance doit être supprimée du projet",
+          "en": "Every dependency must be removed from the project"
+        },
+        {
+          "fr": "Les modules de haut niveau ne doivent pas dépendre des modules de bas niveau : tous deux dépendent d'abstractions",
+          "en": "High-level modules must not depend on low-level modules: both should depend on abstractions"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Le code métier dépend d'interfaces (abstractions) et non d'implémentations concrètes, ce que l'injection de dépendances met en pratique.",
+        "en": "Business code depends on interfaces (abstractions) rather than concrete implementations, which dependency injection puts into practice."
+      }
+    },
+    {
+      "code": "SWE-013",
+      "difficulty": "medium",
+      "tags": [
+        "technical-debt"
+      ],
+      "text": {
+        "fr": "Qu'appelle-t-on la dette technique ?",
+        "en": "What is called technical debt?"
+      },
+      "options": [
+        {
+          "fr": "Le coût futur de reprise causé par des choix rapides ou de mauvaise qualité dans le code",
+          "en": "The future rework cost caused by quick or poor-quality choices in the code"
+        },
+        {
+          "fr": "Le salaire des développeurs",
+          "en": "Developers' salaries"
+        },
+        {
+          "fr": "Le budget des licences logicielles",
+          "en": "The software licensing budget"
+        },
+        {
+          "fr": "Le montant dû aux fournisseurs de matériel",
+          "en": "The amount owed to hardware suppliers"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Comme une dette financière, elle génère des « intérêts » : modifications plus lentes et plus risquées, tant qu'elle n'est pas remboursée par la refactorisation.",
+        "en": "Like financial debt, it accrues \"interest\": slower, riskier changes until repaid through refactoring."
+      }
+    },
+    {
+      "code": "SWE-014",
+      "difficulty": "medium",
+      "tags": [
+        "testing",
+        "coverage"
+      ],
+      "text": {
+        "fr": "Que mesure la couverture de code (code coverage) ?",
+        "en": "What does code coverage measure?"
+      },
+      "options": [
+        {
+          "fr": "La vitesse d'exécution du programme",
+          "en": "The program's execution speed"
+        },
+        {
+          "fr": "La proportion du code exécutée par les tests, sans garantir l'absence de bugs",
+          "en": "The proportion of code executed by tests, without guaranteeing absence of bugs"
+        },
+        {
+          "fr": "La taille du fichier exécutable",
+          "en": "The size of the executable file"
+        },
+        {
+          "fr": "Le nombre de développeurs du projet",
+          "en": "The number of developers on the project"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Une couverture de 100 % n'implique pas que les assertions soient pertinentes : elle indique seulement que chaque ligne a été exécutée.",
+        "en": "100% coverage does not mean assertions are meaningful: it only indicates every line was executed."
+      }
+    },
+    {
+      "code": "SWE-015",
+      "difficulty": "medium",
+      "tags": [
+        "mvc",
+        "architecture"
+      ],
+      "text": {
+        "fr": "Quel est le rôle du contrôleur dans le patron MVC ?",
+        "en": "What is the controller's role in the MVC pattern?"
+      },
+      "options": [
+        {
+          "fr": "Dessiner uniquement les pixels de l'écran",
+          "en": "Drawing only the screen pixels"
+        },
+        {
+          "fr": "Stocker les données persistantes",
+          "en": "Storing persistent data"
+        },
+        {
+          "fr": "Recevoir les actions de l'utilisateur et coordonner le modèle et la vue",
+          "en": "Receiving user actions and coordinating the model and the view"
+        },
+        {
+          "fr": "Remplacer le serveur de base de données",
+          "en": "Replacing the database server"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Le modèle gère les données et règles métier, la vue l'affichage, et le contrôleur fait le lien en traitant les requêtes.",
+        "en": "The model manages data and business rules, the view handles display, and the controller links them by handling requests."
+      }
+    }
+  ]
+}

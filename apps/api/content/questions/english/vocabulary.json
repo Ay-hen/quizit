@@ -1,0 +1,210 @@
+{
+  "category": "english",
+  "subcategory": "vocabulary",
+  "questions": [
+    {
+      "code": "ENV-001",
+      "difficulty": "easy",
+      "tags": [
+        "synonym"
+      ],
+      "text": {
+        "fr": "Quel est un synonyme de « rapid » ?",
+        "en": "What is a synonym of \"rapid\"?"
+      },
+      "options": [
+        {
+          "fr": "slow",
+          "en": "slow"
+        },
+        {
+          "fr": "fast",
+          "en": "fast"
+        },
+        {
+          "fr": "late",
+          "en": "late"
+        },
+        {
+          "fr": "heavy",
+          "en": "heavy"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "« Rapid » signifie « rapide », comme « fast ».",
+        "en": "\"Rapid\" means quick, like \"fast\"."
+      }
+    },
+    {
+      "code": "ENV-002",
+      "difficulty": "medium",
+      "tags": [
+        "antonym"
+      ],
+      "text": {
+        "fr": "Quel est le contraire de « scarce » ?",
+        "en": "What is the opposite of \"scarce\"?"
+      },
+      "options": [
+        {
+          "fr": "limited",
+          "en": "limited"
+        },
+        {
+          "fr": "insufficient",
+          "en": "insufficient"
+        },
+        {
+          "fr": "abundant",
+          "en": "abundant"
+        },
+        {
+          "fr": "rare",
+          "en": "rare"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "« Scarce » signifie rare ou insuffisant ; son contraire est « abundant » (abondant).",
+        "en": "\"Scarce\" means rare or insufficient; its opposite is \"abundant\"."
+      }
+    },
+    {
+      "code": "ENV-003",
+      "difficulty": "medium",
+      "tags": [
+        "definition"
+      ],
+      "text": {
+        "fr": "Que signifie « to mitigate » ?",
+        "en": "What does \"to mitigate\" mean?"
+      },
+      "options": [
+        {
+          "fr": "ignorer",
+          "en": "to ignore"
+        },
+        {
+          "fr": "aggraver",
+          "en": "to worsen"
+        },
+        {
+          "fr": "supprimer totalement",
+          "en": "to remove completely"
+        },
+        {
+          "fr": "atténuer, réduire la gravité",
+          "en": "to reduce the severity of"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Exemple : « mitigate the risk » signifie réduire le risque, pas l'éliminer.",
+        "en": "Example: \"mitigate the risk\" means reducing the risk, not eliminating it."
+      }
+    },
+    {
+      "code": "ENV-004",
+      "difficulty": "medium",
+      "tags": [
+        "definition"
+      ],
+      "text": {
+        "fr": "Que signifie « reliable » ?",
+        "en": "What does \"reliable\" mean?"
+      },
+      "options": [
+        {
+          "fr": "fiable, digne de confiance",
+          "en": "dependable, trustworthy"
+        },
+        {
+          "fr": "relié",
+          "en": "connected"
+        },
+        {
+          "fr": "religieux",
+          "en": "religious"
+        },
+        {
+          "fr": "lent",
+          "en": "slow"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Piège : « reliable » ne signifie pas « relié » (qui se dit « linked » ou « connected »).",
+        "en": "Trap: \"reliable\" does not mean \"relié\" (which is \"linked\" or \"connected\")."
+      }
+    },
+    {
+      "code": "ENV-005",
+      "difficulty": "medium",
+      "tags": [
+        "phrasal-verbs"
+      ],
+      "text": {
+        "fr": "Que signifie le verbe à particule « to set up » dans « We set up the network » ?",
+        "en": "What does the phrasal verb \"to set up\" mean in \"We set up the network\"?"
+      },
+      "options": [
+        {
+          "fr": "démonter",
+          "en": "to dismantle"
+        },
+        {
+          "fr": "installer, configurer, mettre en place",
+          "en": "to install, configure, establish"
+        },
+        {
+          "fr": "détruire",
+          "en": "to destroy"
+        },
+        {
+          "fr": "vendre",
+          "en": "to sell"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "« Set up » signifie mettre en place ; « break down » signifierait tomber en panne.",
+        "en": "\"Set up\" means to establish; \"break down\" would mean to fail."
+      }
+    },
+    {
+      "code": "ENV-006",
+      "difficulty": "hard",
+      "tags": [
+        "definition"
+      ],
+      "text": {
+        "fr": "Que signifie « ubiquitous » ?",
+        "en": "What does \"ubiquitous\" mean?"
+      },
+      "options": [
+        {
+          "fr": "très bruyant",
+          "en": "very noisy"
+        },
+        {
+          "fr": "invisible",
+          "en": "invisible"
+        },
+        {
+          "fr": "omniprésent, présent partout",
+          "en": "present everywhere"
+        },
+        {
+          "fr": "rare et précieux",
+          "en": "rare and valuable"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "On dit par exemple que les smartphones sont devenus ubiquitous : on les trouve partout.",
+        "en": "For example, smartphones have become ubiquitous: they are found everywhere."
+      }
+    }
+  ]
+}

@@ -1,0 +1,530 @@
+{
+  "category": "general",
+  "subcategory": "general-knowledge",
+  "questions": [
+    {
+      "code": "GKN-001",
+      "difficulty": "easy",
+      "tags": [
+        "web",
+        "history"
+      ],
+      "text": {
+        "fr": "Qui est considéré comme l'inventeur du World Wide Web ?",
+        "en": "Who is considered the inventor of the World Wide Web?"
+      },
+      "options": [
+        {
+          "fr": "Mark Zuckerberg",
+          "en": "Mark Zuckerberg"
+        },
+        {
+          "fr": "Bill Gates",
+          "en": "Bill Gates"
+        },
+        {
+          "fr": "Steve Jobs",
+          "en": "Steve Jobs"
+        },
+        {
+          "fr": "Tim Berners-Lee",
+          "en": "Tim Berners-Lee"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Tim Berners-Lee a proposé le Web en 1989 au CERN et créé HTML, HTTP et les URL.",
+        "en": "Tim Berners-Lee proposed the Web in 1989 at CERN and created HTML, HTTP and URLs."
+      }
+    },
+    {
+      "code": "GKN-002",
+      "difficulty": "easy",
+      "tags": [
+        "linux",
+        "history"
+      ],
+      "text": {
+        "fr": "Qui a créé le noyau Linux ?",
+        "en": "Who created the Linux kernel?"
+      },
+      "options": [
+        {
+          "fr": "Linus Torvalds",
+          "en": "Linus Torvalds"
+        },
+        {
+          "fr": "Richard Stallman",
+          "en": "Richard Stallman"
+        },
+        {
+          "fr": "Dennis Ritchie",
+          "en": "Dennis Ritchie"
+        },
+        {
+          "fr": "Ken Thompson",
+          "en": "Ken Thompson"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Linus Torvalds l'a publié en 1991 ; Richard Stallman a lancé le projet GNU et la FSF.",
+        "en": "Linus Torvalds released it in 1991; Richard Stallman launched the GNU project and the FSF."
+      }
+    },
+    {
+      "code": "GKN-003",
+      "difficulty": "medium",
+      "tags": [
+        "history",
+        "ada-lovelace"
+      ],
+      "text": {
+        "fr": "Qui est généralement considéré comme le premier programmeur de l'histoire ?",
+        "en": "Who is generally considered the first programmer in history?"
+      },
+      "options": [
+        {
+          "fr": "Alan Turing",
+          "en": "Alan Turing"
+        },
+        {
+          "fr": "Ada Lovelace",
+          "en": "Ada Lovelace"
+        },
+        {
+          "fr": "Grace Hopper",
+          "en": "Grace Hopper"
+        },
+        {
+          "fr": "John von Neumann",
+          "en": "John von Neumann"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Ada Lovelace a écrit au XIXe siècle un algorithme destiné à la machine analytique de Charles Babbage.",
+        "en": "In the nineteenth century, Ada Lovelace wrote an algorithm intended for Charles Babbage's Analytical Engine."
+      }
+    },
+    {
+      "code": "GKN-004",
+      "difficulty": "medium",
+      "tags": [
+        "turing",
+        "theory"
+      ],
+      "text": {
+        "fr": "À quoi le nom d'Alan Turing est-il associé en informatique théorique ?",
+        "en": "What is Alan Turing's name associated with in theoretical computer science?"
+      },
+      "options": [
+        {
+          "fr": "Le système Windows",
+          "en": "The Windows system"
+        },
+        {
+          "fr": "Le protocole HTTP",
+          "en": "The HTTP protocol"
+        },
+        {
+          "fr": "La machine de Turing, modèle formel du calcul",
+          "en": "The Turing machine, a formal model of computation"
+        },
+        {
+          "fr": "Le langage SQL",
+          "en": "The SQL language"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Son article de 1936 définit ce qu'est un calcul effectif ; il a aussi proposé le test qui porte son nom.",
+        "en": "His 1936 paper defines what an effective computation is; he also proposed the test that bears his name."
+      }
+    },
+    {
+      "code": "GKN-005",
+      "difficulty": "medium",
+      "tags": [
+        "google",
+        "history"
+      ],
+      "text": {
+        "fr": "Qui a fondé Google en 1998 ?",
+        "en": "Who founded Google in 1998?"
+      },
+      "options": [
+        {
+          "fr": "Steve Jobs et Steve Wozniak",
+          "en": "Steve Jobs and Steve Wozniak"
+        },
+        {
+          "fr": "Bill Gates et Paul Allen",
+          "en": "Bill Gates and Paul Allen"
+        },
+        {
+          "fr": "Jeff Bezos et Elon Musk",
+          "en": "Jeff Bezos and Elon Musk"
+        },
+        {
+          "fr": "Larry Page et Sergey Brin",
+          "en": "Larry Page and Sergey Brin"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Ils ont développé l'algorithme PageRank alors qu'ils étaient doctorants à Stanford.",
+        "en": "They developed the PageRank algorithm while PhD students at Stanford."
+      }
+    },
+    {
+      "code": "GKN-006",
+      "difficulty": "medium",
+      "tags": [
+        "java",
+        "history"
+      ],
+      "text": {
+        "fr": "Quelle entreprise a créé le langage Java ?",
+        "en": "Which company created the Java language?"
+      },
+      "options": [
+        {
+          "fr": "Sun Microsystems",
+          "en": "Sun Microsystems"
+        },
+        {
+          "fr": "Apple",
+          "en": "Apple"
+        },
+        {
+          "fr": "IBM",
+          "en": "IBM"
+        },
+        {
+          "fr": "Microsoft",
+          "en": "Microsoft"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Java a été conçu par James Gosling chez Sun Microsystems (1995), rachetée par Oracle en 2010.",
+        "en": "Java was designed by James Gosling at Sun Microsystems (1995), acquired by Oracle in 2010."
+      }
+    },
+    {
+      "code": "GKN-007",
+      "difficulty": "medium",
+      "tags": [
+        "python",
+        "history"
+      ],
+      "text": {
+        "fr": "Qui est le créateur du langage Python ?",
+        "en": "Who is the creator of the Python language?"
+      },
+      "options": [
+        {
+          "fr": "Bjarne Stroustrup",
+          "en": "Bjarne Stroustrup"
+        },
+        {
+          "fr": "Guido van Rossum",
+          "en": "Guido van Rossum"
+        },
+        {
+          "fr": "Brendan Eich",
+          "en": "Brendan Eich"
+        },
+        {
+          "fr": "James Gosling",
+          "en": "James Gosling"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Guido van Rossum a lancé Python à la fin des années 1980 ; Stroustrup a créé le C++ et Eich JavaScript.",
+        "en": "Guido van Rossum started Python in the late 1980s; Stroustrup created C++ and Eich JavaScript."
+      }
+    },
+    {
+      "code": "GKN-008",
+      "difficulty": "medium",
+      "tags": [
+        "web",
+        "cern"
+      ],
+      "text": {
+        "fr": "Dans quel organisme Tim Berners-Lee a-t-il proposé le Web en 1989 ?",
+        "en": "At which organization did Tim Berners-Lee propose the Web in 1989?"
+      },
+      "options": [
+        {
+          "fr": "IBM",
+          "en": "IBM"
+        },
+        {
+          "fr": "Microsoft",
+          "en": "Microsoft"
+        },
+        {
+          "fr": "Le CERN",
+          "en": "CERN"
+        },
+        {
+          "fr": "La NASA",
+          "en": "NASA"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Le CERN, près de Genève, visait à faciliter le partage de documents entre chercheurs.",
+        "en": "CERN, near Geneva, aimed to ease document sharing among researchers."
+      }
+    },
+    {
+      "code": "GKN-009",
+      "difficulty": "easy",
+      "tags": [
+        "moore-law"
+      ],
+      "text": {
+        "fr": "Que dit la loi de Moore ?",
+        "en": "What does Moore's law state?"
+      },
+      "options": [
+        {
+          "fr": "La vitesse d'Internet double chaque jour",
+          "en": "Internet speed doubles every day"
+        },
+        {
+          "fr": "Le prix des ordinateurs double chaque année",
+          "en": "The price of computers doubles every year"
+        },
+        {
+          "fr": "La taille des écrans double chaque mois",
+          "en": "Screen size doubles every month"
+        },
+        {
+          "fr": "Le nombre de transistors d'une puce double environ tous les deux ans",
+          "en": "The number of transistors on a chip doubles about every two years"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Formulée par Gordon Moore en 1965, puis ajustée en 1975, elle décrit la progression de la densité des circuits intégrés.",
+        "en": "Formulated by Gordon Moore in 1965, then adjusted in 1975, it describes the progress of integrated circuit density."
+      }
+    },
+    {
+      "code": "GKN-010",
+      "difficulty": "medium",
+      "tags": [
+        "internet",
+        "arpanet"
+      ],
+      "text": {
+        "fr": "Quel réseau est considéré comme l'ancêtre d'Internet ?",
+        "en": "Which network is considered the ancestor of the Internet?"
+      },
+      "options": [
+        {
+          "fr": "ARPANET",
+          "en": "ARPANET"
+        },
+        {
+          "fr": "Bluetooth",
+          "en": "Bluetooth"
+        },
+        {
+          "fr": "Wi-Fi",
+          "en": "Wi-Fi"
+        },
+        {
+          "fr": "Ethernet 10 Gigabit",
+          "en": "10 Gigabit Ethernet"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "ARPANET, financé par le département américain de la Défense, a transmis ses premiers messages en 1969.",
+        "en": "ARPANET, funded by the US Department of Defense, sent its first messages in 1969."
+      }
+    },
+    {
+      "code": "GKN-011",
+      "difficulty": "medium",
+      "tags": [
+        "microsoft",
+        "history"
+      ],
+      "text": {
+        "fr": "Qui a fondé Microsoft en 1975 ?",
+        "en": "Who founded Microsoft in 1975?"
+      },
+      "options": [
+        {
+          "fr": "Larry Page et Sergey Brin",
+          "en": "Larry Page and Sergey Brin"
+        },
+        {
+          "fr": "Bill Gates et Paul Allen",
+          "en": "Bill Gates and Paul Allen"
+        },
+        {
+          "fr": "Steve Jobs et Steve Wozniak",
+          "en": "Steve Jobs and Steve Wozniak"
+        },
+        {
+          "fr": "Mark Zuckerberg et Eduardo Saverin",
+          "en": "Mark Zuckerberg and Eduardo Saverin"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Apple a été fondée en 1976 par Steve Jobs, Steve Wozniak et Ronald Wayne.",
+        "en": "Apple was founded in 1976 by Steve Jobs, Steve Wozniak and Ronald Wayne."
+      }
+    },
+    {
+      "code": "GKN-012",
+      "difficulty": "medium",
+      "tags": [
+        "android",
+        "mobile"
+      ],
+      "text": {
+        "fr": "Quelle entreprise développe principalement le système Android ?",
+        "en": "Which company mainly develops the Android system?"
+      },
+      "options": [
+        {
+          "fr": "Microsoft",
+          "en": "Microsoft"
+        },
+        {
+          "fr": "Nokia",
+          "en": "Nokia"
+        },
+        {
+          "fr": "Google",
+          "en": "Google"
+        },
+        {
+          "fr": "Apple",
+          "en": "Apple"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Android, fondé sur le noyau Linux, a été racheté par Google en 2005 ; iOS est le système d'Apple.",
+        "en": "Android, based on the Linux kernel, was acquired by Google in 2005; iOS is Apple's system."
+      }
+    },
+    {
+      "code": "GKN-013",
+      "difficulty": "medium",
+      "tags": [
+        "bitcoin",
+        "blockchain"
+      ],
+      "text": {
+        "fr": "Sous quel pseudonyme le créateur de Bitcoin est-il connu ?",
+        "en": "Under which pseudonym is the creator of Bitcoin known?"
+      },
+      "options": [
+        {
+          "fr": "Elon Musk",
+          "en": "Elon Musk"
+        },
+        {
+          "fr": "Alan Turing",
+          "en": "Alan Turing"
+        },
+        {
+          "fr": "Vitalik Buterin",
+          "en": "Vitalik Buterin"
+        },
+        {
+          "fr": "Satoshi Nakamoto",
+          "en": "Satoshi Nakamoto"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Le livre blanc de Bitcoin a été publié en 2008 par Satoshi Nakamoto, dont l'identité réelle reste inconnue.",
+        "en": "The Bitcoin white paper was published in 2008 by Satoshi Nakamoto, whose real identity remains unknown."
+      }
+    },
+    {
+      "code": "GKN-014",
+      "difficulty": "medium",
+      "tags": [
+        "c-language",
+        "history"
+      ],
+      "text": {
+        "fr": "Qui a créé le langage C ?",
+        "en": "Who created the C language?"
+      },
+      "options": [
+        {
+          "fr": "Dennis Ritchie, aux Bell Labs",
+          "en": "Dennis Ritchie, at Bell Labs"
+        },
+        {
+          "fr": "Bjarne Stroustrup",
+          "en": "Bjarne Stroustrup"
+        },
+        {
+          "fr": "Guido van Rossum",
+          "en": "Guido van Rossum"
+        },
+        {
+          "fr": "Tim Berners-Lee",
+          "en": "Tim Berners-Lee"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "C a été développé au début des années 1970 pour réécrire UNIX ; C++ est apparu ensuite, créé par Stroustrup.",
+        "en": "C was developed in the early 1970s to rewrite UNIX; C++ came afterward, created by Stroustrup."
+      }
+    },
+    {
+      "code": "GKN-015",
+      "difficulty": "easy",
+      "tags": [
+        "morocco",
+        "culture"
+      ],
+      "text": {
+        "fr": "Dans quelle ville se trouve la mosquée Hassan II ?",
+        "en": "In which city is the Hassan II Mosque located?"
+      },
+      "options": [
+        {
+          "fr": "Rabat",
+          "en": "Rabat"
+        },
+        {
+          "fr": "Casablanca",
+          "en": "Casablanca"
+        },
+        {
+          "fr": "Tanger",
+          "en": "Tangier"
+        },
+        {
+          "fr": "Agadir",
+          "en": "Agadir"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Édifiée au bord de l'océan Atlantique, elle possède l'un des plus hauts minarets du monde.",
+        "en": "Built on the Atlantic coast, it has one of the tallest minarets in the world."
+      }
+    }
+  ]
+}

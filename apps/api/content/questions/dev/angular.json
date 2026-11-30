@@ -1,0 +1,218 @@
+{
+  "category": "dev",
+  "subcategory": "angular",
+  "questions": [
+    {
+      "code": "ANG-001",
+      "difficulty": "easy",
+      "tags": [
+        "angular",
+        "basics"
+      ],
+      "text": {
+        "fr": "Quel langage est principalement utilisé pour développer avec Angular ?",
+        "en": "Which language is mainly used to develop with Angular?"
+      },
+      "options": [
+        {
+          "fr": "PHP",
+          "en": "PHP"
+        },
+        {
+          "fr": "C#",
+          "en": "C#"
+        },
+        {
+          "fr": "TypeScript",
+          "en": "TypeScript"
+        },
+        {
+          "fr": "Python",
+          "en": "Python"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Angular, développé par Google, est un framework front-end écrit en TypeScript.",
+        "en": "Angular, developed by Google, is a front-end framework written in TypeScript."
+      }
+    },
+    {
+      "code": "ANG-002",
+      "difficulty": "medium",
+      "tags": [
+        "angular",
+        "component"
+      ],
+      "text": {
+        "fr": "Que définit le décorateur @Component dans Angular ?",
+        "en": "What does the @Component decorator define in Angular?"
+      },
+      "options": [
+        {
+          "fr": "Un test unitaire",
+          "en": "A unit test"
+        },
+        {
+          "fr": "Une table de base de données",
+          "en": "A database table"
+        },
+        {
+          "fr": "Un serveur HTTP",
+          "en": "An HTTP server"
+        },
+        {
+          "fr": "Les métadonnées d'un composant : sélecteur, gabarit (template) et styles",
+          "en": "A component's metadata: selector, template and styles"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Le décorateur associe la classe TypeScript à son gabarit HTML et à son sélecteur d'utilisation.",
+        "en": "The decorator links the TypeScript class to its HTML template and its usage selector."
+      }
+    },
+    {
+      "code": "ANG-003",
+      "difficulty": "medium",
+      "tags": [
+        "angular",
+        "binding"
+      ],
+      "text": {
+        "fr": "Quelle syntaxe Angular réalise la liaison de données bidirectionnelle sur un champ de formulaire ?",
+        "en": "Which Angular syntax performs two-way data binding on a form field?"
+      },
+      "options": [
+        {
+          "fr": "[(ngModel)]",
+          "en": "[(ngModel)]"
+        },
+        {
+          "fr": "(ngModel) uniquement",
+          "en": "(ngModel) only"
+        },
+        {
+          "fr": "<ngModel>",
+          "en": "<ngModel>"
+        },
+        {
+          "fr": "{{ ngModel }} uniquement",
+          "en": "{{ ngModel }} only"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "[(ngModel)] combine liaison de propriété [ ] et liaison d'événement ( ) ; elle nécessite FormsModule.",
+        "en": "[(ngModel)] combines property binding [ ] and event binding ( ); it requires FormsModule."
+      }
+    },
+    {
+      "code": "ANG-004",
+      "difficulty": "medium",
+      "tags": [
+        "angular",
+        "services",
+        "di"
+      ],
+      "text": {
+        "fr": "À quoi servent les services et l'injection de dépendances dans Angular ?",
+        "en": "What are services and dependency injection used for in Angular?"
+      },
+      "options": [
+        {
+          "fr": "Compiler le CSS",
+          "en": "Compiling CSS"
+        },
+        {
+          "fr": "Partager de la logique et des données entre composants, fournies par l'injecteur",
+          "en": "Sharing logic and data between components, supplied by the injector"
+        },
+        {
+          "fr": "Gérer les fichiers du système d'exploitation",
+          "en": "Managing operating system files"
+        },
+        {
+          "fr": "Remplacer le routeur",
+          "en": "Replacing the router"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Une classe marquée @Injectable peut être injectée dans un constructeur, ce qui facilite la réutilisation et les tests.",
+        "en": "A class marked @Injectable can be injected into a constructor, easing reuse and testing."
+      }
+    },
+    {
+      "code": "ANG-005",
+      "difficulty": "medium",
+      "tags": [
+        "angular",
+        "cli"
+      ],
+      "text": {
+        "fr": "Quelle commande Angular CLI crée un nouveau projet ?",
+        "en": "Which Angular CLI command creates a new project?"
+      },
+      "options": [
+        {
+          "fr": "angular init",
+          "en": "angular init"
+        },
+        {
+          "fr": "ng make",
+          "en": "ng make"
+        },
+        {
+          "fr": "ng new",
+          "en": "ng new"
+        },
+        {
+          "fr": "npm run create",
+          "en": "npm run create"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "`ng new mon-app` génère la structure du projet ; `ng serve` le lance en développement.",
+        "en": "`ng new my-app` generates the project structure; `ng serve` runs it in development."
+      }
+    },
+    {
+      "code": "ANG-006",
+      "difficulty": "hard",
+      "tags": [
+        "angular",
+        "rxjs",
+        "observable"
+      ],
+      "text": {
+        "fr": "Quelle différence existe entre un Observable RxJS et une Promise ?",
+        "en": "What is the difference between an RxJS Observable and a Promise?"
+      },
+      "options": [
+        {
+          "fr": "Une Promise émet plusieurs valeurs, un Observable une seule",
+          "en": "A Promise emits multiple values, an Observable only one"
+        },
+        {
+          "fr": "Ils sont strictement identiques",
+          "en": "They are strictly identical"
+        },
+        {
+          "fr": "Un Observable ne s'utilise qu'avec le CSS",
+          "en": "An Observable is only used with CSS"
+        },
+        {
+          "fr": "Un Observable peut émettre plusieurs valeurs dans le temps et ne s'exécute qu'à l'abonnement ; une Promise ne produit qu'une valeur",
+          "en": "An Observable can emit multiple values over time and only runs on subscription; a Promise yields a single value"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Les Observables (HttpClient, événements) peuvent être annulés par désabonnement et composés avec des opérateurs (map, filter, switchMap).",
+        "en": "Observables (HttpClient, events) can be cancelled by unsubscribing and composed with operators (map, filter, switchMap)."
+      }
+    }
+  ]
+}

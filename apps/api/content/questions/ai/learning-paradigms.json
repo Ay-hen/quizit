@@ -1,0 +1,211 @@
+{
+  "category": "ai",
+  "subcategory": "learning-paradigms",
+  "questions": [
+    {
+      "code": "LPD-001",
+      "difficulty": "easy",
+      "tags": [
+        "supervised"
+      ],
+      "text": {
+        "fr": "Sur quoi repose l'apprentissage supervisé ?",
+        "en": "What is supervised learning based on?"
+      },
+      "options": [
+        {
+          "fr": "Aucune donnée",
+          "en": "No data"
+        },
+        {
+          "fr": "Des données sans structure ni sortie",
+          "en": "Data with no structure or output"
+        },
+        {
+          "fr": "Un système de récompenses uniquement",
+          "en": "A reward system only"
+        },
+        {
+          "fr": "Des données étiquetées : chaque exemple est associé à la sortie attendue",
+          "en": "Labeled data: each example is paired with the expected output"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Classification et régression en sont les deux grandes familles de tâches.",
+        "en": "Classification and regression are its two main task families."
+      }
+    },
+    {
+      "code": "LPD-002",
+      "difficulty": "easy",
+      "tags": [
+        "unsupervised"
+      ],
+      "text": {
+        "fr": "Que fait l'apprentissage non supervisé ?",
+        "en": "What does unsupervised learning do?"
+      },
+      "options": [
+        {
+          "fr": "Il découvre des structures dans des données sans étiquettes, comme des groupes",
+          "en": "It discovers structures in unlabeled data, such as groups"
+        },
+        {
+          "fr": "Il apprend à partir de récompenses",
+          "en": "It learns from rewards"
+        },
+        {
+          "fr": "Il exige un label pour chaque exemple",
+          "en": "It requires a label for each example"
+        },
+        {
+          "fr": "Il ne fonctionne qu'avec des images",
+          "en": "It only works with images"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Exemples : clustering (k-means), réduction de dimension (ACP), détection d'anomalies.",
+        "en": "Examples: clustering (k-means), dimensionality reduction (PCA), anomaly detection."
+      }
+    },
+    {
+      "code": "LPD-003",
+      "difficulty": "medium",
+      "tags": [
+        "reinforcement"
+      ],
+      "text": {
+        "fr": "Comment un agent apprend-il en apprentissage par renforcement ?",
+        "en": "How does an agent learn in reinforcement learning?"
+      },
+      "options": [
+        {
+          "fr": "En lisant uniquement des exemples étiquetés",
+          "en": "By reading only labeled examples"
+        },
+        {
+          "fr": "En interagissant avec un environnement et en maximisant une récompense cumulée",
+          "en": "By interacting with an environment and maximizing cumulative reward"
+        },
+        {
+          "fr": "En copiant des fichiers",
+          "en": "By copying files"
+        },
+        {
+          "fr": "En regroupant des données",
+          "en": "By clustering data"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "L'agent choisit des actions, observe un nouvel état et une récompense, et améliore sa politique ; AlphaGo en est un exemple célèbre.",
+        "en": "The agent picks actions, observes a new state and a reward, and improves its policy; AlphaGo is a famous example."
+      }
+    },
+    {
+      "code": "LPD-004",
+      "difficulty": "medium",
+      "tags": [
+        "semi-supervised"
+      ],
+      "text": {
+        "fr": "Qu'est-ce que l'apprentissage semi-supervisé ?",
+        "en": "What is semi-supervised learning?"
+      },
+      "options": [
+        {
+          "fr": "L'utilisation de données entièrement étiquetées",
+          "en": "The use of fully labeled data"
+        },
+        {
+          "fr": "Un apprentissage sans ordinateur",
+          "en": "Learning without a computer"
+        },
+        {
+          "fr": "L'utilisation conjointe de quelques données étiquetées et de nombreuses données non étiquetées",
+          "en": "The joint use of a few labeled data and many unlabeled data"
+        },
+        {
+          "fr": "L'absence totale de modèle",
+          "en": "The complete absence of a model"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Il est utile lorsque l'étiquetage est coûteux, par exemple des images médicales annotées par des experts.",
+        "en": "It is useful when labeling is costly, for example medical images annotated by experts."
+      }
+    },
+    {
+      "code": "LPD-005",
+      "difficulty": "medium",
+      "tags": [
+        "clustering",
+        "segmentation"
+      ],
+      "text": {
+        "fr": "Laquelle de ces tâches relève de l'apprentissage non supervisé ?",
+        "en": "Which of these tasks is unsupervised learning?"
+      },
+      "options": [
+        {
+          "fr": "Prédire le prix d'une maison à partir d'exemples étiquetés",
+          "en": "Predicting a house's price from labeled examples"
+        },
+        {
+          "fr": "Classer des chiffres manuscrits étiquetés",
+          "en": "Classifying labeled handwritten digits"
+        },
+        {
+          "fr": "Détecter le spam à partir de courriels étiquetés",
+          "en": "Detecting spam from labeled emails"
+        },
+        {
+          "fr": "Segmenter des clients en groupes par clustering, sans catégories prédéfinies",
+          "en": "Segmenting customers into groups through clustering, with no predefined categories"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Les trois autres tâches disposent de labels (prix, spam/non-spam, chiffre) : elles sont supervisées.",
+        "en": "The other three tasks have labels (price, spam/non-spam, digit): they are supervised."
+      }
+    },
+    {
+      "code": "LPD-006",
+      "difficulty": "hard",
+      "tags": [
+        "self-supervised"
+      ],
+      "text": {
+        "fr": "Qu'est-ce que l'apprentissage auto-supervisé ?",
+        "en": "What is self-supervised learning?"
+      },
+      "options": [
+        {
+          "fr": "Un apprentissage où les étiquettes sont générées à partir des données elles-mêmes, par exemple prédire un mot masqué",
+          "en": "Learning where labels are generated from the data itself, for example predicting a masked word"
+        },
+        {
+          "fr": "Un apprentissage réalisé par l'utilisateur à la main",
+          "en": "Learning done by hand by the user"
+        },
+        {
+          "fr": "Un apprentissage uniquement par récompense",
+          "en": "Learning only through reward"
+        },
+        {
+          "fr": "Un apprentissage sans aucune donnée",
+          "en": "Learning with no data at all"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "BERT et les grands modèles de langage utilisent cette approche pour pré-entraîner sur d'énormes corpus sans annotation manuelle.",
+        "en": "BERT and large language models use this approach to pretrain on huge corpora without manual annotation."
+      }
+    }
+  ]
+}

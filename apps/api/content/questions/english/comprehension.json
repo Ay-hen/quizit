@@ -1,0 +1,176 @@
+{
+  "category": "english",
+  "subcategory": "comprehension",
+  "questions": [
+    {
+      "code": "ENC-001",
+      "difficulty": "easy",
+      "tags": [
+        "main-idea"
+      ],
+      "text": {
+        "fr": "Texte : \"Cloud computing lets companies rent servers and storage over the internet instead of buying hardware. This reduces upfront costs, but companies must still protect their data and choose providers carefully.\" Quelle est l'idée principale ?",
+        "en": "Text: \"Cloud computing lets companies rent servers and storage over the internet instead of buying hardware. This reduces upfront costs, but companies must still protect their data and choose providers carefully.\" What is the main idea?"
+      },
+      "options": [
+        {
+          "fr": "Cloud computing is illegal",
+          "en": "Cloud computing is illegal"
+        },
+        {
+          "fr": "Providers are all identical",
+          "en": "Providers are all identical"
+        },
+        {
+          "fr": "Companies must always buy hardware",
+          "en": "Companies must always buy hardware"
+        },
+        {
+          "fr": "Cloud computing lets companies rent IT resources, with security still needed",
+          "en": "Cloud computing lets companies rent IT resources, with security still needed"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Le texte présente un avantage (louer plutôt qu'acheter) et une responsabilité persistante (protéger les données).",
+        "en": "The text presents an advantage (renting instead of buying) and a continuing responsibility (protecting data)."
+      }
+    },
+    {
+      "code": "ENC-002",
+      "difficulty": "easy",
+      "tags": [
+        "detail"
+      ],
+      "text": {
+        "fr": "Texte : \"Cloud computing lets companies rent servers and storage over the internet instead of buying hardware. This reduces upfront costs, but companies must still protect their data and choose providers carefully.\" Quel avantage le texte mentionne-t-il ?",
+        "en": "Text: \"Cloud computing lets companies rent servers and storage over the internet instead of buying hardware. This reduces upfront costs, but companies must still protect their data and choose providers carefully.\" Which benefit does the text mention?"
+      },
+      "options": [
+        {
+          "fr": "Lower upfront costs",
+          "en": "Lower upfront costs"
+        },
+        {
+          "fr": "Faster internet speed",
+          "en": "Faster internet speed"
+        },
+        {
+          "fr": "Free hardware",
+          "en": "Free hardware"
+        },
+        {
+          "fr": "No need for data protection",
+          "en": "No need for data protection"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "La deuxième phrase indique que l'on réduit les coûts initiaux (« upfront costs »).",
+        "en": "The second sentence states that upfront costs are reduced."
+      }
+    },
+    {
+      "code": "ENC-003",
+      "difficulty": "medium",
+      "tags": [
+        "vocabulary-context"
+      ],
+      "text": {
+        "fr": "Texte : \"Cloud computing lets companies rent servers and storage over the internet instead of buying hardware. This reduces upfront costs, but companies must still protect their data and choose providers carefully.\" Dans le texte, « upfront » signifie :",
+        "en": "Text: \"Cloud computing lets companies rent servers and storage over the internet instead of buying hardware. This reduces upfront costs, but companies must still protect their data and choose providers carefully.\" In the text, \"upfront\" means:"
+      },
+      "options": [
+        {
+          "fr": "hidden",
+          "en": "hidden"
+        },
+        {
+          "fr": "paid at the beginning",
+          "en": "paid at the beginning"
+        },
+        {
+          "fr": "paid at the end",
+          "en": "paid at the end"
+        },
+        {
+          "fr": "optional",
+          "en": "optional"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "« Upfront costs » désigne les coûts à payer dès le départ, comme l'achat de matériel.",
+        "en": "\"Upfront costs\" are the costs paid at the start, such as buying hardware."
+      }
+    },
+    {
+      "code": "ENC-004",
+      "difficulty": "medium",
+      "tags": [
+        "not-mentioned"
+      ],
+      "text": {
+        "fr": "Texte : \"Cloud computing lets companies rent servers and storage over the internet instead of buying hardware. This reduces upfront costs, but companies must still protect their data and choose providers carefully.\" Quelle affirmation n'est PAS mentionnée dans le texte ?",
+        "en": "Text: \"Cloud computing lets companies rent servers and storage over the internet instead of buying hardware. This reduces upfront costs, but companies must still protect their data and choose providers carefully.\" Which statement is NOT mentioned in the text?"
+      },
+      "options": [
+        {
+          "fr": "Companies can rent servers and storage",
+          "en": "Companies can rent servers and storage"
+        },
+        {
+          "fr": "Companies must choose providers carefully",
+          "en": "Companies must choose providers carefully"
+        },
+        {
+          "fr": "Cloud providers guarantee absolute security",
+          "en": "Cloud providers guarantee absolute security"
+        },
+        {
+          "fr": "Upfront costs are reduced",
+          "en": "Upfront costs are reduced"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Le texte ne dit nulle part que les fournisseurs garantissent une sécurité absolue ; au contraire, il insiste sur la vigilance des entreprises.",
+        "en": "The text never says providers guarantee absolute security; on the contrary, it stresses companies' vigilance."
+      }
+    },
+    {
+      "code": "ENC-005",
+      "difficulty": "hard",
+      "tags": [
+        "inference"
+      ],
+      "text": {
+        "fr": "Texte : \"Cloud computing lets companies rent servers and storage over the internet instead of buying hardware. This reduces upfront costs, but companies must still protect their data and choose providers carefully.\" Que peut-on déduire du texte ?",
+        "en": "Text: \"Cloud computing lets companies rent servers and storage over the internet instead of buying hardware. This reduces upfront costs, but companies must still protect their data and choose providers carefully.\" What can be inferred from the text?"
+      },
+      "options": [
+        {
+          "fr": "The cloud is always cheaper over time",
+          "en": "The cloud is always cheaper over time"
+        },
+        {
+          "fr": "Companies no longer need any IT staff",
+          "en": "Companies no longer need any IT staff"
+        },
+        {
+          "fr": "All providers offer the same protection",
+          "en": "All providers offer the same protection"
+        },
+        {
+          "fr": "Using the cloud does not remove a company's responsibility for its data",
+          "en": "Using the cloud does not remove a company's responsibility for its data"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Le mot « still » et l'idée de choisir soigneusement un fournisseur impliquent que la responsabilité de la protection des données demeure.",
+        "en": "The word \"still\" and the idea of choosing a provider carefully imply that responsibility for data protection remains."
+      }
+    }
+  ]
+}

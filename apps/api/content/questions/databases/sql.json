@@ -1,0 +1,1990 @@
+{
+  "category": "databases",
+  "subcategory": "sql",
+  "questions": [
+    {
+      "code": "SQL-001",
+      "difficulty": "easy",
+      "tags": [
+        "sql",
+        "basics"
+      ],
+      "text": {
+        "fr": "Que signifie le sigle SQL ?",
+        "en": "What does the acronym SQL stand for?"
+      },
+      "options": [
+        {
+          "fr": "Simple Question Language",
+          "en": "Simple Question Language"
+        },
+        {
+          "fr": "Standard Query Logic",
+          "en": "Standard Query Logic"
+        },
+        {
+          "fr": "Sequential Query Language",
+          "en": "Sequential Query Language"
+        },
+        {
+          "fr": "Structured Query Language",
+          "en": "Structured Query Language"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "SQL (Structured Query Language) est le langage normalisé utilisé pour définir, interroger et manipuler les bases de données relationnelles. Les autres expressions proposées n'existent pas.",
+        "en": "SQL (Structured Query Language) is the standardized language used to define, query and manipulate relational databases. The other expressions listed do not exist."
+      }
+    },
+    {
+      "code": "SQL-002",
+      "difficulty": "easy",
+      "tags": [
+        "sql",
+        "select",
+        "basics"
+      ],
+      "text": {
+        "fr": "Quelle instruction SQL permet de lire des données dans une table ?",
+        "en": "Which SQL statement reads data from a table?"
+      },
+      "options": [
+        {
+          "fr": "`SELECT`",
+          "en": "`SELECT`"
+        },
+        {
+          "fr": "`DELETE`",
+          "en": "`DELETE`"
+        },
+        {
+          "fr": "`INSERT`",
+          "en": "`INSERT`"
+        },
+        {
+          "fr": "`UPDATE`",
+          "en": "`UPDATE`"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "`SELECT` interroge les données sans les modifier. `INSERT` ajoute des lignes, `UPDATE` modifie des lignes existantes et `DELETE` en supprime.",
+        "en": "`SELECT` queries data without changing it. `INSERT` adds rows, `UPDATE` modifies existing rows and `DELETE` removes them."
+      }
+    },
+    {
+      "code": "SQL-003",
+      "difficulty": "easy",
+      "tags": [
+        "sql",
+        "where",
+        "filtering"
+      ],
+      "text": {
+        "fr": "Quelle clause filtre les lignes d'une table avant tout regroupement ?",
+        "en": "Which clause filters the rows of a table before any grouping?"
+      },
+      "options": [
+        {
+          "fr": "`ORDER BY`",
+          "en": "`ORDER BY`"
+        },
+        {
+          "fr": "`GROUP BY`",
+          "en": "`GROUP BY`"
+        },
+        {
+          "fr": "`WHERE`",
+          "en": "`WHERE`"
+        },
+        {
+          "fr": "`HAVING`",
+          "en": "`HAVING`"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "`WHERE` s'applique ligne par ligne, avant le regroupement. `HAVING` filtre les groupes après `GROUP BY`, et `ORDER BY` ne filtre rien : il trie le résultat.",
+        "en": "`WHERE` applies row by row, before grouping. `HAVING` filters groups after `GROUP BY`, and `ORDER BY` filters nothing: it sorts the result."
+      }
+    },
+    {
+      "code": "SQL-004",
+      "difficulty": "easy",
+      "tags": [
+        "sql",
+        "having",
+        "group-by"
+      ],
+      "text": {
+        "fr": "On veut garder uniquement les départements de plus de 10 employés. Quelle condition convient ?",
+        "en": "You only want to keep departments with more than 10 employees. Which condition is right?"
+      },
+      "options": [
+        {
+          "fr": "`GROUP BY COUNT(*) > 10`",
+          "en": "`GROUP BY COUNT(*) > 10`"
+        },
+        {
+          "fr": "`HAVING COUNT(*) > 10`",
+          "en": "`HAVING COUNT(*) > 10`"
+        },
+        {
+          "fr": "`WHERE COUNT(*) > 10`",
+          "en": "`WHERE COUNT(*) > 10`"
+        },
+        {
+          "fr": "`ORDER BY COUNT(*) > 10`",
+          "en": "`ORDER BY COUNT(*) > 10`"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Une condition sur un agrégat comme `COUNT(*)` porte sur des groupes : elle va dans `HAVING`, évaluée après `GROUP BY`. `WHERE` est évaluée avant le regroupement, quand l'agrégat n'existe pas encore.",
+        "en": "A condition on an aggregate such as `COUNT(*)` applies to groups: it goes in `HAVING`, evaluated after `GROUP BY`. `WHERE` is evaluated before grouping, when the aggregate does not exist yet."
+      }
+    },
+    {
+      "code": "SQL-005",
+      "difficulty": "easy",
+      "tags": [
+        "sql",
+        "order-by",
+        "sorting"
+      ],
+      "text": {
+        "fr": "Quel mot-clé trie le résultat d'une requête ?",
+        "en": "Which keyword sorts the result of a query?"
+      },
+      "options": [
+        {
+          "fr": "`GROUP BY`",
+          "en": "`GROUP BY`"
+        },
+        {
+          "fr": "`ORDER BY`",
+          "en": "`ORDER BY`"
+        },
+        {
+          "fr": "`ARRANGE BY`",
+          "en": "`ARRANGE BY`"
+        },
+        {
+          "fr": "`SORT BY`",
+          "en": "`SORT BY`"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "`ORDER BY` trie le résultat, en ordre croissant (`ASC`, par défaut) ou décroissant (`DESC`). `GROUP BY` regroupe des lignes, et les deux autres ne font pas partie du SQL standard.",
+        "en": "`ORDER BY` sorts the result, ascending (`ASC`, the default) or descending (`DESC`). `GROUP BY` groups rows, and the other two are not part of standard SQL."
+      }
+    },
+    {
+      "code": "SQL-006",
+      "difficulty": "easy",
+      "tags": [
+        "sql",
+        "distinct",
+        "select"
+      ],
+      "text": {
+        "fr": "Quel mot-clé supprime les lignes en double du résultat d'un `SELECT` ?",
+        "en": "Which keyword removes duplicate rows from the result of a `SELECT`?"
+      },
+      "options": [
+        {
+          "fr": "`ONLY`",
+          "en": "`ONLY`"
+        },
+        {
+          "fr": "`UNIQUE`",
+          "en": "`UNIQUE`"
+        },
+        {
+          "fr": "`SINGLE`",
+          "en": "`SINGLE`"
+        },
+        {
+          "fr": "`DISTINCT`",
+          "en": "`DISTINCT`"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "`SELECT DISTINCT` ne garde qu'une occurrence de chaque ligne identique. `UNIQUE` est une contrainte de table, pas un modificateur de `SELECT` en SQL standard.",
+        "en": "`SELECT DISTINCT` keeps only one occurrence of each identical row. `UNIQUE` is a table constraint, not a `SELECT` modifier in standard SQL."
+      }
+    },
+    {
+      "code": "SQL-007",
+      "difficulty": "easy",
+      "tags": [
+        "sql",
+        "ddl",
+        "categories"
+      ],
+      "text": {
+        "fr": "À quelle catégorie de commandes SQL appartient `CREATE TABLE` ?",
+        "en": "Which category of SQL commands does `CREATE TABLE` belong to?"
+      },
+      "options": [
+        {
+          "fr": "DDL (définition des données)",
+          "en": "DDL (data definition)"
+        },
+        {
+          "fr": "DCL (contrôle des accès)",
+          "en": "DCL (access control)"
+        },
+        {
+          "fr": "TCL (contrôle des transactions)",
+          "en": "TCL (transaction control)"
+        },
+        {
+          "fr": "DML (manipulation des données)",
+          "en": "DML (data manipulation)"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Les commandes qui créent ou modifient la structure de la base (`CREATE`, `ALTER`, `DROP`) forment le DDL. Le DML manipule les données, le DCL gère les droits et le TCL pilote les transactions.",
+        "en": "Commands that create or change the structure of the database (`CREATE`, `ALTER`, `DROP`) form the DDL. The DML manipulates data, the DCL manages permissions and the TCL controls transactions."
+      }
+    },
+    {
+      "code": "SQL-008",
+      "difficulty": "easy",
+      "tags": [
+        "sql",
+        "dml",
+        "categories"
+      ],
+      "text": {
+        "fr": "Quelles commandes appartiennent au DML (manipulation des données) ?",
+        "en": "Which commands belong to the DML (data manipulation)?"
+      },
+      "options": [
+        {
+          "fr": "`GRANT`, `REVOKE`",
+          "en": "`GRANT`, `REVOKE`"
+        },
+        {
+          "fr": "`COMMIT`, `ROLLBACK`",
+          "en": "`COMMIT`, `ROLLBACK`"
+        },
+        {
+          "fr": "`INSERT`, `UPDATE`, `DELETE`",
+          "en": "`INSERT`, `UPDATE`, `DELETE`"
+        },
+        {
+          "fr": "`CREATE`, `ALTER`, `DROP`",
+          "en": "`CREATE`, `ALTER`, `DROP`"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Le DML regroupe les commandes qui ajoutent, modifient ou suppriment des données : `INSERT`, `UPDATE`, `DELETE` (et `SELECT` pour la lecture). Les autres listes correspondent au DDL, au DCL et au TCL.",
+        "en": "The DML groups the commands that add, change or delete data: `INSERT`, `UPDATE`, `DELETE` (and `SELECT` for reading). The other lists correspond to the DDL, the DCL and the TCL."
+      }
+    },
+    {
+      "code": "SQL-009",
+      "difficulty": "easy",
+      "tags": [
+        "sql",
+        "dcl",
+        "permissions"
+      ],
+      "text": {
+        "fr": "Quelles commandes servent à accorder et retirer des droits d'accès à un utilisateur ?",
+        "en": "Which commands grant and remove access rights for a user?"
+      },
+      "options": [
+        {
+          "fr": "`CREATE` et `DROP`",
+          "en": "`CREATE` et `DROP`"
+        },
+        {
+          "fr": "`INSERT` et `DELETE`",
+          "en": "`INSERT` et `DELETE`"
+        },
+        {
+          "fr": "`COMMIT` et `ROLLBACK`",
+          "en": "`COMMIT` et `ROLLBACK`"
+        },
+        {
+          "fr": "`GRANT` et `REVOKE`",
+          "en": "`GRANT` et `REVOKE`"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "`GRANT` accorde un droit (par exemple lire une table) et `REVOKE` le retire. Ces commandes forment le DCL, le langage de contrôle des accès.",
+        "en": "`GRANT` gives a right (for example reading a table) and `REVOKE` removes it. These commands form the DCL, the access control language."
+      }
+    },
+    {
+      "code": "SQL-010",
+      "difficulty": "easy",
+      "tags": [
+        "sql",
+        "tcl",
+        "transactions"
+      ],
+      "text": {
+        "fr": "Quelle commande valide définitivement les modifications d'une transaction ?",
+        "en": "Which command permanently validates the changes of a transaction?"
+      },
+      "options": [
+        {
+          "fr": "`ROLLBACK`",
+          "en": "`ROLLBACK`"
+        },
+        {
+          "fr": "`COMMIT`",
+          "en": "`COMMIT`"
+        },
+        {
+          "fr": "`GRANT`",
+          "en": "`GRANT`"
+        },
+        {
+          "fr": "`SAVEPOINT`",
+          "en": "`SAVEPOINT`"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "`COMMIT` rend les modifications permanentes. `ROLLBACK` les annule, `SAVEPOINT` marque un point intermédiaire auquel on peut revenir, et `GRANT` concerne les droits d'accès.",
+        "en": "`COMMIT` makes the changes permanent. `ROLLBACK` cancels them, `SAVEPOINT` marks an intermediate point you can return to, and `GRANT` concerns access rights."
+      }
+    },
+    {
+      "code": "SQL-011",
+      "difficulty": "easy",
+      "tags": [
+        "sql",
+        "constraints",
+        "primary-key"
+      ],
+      "text": {
+        "fr": "Quelle contrainte garantit qu'une colonne contient des valeurs uniques et jamais NULL ?",
+        "en": "Which constraint guarantees that a column holds unique values and never NULL?"
+      },
+      "options": [
+        {
+          "fr": "`PRIMARY KEY`",
+          "en": "`PRIMARY KEY`"
+        },
+        {
+          "fr": "`FOREIGN KEY`",
+          "en": "`FOREIGN KEY`"
+        },
+        {
+          "fr": "`DEFAULT`",
+          "en": "`DEFAULT`"
+        },
+        {
+          "fr": "`CHECK`",
+          "en": "`CHECK`"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Une clé primaire identifie chaque ligne de façon unique et interdit NULL. Une clé étrangère référence une autre table, `CHECK` impose une condition et `DEFAULT` fournit une valeur par défaut.",
+        "en": "A primary key identifies each row uniquely and forbids NULL. A foreign key references another table, `CHECK` enforces a condition and `DEFAULT` provides a default value."
+      }
+    },
+    {
+      "code": "SQL-012",
+      "difficulty": "easy",
+      "tags": [
+        "sql",
+        "constraints",
+        "foreign-key"
+      ],
+      "text": {
+        "fr": "Quelle contrainte relie une colonne à la clé primaire d'une autre table ?",
+        "en": "Which constraint links a column to the primary key of another table?"
+      },
+      "options": [
+        {
+          "fr": "`PRIMARY KEY`",
+          "en": "`PRIMARY KEY`"
+        },
+        {
+          "fr": "`NOT NULL`",
+          "en": "`NOT NULL`"
+        },
+        {
+          "fr": "`FOREIGN KEY`",
+          "en": "`FOREIGN KEY`"
+        },
+        {
+          "fr": "`UNIQUE`",
+          "en": "`UNIQUE`"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "La clé étrangère impose que chaque valeur existe dans la table référencée : c'est ce qui garantit l'intégrité référentielle entre deux tables, par exemple commande et client.",
+        "en": "A foreign key requires every value to exist in the referenced table: this is what guarantees referential integrity between two tables, for example order and customer."
+      }
+    },
+    {
+      "code": "SQL-013",
+      "difficulty": "easy",
+      "tags": [
+        "sql",
+        "like",
+        "patterns"
+      ],
+      "text": {
+        "fr": "Que sélectionne la condition `nom LIKE 'A%'` ?",
+        "en": "What does the condition `nom LIKE 'A%'` select?"
+      },
+      "options": [
+        {
+          "fr": "Les noms qui contiennent un A",
+          "en": "Names that contain an A"
+        },
+        {
+          "fr": "Les noms réduits à la seule lettre A",
+          "en": "Names consisting of the single letter A"
+        },
+        {
+          "fr": "Les noms qui commencent par A",
+          "en": "Names that start with A"
+        },
+        {
+          "fr": "Les noms qui finissent par A",
+          "en": "Names that end with A"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Le joker `%` remplace n'importe quelle suite de caractères, y compris aucune. `'A%'` signifie donc « commence par A ». Selon le SGBD, la comparaison peut ou non respecter la casse.",
+        "en": "The `%` wildcard stands for any sequence of characters, including none. `'A%'` therefore means \"starts with A\". Depending on the DBMS, the comparison may or may not be case-sensitive."
+      }
+    },
+    {
+      "code": "SQL-014",
+      "difficulty": "easy",
+      "tags": [
+        "sql",
+        "like",
+        "patterns"
+      ],
+      "text": {
+        "fr": "Quel joker de l'opérateur `LIKE` représente exactement un caractère ?",
+        "en": "Which wildcard of the `LIKE` operator stands for exactly one character?"
+      },
+      "options": [
+        {
+          "fr": "`*`",
+          "en": "`*`"
+        },
+        {
+          "fr": "`?`",
+          "en": "`?`"
+        },
+        {
+          "fr": "`%`",
+          "en": "`%`"
+        },
+        {
+          "fr": "`_`",
+          "en": "`_`"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Dans `LIKE`, `_` remplace un seul caractère et `%` remplace n'importe quelle suite (même vide). `*` et `?` sont des jokers de systèmes de fichiers, pas de SQL.",
+        "en": "In `LIKE`, `_` stands for a single character and `%` for any sequence (even empty). `*` and `?` are file-system wildcards, not SQL ones."
+      }
+    },
+    {
+      "code": "SQL-015",
+      "difficulty": "easy",
+      "tags": [
+        "sql",
+        "aggregates",
+        "count"
+      ],
+      "text": {
+        "fr": "Quelle fonction d'agrégation compte le nombre de lignes ?",
+        "en": "Which aggregate function counts the number of rows?"
+      },
+      "options": [
+        {
+          "fr": "`SUM`",
+          "en": "`SUM`"
+        },
+        {
+          "fr": "`COUNT`",
+          "en": "`COUNT`"
+        },
+        {
+          "fr": "`MAX`",
+          "en": "`MAX`"
+        },
+        {
+          "fr": "`AVG`",
+          "en": "`AVG`"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "`COUNT` renvoie un nombre de lignes. `SUM` additionne les valeurs d'une colonne, `AVG` calcule leur moyenne et `MAX` renvoie la plus grande.",
+        "en": "`COUNT` returns a number of rows. `SUM` adds up the values of a column, `AVG` computes their average and `MAX` returns the largest."
+      }
+    },
+    {
+      "code": "SQL-016",
+      "difficulty": "easy",
+      "tags": [
+        "sql",
+        "alias",
+        "select"
+      ],
+      "text": {
+        "fr": "Quel mot-clé donne un alias à une colonne dans un `SELECT` ?",
+        "en": "Which keyword gives a column an alias in a `SELECT`?"
+      },
+      "options": [
+        {
+          "fr": "`AS`",
+          "en": "`AS`"
+        },
+        {
+          "fr": "`BY`",
+          "en": "`BY`"
+        },
+        {
+          "fr": "`IN`",
+          "en": "`IN`"
+        },
+        {
+          "fr": "`ON`",
+          "en": "`ON`"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "`SELECT salaire AS revenu` renomme la colonne dans le résultat. `AS` sert aussi à nommer une table. `ON` introduit la condition d'une jointure et `IN` teste l'appartenance à une liste.",
+        "en": "`SELECT salaire AS revenu` renames the column in the result. `AS` can also name a table. `ON` introduces a join condition and `IN` tests membership of a list."
+      }
+    },
+    {
+      "code": "SQL-017",
+      "difficulty": "easy",
+      "tags": [
+        "sql",
+        "ddl",
+        "drop"
+      ],
+      "text": {
+        "fr": "Quelle instruction supprime une table entière, structure comprise ?",
+        "en": "Which statement removes an entire table, structure included?"
+      },
+      "options": [
+        {
+          "fr": "`DROP TABLE`",
+          "en": "`DROP TABLE`"
+        },
+        {
+          "fr": "`REMOVE TABLE`",
+          "en": "`REMOVE TABLE`"
+        },
+        {
+          "fr": "`DELETE FROM`",
+          "en": "`DELETE FROM`"
+        },
+        {
+          "fr": "`TRUNCATE TABLE`",
+          "en": "`TRUNCATE TABLE`"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "`DROP TABLE` détruit la table et sa définition. `DELETE FROM` et `TRUNCATE TABLE` suppriment seulement les lignes et gardent la table. `REMOVE TABLE` n'existe pas.",
+        "en": "`DROP TABLE` destroys the table and its definition. `DELETE FROM` and `TRUNCATE TABLE` only remove the rows and keep the table. `REMOVE TABLE` does not exist."
+      }
+    },
+    {
+      "code": "SQL-018",
+      "difficulty": "medium",
+      "tags": [
+        "sql",
+        "ddl",
+        "truncate"
+      ],
+      "text": {
+        "fr": "Quelle instruction vide une table de toutes ses lignes, sans clause `WHERE` possible, en conservant sa structure ?",
+        "en": "Which statement empties a table of all its rows, with no possible `WHERE` clause, while keeping its structure?"
+      },
+      "options": [
+        {
+          "fr": "`DROP TABLE`",
+          "en": "`DROP TABLE`"
+        },
+        {
+          "fr": "`DELETE FROM`",
+          "en": "`DELETE FROM`"
+        },
+        {
+          "fr": "`ALTER TABLE`",
+          "en": "`ALTER TABLE`"
+        },
+        {
+          "fr": "`TRUNCATE TABLE`",
+          "en": "`TRUNCATE TABLE`"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "`TRUNCATE TABLE` supprime toutes les lignes d'un coup et conserve la table. `DELETE FROM` accepte un `WHERE` pour supprimer seulement certaines lignes, et `DROP TABLE` détruit aussi la structure.",
+        "en": "`TRUNCATE TABLE` removes all rows at once and keeps the table. `DELETE FROM` accepts a `WHERE` to remove only some rows, and `DROP TABLE` also destroys the structure."
+      }
+    },
+    {
+      "code": "SQL-019",
+      "difficulty": "medium",
+      "tags": [
+        "sql",
+        "ddl",
+        "alter-table"
+      ],
+      "text": {
+        "fr": "Quelle instruction ajoute une colonne `telephone` à la table existante `client` ?",
+        "en": "Which statement adds a `telephone` column to the existing `client` table?"
+      },
+      "options": [
+        {
+          "fr": "`INSERT COLUMN telephone INTO client`",
+          "en": "`INSERT COLUMN telephone INTO client`"
+        },
+        {
+          "fr": "`ALTER TABLE client ADD telephone VARCHAR(20)`",
+          "en": "`ALTER TABLE client ADD telephone VARCHAR(20)`"
+        },
+        {
+          "fr": "`MODIFY TABLE client ADD telephone`",
+          "en": "`MODIFY TABLE client ADD telephone`"
+        },
+        {
+          "fr": "`UPDATE TABLE client ADD telephone VARCHAR(20)`",
+          "en": "`UPDATE TABLE client ADD telephone VARCHAR(20)`"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "La structure d'une table se modifie avec `ALTER TABLE`, ici suivi de `ADD`. `UPDATE` modifie des données et non la structure, et `INSERT COLUMN` ou `MODIFY TABLE` ne sont pas du SQL standard.",
+        "en": "A table's structure is changed with `ALTER TABLE`, here followed by `ADD`. `UPDATE` changes data, not structure, and `INSERT COLUMN` or `MODIFY TABLE` are not standard SQL."
+      }
+    },
+    {
+      "code": "SQL-020",
+      "difficulty": "medium",
+      "tags": [
+        "sql",
+        "views"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'une vue (`VIEW`) en SQL ?",
+        "en": "What is a view (`VIEW`) in SQL?"
+      },
+      "options": [
+        {
+          "fr": "Une sauvegarde de la base de données",
+          "en": "A backup of the database"
+        },
+        {
+          "fr": "Un index qui accélère les recherches",
+          "en": "An index that speeds up searches"
+        },
+        {
+          "fr": "Une requête enregistrée, utilisable comme une table virtuelle",
+          "en": "A stored query that can be used like a virtual table"
+        },
+        {
+          "fr": "Une copie physique d'une table",
+          "en": "A physical copy of a table"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Une vue mémorise une requête `SELECT` et se consulte comme une table, sans dupliquer les données (sauf vues matérialisées). Elle simplifie des requêtes complexes et peut restreindre l'accès à certaines colonnes.",
+        "en": "A view stores a `SELECT` query and is queried like a table, without duplicating the data (except materialized views). It simplifies complex queries and can restrict access to certain columns."
+      }
+    },
+    {
+      "code": "SQL-021",
+      "difficulty": "easy",
+      "tags": [
+        "sql",
+        "joins",
+        "left-join"
+      ],
+      "text": {
+        "fr": "Quelle jointure retourne toutes les lignes de la table de gauche, même sans correspondance à droite ?",
+        "en": "Which join returns all rows of the left table, even without a match on the right?"
+      },
+      "options": [
+        {
+          "fr": "`SELF JOIN`",
+          "en": "`SELF JOIN`"
+        },
+        {
+          "fr": "`LEFT JOIN`",
+          "en": "`LEFT JOIN`"
+        },
+        {
+          "fr": "`INNER JOIN`",
+          "en": "`INNER JOIN`"
+        },
+        {
+          "fr": "`CROSS JOIN`",
+          "en": "`CROSS JOIN`"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "`LEFT JOIN` conserve toutes les lignes de gauche et complète avec NULL quand il n'y a pas de correspondance. `INNER JOIN` ne garde que les lignes qui correspondent des deux côtés.",
+        "en": "`LEFT JOIN` keeps every row from the left and fills in NULL when there is no match. `INNER JOIN` only keeps rows that match on both sides."
+      }
+    },
+    {
+      "code": "SQL-022",
+      "difficulty": "medium",
+      "tags": [
+        "sql",
+        "group-by",
+        "aggregates"
+      ],
+      "text": {
+        "fr": "Pourquoi `SELECT dept, nom, COUNT(*) FROM employe GROUP BY dept` est-elle rejetée par SQL standard et PostgreSQL ?",
+        "en": "Why is `SELECT dept, nom, COUNT(*) FROM employe GROUP BY dept` rejected by standard SQL and PostgreSQL?"
+      },
+      "options": [
+        {
+          "fr": "`dept` doit être entre parenthèses",
+          "en": "`dept` must be in parentheses"
+        },
+        {
+          "fr": "`GROUP BY` exige toujours une clause `HAVING`",
+          "en": "`GROUP BY` always requires a `HAVING` clause"
+        },
+        {
+          "fr": "`COUNT(*)` ne peut pas être utilisé avec `GROUP BY`",
+          "en": "`COUNT(*)` cannot be used with `GROUP BY`"
+        },
+        {
+          "fr": "`nom` n'est ni dans le `GROUP BY` ni dans une fonction d'agrégation",
+          "en": "`nom` is neither in the `GROUP BY` nor inside an aggregate function"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Chaque département regroupe plusieurs employés : quel `nom` afficher pour le groupe ? Toute colonne sélectionnée doit figurer dans `GROUP BY` ou être agrégée. Certains SGBD permissifs l'acceptent, mais le résultat est alors arbitraire.",
+        "en": "Each department groups several employees: which `nom` should be shown for the group? Every selected column must appear in `GROUP BY` or be aggregated. Some permissive DBMSs accept it, but the result is then arbitrary."
+      }
+    },
+    {
+      "code": "SQL-023",
+      "difficulty": "hard",
+      "tags": [
+        "sql",
+        "query-execution",
+        "order"
+      ],
+      "text": {
+        "fr": "Quel est l'ordre logique d'évaluation des clauses d'un `SELECT` ?",
+        "en": "What is the logical order in which the clauses of a `SELECT` are evaluated?"
+      },
+      "options": [
+        {
+          "fr": "`FROM`, `WHERE`, `GROUP BY`, `HAVING`, `SELECT`, `ORDER BY`",
+          "en": "`FROM`, `WHERE`, `GROUP BY`, `HAVING`, `SELECT`, `ORDER BY`"
+        },
+        {
+          "fr": "`SELECT`, `FROM`, `WHERE`, `GROUP BY`, `HAVING`, `ORDER BY`",
+          "en": "`SELECT`, `FROM`, `WHERE`, `GROUP BY`, `HAVING`, `ORDER BY`"
+        },
+        {
+          "fr": "`FROM`, `SELECT`, `WHERE`, `GROUP BY`, `HAVING`, `ORDER BY`",
+          "en": "`FROM`, `SELECT`, `WHERE`, `GROUP BY`, `HAVING`, `ORDER BY`"
+        },
+        {
+          "fr": "`WHERE`, `FROM`, `GROUP BY`, `SELECT`, `HAVING`, `ORDER BY`",
+          "en": "`WHERE`, `FROM`, `GROUP BY`, `SELECT`, `HAVING`, `ORDER BY`"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Le SGBD lit d'abord les tables (`FROM`), filtre les lignes (`WHERE`), regroupe (`GROUP BY`), filtre les groupes (`HAVING`), calcule les colonnes (`SELECT`) puis trie (`ORDER BY`). L'ordre d'écriture diffère de l'ordre d'exécution, ce qui explique qu'un alias de `SELECT` soit utilisable dans `ORDER BY` mais pas dans `WHERE`.",
+        "en": "The DBMS first reads the tables (`FROM`), filters rows (`WHERE`), groups (`GROUP BY`), filters groups (`HAVING`), computes the columns (`SELECT`) and then sorts (`ORDER BY`). The written order differs from the execution order, which is why a `SELECT` alias can be used in `ORDER BY` but not in `WHERE`."
+      }
+    },
+    {
+      "code": "SQL-024",
+      "difficulty": "medium",
+      "tags": [
+        "sql",
+        "dml",
+        "delete"
+      ],
+      "text": {
+        "fr": "Que fait l'instruction `DELETE FROM client;` exécutée sans clause `WHERE` ?",
+        "en": "What does the statement `DELETE FROM client;` do when run without a `WHERE` clause?"
+      },
+      "options": [
+        {
+          "fr": "Elle supprime seulement la première ligne",
+          "en": "It deletes only the first row"
+        },
+        {
+          "fr": "Elle supprime la table et sa structure",
+          "en": "It deletes the table and its structure"
+        },
+        {
+          "fr": "Elle supprime toutes les lignes mais conserve la table",
+          "en": "It deletes all rows but keeps the table"
+        },
+        {
+          "fr": "Elle est rejetée : `WHERE` est obligatoire",
+          "en": "It is rejected: `WHERE` is mandatory"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Sans `WHERE`, `DELETE` s'applique à toutes les lignes, mais la table reste définie. Dans une transaction, un `ROLLBACK` peut encore annuler l'opération, ce qui n'est pas le cas de `DROP TABLE` dans tous les SGBD.",
+        "en": "Without `WHERE`, `DELETE` applies to all rows, but the table remains defined. Inside a transaction, a `ROLLBACK` can still cancel the operation, which is not true of `DROP TABLE` in every DBMS."
+      }
+    },
+    {
+      "code": "SQL-025",
+      "difficulty": "medium",
+      "tags": [
+        "sql",
+        "aggregates",
+        "null"
+      ],
+      "text": {
+        "fr": "La table `t(x)` contient les valeurs 1, NULL et 3. Que retourne `SELECT COUNT(x) FROM t` ?",
+        "en": "The table `t(x)` contains the values 1, NULL and 3. What does `SELECT COUNT(x) FROM t` return?"
+      },
+      "options": [
+        {
+          "fr": "1",
+          "en": "1"
+        },
+        {
+          "fr": "0",
+          "en": "0"
+        },
+        {
+          "fr": "2",
+          "en": "2"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "`COUNT(x)` ne compte que les valeurs non NULL de la colonne : 1 et 3, donc 2. C'est `COUNT(*)` qui compte toutes les lignes et aurait donné 3.",
+        "en": "`COUNT(x)` only counts the non-NULL values of the column: 1 and 3, hence 2. `COUNT(*)` counts all rows and would have returned 3."
+      }
+    },
+    {
+      "code": "SQL-026",
+      "difficulty": "medium",
+      "tags": [
+        "sql",
+        "aggregates",
+        "null"
+      ],
+      "text": {
+        "fr": "La colonne `salaire` de la table `employe` contient 3000, NULL et 2000. Que retourne `SELECT SUM(salaire) FROM employe` ?",
+        "en": "The `salaire` column of the `employe` table contains 3000, NULL and 2000. What does `SELECT SUM(salaire) FROM employe` return?"
+      },
+      "options": [
+        {
+          "fr": "5000",
+          "en": "5000"
+        },
+        {
+          "fr": "3000",
+          "en": "3000"
+        },
+        {
+          "fr": "NULL",
+          "en": "NULL"
+        },
+        {
+          "fr": "2000",
+          "en": "2000"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Les fonctions d'agrégation ignorent les valeurs NULL : la somme vaut 3000 + 2000 = 5000. `SUM` ne renvoie NULL que si toutes les valeurs sont NULL (ou s'il n'y a aucune ligne).",
+        "en": "Aggregate functions ignore NULL values: the sum is 3000 + 2000 = 5000. `SUM` only returns NULL if all values are NULL (or there are no rows)."
+      }
+    },
+    {
+      "code": "SQL-027",
+      "difficulty": "medium",
+      "tags": [
+        "sql",
+        "aggregates",
+        "null",
+        "avg"
+      ],
+      "text": {
+        "fr": "La colonne `salaire` de la table `employe` contient 4000, 6000 et NULL. Quelle est la valeur de `SELECT AVG(salaire) FROM employe` ?",
+        "en": "The `salaire` column of the `employe` table contains 4000, 6000 and NULL. What is the value of `SELECT AVG(salaire) FROM employe`?"
+      },
+      "options": [
+        {
+          "fr": "10000",
+          "en": "10000"
+        },
+        {
+          "fr": "5000",
+          "en": "5000"
+        },
+        {
+          "fr": "3333",
+          "en": "3333"
+        },
+        {
+          "fr": "NULL",
+          "en": "NULL"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "`AVG` ignore NULL, aussi bien au numérateur qu'au dénominateur : (4000 + 6000) / 2 = 5000. La valeur 3333 correspondrait à une division par 3, comme si NULL comptait pour 0.",
+        "en": "`AVG` ignores NULL in both the numerator and the denominator: (4000 + 6000) / 2 = 5000. The value 3333 would correspond to a division by 3, as if NULL counted as 0."
+      }
+    },
+    {
+      "code": "SQL-028",
+      "difficulty": "hard",
+      "tags": [
+        "sql",
+        "null",
+        "comparison"
+      ],
+      "text": {
+        "fr": "La table `t(x)` contient les valeurs 1, NULL et NULL. Que retourne `SELECT COUNT(*) FROM t WHERE x = NULL` ?",
+        "en": "The table `t(x)` contains the values 1, NULL and NULL. What does `SELECT COUNT(*) FROM t WHERE x = NULL` return?"
+      },
+      "options": [
+        {
+          "fr": "2",
+          "en": "2"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "1",
+          "en": "1"
+        },
+        {
+          "fr": "0",
+          "en": "0"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Toute comparaison avec NULL donne UNKNOWN, jamais vrai, même `NULL = NULL`. `WHERE` ne garde que les lignes vraies : aucune ligne ne passe, d'où 0. Il faut écrire `x IS NULL`, qui renverrait 2.",
+        "en": "Any comparison with NULL gives UNKNOWN, never true, even `NULL = NULL`. `WHERE` only keeps rows that are true: no row passes, hence 0. You must write `x IS NULL`, which would return 2."
+      }
+    },
+    {
+      "code": "SQL-029",
+      "difficulty": "hard",
+      "tags": [
+        "sql",
+        "null",
+        "subqueries",
+        "not-in"
+      ],
+      "text": {
+        "fr": "La table `a(id)` contient 1, 2 et 3, et la table `b(id)` contient 1 et NULL. Que retourne `SELECT COUNT(*) FROM a WHERE id NOT IN (SELECT id FROM b)` ?",
+        "en": "The table `a(id)` contains 1, 2 and 3, and the table `b(id)` contains 1 and NULL. What does `SELECT COUNT(*) FROM a WHERE id NOT IN (SELECT id FROM b)` return?"
+      },
+      "options": [
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "2",
+          "en": "2"
+        },
+        {
+          "fr": "0",
+          "en": "0"
+        },
+        {
+          "fr": "1",
+          "en": "1"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Pour id = 2, la condition devient 2 <> 1 ET 2 <> NULL : le second terme est UNKNOWN, donc la ligne est écartée. Un NULL dans la liste fait échouer `NOT IN` pour toutes les lignes. `NOT EXISTS` évite ce piège.",
+        "en": "For id = 2, the condition becomes 2 <> 1 AND 2 <> NULL: the second term is UNKNOWN, so the row is rejected. A NULL in the list makes `NOT IN` fail for every row. `NOT EXISTS` avoids this trap."
+      }
+    },
+    {
+      "code": "SQL-030",
+      "difficulty": "easy",
+      "tags": [
+        "sql",
+        "null",
+        "is-null"
+      ],
+      "text": {
+        "fr": "La table `t(x)` contient les valeurs 1, NULL, NULL et 4. Que retourne `SELECT COUNT(*) FROM t WHERE x IS NULL` ?",
+        "en": "The table `t(x)` contains the values 1, NULL, NULL and 4. What does `SELECT COUNT(*) FROM t WHERE x IS NULL` return?"
+      },
+      "options": [
+        {
+          "fr": "2",
+          "en": "2"
+        },
+        {
+          "fr": "4",
+          "en": "4"
+        },
+        {
+          "fr": "0",
+          "en": "0"
+        },
+        {
+          "fr": "1",
+          "en": "1"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "`IS NULL` est l'opérateur adapté pour tester l'absence de valeur : deux lignes ont x égal à NULL. Le total de lignes de la table est 4, mais seules deux répondent à la condition.",
+        "en": "`IS NULL` is the right operator to test for a missing value: two rows have x equal to NULL. The table has 4 rows in total, but only two meet the condition."
+      }
+    },
+    {
+      "code": "SQL-031",
+      "difficulty": "medium",
+      "tags": [
+        "sql",
+        "group-by",
+        "aggregates"
+      ],
+      "text": {
+        "fr": "La table `commande(client, montant)` contient : (A, 10), (B, 20), (A, 30), (C, 5), (B, 15). Combien de lignes retourne `SELECT client, SUM(montant) FROM commande GROUP BY client` ?",
+        "en": "The table `commande(client, montant)` contains: (A, 10), (B, 20), (A, 30), (C, 5), (B, 15). How many rows does `SELECT client, SUM(montant) FROM commande GROUP BY client` return?"
+      },
+      "options": [
+        {
+          "fr": "2",
+          "en": "2"
+        },
+        {
+          "fr": "5",
+          "en": "5"
+        },
+        {
+          "fr": "1",
+          "en": "1"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "`GROUP BY` produit une ligne par valeur distincte de `client` : A, B et C, soit 3 lignes (A : 40, B : 35, C : 5). La table de départ en contient 5, mais elles sont regroupées.",
+        "en": "`GROUP BY` produces one row per distinct value of `client`: A, B and C, so 3 rows (A: 40, B: 35, C: 5). The source table has 5 rows, but they are grouped."
+      }
+    },
+    {
+      "code": "SQL-032",
+      "difficulty": "medium",
+      "tags": [
+        "sql",
+        "having",
+        "group-by"
+      ],
+      "text": {
+        "fr": "La table `employe(nom, dept)` contient : (Amine, IT), (Sara, IT), (Omar, RH), (Lina, FIN), (Youssef, FIN), (Salma, FIN). Combien de lignes retourne `SELECT dept FROM employe GROUP BY dept HAVING COUNT(*) > 1` ?",
+        "en": "The table `employe(nom, dept)` contains: (Amine, IT), (Sara, IT), (Omar, RH), (Lina, FIN), (Youssef, FIN), (Salma, FIN). How many rows does `SELECT dept FROM employe GROUP BY dept HAVING COUNT(*) > 1` return?"
+      },
+      "options": [
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "2",
+          "en": "2"
+        },
+        {
+          "fr": "6",
+          "en": "6"
+        },
+        {
+          "fr": "1",
+          "en": "1"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Les départements ont respectivement 2 (IT), 1 (RH) et 3 (FIN) employés. `HAVING COUNT(*) > 1` écarte RH et conserve IT et FIN : le résultat compte donc 2 lignes.",
+        "en": "The departments have 2 (IT), 1 (RH) and 3 (FIN) employees respectively. `HAVING COUNT(*) > 1` discards RH and keeps IT and FIN: the result therefore has 2 rows."
+      }
+    },
+    {
+      "code": "SQL-033",
+      "difficulty": "medium",
+      "tags": [
+        "sql",
+        "joins",
+        "inner-join"
+      ],
+      "text": {
+        "fr": "La table `a(id)` contient 1, 2 et 3, et la table `b(a_id)` contient 1, 1, 2 et 4. Que retourne `SELECT COUNT(*) FROM a JOIN b ON a.id = b.a_id` ?",
+        "en": "The table `a(id)` contains 1, 2 and 3, and the table `b(a_id)` contains 1, 1, 2 and 4. What does `SELECT COUNT(*) FROM a JOIN b ON a.id = b.a_id` return?"
+      },
+      "options": [
+        {
+          "fr": "2",
+          "en": "2"
+        },
+        {
+          "fr": "12",
+          "en": "12"
+        },
+        {
+          "fr": "4",
+          "en": "4"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "La jointure interne produit une ligne par couple qui correspond : id = 1 correspond deux fois, id = 2 une fois, et ni 3 ni la valeur 4 de `b` n'ont de correspondant. Cela donne 3 lignes.",
+        "en": "The inner join produces one row per matching pair: id = 1 matches twice, id = 2 once, and neither 3 nor the value 4 of `b` has a counterpart. This gives 3 rows."
+      }
+    },
+    {
+      "code": "SQL-034",
+      "difficulty": "medium",
+      "tags": [
+        "sql",
+        "joins",
+        "left-join"
+      ],
+      "text": {
+        "fr": "La table `a(id)` contient 1, 2, 3 et 4, et la table `b(a_id)` contient 1, 2, 2 et 5. Que retourne `SELECT COUNT(*) FROM a LEFT JOIN b ON a.id = b.a_id` ?",
+        "en": "The table `a(id)` contains 1, 2, 3 and 4, and the table `b(a_id)` contains 1, 2, 2 and 5. What does `SELECT COUNT(*) FROM a LEFT JOIN b ON a.id = b.a_id` return?"
+      },
+      "options": [
+        {
+          "fr": "5",
+          "en": "5"
+        },
+        {
+          "fr": "8",
+          "en": "8"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "4",
+          "en": "4"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "id = 1 donne 1 ligne, id = 2 en donne 2, et id = 3 comme id = 4 sont conservés avec NULL à droite, soit 1 ligne chacun : 1 + 2 + 1 + 1 = 5. Une jointure interne n'en aurait gardé que 3.",
+        "en": "id = 1 gives 1 row, id = 2 gives 2, and id = 3 as well as id = 4 are kept with NULL on the right, 1 row each: 1 + 2 + 1 + 1 = 5. An inner join would have kept only 3."
+      }
+    },
+    {
+      "code": "SQL-035",
+      "difficulty": "medium",
+      "tags": [
+        "sql",
+        "joins",
+        "full-join"
+      ],
+      "text": {
+        "fr": "La table `a(id)` contient 1 et 2, et la table `b(id)` contient 2 et 3. Combien de lignes retourne `SELECT * FROM a FULL JOIN b ON a.id = b.id` ?",
+        "en": "The table `a(id)` contains 1 and 2, and the table `b(id)` contains 2 and 3. How many rows does `SELECT * FROM a FULL JOIN b ON a.id = b.id` return?"
+      },
+      "options": [
+        {
+          "fr": "2",
+          "en": "2"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "1",
+          "en": "1"
+        },
+        {
+          "fr": "4",
+          "en": "4"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "La jointure complète garde les lignes qui correspondent (2), celles de `a` sans correspondant (1) et celles de `b` sans correspondant (3) : 3 lignes. MySQL ne propose pas `FULL JOIN` directement.",
+        "en": "The full join keeps the matching rows (2), those of `a` without a counterpart (1) and those of `b` without a counterpart (3): 3 rows. MySQL does not offer `FULL JOIN` directly."
+      }
+    },
+    {
+      "code": "SQL-036",
+      "difficulty": "medium",
+      "tags": [
+        "sql",
+        "joins",
+        "cross-join"
+      ],
+      "text": {
+        "fr": "La table `a` contient 3 lignes et la table `b` en contient 4. Combien de lignes retourne `SELECT * FROM a CROSS JOIN b` ?",
+        "en": "The table `a` contains 3 rows and the table `b` contains 4. How many rows does `SELECT * FROM a CROSS JOIN b` return?"
+      },
+      "options": [
+        {
+          "fr": "4",
+          "en": "4"
+        },
+        {
+          "fr": "7",
+          "en": "7"
+        },
+        {
+          "fr": "12",
+          "en": "12"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Une jointure croisée forme le produit cartésien : chaque ligne de `a` est associée à chaque ligne de `b`, soit 3 × 4 = 12 lignes. Elle ne comporte aucune condition de jointure.",
+        "en": "A cross join forms the Cartesian product: each row of `a` is paired with each row of `b`, that is 3 × 4 = 12 rows. It has no join condition."
+      }
+    },
+    {
+      "code": "SQL-037",
+      "difficulty": "medium",
+      "tags": [
+        "sql",
+        "set-operations",
+        "union"
+      ],
+      "text": {
+        "fr": "La table `a(x)` contient 1, 2 et 2, et la table `b(x)` contient 2 et 3. Combien de lignes retourne `SELECT x FROM a UNION SELECT x FROM b` ?",
+        "en": "The table `a(x)` contains 1, 2 and 2, and the table `b(x)` contains 2 and 3. How many rows does `SELECT x FROM a UNION SELECT x FROM b` return?"
+      },
+      "options": [
+        {
+          "fr": "2",
+          "en": "2"
+        },
+        {
+          "fr": "5",
+          "en": "5"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "4",
+          "en": "4"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "`UNION` élimine les doublons du résultat combiné : il reste les valeurs distinctes 1, 2 et 3, soit 3 lignes. Avec `UNION ALL`, les 5 lignes seraient conservées.",
+        "en": "`UNION` removes duplicates from the combined result: the distinct values 1, 2 and 3 remain, so 3 rows. With `UNION ALL`, all 5 rows would be kept."
+      }
+    },
+    {
+      "code": "SQL-038",
+      "difficulty": "medium",
+      "tags": [
+        "sql",
+        "set-operations",
+        "union-all"
+      ],
+      "text": {
+        "fr": "La table `p(v)` contient 10 et 20, et la table `q(v)` contient 20 et 30. Combien de lignes retourne `SELECT v FROM p UNION ALL SELECT v FROM q` ?",
+        "en": "The table `p(v)` contains 10 and 20, and the table `q(v)` contains 20 and 30. How many rows does `SELECT v FROM p UNION ALL SELECT v FROM q` return?"
+      },
+      "options": [
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "2",
+          "en": "2"
+        },
+        {
+          "fr": "6",
+          "en": "6"
+        },
+        {
+          "fr": "4",
+          "en": "4"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "`UNION ALL` concatène simplement les deux résultats sans supprimer les doublons : 2 + 2 = 4 lignes, avec la valeur 20 présente deux fois. Il est aussi plus rapide que `UNION`, qui doit détecter les doublons.",
+        "en": "`UNION ALL` simply concatenates the two results without removing duplicates: 2 + 2 = 4 rows, with the value 20 appearing twice. It is also faster than `UNION`, which must detect duplicates."
+      }
+    },
+    {
+      "code": "SQL-039",
+      "difficulty": "easy",
+      "tags": [
+        "sql",
+        "order-by",
+        "limit"
+      ],
+      "text": {
+        "fr": "La table `t(x)` contient 5, 9 et 2. Que retourne `SELECT x FROM t ORDER BY x DESC LIMIT 1` ?",
+        "en": "The table `t(x)` contains 5, 9 and 2. What does `SELECT x FROM t ORDER BY x DESC LIMIT 1` return?"
+      },
+      "options": [
+        {
+          "fr": "5",
+          "en": "5"
+        },
+        {
+          "fr": "9",
+          "en": "9"
+        },
+        {
+          "fr": "2",
+          "en": "2"
+        },
+        {
+          "fr": "1",
+          "en": "1"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Le tri décroissant place 9 en premier, et `LIMIT 1` ne garde que la première ligne : le résultat est 9. C'est une façon courante d'obtenir la plus grande valeur d'une colonne.",
+        "en": "The descending sort puts 9 first, and `LIMIT 1` keeps only the first row: the result is 9. It is a common way to get the largest value of a column."
+      }
+    },
+    {
+      "code": "SQL-040",
+      "difficulty": "medium",
+      "tags": [
+        "sql",
+        "order-by",
+        "limit",
+        "offset"
+      ],
+      "text": {
+        "fr": "La table `t(x)` contient 4, 1, 3 et 2. Quelles valeurs retourne `SELECT x FROM t ORDER BY x LIMIT 2 OFFSET 1` ?",
+        "en": "The table `t(x)` contains 4, 1, 3 and 2. Which values does `SELECT x FROM t ORDER BY x LIMIT 2 OFFSET 1` return?"
+      },
+      "options": [
+        {
+          "fr": "2, 3",
+          "en": "2, 3"
+        },
+        {
+          "fr": "3, 4",
+          "en": "3, 4"
+        },
+        {
+          "fr": "2, 3, 4",
+          "en": "2, 3, 4"
+        },
+        {
+          "fr": "1, 2",
+          "en": "1, 2"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Après le tri croissant (1, 2, 3, 4), `OFFSET 1` saute la première ligne puis `LIMIT 2` en garde deux : 2 et 3. C'est le principe de la pagination.",
+        "en": "After the ascending sort (1, 2, 3, 4), `OFFSET 1` skips the first row and then `LIMIT 2` keeps two: 2 and 3. This is the principle of pagination."
+      }
+    },
+    {
+      "code": "SQL-041",
+      "difficulty": "medium",
+      "tags": [
+        "sql",
+        "where",
+        "between"
+      ],
+      "text": {
+        "fr": "La table `t(x)` contient 1, 2, 3, 4 et 5. Que retourne `SELECT COUNT(*) FROM t WHERE x BETWEEN 2 AND 4` ?",
+        "en": "The table `t(x)` contains 1, 2, 3, 4 and 5. What does `SELECT COUNT(*) FROM t WHERE x BETWEEN 2 AND 4` return?"
+      },
+      "options": [
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "5",
+          "en": "5"
+        },
+        {
+          "fr": "2",
+          "en": "2"
+        },
+        {
+          "fr": "4",
+          "en": "4"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "`BETWEEN` est inclusif aux deux bornes : 2, 3 et 4 satisfont la condition, soit 3 lignes. Il équivaut à `x >= 2 AND x <= 4`.",
+        "en": "`BETWEEN` is inclusive at both ends: 2, 3 and 4 meet the condition, so 3 rows. It is equivalent to `x >= 2 AND x <= 4`."
+      }
+    },
+    {
+      "code": "SQL-042",
+      "difficulty": "easy",
+      "tags": [
+        "sql",
+        "where",
+        "in"
+      ],
+      "text": {
+        "fr": "La table `t(x)` contient 10, 20, 30 et 40. Que retourne `SELECT COUNT(*) FROM t WHERE x IN (20, 40, 50)` ?",
+        "en": "The table `t(x)` contains 10, 20, 30 and 40. What does `SELECT COUNT(*) FROM t WHERE x IN (20, 40, 50)` return?"
+      },
+      "options": [
+        {
+          "fr": "0",
+          "en": "0"
+        },
+        {
+          "fr": "1",
+          "en": "1"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "2",
+          "en": "2"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "`IN` teste l'appartenance à la liste : 20 et 40 y figurent, 10 et 30 non. La valeur 50 de la liste n'existe pas dans la table et n'ajoute aucune ligne. Le résultat est donc 2.",
+        "en": "`IN` tests membership of the list: 20 and 40 are in it, 10 and 30 are not. The value 50 in the list does not exist in the table and adds no row. The result is therefore 2."
+      }
+    },
+    {
+      "code": "SQL-043",
+      "difficulty": "medium",
+      "tags": [
+        "sql",
+        "like",
+        "patterns"
+      ],
+      "text": {
+        "fr": "La table `client(nom)` contient, en minuscules : amine, sara, anas, omar. Que retourne `SELECT COUNT(*) FROM client WHERE nom LIKE 'a%'` ?",
+        "en": "The table `client(nom)` contains, in lowercase: amine, sara, anas, omar. What does `SELECT COUNT(*) FROM client WHERE nom LIKE 'a%'` return?"
+      },
+      "options": [
+        {
+          "fr": "1",
+          "en": "1"
+        },
+        {
+          "fr": "2",
+          "en": "2"
+        },
+        {
+          "fr": "4",
+          "en": "4"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Seuls amine et anas commencent par la lettre a. Sara contient un a mais pas en première position, et omar aussi : le motif `'a%'` exige que le a soit au début.",
+        "en": "Only amine and anas start with the letter a. Sara contains an a but not in first position, and so does omar: the pattern `'a%'` requires the a to be at the start."
+      }
+    },
+    {
+      "code": "SQL-044",
+      "difficulty": "medium",
+      "tags": [
+        "sql",
+        "case",
+        "aggregates"
+      ],
+      "text": {
+        "fr": "La table `t(x)` contient 3, 6, 9 et 5. Que retourne `SELECT SUM(CASE WHEN x > 5 THEN 1 ELSE 0 END) FROM t` ?",
+        "en": "The table `t(x)` contains 3, 6, 9 and 5. What does `SELECT SUM(CASE WHEN x > 5 THEN 1 ELSE 0 END) FROM t` return?"
+      },
+      "options": [
+        {
+          "fr": "20",
+          "en": "20"
+        },
+        {
+          "fr": "1",
+          "en": "1"
+        },
+        {
+          "fr": "2",
+          "en": "2"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "L'expression `CASE` vaut 1 pour les lignes où x dépasse 5 (6 et 9) et 0 sinon. Sommer ces 1 revient à compter les lignes qui satisfont la condition : 2. La valeur 5 n'est pas strictement supérieure à 5.",
+        "en": "The `CASE` expression is 1 for the rows where x exceeds 5 (6 and 9) and 0 otherwise. Summing these 1s amounts to counting the rows that meet the condition: 2. The value 5 is not strictly greater than 5."
+      }
+    },
+    {
+      "code": "SQL-045",
+      "difficulty": "easy",
+      "tags": [
+        "sql",
+        "functions",
+        "coalesce",
+        "null"
+      ],
+      "text": {
+        "fr": "Que retourne `SELECT COALESCE(NULL, NULL, 7, 9)` ?",
+        "en": "What does `SELECT COALESCE(NULL, NULL, 7, 9)` return?"
+      },
+      "options": [
+        {
+          "fr": "NULL",
+          "en": "NULL"
+        },
+        {
+          "fr": "7",
+          "en": "7"
+        },
+        {
+          "fr": "9",
+          "en": "9"
+        },
+        {
+          "fr": "0",
+          "en": "0"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "`COALESCE` renvoie le premier argument non NULL de la liste, ici 7. Les arguments suivants ne sont pas évalués pour le résultat. On l'emploie souvent pour remplacer NULL par une valeur par défaut.",
+        "en": "`COALESCE` returns the first non-NULL argument of the list, here 7. Later arguments do not contribute to the result. It is often used to replace NULL with a default value."
+      }
+    },
+    {
+      "code": "SQL-046",
+      "difficulty": "medium",
+      "tags": [
+        "sql",
+        "subqueries",
+        "aggregates"
+      ],
+      "text": {
+        "fr": "La table `t(x)` contient 2, 4, 6 et 8. Que retourne `SELECT COUNT(*) FROM t WHERE x > (SELECT AVG(x) FROM t)` ?",
+        "en": "The table `t(x)` contains 2, 4, 6 and 8. What does `SELECT COUNT(*) FROM t WHERE x > (SELECT AVG(x) FROM t)` return?"
+      },
+      "options": [
+        {
+          "fr": "2",
+          "en": "2"
+        },
+        {
+          "fr": "1",
+          "en": "1"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "4",
+          "en": "4"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "La sous-requête calcule d'abord la moyenne : (2 + 4 + 6 + 8) / 4 = 5. Les valeurs strictement supérieures à 5 sont 6 et 8, ce qui donne 2 lignes.",
+        "en": "The subquery first computes the average: (2 + 4 + 6 + 8) / 4 = 5. The values strictly greater than 5 are 6 and 8, which gives 2 rows."
+      }
+    },
+    {
+      "code": "SQL-047",
+      "difficulty": "medium",
+      "tags": [
+        "sql",
+        "subqueries",
+        "exists"
+      ],
+      "text": {
+        "fr": "La table `a(id)` contient 1, 2 et 3, et la table `b(a_id)` contient 1, 1 et 3. Que retourne `SELECT COUNT(*) FROM a WHERE EXISTS (SELECT 1 FROM b WHERE b.a_id = a.id)` ?",
+        "en": "The table `a(id)` contains 1, 2 and 3, and the table `b(a_id)` contains 1, 1 and 3. What does `SELECT COUNT(*) FROM a WHERE EXISTS (SELECT 1 FROM b WHERE b.a_id = a.id)` return?"
+      },
+      "options": [
+        {
+          "fr": "1",
+          "en": "1"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "0",
+          "en": "0"
+        },
+        {
+          "fr": "2",
+          "en": "2"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "`EXISTS` est vrai si la sous-requête renvoie au moins une ligne. Les id 1 et 3 ont un correspondant dans `b`, pas l'id 2 : 2 lignes de `a`. Contrairement à une jointure, la double apparition de 1 ne duplique pas la ligne.",
+        "en": "`EXISTS` is true if the subquery returns at least one row. The ids 1 and 3 have a counterpart in `b`, id 2 does not: 2 rows of `a`. Unlike a join, the double occurrence of 1 does not duplicate the row."
+      }
+    },
+    {
+      "code": "SQL-048",
+      "difficulty": "easy",
+      "tags": [
+        "sql",
+        "aggregates",
+        "distinct"
+      ],
+      "text": {
+        "fr": "La table `t(x)` contient 1, 1, 2, 3 et 3. Que retourne `SELECT COUNT(DISTINCT x) FROM t` ?",
+        "en": "The table `t(x)` contains 1, 1, 2, 3 and 3. What does `SELECT COUNT(DISTINCT x) FROM t` return?"
+      },
+      "options": [
+        {
+          "fr": "4",
+          "en": "4"
+        },
+        {
+          "fr": "5",
+          "en": "5"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "2",
+          "en": "2"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "`COUNT(DISTINCT x)` ne compte chaque valeur qu'une fois : les valeurs distinctes sont 1, 2 et 3, soit 3. `COUNT(x)` aurait renvoyé 5.",
+        "en": "`COUNT(DISTINCT x)` counts each value only once: the distinct values are 1, 2 and 3, so 3. `COUNT(x)` would have returned 5."
+      }
+    },
+    {
+      "code": "SQL-049",
+      "difficulty": "medium",
+      "tags": [
+        "sql",
+        "dml",
+        "update"
+      ],
+      "text": {
+        "fr": "La table `t(x)` contient 1, 2 et 3. On exécute `UPDATE t SET x = x + 1 WHERE x < 3;`. Que retourne ensuite `SELECT SUM(x) FROM t` ?",
+        "en": "The table `t(x)` contains 1, 2 and 3. The statement `UPDATE t SET x = x + 1 WHERE x < 3;` is run. What does `SELECT SUM(x) FROM t` then return?"
+      },
+      "options": [
+        {
+          "fr": "7",
+          "en": "7"
+        },
+        {
+          "fr": "8",
+          "en": "8"
+        },
+        {
+          "fr": "9",
+          "en": "9"
+        },
+        {
+          "fr": "6",
+          "en": "6"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "L'`UPDATE` ne touche que les lignes où x est inférieur à 3 : 1 devient 2 et 2 devient 3, tandis que 3 reste inchangé. Les valeurs sont alors 2, 3 et 3, dont la somme est 8.",
+        "en": "The `UPDATE` only touches the rows where x is less than 3: 1 becomes 2 and 2 becomes 3, while 3 stays unchanged. The values are then 2, 3 and 3, whose sum is 8."
+      }
+    },
+    {
+      "code": "SQL-050",
+      "difficulty": "hard",
+      "tags": [
+        "sql",
+        "window-functions",
+        "row-number"
+      ],
+      "text": {
+        "fr": "La table `t(x)` contient 9, 5 et 7. Que retourne `SELECT rn FROM (SELECT x, ROW_NUMBER() OVER (ORDER BY x DESC) AS rn FROM t) AS s WHERE x = 5` ?",
+        "en": "The table `t(x)` contains 9, 5 and 7. What does `SELECT rn FROM (SELECT x, ROW_NUMBER() OVER (ORDER BY x DESC) AS rn FROM t) AS s WHERE x = 5` return?"
+      },
+      "options": [
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "2",
+          "en": "2"
+        },
+        {
+          "fr": "1",
+          "en": "1"
+        },
+        {
+          "fr": "5",
+          "en": "5"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "`ROW_NUMBER()` numérote les lignes selon le tri décroissant : 9 reçoit 1, 7 reçoit 2 et 5 reçoit 3. La requête externe sélectionne le numéro de la ligne où x vaut 5, soit 3.",
+        "en": "`ROW_NUMBER()` numbers the rows following the descending sort: 9 gets 1, 7 gets 2 and 5 gets 3. The outer query selects the number of the row where x is 5, that is 3."
+      }
+    },
+    {
+      "code": "SQL-051",
+      "difficulty": "hard",
+      "tags": [
+        "sql",
+        "window-functions",
+        "rank"
+      ],
+      "text": {
+        "fr": "La table `t(x)` contient 10, 10 et 8. Que retourne `SELECT r FROM (SELECT x, RANK() OVER (ORDER BY x DESC) AS r FROM t) AS s WHERE x = 8` ?",
+        "en": "The table `t(x)` contains 10, 10 and 8. What does `SELECT r FROM (SELECT x, RANK() OVER (ORDER BY x DESC) AS r FROM t) AS s WHERE x = 8` return?"
+      },
+      "options": [
+        {
+          "fr": "2",
+          "en": "2"
+        },
+        {
+          "fr": "8",
+          "en": "8"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "1",
+          "en": "1"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "`RANK()` donne le même rang aux ex æquo puis saute les rangs suivants : les deux 10 sont premiers (rang 1), donc 8 est au rang 3. `DENSE_RANK()` ne saute pas de rang et aurait donné 2.",
+        "en": "`RANK()` gives tied rows the same rank and then skips the following ranks: the two 10s are first (rank 1), so 8 is at rank 3. `DENSE_RANK()` does not skip ranks and would have given 2."
+      }
+    },
+    {
+      "code": "SQL-052",
+      "difficulty": "hard",
+      "tags": [
+        "sql",
+        "where",
+        "having",
+        "group-by"
+      ],
+      "text": {
+        "fr": "La table `employe(dept, salaire)` contient : (IT, 5000), (IT, 6000), (RH, 3000), (RH, 7000), (FIN, 8000), (IT, 2000). Combien de lignes retourne `SELECT dept FROM employe WHERE salaire > 4000 GROUP BY dept HAVING COUNT(*) >= 2` ?",
+        "en": "The table `employe(dept, salaire)` contains: (IT, 5000), (IT, 6000), (RH, 3000), (RH, 7000), (FIN, 8000), (IT, 2000). How many rows does `SELECT dept FROM employe WHERE salaire > 4000 GROUP BY dept HAVING COUNT(*) >= 2` return?"
+      },
+      "options": [
+        {
+          "fr": "0",
+          "en": "0"
+        },
+        {
+          "fr": "2",
+          "en": "2"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "1",
+          "en": "1"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "`WHERE` agit d'abord : il garde 5000, 6000 (IT), 7000 (RH) et 8000 (FIN). Après regroupement, IT compte 2 lignes, RH et FIN une seule. Seul IT passe `HAVING COUNT(*) >= 2` : 1 ligne.",
+        "en": "`WHERE` acts first: it keeps 5000, 6000 (IT), 7000 (RH) and 8000 (FIN). After grouping, IT has 2 rows, RH and FIN just one. Only IT passes `HAVING COUNT(*) >= 2`: 1 row."
+      }
+    },
+    {
+      "code": "SQL-053",
+      "difficulty": "medium",
+      "tags": [
+        "sql",
+        "null",
+        "arithmetic"
+      ],
+      "text": {
+        "fr": "Que retourne `SELECT 5 + NULL` ?",
+        "en": "What does `SELECT 5 + NULL` return?"
+      },
+      "options": [
+        {
+          "fr": "Une erreur",
+          "en": "An error"
+        },
+        {
+          "fr": "NULL",
+          "en": "NULL"
+        },
+        {
+          "fr": "5",
+          "en": "5"
+        },
+        {
+          "fr": "0",
+          "en": "0"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Toute opération arithmétique impliquant NULL produit NULL, car la valeur est inconnue. Le résultat n'est ni 5 ni 0. Pour traiter NULL comme zéro, on écrit `5 + COALESCE(x, 0)`.",
+        "en": "Any arithmetic operation involving NULL produces NULL, since the value is unknown. The result is neither 5 nor 0. To treat NULL as zero, write `5 + COALESCE(x, 0)`."
+      }
+    },
+    {
+      "code": "SQL-054",
+      "difficulty": "hard",
+      "tags": [
+        "sql",
+        "null",
+        "comparison",
+        "three-valued-logic"
+      ],
+      "text": {
+        "fr": "Quel est le résultat de `SELECT NULL = NULL` ?",
+        "en": "What is the result of `SELECT NULL = NULL`?"
+      },
+      "options": [
+        {
+          "fr": "NULL",
+          "en": "NULL"
+        },
+        {
+          "fr": "Une erreur de syntaxe",
+          "en": "A syntax error"
+        },
+        {
+          "fr": "FALSE",
+          "en": "FALSE"
+        },
+        {
+          "fr": "TRUE",
+          "en": "TRUE"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Comparer deux valeurs inconnues ne permet pas de conclure qu'elles sont égales : le résultat est UNKNOWN, affiché comme NULL. C'est pourquoi on teste l'absence de valeur avec `IS NULL` et non avec `= NULL`.",
+        "en": "Comparing two unknown values does not allow concluding that they are equal: the result is UNKNOWN, displayed as NULL. This is why a missing value is tested with `IS NULL` and not with `= NULL`."
+      }
+    },
+    {
+      "code": "SQL-055",
+      "difficulty": "easy",
+      "tags": [
+        "sql",
+        "functions",
+        "strings"
+      ],
+      "text": {
+        "fr": "Quelle expression transforme la chaîne 'maroc' en 'MAROC' ?",
+        "en": "Which expression turns the string 'maroc' into 'MAROC'?"
+      },
+      "options": [
+        {
+          "fr": "`LENGTH('maroc')`",
+          "en": "`LENGTH('maroc')`"
+        },
+        {
+          "fr": "`TRIM('maroc')`",
+          "en": "`TRIM('maroc')`"
+        },
+        {
+          "fr": "`LOWER('maroc')`",
+          "en": "`LOWER('maroc')`"
+        },
+        {
+          "fr": "`UPPER('maroc')`",
+          "en": "`UPPER('maroc')`"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "`UPPER` convertit tous les caractères en majuscules. `LOWER` fait l'inverse, `LENGTH` renvoie le nombre de caractères (5 ici) et `TRIM` supprime les espaces en début et fin de chaîne.",
+        "en": "`UPPER` converts all characters to uppercase. `LOWER` does the opposite, `LENGTH` returns the number of characters (5 here) and `TRIM` removes spaces at the start and end of the string."
+      }
+    }
+  ]
+}

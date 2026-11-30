@@ -1,0 +1,364 @@
+{
+  "category": "networks",
+  "subcategory": "dns-dhcp",
+  "questions": [
+    {
+      "code": "NET-006",
+      "difficulty": "easy",
+      "tags": [
+        "dns",
+        "dhcp",
+        "arp"
+      ],
+      "text": {
+        "fr": "Quel protocole permet de traduire un nom de domaine en adresse IP ?",
+        "en": "Which protocol translates a domain name into an IP address?"
+      },
+      "options": [
+        {
+          "fr": "ARP",
+          "en": "ARP"
+        },
+        {
+          "fr": "DNS",
+          "en": "DNS"
+        },
+        {
+          "fr": "DHCP",
+          "en": "DHCP"
+        },
+        {
+          "fr": "ICMP",
+          "en": "ICMP"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "DNS résout les noms de domaine en adresses IP. DHCP attribue automatiquement une configuration IP aux machines, ARP associe une adresse IPv4 à une adresse MAC sur le réseau local, et ICMP sert aux messages d'erreur et de diagnostic (ping).",
+        "en": "DNS resolves domain names to IP addresses. DHCP automatically assigns IP configuration to hosts, ARP maps an IPv4 address to a MAC address on the local network, and ICMP carries error and diagnostic messages (ping)."
+      }
+    },
+    {
+      "code": "DNS-001",
+      "difficulty": "easy",
+      "tags": [
+        "dns",
+        "records",
+        "a"
+      ],
+      "text": {
+        "fr": "Quel type d'enregistrement DNS associe un nom de domaine à une adresse IPv4 ?",
+        "en": "Which type of DNS record maps a domain name to an IPv4 address?"
+      },
+      "options": [
+        {
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "fr": "AAAA",
+          "en": "AAAA"
+        },
+        {
+          "fr": "MX",
+          "en": "MX"
+        },
+        {
+          "fr": "CNAME",
+          "en": "CNAME"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "L'enregistrement A donne l'adresse IPv4 d'un nom. Son équivalent pour IPv6 est AAAA (« quad A »), MX désigne les serveurs de messagerie et CNAME définit un alias.",
+        "en": "The A record gives the IPv4 address of a name. Its IPv6 equivalent is AAAA (\"quad A\"), MX designates mail servers and CNAME defines an alias."
+      }
+    },
+    {
+      "code": "DNS-002",
+      "difficulty": "medium",
+      "tags": [
+        "dns",
+        "records",
+        "mx",
+        "email"
+      ],
+      "text": {
+        "fr": "Quel enregistrement DNS indique les serveurs chargés de recevoir le courrier électronique d'un domaine ?",
+        "en": "Which DNS record indicates the servers in charge of receiving a domain's email?"
+      },
+      "options": [
+        {
+          "fr": "NS",
+          "en": "NS"
+        },
+        {
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "fr": "MX",
+          "en": "MX"
+        },
+        {
+          "fr": "PTR",
+          "en": "PTR"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "MX (Mail eXchanger) liste les serveurs de messagerie du domaine, avec une priorité. NS désigne les serveurs de noms qui font autorité, et PTR sert à la résolution inverse (adresse vers nom).",
+        "en": "MX (Mail eXchanger) lists the domain's mail servers, with a priority. NS designates the authoritative name servers, and PTR is used for reverse resolution (address to name)."
+      }
+    },
+    {
+      "code": "DNS-003",
+      "difficulty": "medium",
+      "tags": [
+        "dns",
+        "records",
+        "cname"
+      ],
+      "text": {
+        "fr": "À quoi sert un enregistrement DNS de type CNAME ?",
+        "en": "What is a DNS record of type CNAME used for?"
+      },
+      "options": [
+        {
+          "fr": "À indiquer le serveur de messagerie qui reçoit le courrier du domaine",
+          "en": "To indicate the mail server that receives the domain's email"
+        },
+        {
+          "fr": "À fixer la durée de validité des réponses gardées en cache",
+          "en": "To set the validity period of cached answers"
+        },
+        {
+          "fr": "À associer directement un nom à une adresse IPv6 de la machine",
+          "en": "To directly map a name to the machine's IPv6 address"
+        },
+        {
+          "fr": "À définir un alias : un nom qui pointe vers un autre nom de domaine",
+          "en": "To define an alias: a name that points to another domain name"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Un CNAME (Canonical Name) fait de `www.exemple.ma` un alias de `exemple.ma`, par exemple : la résolution continue sur le nom cible. Il ne contient donc aucune adresse IP.",
+        "en": "A CNAME (Canonical Name) makes `www.exemple.ma` an alias of `exemple.ma`, for example: resolution continues on the target name. It therefore holds no IP address."
+      }
+    },
+    {
+      "code": "DNS-004",
+      "difficulty": "medium",
+      "tags": [
+        "dns",
+        "ports"
+      ],
+      "text": {
+        "fr": "Quel port utilise le service DNS par défaut ?",
+        "en": "Which port does the DNS service use by default?"
+      },
+      "options": [
+        {
+          "fr": "80",
+          "en": "80"
+        },
+        {
+          "fr": "53",
+          "en": "53"
+        },
+        {
+          "fr": "67",
+          "en": "67"
+        },
+        {
+          "fr": "25",
+          "en": "25"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "DNS écoute sur le port 53, en UDP pour les requêtes courantes et en TCP pour les réponses volumineuses et les transferts de zone. 67 est celui de DHCP, 80 celui de HTTP et 25 celui de SMTP.",
+        "en": "DNS listens on port 53, over UDP for ordinary queries and over TCP for large responses and zone transfers. 67 is DHCP's port, 80 is HTTP's and 25 is SMTP's."
+      }
+    },
+    {
+      "code": "DNS-005",
+      "difficulty": "easy",
+      "tags": [
+        "dhcp",
+        "role"
+      ],
+      "text": {
+        "fr": "Quel est le rôle principal d'un serveur DHCP ?",
+        "en": "What is the main role of a DHCP server?"
+      },
+      "options": [
+        {
+          "fr": "Traduire les noms de domaine en adresses IP à la demande des postes",
+          "en": "Translating domain names into IP addresses at the request of computers"
+        },
+        {
+          "fr": "Filtrer le trafic entrant selon des règles de sécurité définies par l'administrateur",
+          "en": "Filtering incoming traffic according to security rules defined by the administrator"
+        },
+        {
+          "fr": "Sauvegarder les fichiers des utilisateurs du réseau local sur un disque central",
+          "en": "Backing up the local network users' files onto a central disk"
+        },
+        {
+          "fr": "Attribuer automatiquement aux postes leur adresse IP, masque, passerelle et serveur DNS",
+          "en": "Automatically giving computers their IP address, mask, gateway and DNS server"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "DHCP évite de configurer chaque poste à la main : le serveur distribue une configuration IP complète. La traduction des noms est le travail du DNS, et le filtrage celui du pare-feu.",
+        "en": "DHCP avoids configuring each computer by hand: the server hands out a complete IP configuration. Translating names is DNS's job, and filtering is the firewall's."
+      }
+    },
+    {
+      "code": "DNS-006",
+      "difficulty": "medium",
+      "tags": [
+        "dhcp",
+        "dora",
+        "process"
+      ],
+      "text": {
+        "fr": "Dans quel ordre se déroule l'obtention d'une adresse par DHCP ?",
+        "en": "In which order does obtaining an address through DHCP take place?"
+      },
+      "options": [
+        {
+          "fr": "Discover, Offer, Request, Acknowledge",
+          "en": "Discover, Offer, Request, Acknowledge"
+        },
+        {
+          "fr": "Discover, Request, Offer, Acknowledge",
+          "en": "Discover, Request, Offer, Acknowledge"
+        },
+        {
+          "fr": "Request, Discover, Acknowledge, Offer",
+          "en": "Request, Discover, Acknowledge, Offer"
+        },
+        {
+          "fr": "Offer, Discover, Acknowledge, Request",
+          "en": "Offer, Discover, Acknowledge, Request"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Le poste diffuse un Discover, un serveur propose une adresse avec un Offer, le poste la demande avec un Request, puis le serveur confirme par un Acknowledge. On retient cette séquence sous le sigle DORA.",
+        "en": "The computer broadcasts a Discover, a server proposes an address with an Offer, the computer asks for it with a Request, then the server confirms with an Acknowledge. This sequence is remembered by the acronym DORA."
+      }
+    },
+    {
+      "code": "DNS-007",
+      "difficulty": "medium",
+      "tags": [
+        "dhcp",
+        "lease"
+      ],
+      "text": {
+        "fr": "Que représente le bail (lease) DHCP ?",
+        "en": "What does a DHCP lease represent?"
+      },
+      "options": [
+        {
+          "fr": "La vitesse maximale de connexion accordée au poste par le serveur",
+          "en": "The maximum connection speed granted to the computer by the server"
+        },
+        {
+          "fr": "La durée pendant laquelle l'adresse attribuée reste valable pour le poste",
+          "en": "The length of time the assigned address remains valid for the computer"
+        },
+        {
+          "fr": "Le nombre maximal de postes que le serveur peut gérer simultanément",
+          "en": "The maximum number of computers the server can handle at the same time"
+        },
+        {
+          "fr": "Le prix à payer au fournisseur d'accès pour utiliser l'adresse attribuée",
+          "en": "The price to pay the access provider to use the assigned address"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "L'adresse est prêtée, pas donnée : le poste doit renouveler le bail avant son expiration. Si le poste disparaît, l'adresse revient dans le pool du serveur et peut être réattribuée.",
+        "en": "The address is lent, not given: the computer must renew the lease before it expires. If the computer disappears, the address returns to the server's pool and can be reassigned."
+      }
+    },
+    {
+      "code": "DNS-008",
+      "difficulty": "medium",
+      "tags": [
+        "dns",
+        "tools",
+        "nslookup"
+      ],
+      "text": {
+        "fr": "Quel outil en ligne de commande permet d'interroger un serveur DNS ?",
+        "en": "Which command-line tool lets you query a DNS server?"
+      },
+      "options": [
+        {
+          "fr": "`ping` (test d'accessibilité)",
+          "en": "`ping` (reachability test)"
+        },
+        {
+          "fr": "`traceroute` (chemin des paquets)",
+          "en": "`traceroute` (path of packets)"
+        },
+        {
+          "fr": "`nslookup` (ou `dig`)",
+          "en": "`nslookup` (or `dig`)"
+        },
+        {
+          "fr": "`ipconfig` (configuration IP locale)",
+          "en": "`ipconfig` (local IP configuration)"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "`nslookup` et `dig` envoient des requêtes DNS et affichent les enregistrements obtenus. `ping` teste la joignabilité, `ipconfig` affiche la configuration locale et `traceroute` montre les routeurs traversés.",
+        "en": "`nslookup` and `dig` send DNS queries and display the records obtained. `ping` tests reachability, `ipconfig` displays the local configuration and `traceroute` shows the routers crossed."
+      }
+    },
+    {
+      "code": "DNS-009",
+      "difficulty": "hard",
+      "tags": [
+        "dns",
+        "ttl",
+        "caching"
+      ],
+      "text": {
+        "fr": "Quel est le rôle du TTL d'un enregistrement DNS ?",
+        "en": "What is the role of the TTL of a DNS record?"
+      },
+      "options": [
+        {
+          "fr": "Indiquer combien de temps un résolveur peut garder la réponse en cache",
+          "en": "To indicate how long a resolver may keep the answer in its cache"
+        },
+        {
+          "fr": "Limiter le nombre de routeurs que la requête DNS peut traverser",
+          "en": "To limit the number of routers the DNS request can cross"
+        },
+        {
+          "fr": "Fixer la taille maximale d'une réponse DNS en octets",
+          "en": "To set the maximum size of a DNS response in bytes"
+        },
+        {
+          "fr": "Définir la priorité du serveur de messagerie pour le domaine",
+          "en": "To define the priority of the mail server for the domain"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Le TTL (Time To Live) d'un enregistrement DNS est exprimé en secondes : passé ce délai, le résolveur doit redemander l'information. Ne pas le confondre avec le TTL de l'en-tête IP, qui limite le nombre de sauts.",
+        "en": "The TTL (Time To Live) of a DNS record is expressed in seconds: after this delay, the resolver must ask for the information again. Not to be confused with the TTL in the IP header, which limits the number of hops."
+      }
+    }
+  ]
+}

@@ -1,0 +1,437 @@
+{
+  "category": "networks",
+  "subcategory": "routing-switching",
+  "questions": [
+    {
+      "code": "RSW-001",
+      "difficulty": "easy",
+      "tags": [
+        "switch",
+        "mac",
+        "layer2"
+      ],
+      "text": {
+        "fr": "Quel équipement transmet les trames en se basant sur les adresses MAC (couche 2) ?",
+        "en": "Which device forwards frames based on MAC addresses (layer 2)?"
+      },
+      "options": [
+        {
+          "fr": "Le commutateur (switch)",
+          "en": "The switch"
+        },
+        {
+          "fr": "Le modem",
+          "en": "The modem"
+        },
+        {
+          "fr": "Le répéteur",
+          "en": "The repeater"
+        },
+        {
+          "fr": "Le concentrateur (hub)",
+          "en": "The hub"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Un switch apprend les adresses MAC sources dans sa table CAM et n'envoie la trame que sur le port concerné. Un hub ou un répéteur retransmet le signal sur tous les ports sans analyser les adresses.",
+        "en": "A switch learns source MAC addresses in its CAM table and sends the frame only out the relevant port. A hub or repeater simply retransmits the signal on all ports without examining addresses."
+      }
+    },
+    {
+      "code": "RSW-002",
+      "difficulty": "easy",
+      "tags": [
+        "routing",
+        "administrative-distance",
+        "ospf"
+      ],
+      "text": {
+        "fr": "Quelle est la distance administrative par défaut d'OSPF sur un routeur Cisco ?",
+        "en": "What is the default administrative distance of OSPF on a Cisco router?"
+      },
+      "options": [
+        {
+          "fr": "90",
+          "en": "90"
+        },
+        {
+          "fr": "110",
+          "en": "110"
+        },
+        {
+          "fr": "120",
+          "en": "120"
+        },
+        {
+          "fr": "1",
+          "en": "1"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "La distance administrative OSPF vaut 110. RIP vaut 120, EIGRP interne 90 et une route statique 1.",
+        "en": "OSPF has an administrative distance of 110. RIP is 120, internal EIGRP is 90 and a static route is 1."
+      }
+    },
+    {
+      "code": "RSW-003",
+      "difficulty": "medium",
+      "tags": [
+        "routing",
+        "rip",
+        "metric"
+      ],
+      "text": {
+        "fr": "Quel protocole de routage utilise le nombre de sauts comme métrique, avec un maximum de 15 sauts ?",
+        "en": "Which routing protocol uses hop count as its metric, with a maximum of 15 hops?"
+      },
+      "options": [
+        {
+          "fr": "BGP",
+          "en": "BGP"
+        },
+        {
+          "fr": "EIGRP",
+          "en": "EIGRP"
+        },
+        {
+          "fr": "RIP",
+          "en": "RIP"
+        },
+        {
+          "fr": "OSPF",
+          "en": "OSPF"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "RIP (vecteur de distance) compte les sauts et considère 16 comme une distance infinie (destination inaccessible). OSPF utilise le coût, EIGRP une métrique composite et BGP des attributs de chemin.",
+        "en": "RIP (distance vector) counts hops and treats 16 as infinity (unreachable). OSPF uses cost, EIGRP a composite metric and BGP path attributes."
+      }
+    },
+    {
+      "code": "RSW-004",
+      "difficulty": "medium",
+      "tags": [
+        "switch",
+        "stp",
+        "loops"
+      ],
+      "text": {
+        "fr": "Quel protocole évite les boucles de couche 2 dans un réseau commuté comportant des liens redondants ?",
+        "en": "Which protocol prevents layer 2 loops in a switched network with redundant links?"
+      },
+      "options": [
+        {
+          "fr": "VTP",
+          "en": "VTP"
+        },
+        {
+          "fr": "CDP",
+          "en": "CDP"
+        },
+        {
+          "fr": "ARP",
+          "en": "ARP"
+        },
+        {
+          "fr": "STP (802.1D)",
+          "en": "STP (802.1D)"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Le Spanning Tree Protocol bloque certains ports pour obtenir une topologie sans boucle, ce qui évite les tempêtes de diffusion. VTP propage les VLAN, CDP découvre les voisins Cisco et ARP résout les adresses.",
+        "en": "Spanning Tree Protocol blocks some ports to build a loop-free topology, preventing broadcast storms. VTP propagates VLANs, CDP discovers Cisco neighbors and ARP resolves addresses."
+      }
+    },
+    {
+      "code": "RSW-005",
+      "difficulty": "medium",
+      "tags": [
+        "vlan",
+        "trunk",
+        "802-1q"
+      ],
+      "text": {
+        "fr": "Quelle norme IEEE définit le marquage (tagging) des VLAN sur un lien trunk ?",
+        "en": "Which IEEE standard defines VLAN tagging on a trunk link?"
+      },
+      "options": [
+        {
+          "fr": "802.1Q",
+          "en": "802.1Q"
+        },
+        {
+          "fr": "802.3",
+          "en": "802.3"
+        },
+        {
+          "fr": "802.11",
+          "en": "802.11"
+        },
+        {
+          "fr": "802.1X",
+          "en": "802.1X"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "802.1Q insère un tag de 4 octets dans la trame Ethernet contenant l'identifiant de VLAN (12 bits). 802.3 définit Ethernet, 802.11 le Wi-Fi et 802.1X le contrôle d'accès par port.",
+        "en": "802.1Q inserts a 4-byte tag in the Ethernet frame carrying the 12-bit VLAN ID. 802.3 defines Ethernet, 802.11 Wi-Fi and 802.1X port-based access control."
+      }
+    },
+    {
+      "code": "RSW-006",
+      "difficulty": "medium",
+      "tags": [
+        "routing",
+        "longest-prefix"
+      ],
+      "text": {
+        "fr": "Un routeur possède les routes 10.0.0.0/8 via A, 10.1.0.0/16 via B et 10.1.1.0/24 via C. Par quel next-hop un paquet destiné à 10.1.1.77 est-il envoyé ?",
+        "en": "A router has the routes 10.0.0.0/8 via A, 10.1.0.0/16 via B and 10.1.1.0/24 via C. Which next hop is used for a packet destined to 10.1.1.77?"
+      },
+      "options": [
+        {
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "fr": "Le paquet est abandonné",
+          "en": "The packet is dropped"
+        },
+        {
+          "fr": "A",
+          "en": "A"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Le routeur applique la règle du plus long préfixe : /24 est plus spécifique que /16 et /8, et 10.1.1.77 appartient à 10.1.1.0/24.",
+        "en": "The router applies the longest prefix match rule: /24 is more specific than /16 and /8, and 10.1.1.77 belongs to 10.1.1.0/24."
+      }
+    },
+    {
+      "code": "RSW-007",
+      "difficulty": "hard",
+      "tags": [
+        "routing",
+        "longest-prefix",
+        "administrative-distance"
+      ],
+      "text": {
+        "fr": "Un routeur connaît 172.16.0.0/16 via OSPF (AD 110) et 172.16.0.0/24 via RIP (AD 120). Quelle route est utilisée pour un paquet vers 172.16.0.5 ?",
+        "en": "A router knows 172.16.0.0/16 via OSPF (AD 110) and 172.16.0.0/24 via RIP (AD 120). Which route is used for a packet to 172.16.0.5?"
+      },
+      "options": [
+        {
+          "fr": "Les deux, en répartition de charge",
+          "en": "Both, with load balancing"
+        },
+        {
+          "fr": "La route OSPF /16, car sa distance administrative est plus faible",
+          "en": "The OSPF /16 route, because its administrative distance is lower"
+        },
+        {
+          "fr": "La route RIP /24, car le plus long préfixe prime",
+          "en": "The RIP /24 route, because the longest prefix wins"
+        },
+        {
+          "fr": "Aucune, car les protocoles diffèrent",
+          "en": "Neither, because the protocols differ"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "La distance administrative ne sert qu'à départager des routes vers le même préfixe. La recherche dans la table choisit d'abord la correspondance la plus spécifique, donc le /24 appris par RIP.",
+        "en": "Administrative distance only breaks ties between routes to the same prefix. Table lookup first selects the most specific match, hence the /24 learned via RIP."
+      }
+    },
+    {
+      "code": "RSW-008",
+      "difficulty": "medium",
+      "tags": [
+        "switch",
+        "collision-domain",
+        "broadcast-domain"
+      ],
+      "text": {
+        "fr": "Un switch 8 ports sans VLAN relie 8 PC. Combien de domaines de collision et de domaines de diffusion obtient-on ?",
+        "en": "An 8-port switch with no VLANs connects 8 PCs. How many collision domains and broadcast domains result?"
+      },
+      "options": [
+        {
+          "fr": "8 domaines de collision et 8 domaines de diffusion",
+          "en": "8 collision domains and 8 broadcast domains"
+        },
+        {
+          "fr": "1 domaine de collision et 1 domaine de diffusion",
+          "en": "1 collision domain and 1 broadcast domain"
+        },
+        {
+          "fr": "1 domaine de collision et 8 domaines de diffusion",
+          "en": "1 collision domain and 8 broadcast domains"
+        },
+        {
+          "fr": "8 domaines de collision et 1 domaine de diffusion",
+          "en": "8 collision domains and 1 broadcast domain"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Chaque port de switch constitue son propre domaine de collision. Sans VLAN, toutes les machines restent dans un même domaine de diffusion, car seul un routeur (ou un VLAN) les sépare.",
+        "en": "Each switch port is its own collision domain. Without VLANs, all hosts remain in one broadcast domain, since only a router (or VLANs) separates broadcast domains."
+      }
+    },
+    {
+      "code": "RSW-009",
+      "difficulty": "easy",
+      "tags": [
+        "routing",
+        "default-route",
+        "cisco"
+      ],
+      "text": {
+        "fr": "Que configure la commande Cisco `ip route 0.0.0.0 0.0.0.0 192.168.1.1` ?",
+        "en": "What does the Cisco command `ip route 0.0.0.0 0.0.0.0 192.168.1.1` configure?"
+      },
+      "options": [
+        {
+          "fr": "Une route par défaut vers 192.168.1.1",
+          "en": "A default route via 192.168.1.1"
+        },
+        {
+          "fr": "Une adresse IP sur l'interface",
+          "en": "An IP address on the interface"
+        },
+        {
+          "fr": "Une route interdisant tout trafic",
+          "en": "A route blocking all traffic"
+        },
+        {
+          "fr": "Une interface de loopback",
+          "en": "A loopback interface"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Le préfixe 0.0.0.0/0 correspond à toutes les destinations : c'est la route par défaut, utilisée quand aucune route plus spécifique n'existe.",
+        "en": "The 0.0.0.0/0 prefix matches every destination: it is the default route, used when no more specific route exists."
+      }
+    },
+    {
+      "code": "RSW-010",
+      "difficulty": "medium",
+      "tags": [
+        "ospf",
+        "dr",
+        "election"
+      ],
+      "text": {
+        "fr": "Sur un segment multi-accès, comment OSPF élit-il le routeur désigné (DR) ?",
+        "en": "On a multi-access segment, how does OSPF elect the designated router (DR)?"
+      },
+      "options": [
+        {
+          "fr": "Premier routeur démarré uniquement",
+          "en": "First router to boot only"
+        },
+        {
+          "fr": "Priorité la plus élevée, puis Router ID le plus élevé",
+          "en": "Highest priority, then highest Router ID"
+        },
+        {
+          "fr": "Routeur ayant le plus d'interfaces",
+          "en": "Router with the most interfaces"
+        },
+        {
+          "fr": "Adresse IP la plus basse",
+          "en": "Lowest IP address"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "L'élection retient la priorité OSPF la plus haute ; en cas d'égalité, le Router ID le plus élevé l'emporte. Une priorité de 0 rend le routeur inéligible.",
+        "en": "The election picks the highest OSPF priority; on a tie, the highest Router ID wins. A priority of 0 makes the router ineligible."
+      }
+    },
+    {
+      "code": "RSW-011",
+      "difficulty": "medium",
+      "tags": [
+        "vlan",
+        "inter-vlan",
+        "router-on-a-stick"
+      ],
+      "text": {
+        "fr": "Comment un seul lien physique entre un switch et un routeur peut-il assurer le routage inter-VLAN (« router on a stick ») ?",
+        "en": "How can a single physical link between a switch and a router provide inter-VLAN routing (\"router on a stick\")?"
+      },
+      "options": [
+        {
+          "fr": "En désactivant le marquage des VLAN",
+          "en": "By disabling VLAN tagging"
+        },
+        {
+          "fr": "En plaçant tous les VLAN sur le même sous-réseau",
+          "en": "By putting all VLANs in the same subnet"
+        },
+        {
+          "fr": "Avec des sous-interfaces 802.1Q, une par VLAN",
+          "en": "With 802.1Q subinterfaces, one per VLAN"
+        },
+        {
+          "fr": "En utilisant STP à la place du routage",
+          "en": "By using STP instead of routing"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Le lien est configuré en trunk et le routeur crée une sous-interface par VLAN, chacune avec son encapsulation 802.1Q et son adresse de passerelle.",
+        "en": "The link is configured as a trunk and the router creates one subinterface per VLAN, each with its own 802.1Q encapsulation and gateway address."
+      }
+    },
+    {
+      "code": "RSW-012",
+      "difficulty": "hard",
+      "tags": [
+        "routing",
+        "distance-vector",
+        "split-horizon"
+      ],
+      "text": {
+        "fr": "Quel est le rôle du mécanisme de « split horizon » dans les protocoles à vecteur de distance ?",
+        "en": "What is the purpose of the \"split horizon\" mechanism in distance-vector protocols?"
+      },
+      "options": [
+        {
+          "fr": "Chiffrer les mises à jour de routage",
+          "en": "To encrypt routing updates"
+        },
+        {
+          "fr": "Répartir la charge sur plusieurs chemins",
+          "en": "To spread load over multiple paths"
+        },
+        {
+          "fr": "Diviser le réseau en deux zones OSPF",
+          "en": "To split the network into two OSPF areas"
+        },
+        {
+          "fr": "Ne pas annoncer une route par l'interface d'où elle a été apprise",
+          "en": "Not to advertise a route out the interface it was learned from"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Le split horizon limite les boucles de routage et le problème du comptage à l'infini, car un routeur ne renvoie pas à son voisin une route qu'il a apprise de lui.",
+        "en": "Split horizon limits routing loops and the count-to-infinity problem, because a router does not send back to a neighbor a route it learned from that neighbor."
+      }
+    }
+  ]
+}

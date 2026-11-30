@@ -1,0 +1,242 @@
+# Requests for the REST Client extension (VS Code). Click "Send Request" above each block.
+# Run them top to bottom. Change the email once if it is already registered.
+
+@base = http://localhost:4000/api
+
+### ---------------------------------------------------------- account
+
+### Register
+POST {{base}}/auth/register
+Content-Type: application/json
+
+{ "email": "test@example.com", "password": "my-long-password", "name": "Test User" }
+
+### Login
+# @name login
+POST {{base}}/auth/login
+Content-Type: application/json
+
+{ "email": "test@example.com", "password": "my-long-password" }
+
+@token = {{login.response.body.$.accessToken}}
+
+### Current user
+GET {{base}}/users/me
+Authorization: Bearer {{token}}
+
+### Demo mode (a throwaway account, no registration)
+POST {{base}}/auth/demo
+
+### Refresh (uses the cookie set by login)
+POST {{base}}/auth/refresh
+
+### ---------------------------------------------------------- browsing
+
+### Public numbers for the landing page
+GET {{base}}/stats/public
+
+### Categories
+GET {{base}}/categories?locale=fr
+
+### One category with subcategories and exams
+GET {{base}}/categories/networks?locale=en
+
+### Exam templates of a category
+GET {{base}}/categories/dev/exams?locale=fr
+
+### Search questions
+GET {{base}}/questions?q=java&locale=en
+Authorization: Bearer {{token}}
+
+### One question: no isCorrect, no explanation anywhere
+GET {{base}}/questions/JAVA-001?locale=fr
+Authorization: Bearer {{token}}
+
+### ---------------------------------------------------------- exam, IMMEDIATE correction (practice)
+
+### 1. Generate: 3 networking questions, corrected one by one
+# @name practice
+POST {{base}}/exams/generate
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{ "category": "networks", "questionCount": 3, "mode": "PRACTICE", "locale": "fr" }
+
+@pAttempt = {{practice.response.body.$.attempt.id}}
+@pQ1 = {{practice.response.body.$.questions[0].id}}
+@pQ1opt = {{practice.response.body.$.questions[0].options[0].id}}
+@pQ2 = {{practice.response.body.$.questions[1].id}}
+@pQ2opt = {{practice.response.body.$.questions[1].options[1].id}}
+
+### 2. Answer question 1 with its first option: the response reveals right or wrong plus the explanation
+PUT {{base}}/exams/{{pAttempt}}/answers/{{pQ1}}
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{ "optionId": "{{pQ1opt}}" }
+
+### 3. Answer question 1 again: refused with ANSWER_LOCKED (409)
+PUT {{base}}/exams/{{pAttempt}}/answers/{{pQ1}}
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{ "optionId": "{{pQ1opt}}" }
+
+### 4. Answer question 2 (question 3 stays unanswered)
+PUT {{base}}/exams/{{pAttempt}}/answers/{{pQ2}}
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{ "optionId": "{{pQ2opt}}" }
+
+### 5. Results before submitting: refused with ATTEMPT_NOT_SUBMITTED (409)
+GET {{base}}/exams/{{pAttempt}}/results
+Authorization: Bearer {{token}}
+
+### 6. Submit: score out of 20, unanswered counted as wrong
+POST {{base}}/exams/{{pAttempt}}/submit
+Authorization: Bearer {{token}}
+
+### 7. Submit again: same results, nothing changes
+POST {{base}}/exams/{{pAttempt}}/submit
+Authorization: Bearer {{token}}
+
+### ---------------------------------------------------------- exam, correction AFTER submission
+
+### 1. Generate with a 20 minute limit and shuffled questions
+# @name real
+POST {{base}}/exams/generate
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{ "examSlug": "dev-java", "mode": "EXAM", "timeLimitMinutes": 20, "locale": "en" }
+
+@rAttempt = {{real.response.body.$.attempt.id}}
+@rQ1 = {{real.response.body.$.questions[0].id}}
+@rQ1optA = {{real.response.body.$.questions[0].options[0].id}}
+@rQ1optB = {{real.response.body.$.questions[0].options[1].id}}
+
+### 2. Answer, nothing is revealed
+PUT {{base}}/exams/{{rAttempt}}/answers/{{rQ1}}
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{ "optionId": "{{rQ1optA}}" }
+
+### 3. Change your mind: allowed in this mode
+PUT {{base}}/exams/{{rAttempt}}/answers/{{rQ1}}
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{ "optionId": "{{rQ1optB}}" }
+
+### 4. Resume view: your choice is saved, still no correct answers
+GET {{base}}/exams/{{rAttempt}}
+Authorization: Bearer {{token}}
+
+### 5. Submit, then read the full review
+POST {{base}}/exams/{{rAttempt}}/submit
+Authorization: Bearer {{token}}
+
+### 6. History
+GET {{base}}/exams/history?locale=fr
+Authorization: Bearer {{token}}
+
+### ---------------------------------------------------------- progress and revision
+
+### Dashboard numbers (streak, daily goal, totals)
+GET {{base}}/progress?locale=fr
+Authorization: Bearer {{token}}
+
+### Last 7 days, zero-filled per day
+GET {{base}}/progress/statistics?days=7
+Authorization: Bearer {{token}}
+
+### Weak topics (needs a few answers per topic)
+GET {{base}}/progress/weak-topics?minAnswers=1
+Authorization: Bearer {{token}}
+
+### What there is to revise
+GET {{base}}/progress/revision
+Authorization: Bearer {{token}}
+
+### ---------------------------------------------------------- bookmarks
+
+### Bookmark by code (twice is fine)
+POST {{base}}/bookmarks
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{ "questionId": "JAVA-001" }
+
+### List bookmarks
+GET {{base}}/bookmarks
+Authorization: Bearer {{token}}
+
+### Remove it
+DELETE {{base}}/bookmarks/JAVA-001
+Authorization: Bearer {{token}}
+
+### ---------------------------------------------------------- mistakes notebook
+# Answer a few questions wrongly in an exam first, then:
+
+### Notebook without answers (so you can retry)
+GET {{base}}/mistakes
+Authorization: Bearer {{token}}
+
+### Notebook with the correct answer and explanation
+GET {{base}}/mistakes?reveal=true
+Authorization: Bearer {{token}}
+
+### Retry only your mistakes
+POST {{base}}/mistakes/retry
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{ "questionCount": 5 }
+
+### ---------------------------------------------------------- achievements
+
+### Achievements and your progress toward each
+GET {{base}}/achievements?locale=en
+Authorization: Bearer {{token}}
+
+### Submit with an explicit timezone (new achievements appear in newAchievements)
+POST {{base}}/exams/{{rAttempt}}/submit
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{ "timezone": "Africa/Casablanca" }
+
+### ---------------------------------------------------------- daily challenge (whole bank)
+
+POST {{base}}/exams/generate
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{ "questionCount": 10, "mode": "PRACTICE" }
+
+### ---------------------------------------------------------- adaptive learning
+
+### Mastery per category / subcategory / topic
+GET {{base}}/progress/mastery?locale=en
+Authorization: Bearer {{token}}
+
+### Personalised weakness report
+GET {{base}}/progress/learning-profile?locale=en
+Authorization: Bearer {{token}}
+
+### Smart Feed preview (no answers in the response)
+GET {{base}}/progress/recommendations?count=10&locale=en
+Authorization: Bearer {{token}}
+
+### Learning analytics with actionable advice
+GET {{base}}/progress/learning-analytics?days=30&locale=en
+Authorization: Bearer {{token}}
+
+### Adaptive revision session of 25 questions, immediate correction
+POST {{base}}/exams/generate?strategy=adaptive
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{ "questionCount": 25, "locale": "en", "correctionMode": "IMMEDIATE" }

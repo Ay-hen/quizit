@@ -1,0 +1,661 @@
+{
+  "category": "networks",
+  "subcategory": "tcp-ip-osi",
+  "questions": [
+    {
+      "code": "NET-001",
+      "difficulty": "easy",
+      "tags": [
+        "osi",
+        "routing",
+        "layers"
+      ],
+      "text": {
+        "fr": "Quelle couche du modèle OSI est responsable de l'acheminement (routage) des paquets entre réseaux différents ?",
+        "en": "Which layer of the OSI model is responsible for routing packets between different networks?"
+      },
+      "options": [
+        {
+          "fr": "La couche physique",
+          "en": "The physical layer"
+        },
+        {
+          "fr": "La couche liaison de données",
+          "en": "The data link layer"
+        },
+        {
+          "fr": "La couche réseau",
+          "en": "The network layer"
+        },
+        {
+          "fr": "La couche transport",
+          "en": "The transport layer"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "La couche réseau (couche 3) gère l'adressage logique (IP) et le routage. La couche liaison de données (couche 2) transporte des trames au sein d'un même réseau local, et la couche transport (couche 4) assure la communication de bout en bout (TCP, UDP).",
+        "en": "The network layer (layer 3) handles logical addressing (IP) and routing. The data link layer (layer 2) carries frames within a single local network, and the transport layer (layer 4) provides end-to-end communication (TCP, UDP)."
+      }
+    },
+    {
+      "code": "NET-002",
+      "difficulty": "medium",
+      "tags": [
+        "tcp",
+        "handshake",
+        "transport"
+      ],
+      "text": {
+        "fr": "Dans quel ordre s'échangent les segments lors de l'établissement d'une connexion TCP (three-way handshake) ?",
+        "en": "In what order are segments exchanged when a TCP connection is established (three-way handshake)?"
+      },
+      "options": [
+        {
+          "fr": "SYN, ACK, SYN-ACK",
+          "en": "SYN, ACK, SYN-ACK"
+        },
+        {
+          "fr": "ACK, SYN, SYN-ACK",
+          "en": "ACK, SYN, SYN-ACK"
+        },
+        {
+          "fr": "SYN, FIN, ACK",
+          "en": "SYN, FIN, ACK"
+        },
+        {
+          "fr": "SYN, SYN-ACK, ACK",
+          "en": "SYN, SYN-ACK, ACK"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Le client envoie un SYN, le serveur répond par un SYN-ACK, puis le client confirme avec un ACK. FIN sert à fermer une connexion, pas à l'ouvrir.",
+        "en": "The client sends a SYN, the server replies with a SYN-ACK, and the client confirms with an ACK. FIN is used to close a connection, not to open one."
+      }
+    },
+    {
+      "code": "NET-003",
+      "difficulty": "easy",
+      "tags": [
+        "udp",
+        "tcp",
+        "transport"
+      ],
+      "text": {
+        "fr": "Quel protocole de la couche transport est sans connexion et ne garantit pas la livraison des données ?",
+        "en": "Which transport-layer protocol is connectionless and does not guarantee data delivery?"
+      },
+      "options": [
+        {
+          "fr": "TCP",
+          "en": "TCP"
+        },
+        {
+          "fr": "UDP",
+          "en": "UDP"
+        },
+        {
+          "fr": "ICMP",
+          "en": "ICMP"
+        },
+        {
+          "fr": "HTTP",
+          "en": "HTTP"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "UDP envoie des datagrammes sans établir de connexion ni retransmettre les données perdues, ce qui le rend léger et rapide. TCP est orienté connexion et fiable. ICMP appartient à la couche réseau et HTTP à la couche application.",
+        "en": "UDP sends datagrams without establishing a connection or retransmitting lost data, which makes it lightweight and fast. TCP is connection-oriented and reliable. ICMP belongs to the network layer and HTTP to the application layer."
+      }
+    },
+    {
+      "code": "OSI-001",
+      "difficulty": "easy",
+      "tags": [
+        "osi",
+        "layers",
+        "basics"
+      ],
+      "text": {
+        "fr": "Combien de couches compte le modèle de référence OSI ?",
+        "en": "How many layers does the OSI reference model have?"
+      },
+      "options": [
+        {
+          "fr": "7",
+          "en": "7"
+        },
+        {
+          "fr": "6",
+          "en": "6"
+        },
+        {
+          "fr": "5",
+          "en": "5"
+        },
+        {
+          "fr": "4",
+          "en": "4"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Le modèle OSI comporte 7 couches : physique, liaison de données, réseau, transport, session, présentation et application. Le modèle TCP/IP, plus proche de la pratique, n'en compte que 4.",
+        "en": "The OSI model has 7 layers: physical, data link, network, transport, session, presentation and application. The TCP/IP model, closer to practice, has only 4."
+      }
+    },
+    {
+      "code": "OSI-002",
+      "difficulty": "easy",
+      "tags": [
+        "osi",
+        "layers",
+        "physical"
+      ],
+      "text": {
+        "fr": "Quelle couche du modèle OSI transmet les bits bruts sur le support de communication (câble, fibre, ondes) ?",
+        "en": "Which layer of the OSI model transmits the raw bits over the communication medium (cable, fibre, radio waves)?"
+      },
+      "options": [
+        {
+          "fr": "La couche réseau",
+          "en": "The network layer"
+        },
+        {
+          "fr": "La couche liaison de données",
+          "en": "The data link layer"
+        },
+        {
+          "fr": "La couche session",
+          "en": "The session layer"
+        },
+        {
+          "fr": "La couche physique",
+          "en": "The physical layer"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "La couche physique (couche 1) s'occupe des signaux électriques, lumineux ou radio, des connecteurs et des débits. Elle ne comprend ni adresses ni trames : ce rôle revient à la couche liaison de données.",
+        "en": "The physical layer (layer 1) deals with electrical, light or radio signals, connectors and bit rates. It understands neither addresses nor frames: that is the role of the data link layer."
+      }
+    },
+    {
+      "code": "OSI-003",
+      "difficulty": "easy",
+      "tags": [
+        "osi",
+        "layers",
+        "switches",
+        "data-link"
+      ],
+      "text": {
+        "fr": "À quelle couche du modèle OSI fonctionne principalement un commutateur (switch) Ethernet classique ?",
+        "en": "At which layer of the OSI model does a classic Ethernet switch mainly work?"
+      },
+      "options": [
+        {
+          "fr": "Couche 7 (application)",
+          "en": "Layer 7 (application)"
+        },
+        {
+          "fr": "Couche 1 (physique)",
+          "en": "Layer 1 (physical)"
+        },
+        {
+          "fr": "Couche 2 (liaison de données)",
+          "en": "Layer 2 (data link)"
+        },
+        {
+          "fr": "Couche 3 (réseau)",
+          "en": "Layer 3 (network)"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Un switch lit l'adresse MAC de destination des trames et les envoie vers le bon port : il travaille à la couche 2. Les routeurs, eux, raisonnent sur les adresses IP à la couche 3.",
+        "en": "A switch reads the destination MAC address of frames and sends them to the right port: it works at layer 2. Routers, on the other hand, reason on IP addresses at layer 3."
+      }
+    },
+    {
+      "code": "OSI-004",
+      "difficulty": "easy",
+      "tags": [
+        "osi",
+        "layers",
+        "hubs",
+        "physical"
+      ],
+      "text": {
+        "fr": "Quel équipement agit uniquement au niveau de la couche physique, en répétant le signal reçu ?",
+        "en": "Which device acts only at the physical layer, repeating the signal it receives?"
+      },
+      "options": [
+        {
+          "fr": "Un routeur qui lit les adresses IP",
+          "en": "A router that reads IP addresses"
+        },
+        {
+          "fr": "Un répéteur ou un concentrateur (hub) qui retransmet le signal",
+          "en": "A repeater or a hub that retransmits the signal"
+        },
+        {
+          "fr": "Un pare-feu qui filtre les applications",
+          "en": "A firewall that filters applications"
+        },
+        {
+          "fr": "Un commutateur (switch) qui lit les adresses MAC",
+          "en": "A switch that reads MAC addresses"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Un répéteur ou un hub régénère le signal sans l'interpréter : il ne connaît ni trames ni adresses. Le switch (couche 2), le routeur (couche 3) et le pare-feu applicatif (couches hautes) analysent au contraire le contenu des données.",
+        "en": "A repeater or a hub regenerates the signal without interpreting it: it knows neither frames nor addresses. The switch (layer 2), the router (layer 3) and the application firewall (upper layers), on the other hand, analyse the content of the data."
+      }
+    },
+    {
+      "code": "OSI-005",
+      "difficulty": "medium",
+      "tags": [
+        "osi",
+        "layers",
+        "transport",
+        "tcp-udp"
+      ],
+      "text": {
+        "fr": "À quelle couche du modèle OSI appartiennent les protocoles TCP et UDP ?",
+        "en": "Which layer of the OSI model do the TCP and UDP protocols belong to?"
+      },
+      "options": [
+        {
+          "fr": "Couche 3 (réseau)",
+          "en": "Layer 3 (network)"
+        },
+        {
+          "fr": "Couche 4 (transport)",
+          "en": "Layer 4 (transport)"
+        },
+        {
+          "fr": "Couche 7 (application)",
+          "en": "Layer 7 (application)"
+        },
+        {
+          "fr": "Couche 5 (session)",
+          "en": "Layer 5 (session)"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "TCP et UDP assurent la communication de bout en bout entre deux applications, grâce aux numéros de port : c'est le rôle de la couche transport (couche 4). IP, lui, appartient à la couche réseau.",
+        "en": "TCP and UDP provide end-to-end communication between two applications, thanks to port numbers: this is the role of the transport layer (layer 4). IP, for its part, belongs to the network layer."
+      }
+    },
+    {
+      "code": "OSI-006",
+      "difficulty": "medium",
+      "tags": [
+        "osi",
+        "layers",
+        "application",
+        "http"
+      ],
+      "text": {
+        "fr": "À quelle couche du modèle OSI appartient le protocole HTTP ?",
+        "en": "Which layer of the OSI model does the HTTP protocol belong to?"
+      },
+      "options": [
+        {
+          "fr": "Couche 3 (réseau)",
+          "en": "Layer 3 (network)"
+        },
+        {
+          "fr": "Couche 4 (transport)",
+          "en": "Layer 4 (transport)"
+        },
+        {
+          "fr": "Couche 2 (liaison de données)",
+          "en": "Layer 2 (data link)"
+        },
+        {
+          "fr": "Couche 7 (application)",
+          "en": "Layer 7 (application)"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "HTTP définit comment un navigateur et un serveur web échangent des requêtes et des réponses : c'est un protocole de la couche application, qui s'appuie sur TCP en dessous. DNS, SMTP et FTP sont aussi des protocoles applicatifs.",
+        "en": "HTTP defines how a browser and a web server exchange requests and responses: it is an application-layer protocol, relying on TCP below it. DNS, SMTP and FTP are also application protocols."
+      }
+    },
+    {
+      "code": "OSI-007",
+      "difficulty": "medium",
+      "tags": [
+        "osi",
+        "pdu",
+        "frames",
+        "data-link"
+      ],
+      "text": {
+        "fr": "Comment appelle-t-on l'unité de données (PDU) manipulée par la couche liaison de données ?",
+        "en": "What is the data unit (PDU) handled by the data link layer called?"
+      },
+      "options": [
+        {
+          "fr": "Une trame (frame)",
+          "en": "A frame"
+        },
+        {
+          "fr": "Un paquet",
+          "en": "A packet"
+        },
+        {
+          "fr": "Un segment",
+          "en": "A segment"
+        },
+        {
+          "fr": "Un message applicatif",
+          "en": "An application message"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "La liaison de données encapsule les paquets dans des trames, qui portent les adresses MAC de l'émetteur et du destinataire. Les paquets appartiennent à la couche réseau et les segments à la couche transport.",
+        "en": "The data link layer encapsulates packets into frames, which carry the MAC addresses of the sender and the receiver. Packets belong to the network layer and segments to the transport layer."
+      }
+    },
+    {
+      "code": "OSI-008",
+      "difficulty": "medium",
+      "tags": [
+        "osi",
+        "pdu",
+        "segments",
+        "transport"
+      ],
+      "text": {
+        "fr": "Dans la terminologie TCP/IP, comment nomme-t-on les morceaux numérotés dans lesquels TCP découpe un flux de données ?",
+        "en": "In TCP/IP terminology, what are the numbered pieces called into which TCP splits a data stream?"
+      },
+      "options": [
+        {
+          "fr": "Des trames",
+          "en": "Frames"
+        },
+        {
+          "fr": "Des paquets IP",
+          "en": "IP packets"
+        },
+        {
+          "fr": "Des segments",
+          "en": "Segments"
+        },
+        {
+          "fr": "Des bits",
+          "en": "Bits"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "TCP découpe le flux en segments numérotés pour pouvoir les réordonner et réclamer ceux qui manquent. Chaque segment est ensuite placé dans un paquet IP, lui-même encapsulé dans une trame.",
+        "en": "TCP splits the stream into numbered segments so they can be reordered and missing ones requested again. Each segment is then placed in an IP packet, itself encapsulated in a frame."
+      }
+    },
+    {
+      "code": "OSI-009",
+      "difficulty": "medium",
+      "tags": [
+        "tcp-ip",
+        "layers",
+        "model"
+      ],
+      "text": {
+        "fr": "Quelles sont les quatre couches du modèle TCP/IP ?",
+        "en": "What are the four layers of the TCP/IP model?"
+      },
+      "options": [
+        {
+          "fr": "Application, transport, internet, accès réseau",
+          "en": "Application, transport, internet, network access"
+        },
+        {
+          "fr": "Session, présentation, application, transport",
+          "en": "Session, presentation, application, transport"
+        },
+        {
+          "fr": "Client, serveur, réseau, routeur",
+          "en": "Client, server, network, router"
+        },
+        {
+          "fr": "Physique, liaison, réseau, transport",
+          "en": "Physical, link, network, transport"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Le modèle TCP/IP regroupe les couches hautes de l'OSI dans la couche application, garde la couche transport, appelle internet la couche réseau (IP) et fusionne physique et liaison en accès réseau.",
+        "en": "The TCP/IP model groups the upper OSI layers into the application layer, keeps the transport layer, calls the network layer (IP) the internet layer, and merges physical and link into network access."
+      }
+    },
+    {
+      "code": "OSI-010",
+      "difficulty": "medium",
+      "tags": [
+        "osi",
+        "encapsulation",
+        "layers"
+      ],
+      "text": {
+        "fr": "Que se passe-t-il lors de l'encapsulation d'un message envoyé par une application ?",
+        "en": "What happens during the encapsulation of a message sent by an application?"
+      },
+      "options": [
+        {
+          "fr": "Le message est copié sans modification d'une couche à l'autre jusqu'au câble",
+          "en": "The message is copied unchanged from one layer to the next down to the cable"
+        },
+        {
+          "fr": "Chaque couche, de bas en haut, retire l'en-tête des données reçues",
+          "en": "Each layer, from bottom to top, removes the header from the data it receives"
+        },
+        {
+          "fr": "Chaque couche, de haut en bas, ajoute son propre en-tête aux données reçues",
+          "en": "Each layer, from top to bottom, adds its own header to the data it receives"
+        },
+        {
+          "fr": "Seule la couche physique ajoute des informations de contrôle au message",
+          "en": "Only the physical layer adds control information to the message"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "À l'émission, chaque couche ajoute un en-tête (port, adresse IP, adresse MAC...) avant de passer les données à la couche du dessous. À la réception, l'opération inverse (désencapsulation) retire les en-têtes en remontant.",
+        "en": "When sending, each layer adds a header (port, IP address, MAC address...) before passing the data to the layer below. On reception, the reverse operation (decapsulation) removes the headers going up."
+      }
+    },
+    {
+      "code": "OSI-011",
+      "difficulty": "medium",
+      "tags": [
+        "osi",
+        "layers",
+        "session"
+      ],
+      "text": {
+        "fr": "Quelle couche OSI gère l'ouverture, le maintien et la fermeture des sessions de dialogue entre applications ?",
+        "en": "Which OSI layer manages the opening, maintenance and closing of dialogue sessions between applications?"
+      },
+      "options": [
+        {
+          "fr": "La couche liaison de données",
+          "en": "The data link layer"
+        },
+        {
+          "fr": "La couche présentation",
+          "en": "The presentation layer"
+        },
+        {
+          "fr": "La couche transport",
+          "en": "The transport layer"
+        },
+        {
+          "fr": "La couche session",
+          "en": "The session layer"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "La couche session (couche 5) organise le dialogue : établissement, points de reprise et fin de la session. Dans la pratique TCP/IP, ces fonctions sont souvent prises en charge par l'application elle-même.",
+        "en": "The session layer (layer 5) organizes the dialogue: establishment, checkpoints and end of the session. In TCP/IP practice, these functions are often handled by the application itself."
+      }
+    },
+    {
+      "code": "OSI-012",
+      "difficulty": "medium",
+      "tags": [
+        "osi",
+        "layers",
+        "presentation"
+      ],
+      "text": {
+        "fr": "Quelle couche OSI s'occupe du format des données, de leur chiffrement et de leur compression ?",
+        "en": "Which OSI layer deals with data format, encryption and compression?"
+      },
+      "options": [
+        {
+          "fr": "La couche session",
+          "en": "The session layer"
+        },
+        {
+          "fr": "La couche présentation",
+          "en": "The presentation layer"
+        },
+        {
+          "fr": "La couche physique",
+          "en": "The physical layer"
+        },
+        {
+          "fr": "La couche réseau",
+          "en": "The network layer"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "La couche présentation (couche 6) traduit les données dans un format commun aux deux extrémités, par exemple l'encodage des caractères, la compression ou le chiffrement. TLS en est souvent cité comme exemple.",
+        "en": "The presentation layer (layer 6) translates data into a format common to both ends, for example character encoding, compression or encryption. TLS is often cited as an example."
+      }
+    },
+    {
+      "code": "OSI-013",
+      "difficulty": "medium",
+      "tags": [
+        "tcp-udp",
+        "ports",
+        "transport"
+      ],
+      "text": {
+        "fr": "Quel est le rôle d'un numéro de port dans les protocoles TCP et UDP ?",
+        "en": "What is the role of a port number in the TCP and UDP protocols?"
+      },
+      "options": [
+        {
+          "fr": "Identifier la machine sur le réseau local par son adresse matérielle",
+          "en": "Identifying the machine on the local network by its hardware address"
+        },
+        {
+          "fr": "Identifier l'application ou le service destinataire sur la machine",
+          "en": "Identifying the destination application or service on the machine"
+        },
+        {
+          "fr": "Indiquer le nombre de routeurs traversés par le paquet avant d'arriver",
+          "en": "Indicating the number of routers crossed by the packet before it arrives"
+        },
+        {
+          "fr": "Donner la vitesse de transmission autorisée pour la connexion",
+          "en": "Giving the transmission speed allowed for the connection"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "L'adresse IP désigne la machine, et le port désigne le programme sur cette machine : par exemple 80 pour un serveur web et 22 pour SSH. Une même machine peut ainsi offrir plusieurs services en même temps.",
+        "en": "The IP address designates the machine, and the port designates the program on that machine: for example 80 for a web server and 22 for SSH. A single machine can thus offer several services at the same time."
+      }
+    },
+    {
+      "code": "OSI-014",
+      "difficulty": "hard",
+      "tags": [
+        "tcp-udp",
+        "udp",
+        "streaming",
+        "transport"
+      ],
+      "text": {
+        "fr": "Pourquoi UDP convient-il mieux que TCP à la diffusion vidéo en direct ?",
+        "en": "Why is UDP better suited than TCP to live video streaming?"
+      },
+      "options": [
+        {
+          "fr": "Il garantit la livraison de chaque paquet dans l'ordre, ce qui évite toute perte d'image",
+          "en": "It guarantees delivery of every packet in order, which avoids any loss of picture"
+        },
+        {
+          "fr": "Il chiffre automatiquement le flux vidéo, ce qui le rend plus sûr que TCP",
+          "en": "It automatically encrypts the video stream, which makes it safer than TCP"
+        },
+        {
+          "fr": "Il évite connexion et retransmissions : la latence reste faible même si quelques paquets sont perdus",
+          "en": "It avoids connection setup and retransmissions: latency stays low even if a few packets are lost"
+        },
+        {
+          "fr": "Il utilise des adresses IP plus courtes, ce qui accélère le routage des paquets",
+          "en": "It uses shorter IP addresses, which speeds up the routing of packets"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "En direct, un paquet en retard est inutile : mieux vaut perdre une image que de ralentir tout le flux pour la retransmettre. UDP n'ajoute ni accusés de réception ni réordonnancement, donc il est léger. Il ne chiffre rien et ne change pas les adresses IP.",
+        "en": "In live video, a late packet is useless: it is better to lose a frame than to slow the whole stream to resend it. UDP adds neither acknowledgements nor reordering, so it is lightweight. It encrypts nothing and does not change IP addresses."
+      }
+    },
+    {
+      "code": "OSI-015",
+      "difficulty": "hard",
+      "tags": [
+        "tcp",
+        "flow-control",
+        "window"
+      ],
+      "text": {
+        "fr": "Dans TCP, que signifie une fenêtre de réception annoncée de valeur 0 ?",
+        "en": "In TCP, what does an advertised receive window of 0 mean?"
+      },
+      "options": [
+        {
+          "fr": "La connexion est fermée définitivement",
+          "en": "The connection is permanently closed"
+        },
+        {
+          "fr": "L'émetteur doit cesser d'envoyer jusqu'à une mise à jour de la fenêtre",
+          "en": "The sender must stop sending until the window is updated"
+        },
+        {
+          "fr": "Le récepteur passe en mode UDP",
+          "en": "The receiver switches to UDP"
+        },
+        {
+          "fr": "Les segments reçus étaient corrompus",
+          "en": "The received segments were corrupted"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "La fenêtre de réception réalise le contrôle de flux : à 0, le tampon du récepteur est plein et l'émetteur suspend l'envoi, en sondant périodiquement jusqu'à l'annonce d'une fenêtre non nulle.",
+        "en": "The receive window implements flow control: at 0 the receiver's buffer is full and the sender pauses, periodically probing until a non-zero window is advertised."
+      }
+    }
+  ]
+}

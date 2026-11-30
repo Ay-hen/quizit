@@ -1,0 +1,1470 @@
+{
+  "category": "dev",
+  "subcategory": "oop",
+  "questions": [
+    {
+      "code": "OOP-001",
+      "difficulty": "easy",
+      "tags": [
+        "oop",
+        "classes",
+        "objects"
+      ],
+      "text": {
+        "fr": "Quelle est la différence entre une classe et un objet ?",
+        "en": "What is the difference between a class and an object?"
+      },
+      "options": [
+        {
+          "fr": "Ce sont deux mots différents qui désignent exactement la même chose en pratique",
+          "en": "They are two different words that designate exactly the same thing in practice"
+        },
+        {
+          "fr": "Une classe n'existe qu'à l'exécution tandis qu'un objet n'existe qu'à la compilation",
+          "en": "A class only exists at run time while an object only exists at compile time"
+        },
+        {
+          "fr": "L'objet est un modèle décrivant la classe ; la classe en est une instance concrète",
+          "en": "The object is a blueprint describing the class; the class is a concrete instance of it"
+        },
+        {
+          "fr": "La classe est un modèle ; l'objet est une instance de ce modèle",
+          "en": "The class is a blueprint; the object is an instance of that blueprint"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "La classe définit les attributs et les méthodes communs (par exemple `Voiture`), alors qu'un objet est une réalisation concrète de ce modèle (`new Voiture()`), avec ses propres valeurs. On peut créer plusieurs objets à partir d'une seule classe.",
+        "en": "The class defines the common attributes and methods (for example `Voiture`), whereas an object is a concrete realization of that blueprint (`new Voiture()`), with its own values. Several objects can be created from a single class."
+      }
+    },
+    {
+      "code": "OOP-002",
+      "difficulty": "easy",
+      "tags": [
+        "oop",
+        "encapsulation"
+      ],
+      "text": {
+        "fr": "Qu'est-ce que l'encapsulation ?",
+        "en": "What is encapsulation?"
+      },
+      "options": [
+        {
+          "fr": "Faire hériter une classe d'une autre pour réutiliser ses attributs et méthodes",
+          "en": "Making one class inherit from another to reuse its attributes and methods"
+        },
+        {
+          "fr": "Copier tous les attributs d'un objet dans un autre objet de la même classe",
+          "en": "Copying all the attributes of an object into another object of the same class"
+        },
+        {
+          "fr": "Cacher l'état interne d'un objet et n'y donner accès que par des méthodes contrôlées",
+          "en": "Hiding an object's internal state and giving access to it only through controlled methods"
+        },
+        {
+          "fr": "Donner plusieurs comportements possibles à une même méthode selon le type de l'objet",
+          "en": "Giving the same method several possible behaviours depending on the type of the object"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "On déclare les attributs `private` et on expose des méthodes publiques (getters, setters) qui peuvent valider les valeurs. L'objet protège ainsi sa cohérence interne et l'implémentation peut changer sans casser les utilisateurs de la classe.",
+        "en": "Attributes are declared `private` and public methods (getters, setters) are exposed, which can validate values. The object thus protects its internal consistency and the implementation can change without breaking the users of the class."
+      }
+    },
+    {
+      "code": "OOP-003",
+      "difficulty": "easy",
+      "tags": [
+        "oop",
+        "inheritance"
+      ],
+      "text": {
+        "fr": "Que permet l'héritage en programmation orientée objet ?",
+        "en": "What does inheritance allow in object-oriented programming?"
+      },
+      "options": [
+        {
+          "fr": "Exécuter plusieurs programmes en même temps sur plusieurs processeurs",
+          "en": "Running several programs at the same time on several processors"
+        },
+        {
+          "fr": "Réutiliser les attributs et méthodes d'une classe existante dans une nouvelle classe",
+          "en": "Reusing the attributes and methods of an existing class in a new class"
+        },
+        {
+          "fr": "Convertir automatiquement un objet en texte lors de son affichage à l'écran",
+          "en": "Automatically converting an object into text when it is displayed on screen"
+        },
+        {
+          "fr": "Cacher les attributs d'une classe pour que seuls ses propres objets puissent les lire",
+          "en": "Hiding the attributes of a class so that only its own objects can read them"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Une sous-classe reçoit les membres de sa superclasse et peut les compléter ou les redéfinir. Cela traduit une relation « est un » : un `Chien` est un `Animal`.",
+        "en": "A subclass receives the members of its superclass and can extend or override them. This expresses an \"is a\" relationship: a `Chien` is an `Animal`."
+      }
+    },
+    {
+      "code": "OOP-004",
+      "difficulty": "easy",
+      "tags": [
+        "oop",
+        "polymorphism"
+      ],
+      "text": {
+        "fr": "Qu'est-ce que le polymorphisme ?",
+        "en": "What is polymorphism?"
+      },
+      "options": [
+        {
+          "fr": "La capacité d'un même appel de méthode à avoir un comportement différent selon le type réel de l'objet",
+          "en": "The ability of the same method call to behave differently depending on the real type of the object"
+        },
+        {
+          "fr": "La capacité de cacher des données internes derrière des méthodes publiques contrôlées",
+          "en": "The ability to hide internal data behind controlled public methods"
+        },
+        {
+          "fr": "La conversion automatique d'un type numérique en un autre type numérique plus grand",
+          "en": "The automatic conversion of one numeric type into another, larger numeric type"
+        },
+        {
+          "fr": "La création de plusieurs classes dans un même fichier source pour les regrouper",
+          "en": "Creating several classes in the same source file to group them together"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Avec une référence de type `Animal`, l'appel `a.sound()` exécute la version de `Chien` ou de `Chat` selon l'objet réellement pointé. Le code appelant n'a pas besoin de connaître le type exact.",
+        "en": "With a reference of type `Animal`, the call `a.sound()` runs the version of `Chien` or `Chat` depending on the object actually referenced. The calling code does not need to know the exact type."
+      }
+    },
+    {
+      "code": "OOP-005",
+      "difficulty": "easy",
+      "tags": [
+        "oop",
+        "abstraction"
+      ],
+      "text": {
+        "fr": "Que signifie l'abstraction en programmation orientée objet ?",
+        "en": "What does abstraction mean in object-oriented programming?"
+      },
+      "options": [
+        {
+          "fr": "Utiliser exclusivement des variables globales dans tous les programmes",
+          "en": "Using only global variables in all programs"
+        },
+        {
+          "fr": "Ne montrer que l'essentiel d'un concept et masquer les détails de réalisation",
+          "en": "Showing only the essentials of a concept and hiding the implementation details"
+        },
+        {
+          "fr": "Supprimer automatiquement de la mémoire les objets devenus inutilisés",
+          "en": "Automatically removing from memory the objects that have become unused"
+        },
+        {
+          "fr": "Écrire des programmes complets sans y mettre aucun commentaire explicatif",
+          "en": "Writing complete programs without any explanatory comment in them"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Une classe abstraite ou une interface décrit ce qu'un objet sait faire sans dire comment. Le programmeur utilise le concept (`Paiement`) sans connaître le détail (carte, virement).",
+        "en": "An abstract class or an interface describes what an object can do without saying how. The programmer uses the concept (`Paiement`) without knowing the detail (card, transfer)."
+      }
+    },
+    {
+      "code": "OOP-006",
+      "difficulty": "easy",
+      "tags": [
+        "oop",
+        "classes",
+        "attributes",
+        "methods"
+      ],
+      "text": {
+        "fr": "Dans une classe `Voiture`, que représentent respectivement un attribut et une méthode ?",
+        "en": "In a class `Voiture`, what do an attribute and a method represent respectively?"
+      },
+      "options": [
+        {
+          "fr": "L'attribut décrit un état (par exemple la couleur) ; la méthode décrit un comportement (par exemple démarrer)",
+          "en": "The attribute describes a state (for example the colour); the method describes a behaviour (for example start)"
+        },
+        {
+          "fr": "Les deux décrivent uniquement des états : ils servent à mémoriser des valeurs comme la couleur",
+          "en": "Both describe only states: they serve to remember values such as the colour"
+        },
+        {
+          "fr": "L'attribut décrit un comportement (par exemple démarrer) ; la méthode décrit un état (par exemple la couleur)",
+          "en": "The attribute describes a behaviour (for example start); the method describes a state (for example the colour)"
+        },
+        {
+          "fr": "Les deux décrivent uniquement des comportements : ils servent à exécuter des actions comme démarrer",
+          "en": "Both describe only behaviours: they serve to perform actions such as starting"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Les attributs stockent les données propres à chaque objet, et les méthodes sont les opérations qu'il peut réaliser sur ces données. Ensemble, ils définissent la structure et le comportement de la classe.",
+        "en": "Attributes store the data specific to each object, and methods are the operations it can perform on that data. Together they define the structure and behaviour of the class."
+      }
+    },
+    {
+      "code": "OOP-007",
+      "difficulty": "easy",
+      "tags": [
+        "oop",
+        "constructors"
+      ],
+      "text": {
+        "fr": "À quoi sert un constructeur ?",
+        "en": "What is a constructor used for?"
+      },
+      "options": [
+        {
+          "fr": "À supprimer un objet de la mémoire",
+          "en": "To remove an object from memory"
+        },
+        {
+          "fr": "À afficher un objet à l'écran",
+          "en": "To display an object on screen"
+        },
+        {
+          "fr": "À copier une classe",
+          "en": "To copy a class"
+        },
+        {
+          "fr": "À initialiser un nouvel objet au moment de sa création",
+          "en": "To initialize a new object at the time of its creation"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Le constructeur s'exécute lors de `new` et donne leurs premières valeurs aux attributs. Une classe peut en proposer plusieurs, avec des paramètres différents.",
+        "en": "The constructor runs on `new` and gives the attributes their first values. A class can offer several, with different parameters."
+      }
+    },
+    {
+      "code": "OOP-008",
+      "difficulty": "easy",
+      "tags": [
+        "oop",
+        "keywords",
+        "this"
+      ],
+      "text": {
+        "fr": "Que désigne le mot-clé `this` dans une méthode d'instance ?",
+        "en": "What does the keyword `this` designate in an instance method?"
+      },
+      "options": [
+        {
+          "fr": "Le dernier objet qui a été créé dans l'ensemble du programme",
+          "en": "The last object that was created in the whole program"
+        },
+        {
+          "fr": "Le type de retour déclaré pour la méthode en cours d'exécution",
+          "en": "The return type declared for the method being executed"
+        },
+        {
+          "fr": "L'objet courant sur lequel la méthode est appelée",
+          "en": "The current object on which the method is called"
+        },
+        {
+          "fr": "La classe parente de la classe dans laquelle la méthode est écrite",
+          "en": "The parent class of the class in which the method is written"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "`this` référence l'objet en cours : il permet notamment de distinguer un attribut d'un paramètre de même nom (`this.nom = nom`) ou d'appeler un autre constructeur de la classe.",
+        "en": "`this` references the current object: it notably allows telling an attribute from a parameter of the same name (`this.nom = nom`) or calling another constructor of the class."
+      }
+    },
+    {
+      "code": "OOP-009",
+      "difficulty": "easy",
+      "tags": [
+        "oop",
+        "keywords",
+        "super",
+        "inheritance"
+      ],
+      "text": {
+        "fr": "À quoi sert le mot-clé `super` dans une sous-classe ?",
+        "en": "What is the keyword `super` used for in a subclass?"
+      },
+      "options": [
+        {
+          "fr": "À rendre public un attribut déclaré privé dans la classe actuelle",
+          "en": "To make public an attribute declared private in the current class"
+        },
+        {
+          "fr": "À accéder au constructeur ou aux méthodes de la superclasse",
+          "en": "To access the constructor or methods of the superclass"
+        },
+        {
+          "fr": "À interdire toute forme d'héritage depuis la classe actuelle",
+          "en": "To forbid any form of inheritance from the current class"
+        },
+        {
+          "fr": "À créer automatiquement une classe plus grande que la classe actuelle",
+          "en": "To automatically create a class larger than the current class"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "`super(...)` appelle le constructeur de la superclasse, et `super.methode()` appelle sa version d'une méthode redéfinie. C'est ainsi qu'une sous-classe complète le comportement hérité au lieu de le remplacer.",
+        "en": "`super(...)` calls the superclass constructor, and `super.methode()` calls its version of an overridden method. This is how a subclass extends the inherited behaviour instead of replacing it."
+      }
+    },
+    {
+      "code": "OOP-010",
+      "difficulty": "medium",
+      "tags": [
+        "oop",
+        "overloading",
+        "methods"
+      ],
+      "text": {
+        "fr": "Quelle condition caractérise la surcharge (overloading) de méthodes ?",
+        "en": "Which condition characterizes method overloading?"
+      },
+      "options": [
+        {
+          "fr": "Même nom et mêmes paramètres, mais méthode placée dans une sous-classe",
+          "en": "Same name and same parameters, but the method is placed in a subclass"
+        },
+        {
+          "fr": "Même nom et mêmes paramètres, avec seulement un type de retour différent dans la même classe",
+          "en": "Same name and same parameters, with only a different return type in the same class"
+        },
+        {
+          "fr": "Même nom de méthode, mais listes de paramètres différentes (nombre ou types)",
+          "en": "Same method name, but different parameter lists (number or types)"
+        },
+        {
+          "fr": "Noms différents mais mêmes paramètres, dans la même classe",
+          "en": "Different names but same parameters, in the same class"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "La surcharge se résout à la compilation d'après les paramètres de l'appel. Changer uniquement le type de retour n'est pas permis, car le compilateur ne pourrait pas choisir la méthode.",
+        "en": "Overloading is resolved at compile time from the parameters of the call. Changing only the return type is not allowed, because the compiler could not choose the method."
+      }
+    },
+    {
+      "code": "OOP-011",
+      "difficulty": "medium",
+      "tags": [
+        "oop",
+        "abstract-classes"
+      ],
+      "text": {
+        "fr": "Que peut-on dire d'une classe déclarée `abstract` ?",
+        "en": "What can be said about a class declared `abstract`?"
+      },
+      "options": [
+        {
+          "fr": "On ne peut pas l'instancier directement, mais on peut en hériter",
+          "en": "It cannot be instantiated directly, but it can be inherited from"
+        },
+        {
+          "fr": "On peut l'instancier directement avec new, mais on ne peut pas en hériter",
+          "en": "It can be instantiated directly with new, but it cannot be inherited from"
+        },
+        {
+          "fr": "Elle ne peut contenir que des attributs statiques, sans aucun constructeur",
+          "en": "It can only contain static attributes, without any constructor"
+        },
+        {
+          "fr": "Elle ne peut contenir aucune méthode, seulement des attributs privés",
+          "en": "It cannot contain any method, only private attributes"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Une classe abstraite représente un concept incomplet, par exemple `Forme`. Elle peut déclarer des méthodes abstraites que les sous-classes doivent implémenter, mais `new Forme()` est refusé par le compilateur.",
+        "en": "An abstract class represents an incomplete concept, for example `Forme`. It can declare abstract methods that subclasses must implement, but `new Forme()` is rejected by the compiler."
+      }
+    },
+    {
+      "code": "OOP-012",
+      "difficulty": "medium",
+      "tags": [
+        "oop",
+        "interfaces",
+        "abstract-classes",
+        "comparison"
+      ],
+      "text": {
+        "fr": "Laquelle de ces affirmations est vraie en Java ?",
+        "en": "Which of these statements is true in Java?"
+      },
+      "options": [
+        {
+          "fr": "Une interface peut être instanciée directement avec l'opérateur new comme une classe",
+          "en": "An interface can be instantiated directly with the new operator like a class"
+        },
+        {
+          "fr": "Une classe abstraite ne peut jamais avoir de constructeur, même pour ses sous-classes",
+          "en": "An abstract class can never have a constructor, even for its subclasses"
+        },
+        {
+          "fr": "Une classe peut étendre plusieurs classes abstraites à la fois grâce au mot-clé extends",
+          "en": "A class can extend several abstract classes at once thanks to the extends keyword"
+        },
+        {
+          "fr": "Une classe peut implémenter plusieurs interfaces mais n'étendre qu'une seule classe",
+          "en": "A class can implement several interfaces but extend only one class"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Java n'autorise que l'héritage simple entre classes, mais il admet plusieurs interfaces. Une interface ne s'instancie pas, et une classe abstraite peut avoir un constructeur appelé par ses sous-classes.",
+        "en": "Java only allows single inheritance between classes, but it accepts several interfaces. An interface cannot be instantiated, and an abstract class can have a constructor called by its subclasses."
+      }
+    },
+    {
+      "code": "OOP-013",
+      "difficulty": "medium",
+      "tags": [
+        "oop",
+        "relationships",
+        "composition"
+      ],
+      "text": {
+        "fr": "Une `Voiture` contient un `Moteur`. Quelle relation modélise le mieux cette situation ?",
+        "en": "A `Voiture` contains a `Moteur`. Which relationship best models this situation?"
+      },
+      "options": [
+        {
+          "fr": "Une surcharge de méthodes entre les classes Voiture et Moteur",
+          "en": "A method overload between the classes Voiture and Moteur"
+        },
+        {
+          "fr": "Une relation « est un » : héritage de Moteur par Voiture",
+          "en": "An \"is a\" relationship: Voiture inherits from Moteur"
+        },
+        {
+          "fr": "Une relation « a un » : composition ou agrégation",
+          "en": "A \"has a\" relationship: composition or aggregation"
+        },
+        {
+          "fr": "Aucune relation n'existe entre ces deux classes du modèle",
+          "en": "No relationship exists between these two classes of the model"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Quand un objet contient un autre, on utilise la composition (attribut de type `Moteur` dans `Voiture`), pas l'héritage : une voiture n'est pas un moteur. On préfère souvent la composition à l'héritage car elle est plus souple.",
+        "en": "When one object contains another, composition is used (an attribute of type `Moteur` in `Voiture`), not inheritance: a car is not an engine. Composition is often preferred to inheritance because it is more flexible."
+      }
+    },
+    {
+      "code": "OOP-014",
+      "difficulty": "medium",
+      "tags": [
+        "oop",
+        "relationships",
+        "inheritance"
+      ],
+      "text": {
+        "fr": "Un `Chien` est un `Animal`. Quelle relation traduit cette phrase en conception objet ?",
+        "en": "A `Chien` is an `Animal`. Which relationship does this sentence express in object design?"
+      },
+      "options": [
+        {
+          "fr": "La surcharge",
+          "en": "Overloading"
+        },
+        {
+          "fr": "L'héritage : `Chien` étend `Animal`",
+          "en": "Inheritance: `Chien` extends `Animal`"
+        },
+        {
+          "fr": "L'encapsulation",
+          "en": "Encapsulation"
+        },
+        {
+          "fr": "La composition : `Chien` contient `Animal`",
+          "en": "Composition: `Chien` contains `Animal`"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Le test « est un » indique l'héritage : toute opération valable sur un `Animal` doit l'être sur un `Chien`. Si la phrase naturelle est « a un », c'est de la composition.",
+        "en": "The \"is a\" test indicates inheritance: any operation valid on an `Animal` must be valid on a `Chien`. If the natural sentence is \"has a\", it is composition."
+      }
+    },
+    {
+      "code": "OOP-015",
+      "difficulty": "medium",
+      "tags": [
+        "oop",
+        "uml",
+        "composition",
+        "aggregation"
+      ],
+      "text": {
+        "fr": "Quelle est la différence entre composition et agrégation en UML ?",
+        "en": "What is the difference between composition and aggregation in UML?"
+      },
+      "options": [
+        {
+          "fr": "En composition, la partie ne peut pas exister sans le tout ; en agrégation, elle le peut",
+          "en": "In composition, the part cannot exist without the whole; in aggregation, it can"
+        },
+        {
+          "fr": "La composition utilise l'héritage pour relier les classes, l'agrégation ne le fait pas",
+          "en": "Composition uses inheritance to link classes, aggregation does not"
+        },
+        {
+          "fr": "Il n'y a aucune différence : les deux notations désignent exactement la même relation",
+          "en": "There is no difference: both notations designate exactly the same relationship"
+        },
+        {
+          "fr": "L'agrégation concerne seulement les méthodes, la composition seulement les attributs",
+          "en": "Aggregation only concerns methods, composition only concerns attributes"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Une `Pièce` fait partie d'une `Maison` en composition : détruire la maison détruit la pièce. Un `Étudiant` appartient à une `Classe` en agrégation : il continue d'exister si la classe disparaît.",
+        "en": "A `Pièce` is part of a `Maison` in composition: destroying the house destroys the room. A `Étudiant` belongs to a `Classe` in aggregation: it keeps existing if the class disappears."
+      }
+    },
+    {
+      "code": "OOP-016",
+      "difficulty": "medium",
+      "tags": [
+        "oop",
+        "solid",
+        "single-responsibility"
+      ],
+      "text": {
+        "fr": "Que dit le principe de responsabilité unique (SRP) ?",
+        "en": "What does the single responsibility principle (SRP) say?"
+      },
+      "options": [
+        {
+          "fr": "Une classe ne doit avoir qu'une seule méthode",
+          "en": "A class must have only one method"
+        },
+        {
+          "fr": "Une application ne doit avoir qu'une seule classe",
+          "en": "An application must have only one class"
+        },
+        {
+          "fr": "Une méthode ne doit avoir qu'un seul paramètre",
+          "en": "A method must have only one parameter"
+        },
+        {
+          "fr": "Une classe ne devrait avoir qu'une seule raison de changer",
+          "en": "A class should have only one reason to change"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Le SRP vise des classes cohérentes : par exemple séparer le calcul d'une facture de son impression, car ces deux responsabilités évoluent pour des raisons différentes. Cela ne limite pas le nombre de méthodes.",
+        "en": "The SRP aims for cohesive classes: for example separating the computation of an invoice from its printing, since these two responsibilities evolve for different reasons. It does not limit the number of methods."
+      }
+    },
+    {
+      "code": "OOP-017",
+      "difficulty": "medium",
+      "tags": [
+        "oop",
+        "solid",
+        "open-closed"
+      ],
+      "text": {
+        "fr": "Que dit le principe ouvert/fermé (OCP) ?",
+        "en": "What does the open/closed principle (OCP) say?"
+      },
+      "options": [
+        {
+          "fr": "Tous les fichiers du projet doivent rester ouverts pendant toute l'exécution",
+          "en": "All the project's files must stay open during the whole execution"
+        },
+        {
+          "fr": "Une classe doit toujours être modifiée directement dès qu'un nouveau besoin apparaît",
+          "en": "A class must always be modified directly whenever a new need appears"
+        },
+        {
+          "fr": "Une classe doit être ouverte à l'extension mais fermée à la modification",
+          "en": "A class should be open for extension but closed for modification"
+        },
+        {
+          "fr": "Tous les attributs d'une classe doivent être déclarés publics pour être extensibles",
+          "en": "All the attributes of a class must be declared public to be extensible"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "On ajoute un nouveau comportement en créant une nouvelle sous-classe ou implémentation, sans retoucher le code existant déjà testé. Le polymorphisme est le mécanisme typique pour y parvenir.",
+        "en": "New behaviour is added by creating a new subclass or implementation, without touching the existing, already tested code. Polymorphism is the typical mechanism to achieve this."
+      }
+    },
+    {
+      "code": "OOP-018",
+      "difficulty": "medium",
+      "tags": [
+        "oop",
+        "solid",
+        "liskov-substitution"
+      ],
+      "text": {
+        "fr": "Que dit le principe de substitution de Liskov (LSP) ?",
+        "en": "What does the Liskov substitution principle (LSP) say?"
+      },
+      "options": [
+        {
+          "fr": "Toutes les classes doivent hériter uniquement de la classe Object et d'aucune autre classe",
+          "en": "All classes must inherit only from the Object class and from no other class"
+        },
+        {
+          "fr": "Une sous-classe doit supprimer toutes les méthodes de sa superclasse pour redéfinir le comportement",
+          "en": "A subclass must remove all the methods of its superclass in order to redefine the behaviour"
+        },
+        {
+          "fr": "Chaque classe du programme doit obligatoirement posséder au moins une sous-classe qui la complète",
+          "en": "Every class in the program must necessarily have at least one subclass that extends it"
+        },
+        {
+          "fr": "Un objet d'une sous-classe doit pouvoir remplacer un objet de sa superclasse sans fausser le programme",
+          "en": "An object of a subclass must be able to replace an object of its superclass without breaking the program"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Le code écrit pour une superclasse doit continuer à fonctionner avec n'importe laquelle de ses sous-classes. Un exemple de violation est une sous-classe `Autruche` de `Oiseau` qui lève une exception dans `voler()`.",
+        "en": "Code written for a superclass must keep working with any of its subclasses. An example of a violation is a subclass `Autruche` of `Oiseau` that throws an exception in `voler()`."
+      }
+    },
+    {
+      "code": "OOP-019",
+      "difficulty": "medium",
+      "tags": [
+        "oop",
+        "solid",
+        "dependency-inversion",
+        "interfaces"
+      ],
+      "text": {
+        "fr": "Que recommande l'expression « programmer vers une interface, pas vers une implémentation » ?",
+        "en": "What does the expression \"program to an interface, not to an implementation\" recommend?"
+      },
+      "options": [
+        {
+          "fr": "Dépendre de types abstraits (interfaces) plutôt que de classes concrètes, pour pouvoir changer d'implémentation",
+          "en": "Depending on abstract types (interfaces) rather than concrete classes, so the implementation can be changed"
+        },
+        {
+          "fr": "Remplacer toutes les classes par des fonctions statiques indépendantes les unes des autres",
+          "en": "Replacing all classes with static functions independent of one another"
+        },
+        {
+          "fr": "Ne jamais utiliser d'interfaces graphiques dans une application orientée objet bien conçue",
+          "en": "Never using graphical interfaces in a well-designed object-oriented application"
+        },
+        {
+          "fr": "Regrouper toutes les classes de l'application dans une seule grande interface partagée",
+          "en": "Grouping all the application's classes inside a single large shared interface"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "En déclarant `List<String> l = new ArrayList<>()`, le reste du code ne dépend que de `List`. On peut remplacer `ArrayList` par une autre implémentation sans modifier ce code, et on simplifie les tests avec des doublures.",
+        "en": "By declaring `List<String> l = new ArrayList<>()`, the rest of the code only depends on `List`. `ArrayList` can be replaced by another implementation without changing that code, and tests are simplified with test doubles."
+      }
+    },
+    {
+      "code": "OOP-020",
+      "difficulty": "medium",
+      "tags": [
+        "oop",
+        "equals",
+        "hashcode",
+        "contract"
+      ],
+      "text": {
+        "fr": "Quelle règle relie les méthodes `equals` et `hashCode` en Java ?",
+        "en": "Which rule links the `equals` and `hashCode` methods in Java?"
+      },
+      "options": [
+        {
+          "fr": "La méthode hashCode doit toujours renvoyer la valeur 0 pour tous les objets",
+          "en": "The hashCode method must always return the value 0 for all objects"
+        },
+        {
+          "fr": "Deux objets égaux selon `equals` doivent avoir le même `hashCode`",
+          "en": "Two objects equal according to `equals` must have the same `hashCode`"
+        },
+        {
+          "fr": "Les deux méthodes ne doivent jamais être redéfinies ensemble dans une même classe",
+          "en": "The two methods must never be overridden together in the same class"
+        },
+        {
+          "fr": "Deux objets qui ont le même hashCode sont toujours égaux selon equals",
+          "en": "Two objects with the same hashCode are always equal according to equals"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Les collections à hachage (`HashMap`, `HashSet`) utilisent `hashCode` pour trouver la case, puis `equals` pour comparer. Si deux objets égaux ont des codes différents, ils ne seront pas retrouvés. L'inverse n'est pas vrai : deux objets différents peuvent avoir le même code.",
+        "en": "Hash-based collections (`HashMap`, `HashSet`) use `hashCode` to find the bucket, then `equals` to compare. If two equal objects have different codes, they will not be found. The reverse is not true: two different objects may have the same code."
+      }
+    },
+    {
+      "code": "OOP-021",
+      "difficulty": "easy",
+      "tags": [
+        "oop",
+        "encapsulation",
+        "access-modifiers",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Que se passe-t-il à la compilation du programme Java suivant ? `class A { private int x = 1; }\nclass Main { public static void main(String[] args) { System.out.println(new A().x); } }`",
+        "en": "What happens when the following Java program is compiled? `class A { private int x = 1; }\nclass Main { public static void main(String[] args) { System.out.println(new A().x); } }`"
+      },
+      "options": [
+        {
+          "fr": "Exception à l'exécution",
+          "en": "Runtime exception"
+        },
+        {
+          "fr": "1",
+          "en": "1"
+        },
+        {
+          "fr": "Erreur de compilation",
+          "en": "Compilation error"
+        },
+        {
+          "fr": "Rien, aucun affichage",
+          "en": "Nothing, no output"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "L'attribut `x` est `private` : il n'est accessible que dans la classe `A`. La classe `Main` ne peut pas le lire directement, et le compilateur refuse le programme. Il faudrait un accesseur public.",
+        "en": "The attribute `x` is `private`: it is only accessible inside class `A`. Class `Main` cannot read it directly, and the compiler rejects the program. A public getter would be needed."
+      }
+    },
+    {
+      "code": "OOP-022",
+      "difficulty": "medium",
+      "tags": [
+        "oop",
+        "methods",
+        "tostring",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le programme Java suivant ? `class P {\n  String n = \"Sara\";\n  public String toString() { return \"P:\" + n; }\n}\nclass Main { public static void main(String[] args) { System.out.println(new P()); } }`",
+        "en": "What does the following Java program print? `class P {\n  String n = \"Sara\";\n  public String toString() { return \"P:\" + n; }\n}\nclass Main { public static void main(String[] args) { System.out.println(new P()); } }`"
+      },
+      "options": [
+        {
+          "fr": "Sara",
+          "en": "Sara"
+        },
+        {
+          "fr": "P:Sara",
+          "en": "P:Sara"
+        },
+        {
+          "fr": "P@1b6d3586",
+          "en": "P@1b6d3586"
+        },
+        {
+          "fr": "null",
+          "en": "null"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "`println` appelle `toString()` sur l'objet. Comme la classe redéfinit cette méthode, le texte renvoyé « P:Sara » est affiché. Sans redéfinition, on obtiendrait le nom de la classe suivi d'un code de hachage.",
+        "en": "`println` calls `toString()` on the object. Since the class overrides this method, the returned text \"P:Sara\" is printed. Without the override, the class name followed by a hash code would be printed."
+      }
+    },
+    {
+      "code": "OOP-023",
+      "difficulty": "medium",
+      "tags": [
+        "oop",
+        "inheritance",
+        "super",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le programme Java suivant ? `class A { String f() { return \"A\"; } }\nclass B extends A { String f() { return super.f() + \"B\"; } }\nclass Main { public static void main(String[] args) { System.out.println(new B().f()); } }`",
+        "en": "What does the following Java program print? `class A { String f() { return \"A\"; } }\nclass B extends A { String f() { return super.f() + \"B\"; } }\nclass Main { public static void main(String[] args) { System.out.println(new B().f()); } }`"
+      },
+      "options": [
+        {
+          "fr": "AB",
+          "en": "AB"
+        },
+        {
+          "fr": "BA",
+          "en": "BA"
+        },
+        {
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "fr": "B",
+          "en": "B"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "`super.f()` appelle la version de la superclasse, qui renvoie \"A\", puis la sous-classe y ajoute \"B\" : le résultat est « AB ». La redéfinition complète ici le comportement hérité.",
+        "en": "`super.f()` calls the superclass version, which returns \"A\", then the subclass appends \"B\": the result is \"AB\". The override here extends the inherited behaviour."
+      }
+    },
+    {
+      "code": "OOP-024",
+      "difficulty": "medium",
+      "tags": [
+        "oop",
+        "abstraction",
+        "abstract-classes",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le programme Java suivant ? `abstract class Shape { abstract int area(); }\nclass Square extends Shape {\n  int s;\n  Square(int s) { this.s = s; }\n  int area() { return s * s; }\n}\nclass Main { public static void main(String[] args) { Shape x = new Square(5); System.out.println(x.area()); } }`",
+        "en": "What does the following Java program print? `abstract class Shape { abstract int area(); }\nclass Square extends Shape {\n  int s;\n  Square(int s) { this.s = s; }\n  int area() { return s * s; }\n}\nclass Main { public static void main(String[] args) { Shape x = new Square(5); System.out.println(x.area()); } }`"
+      },
+      "options": [
+        {
+          "fr": "10",
+          "en": "10"
+        },
+        {
+          "fr": "5",
+          "en": "5"
+        },
+        {
+          "fr": "20",
+          "en": "20"
+        },
+        {
+          "fr": "25",
+          "en": "25"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "`Square` implémente la méthode abstraite `area()` : pour un côté de 5, l'aire vaut 5 × 5 = 25. L'appel via une référence `Shape` exécute l'implémentation de l'objet réel.",
+        "en": "`Square` implements the abstract method `area()`: for a side of 5, the area is 5 × 5 = 25. The call through a `Shape` reference runs the implementation of the real object."
+      }
+    },
+    {
+      "code": "OOP-025",
+      "difficulty": "medium",
+      "tags": [
+        "oop",
+        "polymorphism",
+        "arrays",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le programme Java suivant ? `class Animal { String sound() { return \"...\"; } }\nclass Dog extends Animal { String sound() { return \"Woof\"; } }\nclass Cat extends Animal { String sound() { return \"Meow\"; } }\nclass Main {\n  public static void main(String[] args) {\n    Animal[] zoo = { new Dog(), new Cat() };\n    for (Animal a : zoo) System.out.print(a.sound());\n  }\n}`",
+        "en": "What does the following Java program print? `class Animal { String sound() { return \"...\"; } }\nclass Dog extends Animal { String sound() { return \"Woof\"; } }\nclass Cat extends Animal { String sound() { return \"Meow\"; } }\nclass Main {\n  public static void main(String[] args) {\n    Animal[] zoo = { new Dog(), new Cat() };\n    for (Animal a : zoo) System.out.print(a.sound());\n  }\n}`"
+      },
+      "options": [
+        {
+          "fr": "WoofWoof",
+          "en": "WoofWoof"
+        },
+        {
+          "fr": "WoofMeow",
+          "en": "WoofMeow"
+        },
+        {
+          "fr": "MeowWoof",
+          "en": "MeowWoof"
+        },
+        {
+          "fr": "......",
+          "en": "......"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Le tableau contient un `Dog` puis un `Cat`. À chaque tour, `a.sound()` appelle la version de l'objet réel : « Woof » puis « Meow », affichés à la suite avec `print`.",
+        "en": "The array contains a `Dog` then a `Cat`. At each iteration, `a.sound()` calls the version of the real object: \"Woof\" then \"Meow\", printed one after the other with `print`."
+      }
+    },
+    {
+      "code": "OOP-026",
+      "difficulty": "hard",
+      "tags": [
+        "oop",
+        "static",
+        "methods",
+        "hiding",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le programme Java suivant ? `class A { static String s() { return \"A\"; } }\nclass B extends A { static String s() { return \"B\"; } }\nclass Main { public static void main(String[] args) { A a = new B(); System.out.println(a.s()); } }`",
+        "en": "What does the following Java program print? `class A { static String s() { return \"A\"; } }\nclass B extends A { static String s() { return \"B\"; } }\nclass Main { public static void main(String[] args) { A a = new B(); System.out.println(a.s()); } }`"
+      },
+      "options": [
+        {
+          "fr": "Erreur de compilation",
+          "en": "Compilation error"
+        },
+        {
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "fr": "null",
+          "en": "null"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Les méthodes `static` ne sont pas polymorphes : l'appel est résolu à la compilation d'après le type déclaré de la référence, `A`. La méthode de `B` masque celle de `A` sans la redéfinir.",
+        "en": "`static` methods are not polymorphic: the call is resolved at compile time from the declared type of the reference, `A`. The method in `B` hides the one in `A` without overriding it."
+      }
+    },
+    {
+      "code": "OOP-027",
+      "difficulty": "medium",
+      "tags": [
+        "oop",
+        "constructors",
+        "chaining",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le programme Java suivant ? `class A {\n  A() { this(5); System.out.print(\"0\"); }\n  A(int x) { System.out.print(x); }\n}\nclass Main { public static void main(String[] args) { new A(); } }`",
+        "en": "What does the following Java program print? `class A {\n  A() { this(5); System.out.print(\"0\"); }\n  A(int x) { System.out.print(x); }\n}\nclass Main { public static void main(String[] args) { new A(); } }`"
+      },
+      "options": [
+        {
+          "fr": "5",
+          "en": "5"
+        },
+        {
+          "fr": "05",
+          "en": "05"
+        },
+        {
+          "fr": "0",
+          "en": "0"
+        },
+        {
+          "fr": "50",
+          "en": "50"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "`this(5)` appelle l'autre constructeur, qui affiche 5, avant la suite du premier constructeur, qui affiche 0. Cet appel doit être la première instruction du constructeur.",
+        "en": "`this(5)` calls the other constructor, which prints 5, before the rest of the first constructor, which prints 0. This call must be the first statement of the constructor."
+      }
+    },
+    {
+      "code": "OOP-028",
+      "difficulty": "medium",
+      "tags": [
+        "oop",
+        "polymorphism",
+        "instanceof",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le programme Java suivant ? `class Animal {}\nclass Dog extends Animal {}\nclass Main {\n  public static void main(String[] args) {\n    Animal a = new Dog();\n    System.out.println(a instanceof Dog);\n  }\n}`",
+        "en": "What does the following Java program print? `class Animal {}\nclass Dog extends Animal {}\nclass Main {\n  public static void main(String[] args) {\n    Animal a = new Dog();\n    System.out.println(a instanceof Dog);\n  }\n}`"
+      },
+      "options": [
+        {
+          "fr": "true",
+          "en": "true"
+        },
+        {
+          "fr": "false",
+          "en": "false"
+        },
+        {
+          "fr": "Erreur de compilation",
+          "en": "Compilation error"
+        },
+        {
+          "fr": "Dog",
+          "en": "Dog"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "L'opérateur `instanceof` teste le type réel de l'objet, pas le type déclaré. L'objet créé par `new Dog()` est bien un `Dog`, donc le résultat est `true`.",
+        "en": "The `instanceof` operator tests the real type of the object, not the declared type. The object created by `new Dog()` is indeed a `Dog`, so the result is `true`."
+      }
+    },
+    {
+      "code": "OOP-029",
+      "difficulty": "medium",
+      "tags": [
+        "oop",
+        "casting",
+        "exceptions",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Que provoque l'exécution du programme Java suivant ? `class Animal {}\nclass Dog extends Animal {}\nclass Main {\n  public static void main(String[] args) {\n    Animal a = new Animal();\n    Dog d = (Dog) a;\n  }\n}`",
+        "en": "What does running the following Java program cause? `class Animal {}\nclass Dog extends Animal {}\nclass Main {\n  public static void main(String[] args) {\n    Animal a = new Animal();\n    Dog d = (Dog) a;\n  }\n}`"
+      },
+      "options": [
+        {
+          "fr": "ClassCastException",
+          "en": "ClassCastException"
+        },
+        {
+          "fr": "Erreur de compilation",
+          "en": "Compilation error"
+        },
+        {
+          "fr": "NullPointerException",
+          "en": "NullPointerException"
+        },
+        {
+          "fr": "ArithmeticException",
+          "en": "ArithmeticException"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Le cast vers le bas `(Dog) a` compile, car `Dog` est une sous-classe d'`Animal`. Mais à l'exécution l'objet est un simple `Animal` : la JVM lève une `ClassCastException`. `instanceof` permet de vérifier avant.",
+        "en": "The downcast `(Dog) a` compiles, because `Dog` is a subclass of `Animal`. But at run time the object is a plain `Animal`: the JVM throws a `ClassCastException`. `instanceof` lets you check beforehand."
+      }
+    },
+    {
+      "code": "OOP-030",
+      "difficulty": "medium",
+      "tags": [
+        "oop",
+        "inheritance",
+        "final-methods",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Que se passe-t-il à la compilation du programme Java suivant ? `class A { final void f() {} }\nclass B extends A { void f() {} }\nclass Main { public static void main(String[] args) {} }`",
+        "en": "What happens when the following Java program is compiled? `class A { final void f() {} }\nclass B extends A { void f() {} }\nclass Main { public static void main(String[] args) {} }`"
+      },
+      "options": [
+        {
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "fr": "ClassCastException",
+          "en": "ClassCastException"
+        },
+        {
+          "fr": "Erreur de compilation",
+          "en": "Compilation error"
+        },
+        {
+          "fr": "A",
+          "en": "A"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Une méthode `final` ne peut pas être redéfinie : la déclaration de `f()` dans `B` est refusée par le compilateur. C'est utile pour figer un comportement que les sous-classes ne doivent pas changer.",
+        "en": "A `final` method cannot be overridden: the declaration of `f()` in `B` is rejected by the compiler. This is useful to freeze a behaviour that subclasses must not change."
+      }
+    },
+    {
+      "code": "OOP-031",
+      "difficulty": "medium",
+      "tags": [
+        "oop",
+        "interfaces",
+        "implementation",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Que se passe-t-il à la compilation du programme Java suivant ? `interface I { void f(); }\nclass C implements I {}\nclass Main { public static void main(String[] args) {} }`",
+        "en": "What happens when the following Java program is compiled? `interface I { void f(); }\nclass C implements I {}\nclass Main { public static void main(String[] args) {} }`"
+      },
+      "options": [
+        {
+          "fr": "0",
+          "en": "0"
+        },
+        {
+          "fr": "null",
+          "en": "null"
+        },
+        {
+          "fr": "AbstractMethodError",
+          "en": "AbstractMethodError"
+        },
+        {
+          "fr": "Erreur de compilation",
+          "en": "Compilation error"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Une classe concrète qui implémente une interface doit fournir le corps de toutes ses méthodes abstraites. `C` n'implémente pas `f()` : le compilateur refuse, sauf si `C` était déclarée `abstract`.",
+        "en": "A concrete class that implements an interface must provide the body of all its abstract methods. `C` does not implement `f()`: the compiler refuses, unless `C` were declared `abstract`."
+      }
+    },
+    {
+      "code": "OOP-032",
+      "difficulty": "medium",
+      "tags": [
+        "oop",
+        "objects",
+        "equals",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le programme Java suivant ? `class P {\n  String n;\n  P(String n) { this.n = n; }\n}\nclass Main { public static void main(String[] args) { System.out.println(new P(\"a\").equals(new P(\"a\"))); } }`",
+        "en": "What does the following Java program print? `class P {\n  String n;\n  P(String n) { this.n = n; }\n}\nclass Main { public static void main(String[] args) { System.out.println(new P(\"a\").equals(new P(\"a\"))); } }`"
+      },
+      "options": [
+        {
+          "fr": "a",
+          "en": "a"
+        },
+        {
+          "fr": "false",
+          "en": "false"
+        },
+        {
+          "fr": "true",
+          "en": "true"
+        },
+        {
+          "fr": "Erreur de compilation",
+          "en": "Compilation error"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Sans redéfinition, `equals` hérité d'`Object` compare les références : `new P(\"a\")` crée deux objets distincts, donc le résultat est `false`, même si leur contenu est identique.",
+        "en": "Without an override, the `equals` inherited from `Object` compares references: `new P(\"a\")` creates two distinct objects, so the result is `false`, even though their content is identical."
+      }
+    },
+    {
+      "code": "OOP-033",
+      "difficulty": "medium",
+      "tags": [
+        "oop",
+        "objects",
+        "equals",
+        "override",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le programme Java suivant ? `class P {\n  String n;\n  P(String n) { this.n = n; }\n  public boolean equals(Object o) { return o instanceof P p && p.n.equals(n); }\n}\nclass Main { public static void main(String[] args) { System.out.println(new P(\"a\").equals(new P(\"a\"))); } }`",
+        "en": "What does the following Java program print? `class P {\n  String n;\n  P(String n) { this.n = n; }\n  public boolean equals(Object o) { return o instanceof P p && p.n.equals(n); }\n}\nclass Main { public static void main(String[] args) { System.out.println(new P(\"a\").equals(new P(\"a\"))); } }`"
+      },
+      "options": [
+        {
+          "fr": "a",
+          "en": "a"
+        },
+        {
+          "fr": "false",
+          "en": "false"
+        },
+        {
+          "fr": "true",
+          "en": "true"
+        },
+        {
+          "fr": "Erreur de compilation",
+          "en": "Compilation error"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "La classe redéfinit `equals` pour comparer le contenu de l'attribut `n` : les deux objets, bien que distincts, ont la même valeur et sont donc égaux. Il faudrait aussi redéfinir `hashCode` de façon cohérente.",
+        "en": "The class overrides `equals` to compare the content of the attribute `n`: the two objects, although distinct, hold the same value and are therefore equal. `hashCode` should also be overridden consistently."
+      }
+    },
+    {
+      "code": "OOP-034",
+      "difficulty": "hard",
+      "tags": [
+        "oop",
+        "constructors",
+        "polymorphism",
+        "initialization",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le programme Java suivant ? `class A {\n  A() { show(); }\n  void show() { System.out.print(\"A\"); }\n}\nclass B extends A {\n  int v = 5;\n  void show() { System.out.print(v); }\n}\nclass Main { public static void main(String[] args) { new B(); } }`",
+        "en": "What does the following Java program print? `class A {\n  A() { show(); }\n  void show() { System.out.print(\"A\"); }\n}\nclass B extends A {\n  int v = 5;\n  void show() { System.out.print(v); }\n}\nclass Main { public static void main(String[] args) { new B(); } }`"
+      },
+      "options": [
+        {
+          "fr": "0",
+          "en": "0"
+        },
+        {
+          "fr": "Erreur de compilation",
+          "en": "Compilation error"
+        },
+        {
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "fr": "5",
+          "en": "5"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Le constructeur de `A` s'exécute avant l'initialisation des attributs de `B`. L'appel à `show()` est pourtant polymorphe : la version de `B` s'exécute, mais `v` n'est pas encore initialisé et vaut 0. Appeler une méthode redéfinissable depuis un constructeur est donc déconseillé.",
+        "en": "The constructor of `A` runs before the attributes of `B` are initialized. The call to `show()` is nonetheless polymorphic: the version in `B` runs, but `v` is not initialized yet and is 0. Calling an overridable method from a constructor is therefore discouraged."
+      }
+    },
+    {
+      "code": "OOP-035",
+      "difficulty": "medium",
+      "tags": [
+        "oop",
+        "polymorphism",
+        "dynamic-dispatch",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le programme Java suivant ? `class A {\n  String id() { return \"A\"; }\n  String call() { return id(); }\n}\nclass B extends A { String id() { return \"B\"; } }\nclass Main { public static void main(String[] args) { System.out.println(new B().call()); } }`",
+        "en": "What does the following Java program print? `class A {\n  String id() { return \"A\"; }\n  String call() { return id(); }\n}\nclass B extends A { String id() { return \"B\"; } }\nclass Main { public static void main(String[] args) { System.out.println(new B().call()); } }`"
+      },
+      "options": [
+        {
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "fr": "Erreur de compilation",
+          "en": "Compilation error"
+        },
+        {
+          "fr": "AB",
+          "en": "AB"
+        },
+        {
+          "fr": "B",
+          "en": "B"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "`call()` est héritée de `A` mais appelle `id()` sur l'objet courant, qui est un `B` : la liaison dynamique choisit la version de `B`. Le résultat est donc « B ».",
+        "en": "`call()` is inherited from `A` but calls `id()` on the current object, which is a `B`: dynamic binding chooses the version in `B`. The result is therefore \"B\"."
+      }
+    },
+    {
+      "code": "OOP-036",
+      "difficulty": "hard",
+      "tags": [
+        "oop",
+        "methods",
+        "private",
+        "overriding",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le programme Java suivant ? `class A {\n  private String f() { return \"A\"; }\n  String g() { return f(); }\n}\nclass B extends A { String f() { return \"B\"; } }\nclass Main { public static void main(String[] args) { System.out.println(new B().g()); } }`",
+        "en": "What does the following Java program print? `class A {\n  private String f() { return \"A\"; }\n  String g() { return f(); }\n}\nclass B extends A { String f() { return \"B\"; } }\nclass Main { public static void main(String[] args) { System.out.println(new B().g()); } }`"
+      },
+      "options": [
+        {
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "fr": "Erreur de compilation",
+          "en": "Compilation error"
+        },
+        {
+          "fr": "AB",
+          "en": "AB"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Une méthode `private` n'est pas héritée et ne peut donc pas être redéfinie : le `f()` de `B` est une méthode distincte. `g()` appelle le `f()` privé de `A`, d'où « A ».",
+        "en": "A `private` method is not inherited and therefore cannot be overridden: the `f()` in `B` is a separate method. `g()` calls the private `f()` of `A`, hence \"A\"."
+      }
+    },
+    {
+      "code": "OOP-037",
+      "difficulty": "medium",
+      "tags": [
+        "oop",
+        "constructors",
+        "inheritance",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Que se passe-t-il à la compilation du programme Java suivant ? `class A { A(int x) {} }\nclass B extends A { B() {} }\nclass Main { public static void main(String[] args) {} }`",
+        "en": "What happens when the following Java program is compiled? `class A { A(int x) {} }\nclass B extends A { B() {} }\nclass Main { public static void main(String[] args) {} }`"
+      },
+      "options": [
+        {
+          "fr": "0",
+          "en": "0"
+        },
+        {
+          "fr": "Erreur de compilation",
+          "en": "Compilation error"
+        },
+        {
+          "fr": "NullPointerException",
+          "en": "NullPointerException"
+        },
+        {
+          "fr": "null",
+          "en": "null"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Le constructeur de `B` appelle implicitement `super()`, sans argument. Or `A` n'a que le constructeur `A(int x)` : il n'existe aucun constructeur par défaut, donc le compilateur refuse. Il faut appeler explicitement `super(valeur)`.",
+        "en": "The constructor of `B` implicitly calls `super()`, with no argument. But `A` only has the constructor `A(int x)`: there is no default constructor, so the compiler refuses. `super(value)` must be called explicitly."
+      }
+    },
+    {
+      "code": "OOP-038",
+      "difficulty": "easy",
+      "tags": [
+        "oop",
+        "reflection",
+        "classes",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le programme Java suivant ? `class P {}\nclass Main {\n  public static void main(String[] args) {\n    Object o = new P();\n    System.out.println(o.getClass().getSimpleName());\n  }\n}`",
+        "en": "What does the following Java program print? `class P {}\nclass Main {\n  public static void main(String[] args) {\n    Object o = new P();\n    System.out.println(o.getClass().getSimpleName());\n  }\n}`"
+      },
+      "options": [
+        {
+          "fr": "P",
+          "en": "P"
+        },
+        {
+          "fr": "Object",
+          "en": "Object"
+        },
+        {
+          "fr": "Erreur de compilation",
+          "en": "Compilation error"
+        },
+        {
+          "fr": "java.lang.P",
+          "en": "java.lang.P"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "`getClass()` renvoie la classe réelle de l'objet, et `getSimpleName()` son nom sans le package : « P ». La variable est déclarée `Object`, mais c'est le type réel qui compte.",
+        "en": "`getClass()` returns the real class of the object, and `getSimpleName()` its name without the package: \"P\". The variable is declared `Object`, but it is the real type that counts."
+      }
+    },
+    {
+      "code": "OOP-039",
+      "difficulty": "medium",
+      "tags": [
+        "oop",
+        "static",
+        "instance-members",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Que se passe-t-il à la compilation du programme Java suivant ? `class Main {\n  void f() {}\n  public static void main(String[] args) { f(); }\n}`",
+        "en": "What happens when the following Java program is compiled? `class Main {\n  void f() {}\n  public static void main(String[] args) { f(); }\n}`"
+      },
+      "options": [
+        {
+          "fr": "NullPointerException",
+          "en": "NullPointerException"
+        },
+        {
+          "fr": "f",
+          "en": "f"
+        },
+        {
+          "fr": "0",
+          "en": "0"
+        },
+        {
+          "fr": "Erreur de compilation",
+          "en": "Compilation error"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "`main` est `static` : elle s'exécute sans objet. Appeler directement la méthode d'instance `f()` est impossible, car `f()` a besoin d'un objet. Il faut écrire `new Main().f()`.",
+        "en": "`main` is `static`: it runs without an object. Directly calling the instance method `f()` is impossible, because `f()` needs an object. You must write `new Main().f()`."
+      }
+    },
+    {
+      "code": "OOP-040",
+      "difficulty": "medium",
+      "tags": [
+        "oop",
+        "interfaces",
+        "constants",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Que se passe-t-il à la compilation du programme Java suivant ? `interface I { int X = 5; }\nclass Main { public static void main(String[] args) { I.X = 6; } }`",
+        "en": "What happens when the following Java program is compiled? `interface I { int X = 5; }\nclass Main { public static void main(String[] args) { I.X = 6; } }`"
+      },
+      "options": [
+        {
+          "fr": "5",
+          "en": "5"
+        },
+        {
+          "fr": "Exception à l'exécution",
+          "en": "Runtime exception"
+        },
+        {
+          "fr": "Erreur de compilation",
+          "en": "Compilation error"
+        },
+        {
+          "fr": "Rien, aucun affichage",
+          "en": "Nothing, no output"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Les attributs d'une interface sont implicitement `public static final` : ce sont des constantes. Écrire `I.X = 6` modifie une constante et le compilateur le refuse.",
+        "en": "Attributes of an interface are implicitly `public static final`: they are constants. Writing `I.X = 6` modifies a constant and the compiler refuses it."
+      }
+    }
+  ]
+}

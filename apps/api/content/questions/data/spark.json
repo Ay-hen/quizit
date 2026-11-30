@@ -1,0 +1,248 @@
+{
+  "category": "data",
+  "subcategory": "spark",
+  "questions": [
+    {
+      "code": "SPK-001",
+      "difficulty": "easy",
+      "tags": [
+        "spark",
+        "basics"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'Apache Spark ?",
+        "en": "What is Apache Spark?"
+      },
+      "options": [
+        {
+          "fr": "Un système d'exploitation mobile",
+          "en": "A mobile operating system"
+        },
+        {
+          "fr": "Un langage de balisage",
+          "en": "A markup language"
+        },
+        {
+          "fr": "Un moteur de traitement de données distribué, principalement en mémoire",
+          "en": "A distributed data processing engine, mainly in memory"
+        },
+        {
+          "fr": "Un navigateur",
+          "en": "A browser"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Spark propose des API en Scala, Java, Python (PySpark) et R, ainsi que SQL, streaming et machine learning.",
+        "en": "Spark offers APIs in Scala, Java, Python (PySpark) and R, as well as SQL, streaming and machine learning."
+      }
+    },
+    {
+      "code": "SPK-002",
+      "difficulty": "medium",
+      "tags": [
+        "rdd"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'un RDD dans Spark ?",
+        "en": "What is an RDD in Spark?"
+      },
+      "options": [
+        {
+          "fr": "Un mot de passe",
+          "en": "A password"
+        },
+        {
+          "fr": "Un fichier image",
+          "en": "An image file"
+        },
+        {
+          "fr": "Un protocole réseau",
+          "en": "A network protocol"
+        },
+        {
+          "fr": "Une collection distribuée, immuable et partitionnée, tolérante aux pannes",
+          "en": "A distributed, immutable, partitioned, fault-tolerant collection"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Resilient Distributed Dataset : la résilience vient de la lignée (lineage) permettant de recalculer une partition perdue.",
+        "en": "Resilient Distributed Dataset: resilience comes from lineage, allowing a lost partition to be recomputed."
+      }
+    },
+    {
+      "code": "SPK-003",
+      "difficulty": "medium",
+      "tags": [
+        "lazy-evaluation"
+      ],
+      "text": {
+        "fr": "Quelle différence existe entre transformations et actions dans Spark ?",
+        "en": "What is the difference between transformations and actions in Spark?"
+      },
+      "options": [
+        {
+          "fr": "Les transformations (map, filter) sont paresseuses ; une action (collect, count) déclenche l'exécution",
+          "en": "Transformations (map, filter) are lazy; an action (collect, count) triggers execution"
+        },
+        {
+          "fr": "Les transformations s'exécutent immédiatement, les actions jamais",
+          "en": "Transformations run immediately, actions never"
+        },
+        {
+          "fr": "Les actions ne concernent que le disque",
+          "en": "Actions only concern disk"
+        },
+        {
+          "fr": "Ce sont des synonymes",
+          "en": "They are synonyms"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "L'évaluation paresseuse permet à Spark d'optimiser le plan d'exécution global avant de lancer le calcul.",
+        "en": "Lazy evaluation lets Spark optimize the overall execution plan before running the computation."
+      }
+    },
+    {
+      "code": "SPK-004",
+      "difficulty": "medium",
+      "tags": [
+        "dataframe",
+        "catalyst"
+      ],
+      "text": {
+        "fr": "Quel avantage les DataFrames Spark ont-ils sur les RDD ?",
+        "en": "What advantage do Spark DataFrames have over RDDs?"
+      },
+      "options": [
+        {
+          "fr": "Ils ne peuvent contenir aucune donnée",
+          "en": "They cannot contain any data"
+        },
+        {
+          "fr": "Ils ont un schéma et sont optimisés par le moteur Catalyst",
+          "en": "They have a schema and are optimized by the Catalyst engine"
+        },
+        {
+          "fr": "Ils sont mutables et sans partition",
+          "en": "They are mutable and unpartitioned"
+        },
+        {
+          "fr": "Ils s'exécutent sans cluster uniquement",
+          "en": "They only run without a cluster"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "L'API DataFrame/SQL permet au moteur de réorganiser et optimiser les requêtes, ce qui est souvent plus rapide que des RDD manuels.",
+        "en": "The DataFrame/SQL API lets the engine reorganize and optimize queries, often faster than manual RDDs."
+      }
+    },
+    {
+      "code": "SPK-005",
+      "difficulty": "hard",
+      "tags": [
+        "shuffle",
+        "wide-transformation"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qui distingue une transformation large (wide) d'une transformation étroite (narrow) ?",
+        "en": "What distinguishes a wide transformation from a narrow transformation?"
+      },
+      "options": [
+        {
+          "fr": "Une transformation large ne touche aucune donnée",
+          "en": "A wide transformation touches no data"
+        },
+        {
+          "fr": "Une transformation étroite exige toujours le réseau",
+          "en": "A narrow transformation always requires the network"
+        },
+        {
+          "fr": "Une transformation large exige un shuffle, c'est-à-dire un échange de données entre partitions (par exemple groupByKey, join)",
+          "en": "A wide transformation requires a shuffle, i.e. data exchange between partitions (for example groupByKey, join)"
+        },
+        {
+          "fr": "Elles sont identiques",
+          "en": "They are identical"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Les transformations étroites (map, filter) travaillent partition par partition ; le shuffle est coûteux (réseau, disque) et à minimiser.",
+        "en": "Narrow transformations (map, filter) work partition by partition; the shuffle is costly (network, disk) and should be minimized."
+      }
+    },
+    {
+      "code": "SPK-006",
+      "difficulty": "medium",
+      "tags": [
+        "spark",
+        "mapreduce"
+      ],
+      "text": {
+        "fr": "Pourquoi Spark est-il souvent plus rapide que MapReduce pour les algorithmes itératifs ?",
+        "en": "Why is Spark often faster than MapReduce for iterative algorithms?"
+      },
+      "options": [
+        {
+          "fr": "Il n'utilise aucun processeur",
+          "en": "It uses no processor"
+        },
+        {
+          "fr": "Il évite tout calcul",
+          "en": "It avoids any computation"
+        },
+        {
+          "fr": "Il ne traite que de petites données",
+          "en": "It only processes small data"
+        },
+        {
+          "fr": "Il garde les données intermédiaires en mémoire au lieu de les écrire sur disque à chaque étape",
+          "en": "It keeps intermediate data in memory instead of writing it to disk at each stage"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Les algorithmes de machine learning relisent plusieurs fois les mêmes données : le cache en mémoire évite de nombreux accès disque.",
+        "en": "Machine learning algorithms re-read the same data several times: in-memory caching avoids many disk accesses."
+      }
+    },
+    {
+      "code": "SPK-007",
+      "difficulty": "medium",
+      "tags": [
+        "structured-streaming"
+      ],
+      "text": {
+        "fr": "Comment Spark Structured Streaming traite-t-il un flux de données ?",
+        "en": "How does Spark Structured Streaming process a data stream?"
+      },
+      "options": [
+        {
+          "fr": "Il traite le flux comme une table sans fin, en micro-lots incrémentaux",
+          "en": "It treats the stream as an unbounded table, in incremental micro-batches"
+        },
+        {
+          "fr": "Il refuse tout flux",
+          "en": "It rejects any stream"
+        },
+        {
+          "fr": "Il arrête le cluster à chaque message",
+          "en": "It shuts down the cluster at every message"
+        },
+        {
+          "fr": "Il ne traite que des fichiers papier",
+          "en": "It only processes paper files"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "On écrit des requêtes DataFrame/SQL identiques au batch ; le moteur les exécute en continu sur les nouvelles données.",
+        "en": "DataFrame/SQL queries identical to batch are written; the engine runs them continuously on new data."
+      }
+    }
+  ]
+}

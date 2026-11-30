@@ -1,0 +1,1473 @@
+{
+  "category": "algorithms",
+  "subcategory": "data-structures",
+  "questions": [
+    {
+      "code": "DS-001",
+      "difficulty": "easy",
+      "tags": [
+        "data-structures",
+        "stacks"
+      ],
+      "text": {
+        "fr": "Quel principe une pile (stack) applique-t-elle ?",
+        "en": "Which principle does a stack apply?"
+      },
+      "options": [
+        {
+          "fr": "FIFO : le premier élément ajouté est le premier retiré",
+          "en": "FIFO: the first element added is the first one removed"
+        },
+        {
+          "fr": "LIFO : le dernier élément ajouté est le premier retiré",
+          "en": "LIFO: the last element added is the first one removed"
+        },
+        {
+          "fr": "Les éléments sont retirés dans un ordre aléatoire",
+          "en": "Elements are removed in random order"
+        },
+        {
+          "fr": "Les éléments sont retirés par ordre alphabétique",
+          "en": "Elements are removed in alphabetical order"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Une pile fonctionne comme une pile d'assiettes : on ajoute et on retire par le dessus, donc le dernier arrivé sort en premier (LIFO). Le principe FIFO est celui de la file.",
+        "en": "A stack works like a pile of plates: you add and remove from the top, so the last one in comes out first (LIFO). The FIFO principle is that of the queue."
+      }
+    },
+    {
+      "code": "DS-002",
+      "difficulty": "easy",
+      "tags": [
+        "data-structures",
+        "queues"
+      ],
+      "text": {
+        "fr": "Quel principe une file (queue) applique-t-elle ?",
+        "en": "Which principle does a queue apply?"
+      },
+      "options": [
+        {
+          "fr": "Les éléments les plus grands sortent en premier",
+          "en": "The largest elements come out first"
+        },
+        {
+          "fr": "LIFO : le dernier élément ajouté est le premier retiré",
+          "en": "LIFO: the last element added is the first one removed"
+        },
+        {
+          "fr": "FIFO : le premier élément ajouté est le premier retiré",
+          "en": "FIFO: the first element added is the first one removed"
+        },
+        {
+          "fr": "Seul l'élément du milieu peut être retiré",
+          "en": "Only the middle element can be removed"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Une file fonctionne comme une file d'attente : on ajoute à l'arrière et on retire à l'avant, donc le premier arrivé est le premier servi (FIFO).",
+        "en": "A queue works like a waiting line: you add at the back and remove from the front, so first come, first served (FIFO)."
+      }
+    },
+    {
+      "code": "DS-003",
+      "difficulty": "easy",
+      "tags": [
+        "data-structures",
+        "stacks",
+        "operations"
+      ],
+      "text": {
+        "fr": "Quels sont les noms classiques des opérations d'ajout et de retrait d'un élément sur une pile ?",
+        "en": "What are the classic names of the operations that add and remove an element on a stack?"
+      },
+      "options": [
+        {
+          "fr": "`push` et `pop`",
+          "en": "`push` et `pop`"
+        },
+        {
+          "fr": "`enqueue` et `dequeue`",
+          "en": "`enqueue` et `dequeue`"
+        },
+        {
+          "fr": "`get` et `set`",
+          "en": "`get` et `set`"
+        },
+        {
+          "fr": "`insert` et `delete`",
+          "en": "`insert` et `delete`"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "`push` empile un élément au sommet et `pop` retire celui du sommet. `enqueue` et `dequeue` sont les opérations équivalentes d'une file.",
+        "en": "`push` puts an element on top and `pop` removes the one on top. `enqueue` and `dequeue` are the equivalent operations of a queue."
+      }
+    },
+    {
+      "code": "DS-004",
+      "difficulty": "easy",
+      "tags": [
+        "data-structures",
+        "trees",
+        "terminology"
+      ],
+      "text": {
+        "fr": "Comment appelle-t-on le nœud d'un arbre qui n'a pas de parent ?",
+        "en": "What is the node of a tree that has no parent called?"
+      },
+      "options": [
+        {
+          "fr": "Une feuille",
+          "en": "A leaf"
+        },
+        {
+          "fr": "Une branche",
+          "en": "A branch"
+        },
+        {
+          "fr": "Un fils",
+          "en": "A child"
+        },
+        {
+          "fr": "La racine",
+          "en": "The root"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "La racine est l'unique nœud sans parent : c'est le point d'entrée de l'arbre. Une feuille est au contraire un nœud sans enfant.",
+        "en": "The root is the only node with no parent: it is the entry point of the tree. A leaf, on the other hand, is a node with no child."
+      }
+    },
+    {
+      "code": "DS-005",
+      "difficulty": "easy",
+      "tags": [
+        "data-structures",
+        "trees",
+        "terminology"
+      ],
+      "text": {
+        "fr": "Comment appelle-t-on un nœud d'arbre qui n'a aucun enfant ?",
+        "en": "What is a tree node that has no children called?"
+      },
+      "options": [
+        {
+          "fr": "Un sous-arbre",
+          "en": "A subtree"
+        },
+        {
+          "fr": "La racine",
+          "en": "The root"
+        },
+        {
+          "fr": "Un parent",
+          "en": "A parent"
+        },
+        {
+          "fr": "Une feuille",
+          "en": "A leaf"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Une feuille est un nœud terminal, sans descendant. Dans un arbre binaire de recherche, les feuilles sont les valeurs placées en bas de l'arbre.",
+        "en": "A leaf is a terminal node, with no descendants. In a binary search tree, the leaves are the values placed at the bottom of the tree."
+      }
+    },
+    {
+      "code": "DS-006",
+      "difficulty": "easy",
+      "tags": [
+        "data-structures",
+        "trees",
+        "binary-trees"
+      ],
+      "text": {
+        "fr": "Combien d'enfants un nœud d'un arbre binaire peut-il avoir au maximum ?",
+        "en": "How many children can a node of a binary tree have at most?"
+      },
+      "options": [
+        {
+          "fr": "2",
+          "en": "2"
+        },
+        {
+          "fr": "4",
+          "en": "4"
+        },
+        {
+          "fr": "1",
+          "en": "1"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Dans un arbre binaire, chaque nœud a au plus deux enfants, appelés fils gauche et fils droit. Un arbre quelconque, lui, n'impose aucune limite.",
+        "en": "In a binary tree, each node has at most two children, called the left child and the right child. A general tree, on the other hand, imposes no limit."
+      }
+    },
+    {
+      "code": "DS-007",
+      "difficulty": "medium",
+      "tags": [
+        "data-structures",
+        "trees",
+        "binary-search-tree"
+      ],
+      "text": {
+        "fr": "Quelle propriété caractérise un arbre binaire de recherche ?",
+        "en": "Which property characterizes a binary search tree?"
+      },
+      "options": [
+        {
+          "fr": "Tous les niveaux de l'arbre sont complètement remplis",
+          "en": "All levels of the tree are completely filled"
+        },
+        {
+          "fr": "Pour chaque nœud, les valeurs du sous-arbre gauche sont plus petites et celles du sous-arbre droit plus grandes",
+          "en": "For each node, the values in the left subtree are smaller and those in the right subtree are larger"
+        },
+        {
+          "fr": "Les valeurs sont rangées dans l'ordre d'insertion de gauche à droite",
+          "en": "Values are stored in insertion order from left to right"
+        },
+        {
+          "fr": "Chaque nœud contient une valeur supérieure à celle de ses deux enfants",
+          "en": "Each node holds a value greater than that of both its children"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "C'est cette règle d'ordre qui permet une recherche dichotomique : à chaque nœud on élimine tout un sous-arbre. L'option « supérieur à ses deux enfants » décrit un tas (heap) et non un arbre de recherche.",
+        "en": "This ordering rule is what allows a binary-style search: at each node a whole subtree is eliminated. The \"greater than both children\" option describes a heap, not a search tree."
+      }
+    },
+    {
+      "code": "DS-008",
+      "difficulty": "medium",
+      "tags": [
+        "data-structures",
+        "trees",
+        "traversal",
+        "binary-search-tree"
+      ],
+      "text": {
+        "fr": "Quel parcours d'un arbre binaire de recherche visite les valeurs dans l'ordre croissant ?",
+        "en": "Which traversal of a binary search tree visits the values in ascending order?"
+      },
+      "options": [
+        {
+          "fr": "Le parcours préfixe (nœud, gauche, droite)",
+          "en": "The pre-order traversal (node, left, right)"
+        },
+        {
+          "fr": "Le parcours en largeur, niveau par niveau",
+          "en": "The breadth-first traversal, level by level"
+        },
+        {
+          "fr": "Le parcours infixe (gauche, nœud, droite)",
+          "en": "The in-order traversal (left, node, right)"
+        },
+        {
+          "fr": "Le parcours postfixe (gauche, droite, nœud)",
+          "en": "The post-order traversal (left, right, node)"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Le parcours infixe visite le sous-arbre gauche (valeurs plus petites), puis le nœud, puis le sous-arbre droit (valeurs plus grandes) : la suite obtenue est triée. C'est la base du tri par arbre binaire.",
+        "en": "The in-order traversal visits the left subtree (smaller values), then the node, then the right subtree (larger values): the resulting sequence is sorted. It is the basis of tree sort."
+      }
+    },
+    {
+      "code": "DS-009",
+      "difficulty": "medium",
+      "tags": [
+        "data-structures",
+        "trees",
+        "binary-trees",
+        "counting"
+      ],
+      "text": {
+        "fr": "Combien de nœuds un arbre binaire de 3 niveaux peut-il contenir au maximum ?",
+        "en": "How many nodes can a binary tree with 3 levels contain at most?"
+      },
+      "options": [
+        {
+          "fr": "6",
+          "en": "6"
+        },
+        {
+          "fr": "7",
+          "en": "7"
+        },
+        {
+          "fr": "9",
+          "en": "9"
+        },
+        {
+          "fr": "8",
+          "en": "8"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Le niveau 1 contient 1 nœud, le niveau 2 en contient 2 et le niveau 3 en contient 4 : 1 + 2 + 4 = 7, soit 2^3 - 1. En général, k niveaux contiennent au plus 2^k - 1 nœuds.",
+        "en": "Level 1 holds 1 node, level 2 holds 2 and level 3 holds 4: 1 + 2 + 4 = 7, that is 2^3 - 1. In general, k levels hold at most 2^k - 1 nodes."
+      }
+    },
+    {
+      "code": "DS-010",
+      "difficulty": "medium",
+      "tags": [
+        "data-structures",
+        "hash-tables",
+        "collisions"
+      ],
+      "text": {
+        "fr": "Qu'appelle-t-on une collision dans une table de hachage ?",
+        "en": "What is a collision in a hash table?"
+      },
+      "options": [
+        {
+          "fr": "Une valeur qui n'est associée à aucune clé",
+          "en": "A value that is not associated with any key"
+        },
+        {
+          "fr": "Une table qui n'a plus de place",
+          "en": "A table that has run out of space"
+        },
+        {
+          "fr": "Une clé qui est supprimée deux fois",
+          "en": "A key that is deleted twice"
+        },
+        {
+          "fr": "Deux clés différentes qui donnent la même case après hachage",
+          "en": "Two different keys that give the same slot after hashing"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "La fonction de hachage transforme une clé en indice, mais il y a plus de clés possibles que de cases : deux clés peuvent donc aboutir à la même case. Il faut alors une stratégie de résolution.",
+        "en": "The hash function turns a key into an index, but there are more possible keys than slots: two keys may therefore end up in the same slot. A resolution strategy is then needed."
+      }
+    },
+    {
+      "code": "DS-011",
+      "difficulty": "medium",
+      "tags": [
+        "data-structures",
+        "hash-tables",
+        "collisions",
+        "chaining"
+      ],
+      "text": {
+        "fr": "Comment le chaînage séparé résout-il les collisions dans une table de hachage ?",
+        "en": "How does separate chaining resolve collisions in a hash table?"
+      },
+      "options": [
+        {
+          "fr": "Chaque case contient une liste des éléments qui y ont été placés",
+          "en": "Each slot holds a list of the elements placed in it"
+        },
+        {
+          "fr": "On remplace systématiquement l'ancienne valeur",
+          "en": "The old value is always replaced"
+        },
+        {
+          "fr": "On cherche la prochaine case libre dans le tableau",
+          "en": "The next free slot in the array is searched for"
+        },
+        {
+          "fr": "On refuse d'insérer la deuxième clé",
+          "en": "The second key is refused"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Avec le chaînage, plusieurs éléments peuvent partager une case car celle-ci pointe vers une liste. Chercher le prochain emplacement libre est le principe d'une autre méthode, l'adressage ouvert.",
+        "en": "With chaining, several elements can share a slot because it points to a list. Searching for the next free location is the principle of another method, open addressing."
+      }
+    },
+    {
+      "code": "DS-012",
+      "difficulty": "medium",
+      "tags": [
+        "data-structures",
+        "graphs",
+        "bfs",
+        "queues"
+      ],
+      "text": {
+        "fr": "Quelle structure de données un parcours en largeur (BFS) d'un graphe utilise-t-il ?",
+        "en": "Which data structure does a breadth-first search (BFS) of a graph use?"
+      },
+      "options": [
+        {
+          "fr": "Une table de hachage seule",
+          "en": "A hash table alone"
+        },
+        {
+          "fr": "Un tas",
+          "en": "A heap"
+        },
+        {
+          "fr": "Une file",
+          "en": "A queue"
+        },
+        {
+          "fr": "Une pile",
+          "en": "A stack"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Le BFS explore les sommets par distance croissante : les voisins découverts en premier doivent être traités en premier, ce qui correspond à une file (FIFO). Le parcours en profondeur utilise une pile ou la récursion.",
+        "en": "BFS explores vertices by increasing distance: neighbours discovered first must be processed first, which matches a queue (FIFO). Depth-first search uses a stack or recursion."
+      }
+    },
+    {
+      "code": "DS-013",
+      "difficulty": "medium",
+      "tags": [
+        "data-structures",
+        "graphs",
+        "dfs",
+        "stacks"
+      ],
+      "text": {
+        "fr": "Quelle structure de données un parcours en profondeur (DFS) d'un graphe utilise-t-il, explicitement ou par récursion ?",
+        "en": "Which data structure does a depth-first search (DFS) of a graph use, explicitly or through recursion?"
+      },
+      "options": [
+        {
+          "fr": "Une pile",
+          "en": "A stack"
+        },
+        {
+          "fr": "Un tableau trié",
+          "en": "A sorted array"
+        },
+        {
+          "fr": "Une file",
+          "en": "A queue"
+        },
+        {
+          "fr": "Une liste doublement chaînée uniquement",
+          "en": "A doubly linked list only"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Le DFS s'enfonce le plus loin possible avant de revenir en arrière : le dernier sommet découvert est traité en premier, ce qui correspond à une pile (LIFO). La récursion utilise la pile d'appels.",
+        "en": "DFS goes as deep as possible before backtracking: the last vertex discovered is processed first, which matches a stack (LIFO). Recursion uses the call stack."
+      }
+    },
+    {
+      "code": "DS-014",
+      "difficulty": "medium",
+      "tags": [
+        "data-structures",
+        "heaps",
+        "priority-queues"
+      ],
+      "text": {
+        "fr": "Dans un tas-min (min-heap), où se trouve l'élément le plus petit ?",
+        "en": "In a min-heap, where is the smallest element?"
+      },
+      "options": [
+        {
+          "fr": "Il n'y a aucune règle",
+          "en": "There is no rule"
+        },
+        {
+          "fr": "À la racine",
+          "en": "At the root"
+        },
+        {
+          "fr": "Dans une feuille de gauche",
+          "en": "In a left leaf"
+        },
+        {
+          "fr": "Au dernier niveau",
+          "en": "On the last level"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Dans un tas-min, chaque parent est inférieur ou égal à ses enfants : le minimum est donc toujours à la racine, accessible en temps constant. C'est la base des files de priorité.",
+        "en": "In a min-heap, each parent is less than or equal to its children: the minimum is therefore always at the root, reachable in constant time. This is the basis of priority queues."
+      }
+    },
+    {
+      "code": "DS-015",
+      "difficulty": "medium",
+      "tags": [
+        "data-structures",
+        "graphs",
+        "representations"
+      ],
+      "text": {
+        "fr": "Quelle est la complexité spatiale d'une matrice d'adjacence pour un graphe de V sommets ?",
+        "en": "What is the space complexity of an adjacency matrix for a graph with V vertices?"
+      },
+      "options": [
+        {
+          "fr": "O(V log V)",
+          "en": "O(V log V)"
+        },
+        {
+          "fr": "O(V)",
+          "en": "O(V)"
+        },
+        {
+          "fr": "O(1)",
+          "en": "O(1)"
+        },
+        {
+          "fr": "O(V²)",
+          "en": "O(V²)"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "La matrice contient une case pour chaque couple de sommets : V × V cases, quel que soit le nombre d'arêtes. Une liste d'adjacence ne mémorise que les arêtes existantes, soit O(V + E).",
+        "en": "The matrix holds one cell for each pair of vertices: V × V cells, whatever the number of edges. An adjacency list only stores existing edges, that is O(V + E)."
+      }
+    },
+    {
+      "code": "DS-016",
+      "difficulty": "medium",
+      "tags": [
+        "data-structures",
+        "graphs",
+        "shortest-path",
+        "dijkstra"
+      ],
+      "text": {
+        "fr": "Quelle condition l'algorithme de Dijkstra impose-t-il sur les poids des arêtes ?",
+        "en": "What condition does Dijkstra's algorithm impose on edge weights?"
+      },
+      "options": [
+        {
+          "fr": "Ils doivent tous être égaux",
+          "en": "They must all be equal"
+        },
+        {
+          "fr": "Ils doivent être triés par ordre croissant",
+          "en": "They must be sorted in increasing order"
+        },
+        {
+          "fr": "Ils doivent être positifs ou nuls",
+          "en": "They must be non-negative"
+        },
+        {
+          "fr": "Ils doivent être des entiers",
+          "en": "They must be integers"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Dijkstra fige la distance d'un sommet dès qu'il est sélectionné, ce qui n'est correct que si aucun chemin ultérieur ne peut être plus court : les poids négatifs sont interdits. Bellman-Ford les accepte.",
+        "en": "Dijkstra fixes a vertex's distance as soon as it is selected, which is only correct if no later path can be shorter: negative weights are forbidden. Bellman-Ford accepts them."
+      }
+    },
+    {
+      "code": "DS-017",
+      "difficulty": "hard",
+      "tags": [
+        "data-structures",
+        "graphs",
+        "topological-sort"
+      ],
+      "text": {
+        "fr": "Sur quel type de graphe un tri topologique est-il possible ?",
+        "en": "On which type of graph is a topological sort possible?"
+      },
+      "options": [
+        {
+          "fr": "Tout graphe non orienté",
+          "en": "Any undirected graph"
+        },
+        {
+          "fr": "Uniquement un arbre binaire complet",
+          "en": "Only a complete binary tree"
+        },
+        {
+          "fr": "Un graphe orienté contenant au moins un cycle",
+          "en": "A directed graph containing at least one cycle"
+        },
+        {
+          "fr": "Un graphe orienté sans cycle (DAG)",
+          "en": "A directed acyclic graph (DAG)"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Un tri topologique ordonne les sommets pour que chaque arête aille d'un sommet vers un sommet suivant. Un cycle rend cela impossible : chaque sommet du cycle devrait précéder les autres. Il sert à ordonner des tâches avec dépendances.",
+        "en": "A topological sort orders vertices so that every edge goes from a vertex to a later one. A cycle makes this impossible: each vertex of the cycle would have to precede the others. It is used to order tasks with dependencies."
+      }
+    },
+    {
+      "code": "DS-018",
+      "difficulty": "easy",
+      "tags": [
+        "data-structures",
+        "stacks",
+        "applications"
+      ],
+      "text": {
+        "fr": "Quelle structure de données convient pour implémenter la fonction « annuler » (undo) d'un éditeur de texte ?",
+        "en": "Which data structure suits the implementation of the \"undo\" function of a text editor?"
+      },
+      "options": [
+        {
+          "fr": "Une table de hachage",
+          "en": "A hash table"
+        },
+        {
+          "fr": "Une file",
+          "en": "A queue"
+        },
+        {
+          "fr": "Une pile",
+          "en": "A stack"
+        },
+        {
+          "fr": "Un arbre binaire de recherche",
+          "en": "A binary search tree"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "L'action à annuler est toujours la plus récente : le dernier élément ajouté doit sortir en premier, ce qui est exactement le comportement d'une pile (LIFO).",
+        "en": "The action to undo is always the most recent one: the last element added must come out first, which is exactly the behaviour of a stack (LIFO)."
+      }
+    },
+    {
+      "code": "DS-019",
+      "difficulty": "easy",
+      "tags": [
+        "data-structures",
+        "queues",
+        "applications"
+      ],
+      "text": {
+        "fr": "Quelle structure de données convient pour gérer des travaux d'impression traités dans leur ordre d'arrivée ?",
+        "en": "Which data structure suits managing print jobs processed in their order of arrival?"
+      },
+      "options": [
+        {
+          "fr": "Une file",
+          "en": "A queue"
+        },
+        {
+          "fr": "Une pile",
+          "en": "A stack"
+        },
+        {
+          "fr": "Un tas-max",
+          "en": "A max-heap"
+        },
+        {
+          "fr": "Un arbre",
+          "en": "A tree"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Le premier travail soumis doit être imprimé en premier : c'est le comportement FIFO d'une file. Une pile traiterait d'abord le dernier travail arrivé.",
+        "en": "The first job submitted must be printed first: this is the FIFO behaviour of a queue. A stack would process the last job to arrive first."
+      }
+    },
+    {
+      "code": "DS-020",
+      "difficulty": "medium",
+      "tags": [
+        "data-structures",
+        "arrays",
+        "linked-lists"
+      ],
+      "text": {
+        "fr": "Quelle est la complexité de l'accès à l'élément d'indice i dans une liste chaînée simple de n éléments ?",
+        "en": "What is the complexity of accessing the element at index i in a singly linked list of n elements?"
+      },
+      "options": [
+        {
+          "fr": "O(1)",
+          "en": "O(1)"
+        },
+        {
+          "fr": "O(n)",
+          "en": "O(n)"
+        },
+        {
+          "fr": "O(n²)",
+          "en": "O(n²)"
+        },
+        {
+          "fr": "O(log n)",
+          "en": "O(log n)"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Une liste chaînée n'a pas d'adressage direct : pour atteindre l'élément d'indice i, il faut suivre i liens depuis la tête, soit O(n) dans le pire cas. Un tableau y accède en O(1).",
+        "en": "A linked list has no direct addressing: to reach the element at index i, you must follow i links from the head, that is O(n) in the worst case. An array reaches it in O(1)."
+      }
+    },
+    {
+      "code": "DS-021",
+      "difficulty": "hard",
+      "tags": [
+        "data-structures",
+        "trees",
+        "balanced-trees",
+        "complexity"
+      ],
+      "text": {
+        "fr": "Quelle est la complexité de l'insertion dans un arbre binaire de recherche équilibré de n éléments ?",
+        "en": "What is the complexity of insertion into a balanced binary search tree of n elements?"
+      },
+      "options": [
+        {
+          "fr": "O(n log n)",
+          "en": "O(n log n)"
+        },
+        {
+          "fr": "O(1)",
+          "en": "O(1)"
+        },
+        {
+          "fr": "O(n)",
+          "en": "O(n)"
+        },
+        {
+          "fr": "O(log n)",
+          "en": "O(log n)"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Dans un arbre équilibré, la hauteur est de l'ordre de log₂ n, et l'insertion suit un seul chemin de la racine vers une feuille. Dans un arbre dégénéré (une liste), la hauteur est n et le coût devient O(n).",
+        "en": "In a balanced tree, the height is of the order of log₂ n, and insertion follows a single path from the root to a leaf. In a degenerate tree (a list), the height is n and the cost becomes O(n)."
+      }
+    },
+    {
+      "code": "DS-022",
+      "difficulty": "medium",
+      "tags": [
+        "data-structures",
+        "stacks",
+        "applications"
+      ],
+      "text": {
+        "fr": "Quelle structure de données sert à vérifier qu'une expression est correctement parenthésée ?",
+        "en": "Which data structure is used to check that an expression is correctly parenthesized?"
+      },
+      "options": [
+        {
+          "fr": "Un graphe",
+          "en": "A graph"
+        },
+        {
+          "fr": "Une pile",
+          "en": "A stack"
+        },
+        {
+          "fr": "Une file",
+          "en": "A queue"
+        },
+        {
+          "fr": "Un tableau de booléens",
+          "en": "An array of booleans"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "On empile chaque parenthèse ouvrante et on dépile à chaque parenthèse fermante pour vérifier qu'elles correspondent. L'expression est équilibrée si la pile est vide à la fin.",
+        "en": "Each opening parenthesis is pushed and one is popped at each closing parenthesis to check that they match. The expression is balanced if the stack is empty at the end."
+      }
+    },
+    {
+      "code": "DS-023",
+      "difficulty": "easy",
+      "tags": [
+        "data-structures",
+        "stacks",
+        "python",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code Python suivant ? `s = []\ns.append(1)\ns.append(2)\ns.append(3)\nprint(s.pop())`",
+        "en": "What does the following Python code print? `s = []\ns.append(1)\ns.append(2)\ns.append(3)\nprint(s.pop())`"
+      },
+      "options": [
+        {
+          "fr": "2",
+          "en": "2"
+        },
+        {
+          "fr": "[1, 2, 3]",
+          "en": "[1, 2, 3]"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "1",
+          "en": "1"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "En Python, une liste peut jouer le rôle de pile : `append` empile et `pop()` sans argument retire le dernier élément ajouté. Le dernier élément empilé est 3.",
+        "en": "In Python, a list can act as a stack: `append` pushes and `pop()` without an argument removes the last element added. The last element pushed is 3."
+      }
+    },
+    {
+      "code": "DS-024",
+      "difficulty": "easy",
+      "tags": [
+        "data-structures",
+        "queues",
+        "deque",
+        "python",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code Python suivant ? `from collections import deque\nq = deque([1, 2, 3])\nq.append(4)\nprint(q.popleft())`",
+        "en": "What does the following Python code print? `from collections import deque\nq = deque([1, 2, 3])\nq.append(4)\nprint(q.popleft())`"
+      },
+      "options": [
+        {
+          "fr": "1",
+          "en": "1"
+        },
+        {
+          "fr": "4",
+          "en": "4"
+        },
+        {
+          "fr": "2",
+          "en": "2"
+        },
+        {
+          "fr": "[2, 3, 4]",
+          "en": "[2, 3, 4]"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Dans une `deque`, `append` ajoute à droite et `popleft` retire à gauche : c'est un comportement de file. Le premier élément arrivé, 1, est donc le premier retiré.",
+        "en": "In a `deque`, `append` adds on the right and `popleft` removes from the left: this is queue behaviour. The first element to arrive, 1, is therefore the first removed."
+      }
+    },
+    {
+      "code": "DS-025",
+      "difficulty": "medium",
+      "tags": [
+        "data-structures",
+        "stacks",
+        "python",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code Python suivant ? `s = [1, 2, 3]\ns.pop()\ns.pop()\nprint(s)`",
+        "en": "What does the following Python code print? `s = [1, 2, 3]\ns.pop()\ns.pop()\nprint(s)`"
+      },
+      "options": [
+        {
+          "fr": "[3]",
+          "en": "[3]"
+        },
+        {
+          "fr": "[]",
+          "en": "[]"
+        },
+        {
+          "fr": "[1]",
+          "en": "[1]"
+        },
+        {
+          "fr": "[1, 2]",
+          "en": "[1, 2]"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Deux `pop()` successifs retirent d'abord 3 puis 2, car une pile retire toujours le dernier élément. Il ne reste que le premier élément empilé : [1].",
+        "en": "Two successive `pop()` calls remove first 3 and then 2, because a stack always removes the last element. Only the first element pushed remains: [1]."
+      }
+    },
+    {
+      "code": "DS-026",
+      "difficulty": "medium",
+      "tags": [
+        "data-structures",
+        "dictionaries",
+        "counting",
+        "python",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code Python suivant ? `from collections import Counter\nprint(Counter(\"banana\")[\"a\"])`",
+        "en": "What does the following Python code print? `from collections import Counter\nprint(Counter(\"banana\")[\"a\"])`"
+      },
+      "options": [
+        {
+          "fr": "2",
+          "en": "2"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "1",
+          "en": "1"
+        },
+        {
+          "fr": "6",
+          "en": "6"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "`Counter` construit un dictionnaire qui associe à chaque caractère son nombre d'occurrences. Le mot « banana » contient trois fois la lettre a.",
+        "en": "`Counter` builds a dictionary that maps each character to its number of occurrences. The word \"banana\" contains the letter a three times."
+      }
+    },
+    {
+      "code": "DS-027",
+      "difficulty": "medium",
+      "tags": [
+        "data-structures",
+        "sets",
+        "python",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code Python suivant ? `print({1, 2, 3} & {2, 3, 4})`",
+        "en": "What does the following Python code print? `print({1, 2, 3} & {2, 3, 4})`"
+      },
+      "options": [
+        {
+          "fr": "{2, 3}",
+          "en": "{2, 3}"
+        },
+        {
+          "fr": "{2, 3, 3}",
+          "en": "{2, 3, 3}"
+        },
+        {
+          "fr": "{1, 4}",
+          "en": "{1, 4}"
+        },
+        {
+          "fr": "{1, 2, 3, 4}",
+          "en": "{1, 2, 3, 4}"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "L'opérateur `&` calcule l'intersection de deux ensembles : les éléments présents dans les deux, ici 2 et 3. Un ensemble ne peut contenir aucun doublon.",
+        "en": "The `&` operator computes the intersection of two sets: the elements present in both, here 2 and 3. A set cannot contain any duplicate."
+      }
+    },
+    {
+      "code": "DS-028",
+      "difficulty": "medium",
+      "tags": [
+        "data-structures",
+        "sets",
+        "python",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code Python suivant ? `print(len(set(\"mississippi\")))`",
+        "en": "What does the following Python code print? `print(len(set(\"mississippi\")))`"
+      },
+      "options": [
+        {
+          "fr": "11",
+          "en": "11"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "8",
+          "en": "8"
+        },
+        {
+          "fr": "4",
+          "en": "4"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Transformer « mississippi » en ensemble ne garde qu'une occurrence de chaque caractère : m, i, s et p. `len` renvoie donc 4, alors que le mot a 11 lettres.",
+        "en": "Turning \"mississippi\" into a set keeps only one occurrence of each character: m, i, s and p. `len` therefore returns 4, whereas the word has 11 letters."
+      }
+    },
+    {
+      "code": "DS-029",
+      "difficulty": "medium",
+      "tags": [
+        "data-structures",
+        "heaps",
+        "priority-queues",
+        "python",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code Python suivant ? `import heapq\nh = [5, 1, 3]\nheapq.heapify(h)\nprint(heapq.heappop(h))`",
+        "en": "What does the following Python code print? `import heapq\nh = [5, 1, 3]\nheapq.heapify(h)\nprint(heapq.heappop(h))`"
+      },
+      "options": [
+        {
+          "fr": "5",
+          "en": "5"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "1",
+          "en": "1"
+        },
+        {
+          "fr": "[1, 3, 5]",
+          "en": "[1, 3, 5]"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "`heapify` transforme la liste en tas-min, et `heappop` retire toujours le plus petit élément, ici 1. Le module `heapq` implémente une file de priorité.",
+        "en": "`heapify` turns the list into a min-heap, and `heappop` always removes the smallest element, here 1. The `heapq` module implements a priority queue."
+      }
+    },
+    {
+      "code": "DS-030",
+      "difficulty": "hard",
+      "tags": [
+        "data-structures",
+        "trees",
+        "binary-search-tree",
+        "python",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code Python suivant ? `def ins(n, v):\n    if n is None:\n        return [v, None, None]\n    if v < n[0]:\n        n[1] = ins(n[1], v)\n    else:\n        n[2] = ins(n[2], v)\n    return n\n\ndef inorder(n):\n    return [] if n is None else inorder(n[1]) + [n[0]] + inorder(n[2])\n\nr = None\nfor v in [5, 3, 8, 1, 4]:\n    r = ins(r, v)\nprint(inorder(r))`",
+        "en": "What does the following Python code print? `def ins(n, v):\n    if n is None:\n        return [v, None, None]\n    if v < n[0]:\n        n[1] = ins(n[1], v)\n    else:\n        n[2] = ins(n[2], v)\n    return n\n\ndef inorder(n):\n    return [] if n is None else inorder(n[1]) + [n[0]] + inorder(n[2])\n\nr = None\nfor v in [5, 3, 8, 1, 4]:\n    r = ins(r, v)\nprint(inorder(r))`"
+      },
+      "options": [
+        {
+          "fr": "[8, 5, 4, 3, 1]",
+          "en": "[8, 5, 4, 3, 1]"
+        },
+        {
+          "fr": "[5, 3, 8, 1, 4]",
+          "en": "[5, 3, 8, 1, 4]"
+        },
+        {
+          "fr": "[1, 4, 3, 8, 5]",
+          "en": "[1, 4, 3, 8, 5]"
+        },
+        {
+          "fr": "[1, 3, 4, 5, 8]",
+          "en": "[1, 3, 4, 5, 8]"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Les valeurs sont insérées dans un arbre binaire de recherche (5 à la racine), puis le parcours infixe visite gauche, nœud, droite : on obtient les valeurs triées par ordre croissant.",
+        "en": "The values are inserted into a binary search tree (5 at the root), then the in-order traversal visits left, node, right: the values come out sorted in ascending order."
+      }
+    },
+    {
+      "code": "DS-031",
+      "difficulty": "hard",
+      "tags": [
+        "data-structures",
+        "trees",
+        "binary-search-tree",
+        "degenerate",
+        "python",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code Python suivant ? `def ins(n, v):\n    if n is None:\n        return [v, None, None]\n    if v < n[0]:\n        n[1] = ins(n[1], v)\n    else:\n        n[2] = ins(n[2], v)\n    return n\n\ndef height(n):\n    return 0 if n is None else 1 + max(height(n[1]), height(n[2]))\n\nr = None\nfor v in [1, 2, 3, 4]:\n    r = ins(r, v)\nprint(height(r))`",
+        "en": "What does the following Python code print? `def ins(n, v):\n    if n is None:\n        return [v, None, None]\n    if v < n[0]:\n        n[1] = ins(n[1], v)\n    else:\n        n[2] = ins(n[2], v)\n    return n\n\ndef height(n):\n    return 0 if n is None else 1 + max(height(n[1]), height(n[2]))\n\nr = None\nfor v in [1, 2, 3, 4]:\n    r = ins(r, v)\nprint(height(r))`"
+      },
+      "options": [
+        {
+          "fr": "2",
+          "en": "2"
+        },
+        {
+          "fr": "4",
+          "en": "4"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "1",
+          "en": "1"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Insérer des valeurs déjà triées dans un arbre binaire de recherche non équilibré le fait dégénérer en liste : chaque valeur devient le fils droit de la précédente, d'où une hauteur de 4 pour 4 valeurs. Les arbres équilibrés évitent ce cas.",
+        "en": "Inserting already sorted values into an unbalanced binary search tree makes it degenerate into a list: each value becomes the right child of the previous one, hence a height of 4 for 4 values. Balanced trees avoid this case."
+      }
+    },
+    {
+      "code": "DS-032",
+      "difficulty": "medium",
+      "tags": [
+        "data-structures",
+        "graphs",
+        "bfs",
+        "python",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code Python suivant ? `from collections import deque\ng = {1: [2, 3], 2: [4], 3: [4], 4: []}\nq, seen, order = deque([1]), {1}, []\nwhile q:\n    n = q.popleft()\n    order.append(n)\n    for m in g[n]:\n        if m not in seen:\n            seen.add(m)\n            q.append(m)\nprint(order)`",
+        "en": "What does the following Python code print? `from collections import deque\ng = {1: [2, 3], 2: [4], 3: [4], 4: []}\nq, seen, order = deque([1]), {1}, []\nwhile q:\n    n = q.popleft()\n    order.append(n)\n    for m in g[n]:\n        if m not in seen:\n            seen.add(m)\n            q.append(m)\nprint(order)`"
+      },
+      "options": [
+        {
+          "fr": "[1, 2, 3, 4]",
+          "en": "[1, 2, 3, 4]"
+        },
+        {
+          "fr": "[1, 2, 4, 3]",
+          "en": "[1, 2, 4, 3]"
+        },
+        {
+          "fr": "[4, 3, 2, 1]",
+          "en": "[4, 3, 2, 1]"
+        },
+        {
+          "fr": "[1, 3, 2, 4]",
+          "en": "[1, 3, 2, 4]"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Le parcours en largeur traite d'abord le sommet 1, puis ses voisins 2 et 3 dans l'ordre de découverte, et enfin 4, qui n'est ajouté qu'une fois grâce à l'ensemble `seen`.",
+        "en": "Breadth-first search first processes vertex 1, then its neighbours 2 and 3 in discovery order, and finally 4, which is only added once thanks to the `seen` set."
+      }
+    },
+    {
+      "code": "DS-033",
+      "difficulty": "medium",
+      "tags": [
+        "data-structures",
+        "graphs",
+        "dfs",
+        "python",
+        "code-output"
+      ],
+      "text": {
+        "fr": "Qu'affiche le code Python suivant ? `g = {1: [2, 3], 2: [4], 3: [4], 4: []}\norder, seen = [], set()\ndef dfs(n):\n    seen.add(n)\n    order.append(n)\n    for m in g[n]:\n        if m not in seen:\n            dfs(m)\ndfs(1)\nprint(order)`",
+        "en": "What does the following Python code print? `g = {1: [2, 3], 2: [4], 3: [4], 4: []}\norder, seen = [], set()\ndef dfs(n):\n    seen.add(n)\n    order.append(n)\n    for m in g[n]:\n        if m not in seen:\n            dfs(m)\ndfs(1)\nprint(order)`"
+      },
+      "options": [
+        {
+          "fr": "[1, 2, 3, 4]",
+          "en": "[1, 2, 3, 4]"
+        },
+        {
+          "fr": "[1, 3, 2, 4]",
+          "en": "[1, 3, 2, 4]"
+        },
+        {
+          "fr": "[1, 2, 4, 3]",
+          "en": "[1, 2, 4, 3]"
+        },
+        {
+          "fr": "[1, 3, 4, 2]",
+          "en": "[1, 3, 4, 2]"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Le parcours en profondeur descend d'abord : 1, puis son premier voisin 2, puis 4. Après le retour en arrière, il visite 3, car 4 est déjà vu. L'ordre est donc 1, 2, 4, 3.",
+        "en": "Depth-first search goes down first: 1, then its first neighbour 2, then 4. After backtracking, it visits 3, since 4 has already been seen. The order is therefore 1, 2, 4, 3."
+      }
+    },
+    {
+      "code": "DS-034",
+      "difficulty": "medium",
+      "tags": [
+        "data-structures",
+        "hash-tables",
+        "hash-functions"
+      ],
+      "text": {
+        "fr": "Avec la fonction de hachage h(k) = k mod 7, dans quelle case d'une table de 7 cases la clé 23 est-elle rangée ?",
+        "en": "With the hash function h(k) = k mod 7, in which slot of a 7-slot table is the key 23 stored?"
+      },
+      "options": [
+        {
+          "fr": "4",
+          "en": "4"
+        },
+        {
+          "fr": "2",
+          "en": "2"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "0",
+          "en": "0"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "On calcule le reste de 23 divisé par 7 : 23 = 3 × 7 + 2, donc h(23) = 2. La clé est rangée dans la case numéro 2, les cases étant numérotées de 0 à 6.",
+        "en": "The remainder of 23 divided by 7 is computed: 23 = 3 × 7 + 2, so h(23) = 2. The key is stored in slot number 2, the slots being numbered from 0 to 6."
+      }
+    },
+    {
+      "code": "DS-035",
+      "difficulty": "medium",
+      "tags": [
+        "data-structures",
+        "graphs",
+        "counting"
+      ],
+      "text": {
+        "fr": "Combien d'arêtes comporte un graphe non orienté complet de 5 sommets, où chaque paire de sommets est reliée ?",
+        "en": "How many edges does a complete undirected graph with 5 vertices have, where every pair of vertices is connected?"
+      },
+      "options": [
+        {
+          "fr": "20",
+          "en": "20"
+        },
+        {
+          "fr": "5",
+          "en": "5"
+        },
+        {
+          "fr": "25",
+          "en": "25"
+        },
+        {
+          "fr": "10",
+          "en": "10"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Il y a une arête par paire de sommets : n(n - 1) / 2 = 5 × 4 / 2 = 10. Le nombre 20 compterait chaque arête deux fois, comme dans un graphe orienté complet.",
+        "en": "There is one edge per pair of vertices: n(n - 1) / 2 = 5 × 4 / 2 = 10. The number 20 would count each edge twice, as in a complete directed graph."
+      }
+    },
+    {
+      "code": "DS-036",
+      "difficulty": "medium",
+      "tags": [
+        "data-structures",
+        "trees",
+        "traversal",
+        "pre-order"
+      ],
+      "text": {
+        "fr": "L'arbre binaire a pour racine 1 ; le nœud 1 a pour fils gauche 2 et pour fils droit 3 ; le nœud 2 a pour fils gauche 4 et pour fils droit 5. Quel est le résultat du parcours préfixe (nœud, gauche, droite) ?",
+        "en": "The binary tree has root 1; node 1 has left child 2 and right child 3; node 2 has left child 4 and right child 5. What is the result of the pre-order traversal (node, left, right)?"
+      },
+      "options": [
+        {
+          "fr": "1 2 4 5 3",
+          "en": "1 2 4 5 3"
+        },
+        {
+          "fr": "4 2 5 1 3",
+          "en": "4 2 5 1 3"
+        },
+        {
+          "fr": "4 5 2 3 1",
+          "en": "4 5 2 3 1"
+        },
+        {
+          "fr": "1 2 3 4 5",
+          "en": "1 2 3 4 5"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Le parcours préfixe visite le nœud avant ses sous-arbres : 1, puis tout le sous-arbre gauche (2, 4, 5), puis le sous-arbre droit (3). On obtient 1 2 4 5 3.",
+        "en": "Pre-order traversal visits the node before its subtrees: 1, then the whole left subtree (2, 4, 5), then the right subtree (3). The result is 1 2 4 5 3."
+      }
+    },
+    {
+      "code": "DS-037",
+      "difficulty": "medium",
+      "tags": [
+        "data-structures",
+        "trees",
+        "traversal",
+        "in-order"
+      ],
+      "text": {
+        "fr": "Dans un arbre binaire, la racine est 5 ; le nœud 5 a pour fils gauche 2 et pour fils droit 9 ; le nœud 2 a pour fils gauche 7 et pour fils droit 1 ; le nœud 9 a pour seul fils gauche 4. Quel est le résultat du parcours infixe (gauche, nœud, droite) ?",
+        "en": "In a binary tree, the root is 5; node 5 has left child 2 and right child 9; node 2 has left child 7 and right child 1; node 9 has only a left child, 4. What is the result of the in-order traversal (left, node, right)?"
+      },
+      "options": [
+        {
+          "fr": "9 4 5 1 2 7",
+          "en": "9 4 5 1 2 7"
+        },
+        {
+          "fr": "7 1 2 4 9 5",
+          "en": "7 1 2 4 9 5"
+        },
+        {
+          "fr": "5 2 7 1 9 4",
+          "en": "5 2 7 1 9 4"
+        },
+        {
+          "fr": "7 2 1 5 4 9",
+          "en": "7 2 1 5 4 9"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "On visite le sous-arbre gauche de 5 (7, puis 2, puis 1), ensuite la racine 5, puis le sous-arbre droit (4, puis 9). Ce n'est pas un arbre de recherche : le résultat n'est donc pas trié.",
+        "en": "The left subtree of 5 is visited (7, then 2, then 1), then the root 5, then the right subtree (4, then 9). This is not a search tree: the result is therefore not sorted."
+      }
+    },
+    {
+      "code": "DS-038",
+      "difficulty": "medium",
+      "tags": [
+        "data-structures",
+        "trees",
+        "traversal",
+        "post-order"
+      ],
+      "text": {
+        "fr": "Un arbre binaire a pour racine 3 ; le nœud 3 a pour fils gauche 9 et pour fils droit 20 ; le nœud 20 a pour fils gauche 15 et pour fils droit 7. Quel est le résultat du parcours postfixe (gauche, droite, nœud) ?",
+        "en": "A binary tree has root 3; node 3 has left child 9 and right child 20; node 20 has left child 15 and right child 7. What is the result of the post-order traversal (left, right, node)?"
+      },
+      "options": [
+        {
+          "fr": "3 9 20 15 7",
+          "en": "3 9 20 15 7"
+        },
+        {
+          "fr": "9 3 15 20 7",
+          "en": "9 3 15 20 7"
+        },
+        {
+          "fr": "9 15 7 20 3",
+          "en": "9 15 7 20 3"
+        },
+        {
+          "fr": "7 15 20 9 3",
+          "en": "7 15 20 9 3"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Le parcours postfixe visite chaque nœud après ses deux sous-arbres : 9, puis 15 et 7 avant leur parent 20, et enfin la racine 3. On obtient 9 15 7 20 3.",
+        "en": "Post-order traversal visits each node after both of its subtrees: 9, then 15 and 7 before their parent 20, and finally the root 3. The result is 9 15 7 20 3."
+      }
+    },
+    {
+      "code": "DS-039",
+      "difficulty": "hard",
+      "tags": [
+        "data-structures",
+        "stacks",
+        "postfix-notation"
+      ],
+      "text": {
+        "fr": "Quelle est la valeur de l'expression postfixée `3 4 + 2 *`, évaluée avec une pile ?",
+        "en": "What is the value of the postfix expression `3 4 + 2 *`, evaluated with a stack?"
+      },
+      "options": [
+        {
+          "fr": "24",
+          "en": "24"
+        },
+        {
+          "fr": "14",
+          "en": "14"
+        },
+        {
+          "fr": "10",
+          "en": "10"
+        },
+        {
+          "fr": "11",
+          "en": "11"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "On empile 3 et 4, puis `+` dépile les deux valeurs et empile 7. On empile 2, puis `*` multiplie 7 par 2 et empile 14. La notation postfixée n'a besoin d'aucune parenthèse.",
+        "en": "3 and 4 are pushed, then `+` pops both values and pushes 7. 2 is pushed, then `*` multiplies 7 by 2 and pushes 14. Postfix notation needs no parentheses."
+      }
+    },
+    {
+      "code": "DS-040",
+      "difficulty": "hard",
+      "tags": [
+        "data-structures",
+        "stacks",
+        "sequences"
+      ],
+      "text": {
+        "fr": "On exécute sur une pile vide : push 1, push 2, push 3, pop, push 4, pop, pop. Dans quel ordre les valeurs sont-elles dépilées ?",
+        "en": "The following operations are run on an empty stack: push 1, push 2, push 3, pop, push 4, pop, pop. In which order are the values popped?"
+      },
+      "options": [
+        {
+          "fr": "3 4 2",
+          "en": "3 4 2"
+        },
+        {
+          "fr": "3 2 4",
+          "en": "3 2 4"
+        },
+        {
+          "fr": "1 2 3",
+          "en": "1 2 3"
+        },
+        {
+          "fr": "3 2 1",
+          "en": "3 2 1"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Le premier `pop` retire 3 (sommet). Après `push 4`, le deuxième `pop` retire 4, et le troisième retire 2, qui est alors au sommet. La valeur 1 reste au fond de la pile.",
+        "en": "The first `pop` removes 3 (the top). After `push 4`, the second `pop` removes 4, and the third removes 2, which is then on top. The value 1 stays at the bottom of the stack."
+      }
+    }
+  ]
+}

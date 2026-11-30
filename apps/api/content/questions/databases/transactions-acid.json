@@ -1,0 +1,696 @@
+{
+  "category": "databases",
+  "subcategory": "transactions-acid",
+  "questions": [
+    {
+      "code": "TRX-001",
+      "difficulty": "easy",
+      "tags": [
+        "acid"
+      ],
+      "text": {
+        "fr": "Que signifie l'acronyme ACID pour les transactions ?",
+        "en": "What does the acronym ACID stand for in transactions?"
+      },
+      "options": [
+        {
+          "fr": "Accès, Contrôle, Index, Disponibilité",
+          "en": "Access, Control, Index, Availability"
+        },
+        {
+          "fr": "Atomicité, Cohérence, Isolation, Durabilité",
+          "en": "Atomicity, Consistency, Isolation, Durability"
+        },
+        {
+          "fr": "Agrégation, Compression, Indexation, Distribution",
+          "en": "Aggregation, Compression, Indexing, Distribution"
+        },
+        {
+          "fr": "Authentification, Chiffrement, Intégrité, Disponibilité",
+          "en": "Authentication, Encryption, Integrity, Availability"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Les propriétés ACID garantissent la fiabilité des transactions d'un SGBD relationnel.",
+        "en": "ACID properties guarantee transaction reliability in a relational DBMS."
+      }
+    },
+    {
+      "code": "TRX-002",
+      "difficulty": "easy",
+      "tags": [
+        "atomicity"
+      ],
+      "text": {
+        "fr": "Que garantit l'atomicité d'une transaction ?",
+        "en": "What does transaction atomicity guarantee?"
+      },
+      "options": [
+        {
+          "fr": "Qu'une seule transaction existe à la fois",
+          "en": "That only one transaction exists at a time"
+        },
+        {
+          "fr": "Que la transaction s'exécute toujours en moins d'une seconde",
+          "en": "That the transaction always runs in under a second"
+        },
+        {
+          "fr": "Tout ou rien : toutes les opérations sont validées, ou aucune n'est appliquée",
+          "en": "All or nothing: either all operations are applied, or none"
+        },
+        {
+          "fr": "Que les données sont chiffrées",
+          "en": "That data is encrypted"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Si une étape échoue, le SGBD annule les modifications déjà effectuées (ROLLBACK), comme dans un virement bancaire débit/crédit.",
+        "en": "If a step fails, the DBMS undoes changes already made (ROLLBACK), as in a bank transfer debit/credit."
+      }
+    },
+    {
+      "code": "TRX-003",
+      "difficulty": "medium",
+      "tags": [
+        "durability",
+        "wal"
+      ],
+      "text": {
+        "fr": "Que garantit la durabilité d'une transaction ?",
+        "en": "What does transaction durability guarantee?"
+      },
+      "options": [
+        {
+          "fr": "Qu'elle reste ouverte indéfiniment",
+          "en": "That it stays open indefinitely"
+        },
+        {
+          "fr": "Qu'elle est automatiquement répliquée sur tous les serveurs",
+          "en": "That it is automatically replicated to all servers"
+        },
+        {
+          "fr": "Qu'elle verrouille toute la base",
+          "en": "That it locks the whole database"
+        },
+        {
+          "fr": "Une fois validée (COMMIT), elle survit à une panne ou un redémarrage",
+          "en": "Once committed, it survives a crash or restart"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Les SGBD y parviennent notamment grâce au journal des transactions écrit sur disque avant la validation.",
+        "en": "DBMSs achieve this notably through the transaction log written to disk before commit."
+      }
+    },
+    {
+      "code": "TRX-004",
+      "difficulty": "medium",
+      "tags": [
+        "commit",
+        "rollback"
+      ],
+      "text": {
+        "fr": "Quelle est la différence entre COMMIT et ROLLBACK ?",
+        "en": "What is the difference between COMMIT and ROLLBACK?"
+      },
+      "options": [
+        {
+          "fr": "COMMIT valide définitivement les changements, ROLLBACK les annule",
+          "en": "COMMIT permanently saves the changes, ROLLBACK undoes them"
+        },
+        {
+          "fr": "COMMIT annule les changements, ROLLBACK les valide",
+          "en": "COMMIT undoes the changes, ROLLBACK saves them"
+        },
+        {
+          "fr": "COMMIT supprime la table, ROLLBACK la recrée",
+          "en": "COMMIT drops the table, ROLLBACK recreates it"
+        },
+        {
+          "fr": "Ils sont synonymes",
+          "en": "They are synonyms"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Les deux terminent la transaction : COMMIT rend les modifications visibles et durables, ROLLBACK restaure l'état antérieur.",
+        "en": "Both end the transaction: COMMIT makes changes visible and durable, ROLLBACK restores the previous state."
+      }
+    },
+    {
+      "code": "TRX-005",
+      "difficulty": "medium",
+      "tags": [
+        "dirty-read",
+        "isolation"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'une lecture sale (dirty read) ?",
+        "en": "What is a dirty read?"
+      },
+      "options": [
+        {
+          "fr": "Lire une ligne supprimée définitivement",
+          "en": "Reading a permanently deleted row"
+        },
+        {
+          "fr": "Lire des données modifiées par une autre transaction non encore validée",
+          "en": "Reading data modified by another transaction that has not yet committed"
+        },
+        {
+          "fr": "Lire deux fois la même ligne sans changement",
+          "en": "Reading the same row twice with no change"
+        },
+        {
+          "fr": "Lire un fichier corrompu sur le disque",
+          "en": "Reading a corrupted file on disk"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Si l'autre transaction fait ensuite un ROLLBACK, la lecture a porté sur des données qui n'ont jamais existé officiellement.",
+        "en": "If the other transaction then does a ROLLBACK, the read used data that never officially existed."
+      }
+    },
+    {
+      "code": "TRX-006",
+      "difficulty": "medium",
+      "tags": [
+        "non-repeatable-read"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'une lecture non répétable (non-repeatable read) ?",
+        "en": "What is a non-repeatable read?"
+      },
+      "options": [
+        {
+          "fr": "Une lecture réalisée sur une table vide",
+          "en": "A read performed on an empty table"
+        },
+        {
+          "fr": "Une lecture impossible à mettre en cache",
+          "en": "A read that cannot be cached"
+        },
+        {
+          "fr": "Relire une même ligne dans une transaction et obtenir une valeur différente, car une autre transaction l'a modifiée et validée",
+          "en": "Re-reading the same row in a transaction and getting a different value because another transaction modified and committed it"
+        },
+        {
+          "fr": "Une lecture qui échoue à chaque tentative",
+          "en": "A read that fails on every attempt"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Elle se produit lorsque deux lectures successives de la même ligne donnent des résultats différents au sein d'une même transaction.",
+        "en": "It occurs when two successive reads of the same row give different results within one transaction."
+      }
+    },
+    {
+      "code": "TRX-007",
+      "difficulty": "hard",
+      "tags": [
+        "phantom-read"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'une lecture fantôme (phantom read) ?",
+        "en": "What is a phantom read?"
+      },
+      "options": [
+        {
+          "fr": "Lire une donnée chiffrée sans la clé",
+          "en": "Reading encrypted data without the key"
+        },
+        {
+          "fr": "Lire une ligne verrouillée par erreur",
+          "en": "Reading a row locked by mistake"
+        },
+        {
+          "fr": "Lire une valeur NULL à la place d'un nombre",
+          "en": "Reading NULL instead of a number"
+        },
+        {
+          "fr": "Réexécuter une requête sur une plage de lignes et voir apparaître ou disparaître des lignes validées par une autre transaction",
+          "en": "Re-running a range query and seeing rows appear or disappear because of another committed transaction"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Contrairement à la lecture non répétable, ce ne sont pas les valeurs d'une ligne qui changent mais l'ensemble des lignes retournées (insertions ou suppressions).",
+        "en": "Unlike a non-repeatable read, it is not a row's values that change but the set of rows returned (insertions or deletions)."
+      }
+    },
+    {
+      "code": "TRX-008",
+      "difficulty": "medium",
+      "tags": [
+        "isolation-levels"
+      ],
+      "text": {
+        "fr": "Quel est l'ordre des niveaux d'isolation SQL standard, du moins strict au plus strict ?",
+        "en": "What is the order of the standard SQL isolation levels, from least to most strict?"
+      },
+      "options": [
+        {
+          "fr": "READ UNCOMMITTED, READ COMMITTED, REPEATABLE READ, SERIALIZABLE",
+          "en": "READ UNCOMMITTED, READ COMMITTED, REPEATABLE READ, SERIALIZABLE"
+        },
+        {
+          "fr": "SERIALIZABLE, REPEATABLE READ, READ COMMITTED, READ UNCOMMITTED",
+          "en": "SERIALIZABLE, REPEATABLE READ, READ COMMITTED, READ UNCOMMITTED"
+        },
+        {
+          "fr": "REPEATABLE READ, READ UNCOMMITTED, READ COMMITTED, SERIALIZABLE",
+          "en": "REPEATABLE READ, READ UNCOMMITTED, READ COMMITTED, SERIALIZABLE"
+        },
+        {
+          "fr": "READ COMMITTED, READ UNCOMMITTED, SERIALIZABLE, REPEATABLE READ",
+          "en": "READ COMMITTED, READ UNCOMMITTED, SERIALIZABLE, REPEATABLE READ"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Plus le niveau est strict, plus les anomalies sont évitées, mais plus la concurrence diminue.",
+        "en": "The stricter the level, the more anomalies are prevented, but the lower the concurrency."
+      }
+    },
+    {
+      "code": "TRX-009",
+      "difficulty": "hard",
+      "tags": [
+        "isolation-levels",
+        "read-committed"
+      ],
+      "text": {
+        "fr": "Quel niveau d'isolation SQL standard empêche les lectures sales mais autorise encore les lectures non répétables ?",
+        "en": "Which standard SQL isolation level prevents dirty reads but still allows non-repeatable reads?"
+      },
+      "options": [
+        {
+          "fr": "Aucun niveau",
+          "en": "No level"
+        },
+        {
+          "fr": "READ COMMITTED",
+          "en": "READ COMMITTED"
+        },
+        {
+          "fr": "READ UNCOMMITTED",
+          "en": "READ UNCOMMITTED"
+        },
+        {
+          "fr": "SERIALIZABLE",
+          "en": "SERIALIZABLE"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "READ COMMITTED ne lit que des données validées, mais deux lectures successives peuvent différer. REPEATABLE READ supprime les lectures non répétables.",
+        "en": "READ COMMITTED only reads committed data, but two successive reads may differ. REPEATABLE READ removes non-repeatable reads."
+      }
+    },
+    {
+      "code": "TRX-010",
+      "difficulty": "hard",
+      "tags": [
+        "isolation-levels",
+        "serializable"
+      ],
+      "text": {
+        "fr": "Quelles anomalies le niveau SERIALIZABLE empêche-t-il ?",
+        "en": "Which anomalies does the SERIALIZABLE level prevent?"
+      },
+      "options": [
+        {
+          "fr": "Uniquement les lectures sales",
+          "en": "Only dirty reads"
+        },
+        {
+          "fr": "Uniquement les lectures fantômes",
+          "en": "Only phantom reads"
+        },
+        {
+          "fr": "Lectures sales, non répétables et fantômes",
+          "en": "Dirty, non-repeatable and phantom reads"
+        },
+        {
+          "fr": "Aucune, c'est le niveau le plus permissif",
+          "en": "None, it is the most permissive level"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "SERIALIZABLE garantit un résultat équivalent à une exécution séquentielle des transactions, au prix d'une concurrence réduite.",
+        "en": "SERIALIZABLE guarantees a result equivalent to a serial execution of transactions, at the cost of reduced concurrency."
+      }
+    },
+    {
+      "code": "TRX-011",
+      "difficulty": "medium",
+      "tags": [
+        "deadlock"
+      ],
+      "text": {
+        "fr": "Que se passe-t-il lors d'un interblocage (deadlock) entre deux transactions ?",
+        "en": "What happens in a deadlock between two transactions?"
+      },
+      "options": [
+        {
+          "fr": "La base est supprimée",
+          "en": "The database is deleted"
+        },
+        {
+          "fr": "Les deux se valident automatiquement",
+          "en": "Both commit automatically"
+        },
+        {
+          "fr": "Les deux transactions se terminent plus vite",
+          "en": "Both transactions finish faster"
+        },
+        {
+          "fr": "Chacune attend un verrou détenu par l'autre ; le SGBD en détecte une et l'annule",
+          "en": "Each waits for a lock held by the other; the DBMS detects it and aborts one"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Le SGBD choisit une victime, annule sa transaction et libère ses verrous ; l'application doit pouvoir réessayer.",
+        "en": "The DBMS picks a victim, rolls back its transaction and releases its locks; the application should be able to retry."
+      }
+    },
+    {
+      "code": "TRX-012",
+      "difficulty": "medium",
+      "tags": [
+        "savepoint"
+      ],
+      "text": {
+        "fr": "À quoi sert SAVEPOINT dans une transaction ?",
+        "en": "What is SAVEPOINT used for in a transaction?"
+      },
+      "options": [
+        {
+          "fr": "Définir un point permettant d'annuler partiellement la transaction (ROLLBACK TO)",
+          "en": "Defining a point allowing partial rollback of the transaction (ROLLBACK TO)"
+        },
+        {
+          "fr": "Sauvegarder toute la base sur disque",
+          "en": "Backing up the whole database to disk"
+        },
+        {
+          "fr": "Créer un utilisateur",
+          "en": "Creating a user"
+        },
+        {
+          "fr": "Valider définitivement la transaction",
+          "en": "Permanently committing the transaction"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "ROLLBACK TO SAVEPOINT annule seulement les opérations postérieures au point, sans terminer la transaction.",
+        "en": "ROLLBACK TO SAVEPOINT undoes only operations after the point, without ending the transaction."
+      }
+    },
+    {
+      "code": "TRX-013",
+      "difficulty": "hard",
+      "tags": [
+        "locking",
+        "2pl"
+      ],
+      "text": {
+        "fr": "Que décrit le verrouillage à deux phases (2PL) ?",
+        "en": "What does two-phase locking (2PL) describe?"
+      },
+      "options": [
+        {
+          "fr": "Deux validations COMMIT consécutives",
+          "en": "Two consecutive COMMITs"
+        },
+        {
+          "fr": "Une phase d'acquisition de verrous, puis une phase de libération, sans nouvelle acquisition ensuite",
+          "en": "A lock acquisition phase, then a release phase, with no new acquisition afterwards"
+        },
+        {
+          "fr": "L'utilisation de deux disques durs",
+          "en": "The use of two hard drives"
+        },
+        {
+          "fr": "Deux sauvegardes successives de la base",
+          "en": "Two successive database backups"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Respecter 2PL garantit la sérialisabilité des exécutions concurrentes, mais n'évite pas les interblocages.",
+        "en": "Following 2PL guarantees serializability of concurrent executions, but does not prevent deadlocks."
+      }
+    },
+    {
+      "code": "TRX-014",
+      "difficulty": "medium",
+      "tags": [
+        "locks"
+      ],
+      "text": {
+        "fr": "Quelle est la différence entre un verrou partagé (S) et un verrou exclusif (X) ?",
+        "en": "What is the difference between a shared (S) lock and an exclusive (X) lock?"
+      },
+      "options": [
+        {
+          "fr": "Le verrou S bloque tout, le verrou X autorise tout",
+          "en": "An S lock blocks everything, an X lock allows everything"
+        },
+        {
+          "fr": "Le verrou X ne concerne que les index",
+          "en": "An X lock only concerns indexes"
+        },
+        {
+          "fr": "Plusieurs transactions peuvent détenir un verrou S, alors qu'un verrou X bloque tous les autres accès",
+          "en": "Several transactions can hold an S lock, whereas an X lock blocks all other access"
+        },
+        {
+          "fr": "Ils sont identiques",
+          "en": "They are identical"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Les lectures peuvent coexister (partagé) ; une écriture exige l'exclusivité pour éviter les conflits.",
+        "en": "Reads can coexist (shared); a write requires exclusivity to avoid conflicts."
+      }
+    },
+    {
+      "code": "TRX-015",
+      "difficulty": "hard",
+      "tags": [
+        "mvcc"
+      ],
+      "text": {
+        "fr": "Quel est le principe du MVCC (Multi-Version Concurrency Control) ?",
+        "en": "What is the principle of MVCC (Multi-Version Concurrency Control)?"
+      },
+      "options": [
+        {
+          "fr": "Chiffrer chaque ligne avec une clé différente",
+          "en": "Encrypting each row with a different key"
+        },
+        {
+          "fr": "Interdire toute écriture concurrente",
+          "en": "Forbidding any concurrent write"
+        },
+        {
+          "fr": "Copier la base sur plusieurs serveurs",
+          "en": "Copying the database to several servers"
+        },
+        {
+          "fr": "Conserver plusieurs versions des lignes pour que lecteurs et écrivains se bloquent peu",
+          "en": "Keeping several row versions so readers and writers rarely block each other"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Chaque transaction voit un instantané cohérent : les lectures n'attendent pas les écritures. PostgreSQL, Oracle et InnoDB l'utilisent.",
+        "en": "Each transaction sees a consistent snapshot: reads do not wait for writes. PostgreSQL, Oracle and InnoDB use it."
+      }
+    },
+    {
+      "code": "TRX-016",
+      "difficulty": "medium",
+      "tags": [
+        "wal",
+        "recovery"
+      ],
+      "text": {
+        "fr": "Que signifie la journalisation WAL (Write-Ahead Logging) ?",
+        "en": "What does Write-Ahead Logging (WAL) mean?"
+      },
+      "options": [
+        {
+          "fr": "Les modifications sont écrites dans le journal avant d'être appliquées aux pages de données",
+          "en": "Changes are written to the log before being applied to data pages"
+        },
+        {
+          "fr": "Les index sont écrits avant les tables",
+          "en": "Indexes are written before tables"
+        },
+        {
+          "fr": "Les données sont écrites avant d'être validées par l'utilisateur",
+          "en": "Data is written before being approved by the user"
+        },
+        {
+          "fr": "Le journal est effacé à chaque requête",
+          "en": "The log is erased on every query"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Cette règle permet de rejouer ou d'annuler des opérations après une panne, assurant atomicité et durabilité.",
+        "en": "This rule makes it possible to replay or undo operations after a crash, ensuring atomicity and durability."
+      }
+    },
+    {
+      "code": "TRX-017",
+      "difficulty": "hard",
+      "tags": [
+        "lost-update"
+      ],
+      "text": {
+        "fr": "Qu'est-ce que le problème de la mise à jour perdue (lost update) ?",
+        "en": "What is the lost update problem?"
+      },
+      "options": [
+        {
+          "fr": "Une mise à jour qui n'atteint jamais le réseau",
+          "en": "An update that never reaches the network"
+        },
+        {
+          "fr": "Deux transactions lisent la même valeur puis écrivent chacune ; l'une écrase la modification de l'autre",
+          "en": "Two transactions read the same value then each writes; one overwrites the other's change"
+        },
+        {
+          "fr": "Un index supprimé par erreur",
+          "en": "An index deleted by mistake"
+        },
+        {
+          "fr": "Un COMMIT exécuté deux fois",
+          "en": "A COMMIT executed twice"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Exemple : deux caissiers lisent un solde de 100 puis ajoutent 10 et 20 : le solde final peut valoir 110 ou 120 au lieu de 130. Verrouillage ou contrôle de version l'évite.",
+        "en": "Example: two cashiers read a balance of 100 then add 10 and 20: the final balance may be 110 or 120 instead of 130. Locking or version checks prevent it."
+      }
+    },
+    {
+      "code": "TRX-018",
+      "difficulty": "medium",
+      "tags": [
+        "2pc",
+        "distributed"
+      ],
+      "text": {
+        "fr": "Comment fonctionne le protocole de validation en deux phases (2PC) ?",
+        "en": "How does the two-phase commit (2PC) protocol work?"
+      },
+      "options": [
+        {
+          "fr": "Deux COMMIT locaux sans coordination",
+          "en": "Two local COMMITs without coordination"
+        },
+        {
+          "fr": "Deux verrous exclusifs successifs",
+          "en": "Two successive exclusive locks"
+        },
+        {
+          "fr": "Phase de préparation où chaque participant vote, puis phase de validation ou d'annulation commune",
+          "en": "A prepare phase where each participant votes, then a common commit or abort phase"
+        },
+        {
+          "fr": "Une sauvegarde puis une restauration",
+          "en": "A backup followed by a restore"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Un coordinateur demande aux participants de préparer ; si tous répondent oui, il ordonne le COMMIT, sinon le ROLLBACK, ce qui garantit l'atomicité distribuée.",
+        "en": "A coordinator asks participants to prepare; if all say yes it orders COMMIT, otherwise ROLLBACK, guaranteeing distributed atomicity."
+      }
+    },
+    {
+      "code": "TRX-019",
+      "difficulty": "medium",
+      "tags": [
+        "consistency"
+      ],
+      "text": {
+        "fr": "Que garantit la propriété de cohérence (Consistency) des transactions ?",
+        "en": "What does the Consistency property of transactions guarantee?"
+      },
+      "options": [
+        {
+          "fr": "Que toutes les tables ont le même nombre de lignes",
+          "en": "That all tables have the same number of rows"
+        },
+        {
+          "fr": "Que la base ne contient jamais de données",
+          "en": "That the database never contains data"
+        },
+        {
+          "fr": "Que les requêtes sont toujours rapides",
+          "en": "That queries are always fast"
+        },
+        {
+          "fr": "Une transaction fait passer la base d'un état valide à un autre état valide, en respectant les contraintes",
+          "en": "A transaction moves the database from one valid state to another, respecting constraints"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Clés, contraintes d'intégrité et règles métier doivent rester vérifiées à la fin de chaque transaction.",
+        "en": "Keys, integrity constraints and business rules must remain satisfied at the end of each transaction."
+      }
+    },
+    {
+      "code": "TRX-020",
+      "difficulty": "medium",
+      "tags": [
+        "sql",
+        "rollback",
+        "code"
+      ],
+      "text": {
+        "fr": "Que fait la séquence suivante ? `BEGIN; UPDATE account SET balance = balance - 100 WHERE id = 1; UPDATE account SET balance = balance + 100 WHERE id = 2; ROLLBACK;`",
+        "en": "What does the following sequence do? `BEGIN; UPDATE account SET balance = balance - 100 WHERE id = 1; UPDATE account SET balance = balance + 100 WHERE id = 2; ROLLBACK;`"
+      },
+      "options": [
+        {
+          "fr": "Aucun changement définitif : les deux mises à jour sont annulées",
+          "en": "No permanent change: both updates are undone"
+        },
+        {
+          "fr": "La table des comptes est supprimée",
+          "en": "The account table is dropped"
+        },
+        {
+          "fr": "Seule la première mise à jour est appliquée",
+          "en": "Only the first update is applied"
+        },
+        {
+          "fr": "Le virement est validé définitivement",
+          "en": "The transfer is permanently committed"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "ROLLBACK annule toutes les opérations depuis BEGIN : les soldes retrouvent leurs valeurs initiales.",
+        "en": "ROLLBACK undoes all operations since BEGIN: balances return to their initial values."
+      }
+    }
+  ]
+}

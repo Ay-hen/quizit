@@ -1,0 +1,421 @@
+{
+  "category": "data",
+  "subcategory": "data-engineering",
+  "questions": [
+    {
+      "code": "DEN-001",
+      "difficulty": "easy",
+      "tags": [
+        "role"
+      ],
+      "text": {
+        "fr": "Quel est le rôle principal d'un ingénieur de données (data engineer) ?",
+        "en": "What is the main role of a data engineer?"
+      },
+      "options": [
+        {
+          "fr": "Concevoir et maintenir les pipelines qui collectent, transforment et mettent à disposition les données",
+          "en": "Designing and maintaining pipelines that collect, transform and deliver data"
+        },
+        {
+          "fr": "Rédiger uniquement des rapports juridiques",
+          "en": "Writing legal reports only"
+        },
+        {
+          "fr": "Peindre l'interface utilisateur",
+          "en": "Painting the user interface"
+        },
+        {
+          "fr": "Réparer les imprimantes",
+          "en": "Repairing printers"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Il fournit aux data scientists et analystes des données fiables, à jour et accessibles.",
+        "en": "It provides data scientists and analysts with reliable, up-to-date, accessible data."
+      }
+    },
+    {
+      "code": "DEN-002",
+      "difficulty": "medium",
+      "tags": [
+        "batch",
+        "streaming"
+      ],
+      "text": {
+        "fr": "Quelle différence existe entre traitement par lots (batch) et traitement en flux (streaming) ?",
+        "en": "What is the difference between batch and stream processing?"
+      },
+      "options": [
+        {
+          "fr": "Le batch est toujours en temps réel",
+          "en": "Batch is always real-time"
+        },
+        {
+          "fr": "Le batch traite des volumes accumulés à intervalles planifiés, le streaming traite les événements au fil de l'eau",
+          "en": "Batch processes accumulated volumes at scheduled intervals, streaming processes events as they arrive"
+        },
+        {
+          "fr": "Ils sont identiques",
+          "en": "They are identical"
+        },
+        {
+          "fr": "Le streaming ne traite jamais de données",
+          "en": "Streaming never processes data"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Le batch convient aux rapports quotidiens ; le streaming aux alertes et tableaux de bord en quasi-temps réel.",
+        "en": "Batch suits daily reports; streaming suits alerts and near-real-time dashboards."
+      }
+    },
+    {
+      "code": "DEN-003",
+      "difficulty": "medium",
+      "tags": [
+        "parquet",
+        "columnar"
+      ],
+      "text": {
+        "fr": "Quel avantage offre le format Parquet pour l'analytique ?",
+        "en": "What advantage does the Parquet format offer for analytics?"
+      },
+      "options": [
+        {
+          "fr": "Un stockage en texte brut lisible à l'œil nu",
+          "en": "Plain-text storage readable by eye"
+        },
+        {
+          "fr": "L'impossibilité de stocker des nombres",
+          "en": "Inability to store numbers"
+        },
+        {
+          "fr": "Un stockage en colonnes compressé, qui ne lit que les colonnes nécessaires",
+          "en": "Compressed columnar storage that reads only the needed columns"
+        },
+        {
+          "fr": "Une obligation d'utiliser une seule ligne par fichier",
+          "en": "A requirement of one row per file"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Les requêtes analytiques lisent peu de colonnes sur beaucoup de lignes : le format colonne réduit les entrées-sorties.",
+        "en": "Analytical queries read few columns over many rows: the columnar format reduces I/O."
+      }
+    },
+    {
+      "code": "DEN-004",
+      "difficulty": "medium",
+      "tags": [
+        "idempotence"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'un traitement idempotent dans un pipeline de données ?",
+        "en": "What is an idempotent job in a data pipeline?"
+      },
+      "options": [
+        {
+          "fr": "Un traitement qui supprime les données sources",
+          "en": "A job that deletes source data"
+        },
+        {
+          "fr": "Un traitement qui s'exécute une seule fois dans la vie du système",
+          "en": "A job that runs only once in the system's lifetime"
+        },
+        {
+          "fr": "Un traitement sans entrée",
+          "en": "A job with no input"
+        },
+        {
+          "fr": "Un traitement qui, relancé plusieurs fois, produit le même résultat sans doublons",
+          "en": "A job that, re-run several times, yields the same result without duplicates"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "L'idempotence permet de rejouer un traitement après une panne sans corrompre les données (écriture par remplacement de partition, clés uniques).",
+        "en": "Idempotence lets a job be replayed after a failure without corrupting data (partition overwrite, unique keys)."
+      }
+    },
+    {
+      "code": "DEN-005",
+      "difficulty": "medium",
+      "tags": [
+        "airflow",
+        "orchestration"
+      ],
+      "text": {
+        "fr": "À quoi sert Apache Airflow ?",
+        "en": "What is Apache Airflow used for?"
+      },
+      "options": [
+        {
+          "fr": "Orchestrer et planifier des workflows de traitement sous forme de graphes de tâches",
+          "en": "Orchestrating and scheduling processing workflows as task graphs"
+        },
+        {
+          "fr": "Entraîner des réseaux de neurones uniquement",
+          "en": "Training neural networks only"
+        },
+        {
+          "fr": "Stocker les fichiers volumineux",
+          "en": "Storing large files"
+        },
+        {
+          "fr": "Remplacer le système d'exploitation",
+          "en": "Replacing the operating system"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "On définit en Python des DAG de tâches avec leurs dépendances ; Airflow gère l'exécution, les reprises et la supervision.",
+        "en": "Task DAGs with dependencies are defined in Python; Airflow handles execution, retries and monitoring."
+      }
+    },
+    {
+      "code": "DEN-006",
+      "difficulty": "hard",
+      "tags": [
+        "dag"
+      ],
+      "text": {
+        "fr": "Que signifie DAG et pourquoi est-il utilisé pour décrire des pipelines ?",
+        "en": "What does DAG mean and why is it used to describe pipelines?"
+      },
+      "options": [
+        {
+          "fr": "Document administratif généré : un format de fichier",
+          "en": "Generated administrative document: a file format"
+        },
+        {
+          "fr": "Graphe orienté acyclique : les tâches ont des dépendances ordonnées sans cycle, ce qui garantit un ordre d'exécution valide",
+          "en": "Directed acyclic graph: tasks have ordered dependencies without cycles, ensuring a valid execution order"
+        },
+        {
+          "fr": "Disque à accès grand : un type de stockage",
+          "en": "Disk with great access: a storage type"
+        },
+        {
+          "fr": "Graphe aléatoire de données : il autorise les cycles infinis",
+          "en": "Random data graph: it allows infinite cycles"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "L'absence de cycle évite qu'une tâche dépende indirectement d'elle-même, ce qui bloquerait l'exécution.",
+        "en": "The absence of cycles prevents a task from indirectly depending on itself, which would block execution."
+      }
+    },
+    {
+      "code": "DEN-007",
+      "difficulty": "medium",
+      "tags": [
+        "data-quality"
+      ],
+      "text": {
+        "fr": "Lequel de ces critères est une dimension classique de la qualité des données ?",
+        "en": "Which of these is a classic dimension of data quality?"
+      },
+      "options": [
+        {
+          "fr": "La couleur du fichier",
+          "en": "File color"
+        },
+        {
+          "fr": "Le nombre de pages web",
+          "en": "Number of web pages"
+        },
+        {
+          "fr": "L'exhaustivité (completeness)",
+          "en": "Completeness"
+        },
+        {
+          "fr": "La marque du serveur",
+          "en": "Server brand"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "On évalue aussi l'exactitude, la cohérence, l'actualité et l'unicité.",
+        "en": "Accuracy, consistency, timeliness and uniqueness are also assessed."
+      }
+    },
+    {
+      "code": "DEN-008",
+      "difficulty": "medium",
+      "tags": [
+        "partitioning",
+        "performance"
+      ],
+      "text": {
+        "fr": "Pourquoi partitionne-t-on souvent des fichiers de données par date ?",
+        "en": "Why are data files often partitioned by date?"
+      },
+      "options": [
+        {
+          "fr": "Pour empêcher toute lecture",
+          "en": "To prevent any reading"
+        },
+        {
+          "fr": "Pour augmenter la taille totale des données",
+          "en": "To increase total data size"
+        },
+        {
+          "fr": "Pour supprimer les doublons automatiquement",
+          "en": "To remove duplicates automatically"
+        },
+        {
+          "fr": "Pour que les requêtes filtrées par date ne lisent que les partitions concernées",
+          "en": "So queries filtered by date read only the relevant partitions"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Cette élagage de partitions (partition pruning) réduit considérablement le volume lu.",
+        "en": "This partition pruning greatly reduces the volume read."
+      }
+    },
+    {
+      "code": "DEN-009",
+      "difficulty": "medium",
+      "tags": [
+        "cdc"
+      ],
+      "text": {
+        "fr": "Que fait la capture des changements de données (CDC) ?",
+        "en": "What does change data capture (CDC) do?"
+      },
+      "options": [
+        {
+          "fr": "Détecter et propager les insertions, mises à jour et suppressions d'une base source",
+          "en": "Detect and propagate inserts, updates and deletes from a source database"
+        },
+        {
+          "fr": "Chiffrer les sauvegardes",
+          "en": "Encrypt backups"
+        },
+        {
+          "fr": "Copier toute la base à chaque seconde",
+          "en": "Copy the entire database every second"
+        },
+        {
+          "fr": "Compiler les requêtes",
+          "en": "Compile queries"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Souvent basée sur le journal des transactions (Debezium par exemple), elle alimente entrepôts et flux en quasi-temps réel.",
+        "en": "Often based on the transaction log (Debezium for example), it feeds warehouses and streams in near real time."
+      }
+    },
+    {
+      "code": "DEN-010",
+      "difficulty": "hard",
+      "tags": [
+        "lambda",
+        "kappa"
+      ],
+      "text": {
+        "fr": "Quelle caractéristique distingue l'architecture Kappa de l'architecture Lambda ?",
+        "en": "Which characteristic distinguishes Kappa architecture from Lambda architecture?"
+      },
+      "options": [
+        {
+          "fr": "Lambda n'utilise que des tables SQL",
+          "en": "Lambda only uses SQL tables"
+        },
+        {
+          "fr": "Kappa utilise un seul chemin de traitement en flux, y compris pour le retraitement, là où Lambda combine batch et streaming",
+          "en": "Kappa uses a single streaming path, including for reprocessing, where Lambda combines batch and streaming"
+        },
+        {
+          "fr": "Kappa n'utilise aucun flux",
+          "en": "Kappa uses no streams"
+        },
+        {
+          "fr": "Les deux sont strictement identiques",
+          "en": "Both are strictly identical"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Kappa simplifie la maintenance en évitant de dupliquer la logique entre deux chaînes, au prix d'un journal d'événements rejouable (Kafka).",
+        "en": "Kappa simplifies maintenance by avoiding duplicating logic across two pipelines, at the price of a replayable event log (Kafka)."
+      }
+    },
+    {
+      "code": "DEN-011",
+      "difficulty": "medium",
+      "tags": [
+        "avro",
+        "formats"
+      ],
+      "text": {
+        "fr": "Quelle est une caractéristique du format Avro ?",
+        "en": "What is a characteristic of the Avro format?"
+      },
+      "options": [
+        {
+          "fr": "Un format qui ne stocke que du texte non structuré",
+          "en": "A format storing only unstructured text"
+        },
+        {
+          "fr": "Un format réservé aux PDF",
+          "en": "A format reserved for PDFs"
+        },
+        {
+          "fr": "Un format binaire orienté lignes avec schéma intégré, qui facilite l'évolution du schéma",
+          "en": "A row-oriented binary format with embedded schema, easing schema evolution"
+        },
+        {
+          "fr": "Un format image",
+          "en": "An image format"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Avro est très utilisé avec Kafka ; Parquet, orienté colonnes, est préféré pour l'analytique.",
+        "en": "Avro is widely used with Kafka; Parquet, column-oriented, is preferred for analytics."
+      }
+    },
+    {
+      "code": "DEN-012",
+      "difficulty": "medium",
+      "tags": [
+        "lineage",
+        "governance"
+      ],
+      "text": {
+        "fr": "Que désigne la traçabilité des données (data lineage) ?",
+        "en": "What does data lineage refer to?"
+      },
+      "options": [
+        {
+          "fr": "La vitesse de la connexion Internet",
+          "en": "Internet connection speed"
+        },
+        {
+          "fr": "La couleur des graphiques",
+          "en": "The color of charts"
+        },
+        {
+          "fr": "Le nombre de lignes d'un fichier",
+          "en": "A file's number of rows"
+        },
+        {
+          "fr": "Le suivi de l'origine des données et des transformations subies jusqu'à leur usage final",
+          "en": "Tracking data's origin and the transformations it undergoes up to its final use"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Elle facilite l'audit, l'analyse d'impact d'un changement et la conformité (par exemple avec la loi 09-08).",
+        "en": "It eases auditing, change impact analysis and compliance (for example with Law 09-08)."
+      }
+    }
+  ]
+}

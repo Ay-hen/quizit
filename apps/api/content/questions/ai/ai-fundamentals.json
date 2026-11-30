@@ -1,0 +1,359 @@
+{
+  "category": "ai",
+  "subcategory": "ai-fundamentals",
+  "questions": [
+    {
+      "code": "AIF-001",
+      "difficulty": "easy",
+      "tags": [
+        "turing",
+        "history"
+      ],
+      "text": {
+        "fr": "Que cherche à évaluer le test de Turing ?",
+        "en": "What does the Turing test aim to evaluate?"
+      },
+      "options": [
+        {
+          "fr": "La sécurité d'un réseau",
+          "en": "A network's security"
+        },
+        {
+          "fr": "Si une machine peut se comporter de manière indiscernable d'un humain dans une conversation",
+          "en": "Whether a machine can behave indistinguishably from a human in a conversation"
+        },
+        {
+          "fr": "La vitesse de calcul d'un processeur",
+          "en": "A processor's computing speed"
+        },
+        {
+          "fr": "La capacité de stockage d'un disque",
+          "en": "A disk's storage capacity"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Proposé par Alan Turing en 1950, ce test confronte un juge à un humain et à une machine, sans qu'il sache lequel est lequel.",
+        "en": "Proposed by Alan Turing in 1950, this test has a judge converse with a human and a machine without knowing which is which."
+      }
+    },
+    {
+      "code": "AIF-002",
+      "difficulty": "easy",
+      "tags": [
+        "ai",
+        "ml",
+        "dl"
+      ],
+      "text": {
+        "fr": "Quelle relation d'inclusion décrit correctement IA, apprentissage automatique et apprentissage profond ?",
+        "en": "Which inclusion relationship correctly describes AI, machine learning and deep learning?"
+      },
+      "options": [
+        {
+          "fr": "L'apprentissage automatique contient l'IA",
+          "en": "Machine learning contains AI"
+        },
+        {
+          "fr": "Ce sont trois domaines sans lien",
+          "en": "They are three unrelated fields"
+        },
+        {
+          "fr": "L'apprentissage profond est inclus dans l'apprentissage automatique, lui-même inclus dans l'IA",
+          "en": "Deep learning is included in machine learning, itself included in AI"
+        },
+        {
+          "fr": "L'IA est incluse dans l'apprentissage profond",
+          "en": "AI is included in deep learning"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "L'IA est le domaine le plus large ; le machine learning en est une branche, et le deep learning (réseaux de neurones profonds) une sous-branche.",
+        "en": "AI is the broadest field; machine learning is a branch, and deep learning (deep neural networks) a sub-branch."
+      }
+    },
+    {
+      "code": "AIF-003",
+      "difficulty": "medium",
+      "tags": [
+        "expert-systems",
+        "symbolic"
+      ],
+      "text": {
+        "fr": "De quoi se compose typiquement un système expert ?",
+        "en": "What does an expert system typically consist of?"
+      },
+      "options": [
+        {
+          "fr": "Un simple tableur",
+          "en": "A simple spreadsheet"
+        },
+        {
+          "fr": "Un réseau de neurones à plusieurs milliards de paramètres",
+          "en": "A neural network with billions of parameters"
+        },
+        {
+          "fr": "Un compilateur et un éditeur de liens",
+          "en": "A compiler and a linker"
+        },
+        {
+          "fr": "Une base de connaissances (règles) et un moteur d'inférence",
+          "en": "A knowledge base (rules) and an inference engine"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Le moteur applique les règles SI-ALORS de la base à des faits pour en déduire de nouvelles conclusions : c'est l'IA symbolique.",
+        "en": "The engine applies the base's IF-THEN rules to facts to derive new conclusions: this is symbolic AI."
+      }
+    },
+    {
+      "code": "AIF-004",
+      "difficulty": "medium",
+      "tags": [
+        "narrow-ai",
+        "agi"
+      ],
+      "text": {
+        "fr": "Que désigne une IA « faible » (ou étroite) ?",
+        "en": "What is meant by \"weak\" (or narrow) AI?"
+      },
+      "options": [
+        {
+          "fr": "Un système conçu pour une tâche précise, comme la reconnaissance d'images ou la traduction",
+          "en": "A system designed for a specific task, such as image recognition or translation"
+        },
+        {
+          "fr": "Une IA dotée d'une conscience humaine",
+          "en": "An AI endowed with human consciousness"
+        },
+        {
+          "fr": "Une IA sans aucune donnée",
+          "en": "An AI with no data"
+        },
+        {
+          "fr": "Une IA qui ne fonctionne jamais",
+          "en": "An AI that never works"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Les systèmes actuels sont des IA étroites ; l'IA générale (AGI), capable d'égaler l'humain dans tous les domaines, reste hypothétique.",
+        "en": "Today's systems are narrow AI; artificial general intelligence (AGI), able to match humans in all domains, remains hypothetical."
+      }
+    },
+    {
+      "code": "AIF-005",
+      "difficulty": "medium",
+      "tags": [
+        "search",
+        "a-star"
+      ],
+      "text": {
+        "fr": "Quelle fonction d'évaluation l'algorithme A* utilise-t-il ?",
+        "en": "Which evaluation function does the A* algorithm use?"
+      },
+      "options": [
+        {
+          "fr": "f(n) = g(n) × h(n)",
+          "en": "f(n) = g(n) × h(n)"
+        },
+        {
+          "fr": "f(n) = g(n) + h(n)",
+          "en": "f(n) = g(n) + h(n)"
+        },
+        {
+          "fr": "f(n) = h(n) − g(n)",
+          "en": "f(n) = h(n) − g(n)"
+        },
+        {
+          "fr": "f(n) = g(n) uniquement",
+          "en": "f(n) = g(n) only"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "g(n) est le coût déjà parcouru depuis le départ et h(n) une estimation du coût restant jusqu'au but.",
+        "en": "g(n) is the cost already traveled from the start and h(n) an estimate of the remaining cost to the goal."
+      }
+    },
+    {
+      "code": "AIF-006",
+      "difficulty": "hard",
+      "tags": [
+        "search",
+        "heuristic",
+        "admissible"
+      ],
+      "text": {
+        "fr": "Quelle propriété doit avoir une heuristique pour que A* garantisse une solution optimale ?",
+        "en": "Which property must a heuristic have for A* to guarantee an optimal solution?"
+      },
+      "options": [
+        {
+          "fr": "Toujours valoir zéro, sans exception",
+          "en": "Always being zero, with no exception"
+        },
+        {
+          "fr": "Être aléatoire",
+          "en": "Being random"
+        },
+        {
+          "fr": "Être admissible : ne jamais surestimer le coût réel jusqu'au but",
+          "en": "Being admissible: never overestimating the true cost to the goal"
+        },
+        {
+          "fr": "Toujours surestimer le coût réel",
+          "en": "Always overestimating the true cost"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Une heuristique admissible (et cohérente en recherche sur graphe) assure l'optimalité ; h = 0 est admissible mais ramène A* à Dijkstra.",
+        "en": "An admissible (and consistent for graph search) heuristic ensures optimality; h = 0 is admissible but reduces A* to Dijkstra."
+      }
+    },
+    {
+      "code": "AIF-007",
+      "difficulty": "medium",
+      "tags": [
+        "search",
+        "bfs"
+      ],
+      "text": {
+        "fr": "Quelle propriété a la recherche en largeur (BFS) dans un graphe non pondéré ?",
+        "en": "What property does breadth-first search (BFS) have in an unweighted graph?"
+      },
+      "options": [
+        {
+          "fr": "Elle ne termine jamais",
+          "en": "It never terminates"
+        },
+        {
+          "fr": "Elle consomme toujours moins de mémoire que DFS",
+          "en": "It always uses less memory than DFS"
+        },
+        {
+          "fr": "Elle ne fonctionne que sur des arbres binaires",
+          "en": "It only works on binary trees"
+        },
+        {
+          "fr": "Elle trouve le chemin ayant le moins d'arêtes vers le but",
+          "en": "It finds the path with the fewest edges to the goal"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "BFS explore niveau par niveau et est complète et optimale en nombre d'arêtes, mais sa mémoire est exponentielle en profondeur.",
+        "en": "BFS explores level by level and is complete and optimal in number of edges, but its memory grows exponentially with depth."
+      }
+    },
+    {
+      "code": "AIF-008",
+      "difficulty": "medium",
+      "tags": [
+        "agents",
+        "rationality"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'un agent rationnel en IA ?",
+        "en": "What is a rational agent in AI?"
+      },
+      "options": [
+        {
+          "fr": "Un agent qui choisit l'action maximisant sa mesure de performance attendue, au vu de ses perceptions",
+          "en": "An agent that chooses the action maximizing its expected performance measure given its percepts"
+        },
+        {
+          "fr": "Un agent qui ne perçoit jamais son environnement",
+          "en": "An agent that never perceives its environment"
+        },
+        {
+          "fr": "Un agent qui agit au hasard",
+          "en": "An agent that acts randomly"
+        },
+        {
+          "fr": "Un agent qui copie toujours un humain",
+          "en": "An agent that always copies a human"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Un agent perçoit son environnement par des capteurs et agit par des actionneurs ; la rationalité se définit par rapport à une mesure de performance.",
+        "en": "An agent perceives its environment through sensors and acts through actuators; rationality is defined relative to a performance measure."
+      }
+    },
+    {
+      "code": "AIF-009",
+      "difficulty": "medium",
+      "tags": [
+        "games",
+        "minimax",
+        "alpha-beta"
+      ],
+      "text": {
+        "fr": "À quoi sert l'élagage alpha-bêta dans l'algorithme Minimax ?",
+        "en": "What is alpha-beta pruning used for in the Minimax algorithm?"
+      },
+      "options": [
+        {
+          "fr": "Rendre le jeu aléatoire",
+          "en": "Making the game random"
+        },
+        {
+          "fr": "Ignorer des branches inutiles pour réduire les nœuds évalués, sans changer le résultat",
+          "en": "Skipping useless branches to reduce evaluated nodes, without changing the result"
+        },
+        {
+          "fr": "Changer la règle du jeu",
+          "en": "Changing the game rule"
+        },
+        {
+          "fr": "Chiffrer l'arbre de jeu",
+          "en": "Encrypting the game tree"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Minimax s'applique aux jeux à deux joueurs à somme nulle ; l'élagage accélère considérablement la recherche pour un même résultat.",
+        "en": "Minimax applies to two-player zero-sum games; pruning greatly speeds up the search for the same result."
+      }
+    },
+    {
+      "code": "AIF-010",
+      "difficulty": "medium",
+      "tags": [
+        "history",
+        "dartmouth"
+      ],
+      "text": {
+        "fr": "Où et quand le terme « intelligence artificielle » a-t-il été introduit ?",
+        "en": "Where and when was the term \"artificial intelligence\" introduced?"
+      },
+      "options": [
+        {
+          "fr": "À Paris en 1900",
+          "en": "In Paris in 1900"
+        },
+        {
+          "fr": "Par Tim Berners-Lee en 1991",
+          "en": "By Tim Berners-Lee in 1991"
+        },
+        {
+          "fr": "À la conférence de Dartmouth en 1956, notamment par John McCarthy",
+          "en": "At the Dartmouth conference in 1956, notably by John McCarthy"
+        },
+        {
+          "fr": "À Casablanca en 1985",
+          "en": "In Casablanca in 1985"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "L'atelier de Dartmouth (1956) est généralement considéré comme l'acte de naissance du domaine.",
+        "en": "The Dartmouth workshop (1956) is generally regarded as the birth of the field."
+      }
+    }
+  ]
+}

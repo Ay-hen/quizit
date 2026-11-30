@@ -1,0 +1,287 @@
+{
+  "category": "cloud-devops",
+  "subcategory": "docker-devops",
+  "questions": [
+    {
+      "code": "DOK-001",
+      "difficulty": "easy",
+      "tags": [
+        "docker",
+        "containers"
+      ],
+      "text": {
+        "fr": "Quelle différence existe entre un conteneur et une machine virtuelle ?",
+        "en": "What is the difference between a container and a virtual machine?"
+      },
+      "options": [
+        {
+          "fr": "Une VM partage le noyau de l'hôte",
+          "en": "A VM shares the host kernel"
+        },
+        {
+          "fr": "Un conteneur partage le noyau de l'hôte, ce qui le rend plus léger qu'une VM qui embarque un OS complet",
+          "en": "A container shares the host kernel, making it lighter than a VM that includes a full OS"
+        },
+        {
+          "fr": "Un conteneur embarque toujours un OS complet",
+          "en": "A container always includes a full OS"
+        },
+        {
+          "fr": "Il n'y a aucune différence",
+          "en": "There is no difference"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Les conteneurs démarrent plus vite et consomment moins, mais offrent un isolement moins fort qu'une VM.",
+        "en": "Containers start faster and use less, but provide weaker isolation than a VM."
+      }
+    },
+    {
+      "code": "DOK-002",
+      "difficulty": "medium",
+      "tags": [
+        "docker",
+        "dockerfile"
+      ],
+      "text": {
+        "fr": "À quoi sert un Dockerfile ?",
+        "en": "What is a Dockerfile used for?"
+      },
+      "options": [
+        {
+          "fr": "Lister les conteneurs en cours",
+          "en": "Listing running containers"
+        },
+        {
+          "fr": "Chiffrer un volume",
+          "en": "Encrypting a volume"
+        },
+        {
+          "fr": "Décrire pas à pas la construction d'une image Docker",
+          "en": "Describing step by step how to build a Docker image"
+        },
+        {
+          "fr": "Sauvegarder une base de données",
+          "en": "Backing up a database"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Il contient des instructions comme FROM, COPY, RUN et CMD ; `docker build` en produit une image.",
+        "en": "It contains instructions like FROM, COPY, RUN and CMD; `docker build` produces an image from it."
+      }
+    },
+    {
+      "code": "DOK-003",
+      "difficulty": "medium",
+      "tags": [
+        "docker",
+        "image",
+        "container"
+      ],
+      "text": {
+        "fr": "Quelle est la différence entre une image et un conteneur Docker ?",
+        "en": "What is the difference between a Docker image and a container?"
+      },
+      "options": [
+        {
+          "fr": "Le conteneur est un modèle, l'image est un processus",
+          "en": "The container is a template, the image is a process"
+        },
+        {
+          "fr": "Ce sont deux mots pour la même chose",
+          "en": "They are two words for the same thing"
+        },
+        {
+          "fr": "L'image ne peut être utilisée qu'une seule fois",
+          "en": "The image can only be used once"
+        },
+        {
+          "fr": "L'image est un modèle immuable, le conteneur en est une instance en cours d'exécution",
+          "en": "The image is an immutable template, the container is a running instance of it"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "À partir d'une même image, on peut lancer plusieurs conteneurs indépendants.",
+        "en": "From the same image, several independent containers can be launched."
+      }
+    },
+    {
+      "code": "DOK-004",
+      "difficulty": "medium",
+      "tags": [
+        "docker",
+        "commands"
+      ],
+      "text": {
+        "fr": "Quelle commande liste les conteneurs Docker en cours d'exécution ?",
+        "en": "Which command lists the running Docker containers?"
+      },
+      "options": [
+        {
+          "fr": "docker ps",
+          "en": "docker ps"
+        },
+        {
+          "fr": "docker build",
+          "en": "docker build"
+        },
+        {
+          "fr": "docker pull",
+          "en": "docker pull"
+        },
+        {
+          "fr": "docker images",
+          "en": "docker images"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "`docker images` liste les images, `docker pull` télécharge une image et `docker build` en construit une.",
+        "en": "`docker images` lists images, `docker pull` downloads an image and `docker build` builds one."
+      }
+    },
+    {
+      "code": "DOK-005",
+      "difficulty": "medium",
+      "tags": [
+        "docker",
+        "ports"
+      ],
+      "text": {
+        "fr": "Que fait `docker run -p 8080:80 nginx` ?",
+        "en": "What does `docker run -p 8080:80 nginx` do?"
+      },
+      "options": [
+        {
+          "fr": "Arrête tous les conteneurs",
+          "en": "Stops all containers"
+        },
+        {
+          "fr": "Lance un conteneur nginx et relie le port 8080 de l'hôte au port 80 du conteneur",
+          "en": "Runs an nginx container and maps host port 8080 to container port 80"
+        },
+        {
+          "fr": "Relie le port 80 de l'hôte au port 8080 du conteneur",
+          "en": "Maps host port 80 to container port 8080"
+        },
+        {
+          "fr": "Supprime l'image nginx",
+          "en": "Deletes the nginx image"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Le format est `-p port_hôte:port_conteneur` : le site est alors accessible sur http://localhost:8080.",
+        "en": "The format is `-p host_port:container_port`: the site is then reachable at http://localhost:8080."
+      }
+    },
+    {
+      "code": "DOK-006",
+      "difficulty": "medium",
+      "tags": [
+        "docker",
+        "volumes"
+      ],
+      "text": {
+        "fr": "À quoi servent les volumes Docker ?",
+        "en": "What are Docker volumes used for?"
+      },
+      "options": [
+        {
+          "fr": "Chiffrer les images",
+          "en": "Encrypting images"
+        },
+        {
+          "fr": "Augmenter le volume sonore",
+          "en": "Increasing sound volume"
+        },
+        {
+          "fr": "Conserver des données au-delà de la vie du conteneur",
+          "en": "Persisting data beyond the container's lifetime"
+        },
+        {
+          "fr": "Accélérer le démarrage du processeur",
+          "en": "Speeding up CPU startup"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Le système de fichiers d'un conteneur est éphémère ; un volume ou un bind mount permet de garder bases de données ou fichiers.",
+        "en": "A container's filesystem is ephemeral; a volume or bind mount keeps databases or files."
+      }
+    },
+    {
+      "code": "DOK-007",
+      "difficulty": "hard",
+      "tags": [
+        "kubernetes",
+        "pod"
+      ],
+      "text": {
+        "fr": "Quel est le plus petit objet déployable dans Kubernetes ?",
+        "en": "What is the smallest deployable object in Kubernetes?"
+      },
+      "options": [
+        {
+          "fr": "Le Namespace",
+          "en": "The Namespace"
+        },
+        {
+          "fr": "Le Cluster",
+          "en": "The Cluster"
+        },
+        {
+          "fr": "L'Ingress",
+          "en": "The Ingress"
+        },
+        {
+          "fr": "Le Pod",
+          "en": "The Pod"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Un Pod regroupe un ou plusieurs conteneurs partageant réseau et stockage ; un Deployment gère leur réplication.",
+        "en": "A Pod groups one or more containers sharing network and storage; a Deployment manages their replication."
+      }
+    },
+    {
+      "code": "DOK-008",
+      "difficulty": "hard",
+      "tags": [
+        "iac",
+        "terraform"
+      ],
+      "text": {
+        "fr": "Qu'est-ce que l'infrastructure as code (IaC) ?",
+        "en": "What is infrastructure as code (IaC)?"
+      },
+      "options": [
+        {
+          "fr": "Décrire et provisionner l'infrastructure à l'aide de fichiers versionnés et reproductibles, par exemple avec Terraform",
+          "en": "Describing and provisioning infrastructure with versioned, reproducible files, for example with Terraform"
+        },
+        {
+          "fr": "Configurer chaque serveur à la main uniquement",
+          "en": "Only configuring each server by hand"
+        },
+        {
+          "fr": "Écrire du code sans aucune infrastructure",
+          "en": "Writing code with no infrastructure"
+        },
+        {
+          "fr": "Imprimer le code sur papier",
+          "en": "Printing the code on paper"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "L'IaC rend les environnements reproductibles, auditables et révisables comme du code, avec contrôle de version.",
+        "en": "IaC makes environments reproducible, auditable and reviewable like code, with version control."
+      }
+    }
+  ]
+}
