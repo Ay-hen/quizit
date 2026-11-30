@@ -1,119 +1,441 @@
-# QuizIT: merged project (API + web)
+# QuizIT — Merged Project (API + Web)
 
-Single archive containing the Express/Prisma/PostgreSQL API (`apps/api`) and the React/Vite web app
-(`apps/web`). The layout follows the project's existing npm-workspaces monorepo convention, so each app
-stays independently maintainable. See `MERGE_REPORT.md` for what was merged and what was verified.
+A unified archive containing the **Express/Prisma/PostgreSQL API** (`apps/api`) and the **React/Vite web application** (`apps/web`).
 
-## Quick start (Docker, recommended)
+The project follows the existing npm-workspaces monorepo structure, keeping each application independently maintainable.
 
-    sh scripts/setup-env.sh                 # creates .env with generated JWT secret + DB password
-    docker compose up --build -V            # postgres + api (:4000) + web (:5173)
+See [`MERGE_REPORT.md`](./MERGE_REPORT.md) for details about the merge and verification results.
 
-    # first run only, in a second terminal:
-    docker compose exec api npm run db:migrate -- --name init
-    docker compose exec api npm run content:validate
-    docker compose exec api npm run db:seed
+---
 
-Open http://localhost:5173. The "demo" button on the login page uses the demo account created by the API.
-To get an admin account, set `SEED_ADMIN_EMAIL` / `SEED_ADMIN_PASSWORD` in `.env` before `db:seed`.
+## Quick Start (Docker — Recommended)
 
-How the web app reaches the API: the browser calls `/api/...` on the web origin (5173) and the Vite dev
-server proxies it to the API (`VITE_API_PROXY_TARGET`, set by docker-compose to `http://api:4000`).
-Because it is same-origin, the httpOnly refresh cookie (`qcm_refresh`) works without CORS tricks.
-To call the API directly instead, set `VITE_API_URL=http://localhost:4000/api` for the web app; the API
-already allows `CLIENT_URL` (default `http://localhost:5173`) with credentials.
+### 1. Configure the environment
 
-### Email codes (verification and password recovery)
+```bash
+sh scripts/setup-env.sh
+```
 
-Registration and "Forgot password" send a 6-digit code by email. Configure delivery in `.env`
-(all variables are documented in `.env.example`):
+This script creates a `.env` file with a generated JWT secret and database password.
 
-| `EMAIL_PROVIDER` | Use | Required variables |
+Alternatively, copy the example environment file:
+
+```bash
+cp .env.example .env
+```
+
+If you use this alternative, configure the required variables manually.
+
+### 2. Start the application
+
+```bash
+docker compose up --build -V
+```
+
+This starts:
+
+- PostgreSQL database
+- Express API on port `4000`
+- React/Vite web application on port `5173`
+
+### 3. Initialize the database (first run only)
+
+Open a second terminal and run:
+
+```bash
+docker compose exec api npm run db:migrate -- --name init
+docker compose exec api npm run content:validate
+docker compose exec api npm run db:seed
+```
+
+If migration initialization fails, check the migration status:
+
+```bash
+docker compose exec api npx prisma migrate status --schema=apps/api/prisma/schema.prisma
+```
+
+If no migration has been created yet, try:
+
+```bash
+docker compose exec api npx prisma migrate dev --schema=apps/api/prisma/schema.prisma --name init
+```
+
+Then seed the database:
+
+```bash
+docker compose exec api npm run db:seed --workspace=@qcm/api
+```
+
+### 4. Open the application
+
+- **Web application:** http://localhost:5173
+- **API health check:** http://localhost:4000/api/health
+
+The login page includes a **Demo** button that uses the demo account created by the API.
+
+To create an admin account, configure the following variables in `.env` before running the seed command:
+
+```env
+SEED_ADMIN_EMAIL=admin@example.com
+SEED_ADMIN_PASSWORD=your-secure-password
+```
+
+---
+
+## API Connection
+
+By default, the browser communicates with the API through the Vite development server proxy.
+
+The browser sends requests to:
+
+```text
+http://localhost:5173/api/...
+```
+
+Vite forwards these requests to the API using `VITE_API_PROXY_TARGET`, configured by Docker Compose as:
+
+```text
+http://api:4000
+```
+
+Because requests use the same origin, the HTTP-only refresh cookie (`qcm_refresh`) works without additional CORS configuration.
+
+### Connecting directly to the API
+
+If you prefer to call the API directly, configure the web application with:
+
+```env
+VITE_API_URL=http://localhost:4000/api
+```
+
+The API already allows the client origin through `CLIENT_URL`, which defaults to:
+
+```env
+CLIENT_URL=http://localhost:5173
+```
+
+Credentials are enabled for this connection.
+
+---
+
+## Email Verification and Password Recovery
+
+Registration and password recovery use a six-digit verification code sent by email.
+
+Configure email delivery in `.env`. All supported variables are documented in `.env.example`.
+
+### Supported email providers
+
+| Provider | Description | Required variables |
 |---|---|---|
-| `console` (default) | Development only: the email, including the code, is printed in `docker compose logs api`. The API refuses to start in production with it | none |
-| `smtp` | Any SMTP server or relay (Brevo, Mailgun, SendGrid, Amazon SES, Gmail app password, Resend SMTP) | `SMTP_HOST`, `SMTP_PORT`, `SMTP_SECURE`, `SMTP_USER`, `SMTP_PASS`, `EMAIL_FROM` |
-| `resend` | Resend HTTP API | `RESEND_API_KEY`, `EMAIL_FROM` (verified domain) |
+| `console` (default) | Development only. The email and verification code are printed in the API logs. The API refuses to start in production with this provider. | None |
+| `smtp` | Supports SMTP servers and relays such as Brevo, Mailgun, SendGrid, Amazon SES, Gmail App Passwords, and Resend SMTP. | `SMTP_HOST`, `SMTP_PORT`, `SMTP_SECURE`, `SMTP_USER`, `SMTP_PASS`, `EMAIL_FROM` |
+| `resend` | Sends emails through the Resend HTTP API. | `RESEND_API_KEY`, `EMAIL_FROM` (verified domain) |
 
-Local inbox for testing real emails: `docker compose --profile mail up`, then set `EMAIL_PROVIDER=smtp`,
-`SMTP_HOST=mailpit`, `SMTP_PORT=1025` in `.env` and open http://localhost:8025.
-Tuning: `OTP_TTL_MINUTES` (5), `OTP_MAX_ATTEMPTS` (5), `OTP_RESEND_COOLDOWN_SECONDS` (60),
-`OTP_MAX_SENDS_PER_HOUR` (5), `RESET_GRANT_TTL_MINUTES` (10).
+### Testing emails locally with Mailpit
 
-After pulling this change run `docker compose up --build -V` (new dependency `nodemailer`; refresh
-`package-lock.json` with `npm install` and commit it) and `docker compose exec api npm run db:migrate`.
-The `email_otp` migration marks every existing account as verified, so nobody is locked out.
-On a brand-new database it does nothing: create the baseline with `db:migrate -- --name init` and then
-apply `apps/api/prisma/sql/one_active_otp.sql` as described in that file.
+Start the application with the Mailpit profile:
 
-Required environment variables: see `.env.example` (`POSTGRES_*`, `API_PORT`, `CLIENT_URL`,
-`JWT_ACCESS_SECRET` of 32+ characters). Nothing secret is committed.
+```bash
+docker compose --profile mail up
+```
+
+Configure the following variables in `.env`:
+
+```env
+EMAIL_PROVIDER=smtp
+SMTP_HOST=mailpit
+SMTP_PORT=1025
+```
+
+Open the Mailpit inbox:
+
+http://localhost:8025
+
+### OTP configuration
+
+The following variables control verification and password-reset behavior:
+
+| Variable | Default | Description |
+|---|---:|---|
+| `OTP_TTL_MINUTES` | `5` | Verification code expiration time |
+| `OTP_MAX_ATTEMPTS` | `5` | Maximum verification attempts |
+| `OTP_RESEND_COOLDOWN_SECONDS` | `60` | Minimum delay between resend requests |
+| `OTP_MAX_SENDS_PER_HOUR` | `5` | Maximum number of codes sent per hour |
+| `RESET_GRANT_TTL_MINUTES` | `10` | Password-reset authorization expiration time |
+
+### Updating after pulling changes
+
+After pulling changes that introduce the new `nodemailer` dependency:
+
+```bash
+npm install
+docker compose up --build -V
+docker compose exec api npm run db:migrate
+```
+
+Commit the updated `package-lock.json`.
+
+The `email_otp` migration marks existing accounts as verified to prevent users from being locked out.
+
+For a brand-new database, create the baseline migration first:
+
+```bash
+docker compose exec api npm run db:migrate -- --name init
+```
+
+Then apply `apps/api/prisma/sql/one_active_otp.sql` as described in that file.
+
+---
+
+## Environment Variables
+
+Refer to `.env.example` for the complete list of supported environment variables.
+
+The main required variables include:
+
+- `POSTGRES_*` — PostgreSQL connection and configuration
+- `API_PORT` — API server port
+- `CLIENT_URL` — Web application origin
+- `JWT_ACCESS_SECRET` — JWT signing secret (at least 32 characters)
+
+**Important:** Never commit real secrets or production credentials to the repository.
 
 ---
 
 # QuizIT
 
-Preparation platform for Moroccan competitive exams (concours): QCM exams, bilingual
-question bank (FR/EN), progress tracking.
+**QuizIT** is a preparation platform designed for Moroccan competitive examinations (*concours*).
 
-## Run (development)
+The platform provides:
 
-    cp .env.example .env        # set POSTGRES_PASSWORD and JWT_ACCESS_SECRET
-    docker compose up --build -V
+- QCM-based exams and practice sessions
+- A bilingual question bank (French and English)
+- Progress tracking and learning analytics
+- Adaptive revision and personalized learning
 
-- API health: http://localhost:4000/api/health
-- Web: http://localhost:5173
+---
 
-`-V` (renew anonymous volumes) is needed whenever dependencies change, otherwise the
-containers keep an old `node_modules`.
+## Development Setup
 
-## Database and content
+### 1. Install dependencies and configure the environment
 
-    docker compose exec api npm run db:migrate -- --name init     # first time only
-    docker compose exec api npm run content:validate
-    docker compose exec api npm run db:seed
+```bash
+cp .env.example .env
+```
 
-Commit the generated `apps/api/prisma/migrations/` folder.
+Configure at least:
 
-### One correct option per question (recommended, once)
+```env
+POSTGRES_PASSWORD=your-database-password
+JWT_ACCESS_SECRET=your-secret-of-at-least-32-characters
+```
 
-Prisma cannot express partial indexes, so this guarantee is added as a custom migration:
+### 2. Start the services
 
-    docker compose exec api npx prisma migrate dev --create-only --name one_correct_option
+```bash
+docker compose up --build -V
+```
 
-Open the new, empty `apps/api/prisma/migrations/<timestamp>_one_correct_option/migration.sql`,
-paste the contents of `apps/api/prisma/sql/one_correct_option.sql`, then:
+### 3. Initialize the database (first run only)
 
-    docker compose exec api npx prisma migrate dev
+```bash
+docker compose exec api npm run db:migrate -- --name init
+docker compose exec api npm run content:validate
+docker compose exec api npm run db:seed
+```
 
-Run `db:seed` afterwards to confirm re-seeding still works.
+### Application URLs
 
-## Question bank
+| Service | URL |
+|---|---|
+| Web application | http://localhost:5173 |
+| API health check | http://localhost:4000/api/health |
 
-    docker compose exec api npm run content:report       # progress against the plan
-    docker compose exec api npm run content:verify-db    # check the import and run real exams on it
+**Note:** Use the `-V` option whenever dependencies change. It recreates anonymous Docker volumes, ensuring containers do not continue using outdated `node_modules` directories.
 
-Details and writing rules: `docs/question-bank.md`.
+---
+
+## Database and Content Management
+
+### Database migrations
+
+Initialize the database:
+
+```bash
+docker compose exec api npm run db:migrate -- --name init
+```
+
+Validate and seed the content:
+
+```bash
+docker compose exec api npm run content:validate
+docker compose exec api npm run db:seed
+```
+
+Commit the generated `apps/api/prisma/migrations/` directory to version control.
+
+### Enforcing one correct answer per question
+
+Prisma cannot express partial indexes directly. To enforce the rule that each question has at most one correct option, add a custom migration.
+
+Create the migration:
+
+```bash
+docker compose exec api npx prisma migrate dev --create-only --name one_correct_option
+```
+
+Open the generated migration file:
+
+```text
+apps/api/prisma/migrations/<timestamp>_one_correct_option/migration.sql
+```
+
+Paste the SQL contents from:
+
+```text
+apps/api/prisma/sql/one_correct_option.sql
+```
+
+Apply the migration:
+
+```bash
+docker compose exec api npx prisma migrate dev
+```
+
+Finally, verify that seeding still works:
+
+```bash
+docker compose exec api npm run db:seed
+```
+
+---
+
+## Question Bank
+
+The question bank contains the platform's QCM content.
+
+Use the following commands to monitor and verify it:
+
+**Check content progress:**
+
+```bash
+docker compose exec api npm run content:report
+```
+
+**Validate imported questions and run real exam checks:**
+
+```bash
+docker compose exec api npm run content:verify-db
+```
+
+For content structure, writing rules, and import instructions, see:
+
+[`docs/question-bank.md`](./docs/question-bank.md)
+
+---
 
 ## Tests
 
-    docker compose exec api npm test
+Run the API test suite:
 
-Real-PostgreSQL tests for the learning engine (skipped by `npm test`):
+```bash
+docker compose exec api npm test
+```
 
-    docker compose exec -e TEST_DATABASE_URL=postgresql://USER:PASS@postgres:5432/qcm_test api sh -c "npx prisma db push --skip-generate && npm run test:integration"
+### Integration tests with PostgreSQL
 
-## Adaptive learning
+The real-PostgreSQL integration tests are not included in the standard `npm test` command.
 
-Smart Feed, adaptive revision sessions and learning analytics: `docs/learning-engine.md`.
-After applying the migration that adds `UserTopicMastery`, build the profiles of existing users once:
+Run them separately:
 
-    docker compose exec api npm run learning:backfill
+```bash
+docker compose exec \
+  -e TEST_DATABASE_URL=postgresql://USER:PASS@postgres:5432/qcm_test \
+  api sh -c "npx prisma db push --skip-generate && npm run test:integration"
+```
 
-## Layout
+Replace `USER` and `PASS` with the appropriate PostgreSQL credentials.
 
-- `apps/api`: Express + TypeScript API, Prisma schema, content and scripts
-- `apps/web`: React + Vite app
-- `packages/shared`: Zod schemas shared by API, web and content scripts
-- `docs/api.md`: endpoint reference
-- `docs/question-bank.md`: question bank plan, writing rules and commands
-- `docs/requests.http`: ready-to-run requests for the REST Client extension (VS Code)
+---
+
+## Adaptive Learning
+
+QuizIT includes an adaptive learning engine with:
+
+- Smart Feed
+- Adaptive revision sessions
+- Learning analytics
+- Topic mastery tracking
+
+For implementation details, see:
+
+[`docs/learning-engine.md`](./docs/learning-engine.md)
+
+After applying the migration that introduces `UserTopicMastery`, build learning profiles for existing users once:
+
+```bash
+docker compose exec api npm run learning:backfill
+```
+
+---
+
+## Project Structure
+
+```text
+QuizIT/
+├── apps/
+│   ├── api/                 # Express + TypeScript API
+│   │   ├── prisma/          # Prisma schema, migrations and SQL
+│   │   ├── content/         # Question bank content
+│   │   └── scripts/         # Database and content scripts
+│   │
+│   └── web/                 # React + Vite application
+│
+├── packages/
+│   └── shared/              # Shared Zod schemas
+│
+├── docs/
+│   ├── api.md               # API endpoint reference
+│   ├── question-bank.md     # Question bank documentation
+│   ├── learning-engine.md   # Adaptive learning documentation
+│   └── requests.http        # REST Client requests
+│
+├── scripts/
+│   └── setup-env.sh         # Environment setup script
+│
+├── docker-compose.yml
+├── package.json
+├── package-lock.json
+├── .env.example
+└── MERGE_REPORT.md
+```
+
+### Main technologies
+
+| Layer | Technologies |
+|---|---|
+| Backend | Node.js, Express, TypeScript |
+| ORM | Prisma |
+| Database | PostgreSQL |
+| Frontend | React, Vite |
+| Validation | Zod |
+| Authentication | JWT, HTTP-only refresh cookies |
+| Email | Nodemailer, SMTP, Resend |
+| Infrastructure | Docker, Docker Compose |
+| Package management | npm workspaces |
+
+---
+
+## Documentation
+
+| Document | Description |
+|---|---|
+| [`MERGE_REPORT.md`](./MERGE_REPORT.md) | Merge details and verification results |
+| [`docs/api.md`](./docs/api.md) | API endpoints and usage |
+| [`docs/question-bank.md`](./docs/question-bank.md) | Question bank structure and writing rules |
+| [`docs/learning-engine.md`](./docs/learning-engine.md) | Adaptive learning engine |
+
+---
+
+**QuizIT — Learn. Practice. Succeed.**
