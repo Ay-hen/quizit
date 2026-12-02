@@ -347,6 +347,539 @@
         "fr": "L'ACP est une méthode non supervisée qui conserve le maximum d'information en moins de dimensions.",
         "en": "PCA is an unsupervised method that retains maximum information in fewer dimensions."
       }
+    },
+    {
+      "code": "MLA-011",
+      "difficulty": "medium",
+      "tags": [
+        "knn",
+        "overfitting",
+        "k"
+      ],
+      "text": {
+        "fr": "Que se passe-t-il avec k = 1 dans l'algorithme k-NN ?",
+        "en": "What happens with k = 1 in the k-NN algorithm?"
+      },
+      "options": [
+        {
+          "fr": "Le modèle sous-apprend toujours, car il ignore presque toutes les données d'entraînement",
+          "en": "The model always underfits because it ignores almost all the training data"
+        },
+        {
+          "fr": "Le modèle est très sensible au bruit et tend à surapprendre (variance élevée)",
+          "en": "The model is very sensitive to noise and tends to overfit (high variance)"
+        },
+        {
+          "fr": "Le modèle devient équivalent à une régression linéaire",
+          "en": "The model becomes equivalent to a linear regression"
+        },
+        {
+          "fr": "Le modèle ne peut plus faire de prédiction",
+          "en": "The model can no longer make predictions"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Avec k = 1, chaque point d'entraînement est classé correctement (erreur d'entraînement nulle), et la frontière suit chaque exemple bruité. Augmenter k lisse la frontière et réduit la variance.",
+        "en": "With k = 1, each training point is classified correctly (zero training error) and the boundary follows every noisy example. Increasing k smooths the boundary and lowers variance."
+      }
+    },
+    {
+      "code": "MLA-012",
+      "difficulty": "easy",
+      "tags": [
+        "k-means",
+        "hyperparameters"
+      ],
+      "text": {
+        "fr": "Quel paramètre doit-on fournir à l'algorithme k-means avant de l'exécuter ?",
+        "en": "Which parameter must be supplied to the k-means algorithm before running it?"
+      },
+      "options": [
+        {
+          "fr": "Le nombre de clusters k",
+          "en": "The number of clusters k"
+        },
+        {
+          "fr": "Les étiquettes de chaque exemple",
+          "en": "The label of each example"
+        },
+        {
+          "fr": "La profondeur maximale de l'arbre",
+          "en": "The maximum tree depth"
+        },
+        {
+          "fr": "Le taux de dropout",
+          "en": "The dropout rate"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "k-means est non supervisé : il n'utilise pas d'étiquettes, mais il faut fixer k à l'avance. On l'estime souvent avec la méthode du coude ou le coefficient de silhouette.",
+        "en": "k-means is unsupervised: it uses no labels, but k must be set in advance. It is often estimated with the elbow method or the silhouette score."
+      }
+    },
+    {
+      "code": "MLA-013",
+      "difficulty": "easy",
+      "tags": [
+        "decision-tree",
+        "prediction"
+      ],
+      "text": {
+        "fr": "Comment un arbre de décision de classification prédit-il la classe d'un nouvel exemple ?",
+        "en": "How does a classification decision tree predict the class of a new example?"
+      },
+      "options": [
+        {
+          "fr": "Il calcule la moyenne de tous les exemples d'entraînement",
+          "en": "It computes the mean of all training examples"
+        },
+        {
+          "fr": "Il compare l'exemple à chaque exemple d'entraînement et retient le plus proche",
+          "en": "It compares the example with every training example and keeps the closest one"
+        },
+        {
+          "fr": "Il suit les tests de la racine jusqu'à une feuille et renvoie sa classe majoritaire",
+          "en": "It follows the tests from the root to a leaf and returns its majority class"
+        },
+        {
+          "fr": "Il applique une transformation de Fourier à l'exemple",
+          "en": "It applies a Fourier transform to the example"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Chaque nœud interne teste une variable (par exemple âge < 30) et envoie l'exemple vers une branche. La feuille atteinte contient la classe prédite, ce qui rend l'arbre facile à interpréter.",
+        "en": "Each internal node tests a feature (for example age < 30) and routes the example to a branch. The leaf reached holds the predicted class, which makes the tree easy to interpret."
+      }
+    },
+    {
+      "code": "MLA-014",
+      "difficulty": "easy",
+      "tags": [
+        "linear-regression",
+        "least-squares"
+      ],
+      "text": {
+        "fr": "Que minimise la méthode des moindres carrés ordinaires en régression linéaire ?",
+        "en": "What does the ordinary least squares method minimize in linear regression?"
+      },
+      "options": [
+        {
+          "fr": "Le nombre de variables explicatives conservées dans le modèle final, après sélection",
+          "en": "The number of explanatory variables kept in the final model, after selection"
+        },
+        {
+          "fr": "La plus grande erreur individuelle",
+          "en": "The largest individual error"
+        },
+        {
+          "fr": "Le nombre de prédictions fausses",
+          "en": "The number of wrong predictions"
+        },
+        {
+          "fr": "La somme des carrés des écarts entre valeurs réelles et prédites",
+          "en": "The sum of squared gaps between true and predicted values"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Les moindres carrés choisissent les coefficients qui minimisent Σ (yᵢ − ŷᵢ)². Cette fonction est convexe et admet une solution analytique (équation normale).",
+        "en": "Least squares picks the coefficients that minimize Σ (yᵢ − ŷᵢ)². This function is convex and has an analytical solution (normal equation)."
+      }
+    },
+    {
+      "code": "MLA-015",
+      "difficulty": "medium",
+      "tags": [
+        "decision-tree",
+        "gini",
+        "calculation"
+      ],
+      "text": {
+        "fr": "Quelle est l'impureté de Gini d'un nœud contenant autant d'exemples de la classe A que de la classe B ?",
+        "en": "What is the Gini impurity of a node containing as many examples of class A as of class B?"
+      },
+      "options": [
+        {
+          "fr": "0",
+          "en": "0"
+        },
+        {
+          "fr": "0,25",
+          "en": "0.25"
+        },
+        {
+          "fr": "0,5",
+          "en": "0.5"
+        },
+        {
+          "fr": "1",
+          "en": "1"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Gini = 1 − Σ pᵢ² = 1 − (0,5² + 0,5²) = 0,5. C'est la valeur maximale pour deux classes ; un nœud pur a une impureté de 0.",
+        "en": "Gini = 1 − Σ pᵢ² = 1 − (0.5² + 0.5²) = 0.5. This is the maximum for two classes; a pure node has an impurity of 0."
+      }
+    },
+    {
+      "code": "MLA-016",
+      "difficulty": "medium",
+      "tags": [
+        "decision-tree",
+        "pruning",
+        "overfitting"
+      ],
+      "text": {
+        "fr": "À quoi sert l'élagage (pruning) d'un arbre de décision ?",
+        "en": "What is the pruning of a decision tree used for?"
+      },
+      "options": [
+        {
+          "fr": "Accélérer le calcul de l'impureté de Gini à chaque nœud",
+          "en": "To speed up the computation of Gini impurity at each node"
+        },
+        {
+          "fr": "À supprimer des branches peu utiles pour limiter le surapprentissage",
+          "en": "To remove low-value branches to limit overfitting"
+        },
+        {
+          "fr": "À augmenter la profondeur de l'arbre jusqu'à des feuilles pures",
+          "en": "To increase the tree depth until leaves are pure"
+        },
+        {
+          "fr": "À convertir l'arbre en réseau de neurones",
+          "en": "To convert the tree into a neural network"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Un arbre non contraint finit par mémoriser le bruit avec des feuilles minuscules. L'élagage (ou une profondeur maximale, un minimum d'exemples par feuille) simplifie l'arbre et améliore la généralisation.",
+        "en": "An unconstrained tree ends up memorizing noise with tiny leaves. Pruning (or a maximum depth, a minimum number of examples per leaf) simplifies the tree and improves generalization."
+      }
+    },
+    {
+      "code": "MLA-017",
+      "difficulty": "hard",
+      "tags": [
+        "svm",
+        "c-parameter",
+        "regularization"
+      ],
+      "text": {
+        "fr": "Dans un SVM à marge souple, que provoque une valeur très grande du paramètre C ?",
+        "en": "In a soft-margin SVM, what does a very large value of the parameter C cause?"
+      },
+      "options": [
+        {
+          "fr": "Une marge plus large qui tolère de nombreuses erreurs de classement des exemples d'entraînement",
+          "en": "A wider margin that tolerates many misclassifications of the training examples"
+        },
+        {
+          "fr": "Presque aucune tolérance aux erreurs : marge étroite et risque de surapprentissage",
+          "en": "Almost no tolerance for errors: narrow margin and a risk of overfitting"
+        },
+        {
+          "fr": "La suppression des vecteurs de support",
+          "en": "The removal of the support vectors"
+        },
+        {
+          "fr": "Le passage à un noyau linéaire",
+          "en": "A switch to a linear kernel"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "C pondère la pénalité des erreurs : un C élevé force le modèle à bien classer chaque point d'entraînement, au prix d'une marge étroite sensible au bruit. Un C faible favorise une marge large et une meilleure généralisation.",
+        "en": "C weights the penalty on errors: a high C forces the model to classify every training point correctly, at the cost of a narrow margin sensitive to noise. A low C favors a wide margin and better generalization."
+      }
+    },
+    {
+      "code": "MLA-018",
+      "difficulty": "medium",
+      "tags": [
+        "svm",
+        "kernel-trick"
+      ],
+      "text": {
+        "fr": "En quoi consiste l'astuce du noyau (kernel trick) des SVM ?",
+        "en": "What does the kernel trick of SVMs consist of?"
+      },
+      "options": [
+        {
+          "fr": "Calculer des produits scalaires en grande dimension sans projeter explicitement les données",
+          "en": "Computing inner products in high dimension without explicitly projecting the data"
+        },
+        {
+          "fr": "Réduire le nombre d'exemples d'entraînement en ne gardant que ceux proches de la frontière",
+          "en": "Reducing the number of training examples by keeping only those closest to the boundary"
+        },
+        {
+          "fr": "Remplacer les étiquettes par des probabilités",
+          "en": "Replacing labels with probabilities"
+        },
+        {
+          "fr": "Supprimer les variables corrélées",
+          "en": "Removing correlated variables"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Une fonction noyau K(x, x') (polynomial, RBF…) équivaut à un produit scalaire dans un espace de caractéristiques éventuellement infini. Le SVM sépare alors linéairement des données non linéairement séparables dans l'espace d'origine.",
+        "en": "A kernel function K(x, x') (polynomial, RBF…) equals an inner product in a possibly infinite feature space. The SVM can then linearly separate data that are not linearly separable in the original space."
+      }
+    },
+    {
+      "code": "MLA-019",
+      "difficulty": "medium",
+      "tags": [
+        "knn",
+        "scaling",
+        "distance"
+      ],
+      "text": {
+        "fr": "Pourquoi faut-il normaliser les variables avant d'appliquer k-NN ?",
+        "en": "Why should features be scaled before applying k-NN?"
+      },
+      "options": [
+        {
+          "fr": "Parce que k-NN ne fonctionne qu'avec des valeurs entre 0 et 1 et lèverait sinon une erreur",
+          "en": "Because k-NN only works with values between 0 and 1 and would otherwise raise an error"
+        },
+        {
+          "fr": "Parce que la normalisation remplace l'entraînement",
+          "en": "Because scaling replaces training"
+        },
+        {
+          "fr": "Parce qu'une variable de grande échelle (salaire) domine la distance face à une petite (âge)",
+          "en": "Because a large-scale feature (salary) dominates the distance over a small one (age)"
+        },
+        {
+          "fr": "Parce que k-NN supprime automatiquement les variables inutiles",
+          "en": "Because k-NN automatically removes useless features"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "k-NN repose sur des distances. Sans mise à l'échelle (standardisation ou min-max), la variable de plus grande amplitude détermine presque seule les voisins, quelle que soit sa pertinence.",
+        "en": "k-NN relies on distances. Without scaling (standardization or min-max), the feature with the largest range almost alone determines the neighbors, whatever its relevance."
+      }
+    },
+    {
+      "code": "MLA-020",
+      "difficulty": "medium",
+      "tags": [
+        "k-means",
+        "elbow-method"
+      ],
+      "text": {
+        "fr": "Comment la méthode du coude aide-t-elle à choisir k pour k-means ?",
+        "en": "How does the elbow method help choose k for k-means?"
+      },
+      "options": [
+        {
+          "fr": "On cherche la valeur de k qui donne une inertie parfaitement nulle sur les données",
+          "en": "We look for the k value that gives a perfectly zero inertia on the data"
+        },
+        {
+          "fr": "On trace l'inertie en fonction de k et on repère où la baisse ralentit",
+          "en": "We plot inertia against k and spot where the decrease slows down"
+        },
+        {
+          "fr": "On choisit k égal au nombre de variables",
+          "en": "We choose k equal to the number of features"
+        },
+        {
+          "fr": "On choisit toujours la plus grande valeur de k possible",
+          "en": "We always choose the largest possible k"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "L'inertie (somme des distances au carré aux centroïdes) diminue toujours quand k augmente, jusqu'à 0 si k = n. Le « coude » marque le compromis où ajouter un cluster n'apporte plus de gain notable.",
+        "en": "Inertia (sum of squared distances to centroids) always decreases as k grows, down to 0 when k = n. The 'elbow' marks the trade-off where adding a cluster no longer brings a notable gain."
+      }
+    },
+    {
+      "code": "MLA-021",
+      "difficulty": "medium",
+      "tags": [
+        "naive-bayes",
+        "laplace-smoothing"
+      ],
+      "text": {
+        "fr": "Un mot n'apparaît jamais dans les spams du jeu d'entraînement mais apparaît dans un nouvel e-mail. Quel problème le lissage de Laplace résout-il pour Naive Bayes ?",
+        "en": "A word never appears in the training spams but appears in a new email. Which problem does Laplace smoothing solve for Naive Bayes?"
+      },
+      "options": [
+        {
+          "fr": "La probabilité nulle qui annulerait tout le produit des probabilités",
+          "en": "The zero probability that would cancel the whole product of probabilities"
+        },
+        {
+          "fr": "Le manque de mémoire pendant l'entraînement",
+          "en": "The lack of memory during training"
+        },
+        {
+          "fr": "La dépendance statistique entre les variables, que Naive Bayes ignore volontairement",
+          "en": "The statistical dependence between features, which Naive Bayes deliberately ignores"
+        },
+        {
+          "fr": "Le choix du nombre de clusters",
+          "en": "The choice of the number of clusters"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Naive Bayes multiplie des probabilités conditionnelles : une seule valeur à 0 rend la probabilité totale nulle. Le lissage ajoute un petit compte (souvent 1) à chaque effectif pour éviter ce cas.",
+        "en": "Naive Bayes multiplies conditional probabilities: a single 0 makes the total probability zero. Smoothing adds a small count (often 1) to each tally to avoid this."
+      }
+    },
+    {
+      "code": "MLA-022",
+      "difficulty": "hard",
+      "tags": [
+        "random-forest",
+        "oob-error"
+      ],
+      "text": {
+        "fr": "Qu'est-ce que l'erreur out-of-bag (OOB) d'une forêt aléatoire ?",
+        "en": "What is the out-of-bag (OOB) error of a random forest?"
+      },
+      "options": [
+        {
+          "fr": "L'erreur mesurée sur l'ensemble d'entraînement complet, tous les arbres combinés en une seule prédiction",
+          "en": "The error measured on the complete training set, with all trees combined into one prediction"
+        },
+        {
+          "fr": "L'erreur calculée uniquement sur les exemples les plus difficiles",
+          "en": "The error computed only on the hardest examples"
+        },
+        {
+          "fr": "L'erreur théorique d'un arbre de profondeur infinie",
+          "en": "The theoretical error of an infinitely deep tree"
+        },
+        {
+          "fr": "Une estimation de l'erreur de généralisation sur les exemples non vus par chaque arbre",
+          "en": "An estimate of generalization error on the examples each tree did not see"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Chaque arbre est entraîné sur un échantillon bootstrap qui laisse de côté environ 37 % des exemples. Ces exemples « hors sac » servent de validation gratuite, sans ensemble séparé.",
+        "en": "Each tree is trained on a bootstrap sample that leaves out about 37% of the examples. These 'out-of-bag' examples act as free validation, with no separate set."
+      }
+    },
+    {
+      "code": "MLA-023",
+      "difficulty": "hard",
+      "tags": [
+        "dbscan",
+        "clustering",
+        "density"
+      ],
+      "text": {
+        "fr": "Quel avantage DBSCAN présente-t-il par rapport à k-means ?",
+        "en": "What advantage does DBSCAN have over k-means?"
+      },
+      "options": [
+        {
+          "fr": "Il n'a besoin d'aucun paramètre et fonctionne sans réglage sur tout type de jeu de données",
+          "en": "It needs no parameters at all and works without any tuning on every kind of dataset"
+        },
+        {
+          "fr": "Il trouve des clusters de forme quelconque et marque les points isolés comme du bruit",
+          "en": "It finds arbitrarily shaped clusters and flags isolated points as noise"
+        },
+        {
+          "fr": "Il est toujours plus rapide sur de grands jeux de données",
+          "en": "It is always faster on large datasets"
+        },
+        {
+          "fr": "Il utilise les étiquettes de classe pour guider les regroupements",
+          "en": "It uses class labels to guide the grouping"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "DBSCAN regroupe les points selon leur densité (paramètres eps et minPts). Il détecte les formes non sphériques et le bruit, mais il est sensible au choix de eps et peine quand les densités des clusters sont très différentes.",
+        "en": "DBSCAN groups points by density (parameters eps and minPts). It detects non-spherical shapes and noise, but is sensitive to the choice of eps and struggles when cluster densities differ widely."
+      }
+    },
+    {
+      "code": "MLA-024",
+      "difficulty": "easy",
+      "tags": [
+        "logistic-regression",
+        "sigmoid",
+        "threshold"
+      ],
+      "text": {
+        "fr": "Quelle valeur la fonction sigmoïde d'une régression logistique produit-elle, et comment décide-t-on la classe ?",
+        "en": "What value does a logistic regression's sigmoid function produce, and how is the class decided?"
+      },
+      "options": [
+        {
+          "fr": "Un entier entre 0 et 9, la classe étant cet entier",
+          "en": "An integer from 0 to 9, the class being that integer"
+        },
+        {
+          "fr": "Une valeur négative ou positive, la classe étant son signe",
+          "en": "A negative or positive value, the class being its sign"
+        },
+        {
+          "fr": "Un nombre réel quelconque, la classe étant son arrondi à l'entier le plus proche",
+          "en": "Any real number, the class being its rounding to the nearest integer"
+        },
+        {
+          "fr": "Une probabilité entre 0 et 1, comparée à un seuil (souvent 0,5)",
+          "en": "A probability between 0 and 1, compared with a threshold (often 0.5)"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "σ(z) = 1 / (1 + e^(−z)) renvoie toujours une valeur dans ]0, 1[, interprétée comme la probabilité de la classe positive. Le seuil peut être ajusté pour privilégier la précision ou le rappel.",
+        "en": "σ(z) = 1 / (1 + e^(−z)) always returns a value in (0, 1), interpreted as the probability of the positive class. The threshold can be adjusted to favor precision or recall."
+      }
+    },
+    {
+      "code": "MLA-025",
+      "difficulty": "medium",
+      "tags": [
+        "stacking",
+        "ensemble",
+        "meta-model"
+      ],
+      "text": {
+        "fr": "En quoi consiste l'empilement (stacking) en apprentissage d'ensemble ?",
+        "en": "What does stacking consist of in ensemble learning?"
+      },
+      "options": [
+        {
+          "fr": "Entraîner un seul modèle très profond sur toutes les données",
+          "en": "Training a single very deep model on all the data"
+        },
+        {
+          "fr": "Faire voter plusieurs copies identiques d'un même modèle, entraînées sur les mêmes données",
+          "en": "Having several identical copies of the same model, trained on the same data, vote"
+        },
+        {
+          "fr": "Entraîner un méta-modèle qui apprend à combiner les prédictions de plusieurs modèles",
+          "en": "Training a meta-model that learns to combine the predictions of several models"
+        },
+        {
+          "fr": "Empiler des couches convolutives les unes sur les autres",
+          "en": "Stacking convolutional layers on top of each other"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Les modèles de base (par exemple arbre, SVM, k-NN) produisent des prédictions sur des données hors entraînement ; un méta-modèle apprend à les pondérer. Contrairement au bagging, la combinaison est apprise et non une simple moyenne.",
+        "en": "Base models (for example tree, SVM, k-NN) produce predictions on held-out data; a meta-model learns how to weight them. Unlike bagging, the combination is learned rather than a plain average."
+      }
     }
   ]
 }

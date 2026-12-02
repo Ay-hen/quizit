@@ -432,6 +432,830 @@
         "fr": "Le split horizon limite les boucles de routage et le problème du comptage à l'infini, car un routeur ne renvoie pas à son voisin une route qu'il a apprise de lui.",
         "en": "Split horizon limits routing loops and the count-to-infinity problem, because a router does not send back to a neighbor a route it learned from that neighbor."
       }
+    },
+    {
+      "code": "RSW-013",
+      "difficulty": "easy",
+      "tags": [
+        "vlan",
+        "broadcast-domain"
+      ],
+      "text": {
+        "fr": "À quoi sert un VLAN ?",
+        "en": "What is a VLAN used for?"
+      },
+      "options": [
+        {
+          "fr": "Augmenter la vitesse physique des ports du commutateur par agrégation de lignes",
+          "en": "Raise the physical speed of the switch's ports through line aggregation"
+        },
+        {
+          "fr": "Segmenter logiquement un commutateur en plusieurs domaines de diffusion distincts",
+          "en": "Logically segment a switch into several separate broadcast domains"
+        },
+        {
+          "fr": "Remplacer les adresses MAC des machines par des identifiants de VLAN uniques",
+          "en": "Replace the machines' MAC addresses with unique VLAN identifiers"
+        },
+        {
+          "fr": "Chiffrer le trafic échangé entre deux sites distants à travers Internet",
+          "en": "Encrypt the traffic exchanged between two remote sites across the Internet"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Des machines placées dans des VLAN différents ne se voient pas en couche 2, même sur le même commutateur. Cela limite la diffusion, simplifie l'administration et renforce la sécurité.",
+        "en": "Machines placed in different VLANs do not see each other at layer 2, even on the same switch. This limits broadcasts, simplifies administration and strengthens security."
+      }
+    },
+    {
+      "code": "RSW-014",
+      "difficulty": "easy",
+      "tags": [
+        "routing",
+        "static",
+        "dynamic"
+      ],
+      "text": {
+        "fr": "Quelle est la différence entre routage statique et routage dynamique ?",
+        "en": "What is the difference between static and dynamic routing?"
+      },
+      "options": [
+        {
+          "fr": "Statique : configuré à la main ; dynamique : routes apprises et mises à jour via un protocole",
+          "en": "Static: configured by hand; dynamic: routes learned and updated through a protocol"
+        },
+        {
+          "fr": "Le routage dynamique n'utilise jamais de table de routage, il décide paquet par paquet",
+          "en": "Dynamic routing never uses a routing table, it decides packet by packet"
+        },
+        {
+          "fr": "Le routage statique s'adapte automatiquement aux pannes de liens sans intervention",
+          "en": "Static routing automatically adapts to link failures without intervention"
+        },
+        {
+          "fr": "Les deux modes sont strictement identiques, seule l'interface de configuration diffère",
+          "en": "The two modes are strictly identical, only the configuration interface differs"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Le statique est simple et léger, adapté aux petits réseaux ou aux routes par défaut, mais ne réagit pas aux pannes. Le dynamique (OSPF, BGP…) échange des informations et recalcule les chemins automatiquement.",
+        "en": "Static is simple and lightweight, suited to small networks or default routes, but does not react to failures. Dynamic (OSPF, BGP…) exchanges information and recomputes paths automatically."
+      }
+    },
+    {
+      "code": "RSW-015",
+      "difficulty": "easy",
+      "tags": [
+        "routing",
+        "routing-table"
+      ],
+      "text": {
+        "fr": "Quelles informations une entrée de table de routage contient-elle typiquement ?",
+        "en": "What information does a routing table entry typically contain?"
+      },
+      "options": [
+        {
+          "fr": "Le mot de passe de l'administrateur et la liste des comptes autorisés à se connecter",
+          "en": "The administrator's password and the list of accounts allowed to log in"
+        },
+        {
+          "fr": "Le contenu des pages web demandées récemment par les utilisateurs du réseau",
+          "en": "The content of web pages recently requested by the network's users"
+        },
+        {
+          "fr": "Le réseau de destination, le prochain saut ou l'interface de sortie, et une métrique",
+          "en": "The destination network, the next hop or exit interface, and a metric"
+        },
+        {
+          "fr": "La liste des utilisateurs connectés et la durée de leur session sur le routeur",
+          "en": "The list of connected users and the duration of their session on the router"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Le routeur compare l'adresse de destination aux préfixes de la table (plus long préfixe d'abord) puis envoie le paquet vers le prochain saut ou l'interface associée.",
+        "en": "The router compares the destination address with the table's prefixes (longest prefix first) and then forwards the packet to the associated next hop or interface."
+      }
+    },
+    {
+      "code": "RSW-016",
+      "difficulty": "easy",
+      "tags": [
+        "vlan",
+        "trunk",
+        "access-port"
+      ],
+      "text": {
+        "fr": "Quelle est la différence entre un port d'accès et un port trunk sur un commutateur ?",
+        "en": "What is the difference between an access port and a trunk port on a switch?"
+      },
+      "options": [
+        {
+          "fr": "Un port d'accès relie deux commutateurs entre eux, un trunk relie un simple PC",
+          "en": "An access port links two switches together, a trunk links a single PC"
+        },
+        {
+          "fr": "Un trunk ne transporte jamais de trames étiquetées, seulement des trames brutes",
+          "en": "A trunk never carries tagged frames, only raw frames"
+        },
+        {
+          "fr": "Un port d'accès n'a pas d'adresse MAC propre et ne peut donc pas être administré",
+          "en": "An access port has no MAC address of its own and therefore cannot be managed"
+        },
+        {
+          "fr": "Accès : un seul VLAN ; trunk : plusieurs VLAN avec des étiquettes 802.1Q",
+          "en": "Access: a single VLAN; trunk: several VLANs with 802.1Q tags"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Un PC se branche sur un port d'accès affecté à un VLAN. Les liens entre commutateurs (ou vers un routeur) sont en trunk, chaque trame étant étiquetée pour indiquer son VLAN.",
+        "en": "A PC plugs into an access port assigned to one VLAN. Links between switches (or to a router) are trunks, each frame being tagged to indicate its VLAN."
+      }
+    },
+    {
+      "code": "RSW-017",
+      "difficulty": "easy",
+      "tags": [
+        "layer3-switch",
+        "inter-vlan"
+      ],
+      "text": {
+        "fr": "Qu'apporte un commutateur de niveau 3 par rapport à un commutateur de niveau 2 ?",
+        "en": "What does a layer 3 switch bring compared with a layer 2 switch?"
+      },
+      "options": [
+        {
+          "fr": "Router le trafic entre sous-réseaux ou VLAN à la vitesse du matériel",
+          "en": "Route traffic between subnets or VLANs at hardware speed"
+        },
+        {
+          "fr": "Remplacer tous les câbles du réseau local par des liaisons Wi-Fi à haut débit",
+          "en": "Replace all the local network's cables with high-speed Wi-Fi links"
+        },
+        {
+          "fr": "Supprimer toutes les adresses IP du réseau en travaillant uniquement avec des MAC",
+          "en": "Remove all IP addresses from the network by working with MAC addresses only"
+        },
+        {
+          "fr": "Gérer le courrier électronique des utilisateurs directement sur le commutateur",
+          "en": "Handle users' email directly on the switch"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Un commutateur L3 combine commutation et routage IP (interfaces VLAN, SVI). Il évite le goulot d'un routeur « sur un bras » pour le routage inter-VLAN.",
+        "en": "A layer 3 switch combines switching and IP routing (VLAN interfaces, SVIs). It avoids the bottleneck of a 'router on a stick' for inter-VLAN routing."
+      }
+    },
+    {
+      "code": "RSW-018",
+      "difficulty": "easy",
+      "tags": [
+        "switch",
+        "mac-table",
+        "learning"
+      ],
+      "text": {
+        "fr": "Comment un commutateur construit-il sa table d'adresses MAC ?",
+        "en": "How does a switch build its MAC address table?"
+      },
+      "options": [
+        {
+          "fr": "En lisant l'adresse MAC de destination de chaque trame reçue puis en l'effaçant de la trame",
+          "en": "By reading the destination MAC address of each received frame and then erasing it from the frame"
+        },
+        {
+          "fr": "En interrogeant un serveur DNS pour chaque nouvelle adresse MAC qui apparaît",
+          "en": "By querying a DNS server for each new MAC address that appears"
+        },
+        {
+          "fr": "En enregistrant l'adresse MAC source de chaque trame reçue avec le port d'arrivée",
+          "en": "By recording each received frame's source MAC address with the arrival port"
+        },
+        {
+          "fr": "En demandant à l'administrateur de la saisir pour chaque machine",
+          "en": "By asking the administrator to enter it for each machine"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "C'est l'apprentissage dynamique : la source de chaque trame associe une machine à un port. Les entrées expirent après un délai d'inactivité (300 s par défaut sur de nombreux équipements).",
+        "en": "This is dynamic learning: each frame's source associates a machine with a port. Entries age out after an inactivity delay (300 s by default on many devices)."
+      }
+    },
+    {
+      "code": "RSW-019",
+      "difficulty": "easy",
+      "tags": [
+        "switch",
+        "flooding",
+        "unknown-unicast"
+      ],
+      "text": {
+        "fr": "Que fait un commutateur d'une trame dont l'adresse MAC de destination est absente de sa table ?",
+        "en": "What does a switch do with a frame whose destination MAC address is not in its table?"
+      },
+      "options": [
+        {
+          "fr": "Il la supprime immédiatement et envoie une erreur ICMP à l'expéditeur de la trame",
+          "en": "It discards it immediately and sends an ICMP error to the frame's sender"
+        },
+        {
+          "fr": "Il la renvoie à l'expéditeur en lui demandant de préciser l'adresse de destination",
+          "en": "It returns it to the sender asking it to specify the destination address"
+        },
+        {
+          "fr": "Il demande à un routeur de lui fournir l'adresse MAC correspondante avant de transmettre",
+          "en": "It asks a router to provide the corresponding MAC address before forwarding"
+        },
+        {
+          "fr": "Il l'inonde sur tous les ports du VLAN sauf celui d'arrivée",
+          "en": "It floods it out of all ports of the VLAN except the arrival port"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Cet « unknown unicast flooding » permet d'atteindre la destination ; quand elle répond, son adresse est apprise et les trames suivantes sont envoyées sur un seul port.",
+        "en": "This 'unknown unicast flooding' reaches the destination; when it replies, its address is learned and later frames are sent out of a single port."
+      }
+    },
+    {
+      "code": "RSW-020",
+      "difficulty": "easy",
+      "tags": [
+        "ospf",
+        "metric",
+        "cost"
+      ],
+      "text": {
+        "fr": "Quelle métrique le protocole OSPF utilise-t-il pour choisir ses routes ?",
+        "en": "Which metric does the OSPF protocol use to choose its routes?"
+      },
+      "options": [
+        {
+          "fr": "Le nombre de sauts entre le routeur source et le réseau de destination",
+          "en": "The number of hops between the source router and the destination network"
+        },
+        {
+          "fr": "Le coût, dérivé de la bande passante des interfaces",
+          "en": "The cost, derived from interface bandwidth"
+        },
+        {
+          "fr": "Le nombre de VLAN traversés entre la source et la destination du paquet",
+          "en": "The number of VLANs crossed between the packet's source and destination"
+        },
+        {
+          "fr": "La longueur du nom d'hôte du routeur voisin annonçant la route",
+          "en": "The length of the hostname of the neighboring router advertising the route"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Le coût d'une interface vaut bande passante de référence / bande passante de l'interface. Le chemin retenu est celui dont la somme des coûts est minimale (algorithme de Dijkstra).",
+        "en": "An interface's cost equals reference bandwidth / interface bandwidth. The chosen path is the one with the lowest sum of costs (Dijkstra's algorithm)."
+      }
+    },
+    {
+      "code": "RSW-021",
+      "difficulty": "medium",
+      "tags": [
+        "link-state",
+        "distance-vector",
+        "lsdb"
+      ],
+      "text": {
+        "fr": "Quelle est la différence essentielle entre un protocole à état de liens (OSPF) et à vecteur de distance (RIP) ?",
+        "en": "What is the key difference between a link-state protocol (OSPF) and a distance-vector protocol (RIP)?"
+      },
+      "options": [
+        {
+          "fr": "Le vecteur de distance construit une carte complète du réseau sur chaque routeur",
+          "en": "Distance-vector builds a complete map of the network on every router"
+        },
+        {
+          "fr": "L'état de liens ne fonctionne que sur des réseaux sans fil à topologie maillée",
+          "en": "Link-state only works on wireless networks with a mesh topology"
+        },
+        {
+          "fr": "L'état de liens diffuse l'état des liens : chaque routeur reconstruit la topologie et calcule ses chemins",
+          "en": "Link-state floods link states: each router rebuilds the topology and computes its paths"
+        },
+        {
+          "fr": "Le vecteur de distance n'utilise aucune métrique et choisit les routes au hasard",
+          "en": "Distance-vector uses no metric and picks routes at random"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Chaque routeur OSPF possède la même base de données d'états de liens (LSDB) et exécute SPF. Un routeur RIP ne connaît que les distances annoncées par ses voisins (« routage par rumeur »), d'où une convergence plus lente.",
+        "en": "Each OSPF router holds the same link-state database (LSDB) and runs SPF. A RIP router only knows the distances advertised by its neighbors ('routing by rumor'), hence slower convergence."
+      }
+    },
+    {
+      "code": "RSW-022",
+      "difficulty": "medium",
+      "tags": [
+        "bgp",
+        "autonomous-system",
+        "inter-domain"
+      ],
+      "text": {
+        "fr": "Dans quel contexte le protocole BGP est-il utilisé ?",
+        "en": "In what context is the BGP protocol used?"
+      },
+      "options": [
+        {
+          "fr": "Échanger des routes entre systèmes autonomes, notamment entre opérateurs sur Internet",
+          "en": "Exchange routes between autonomous systems, notably between operators on the Internet"
+        },
+        {
+          "fr": "Attribuer automatiquement des adresses IP aux postes d'un réseau local d'entreprise",
+          "en": "Automatically assign IP addresses to the hosts of a corporate local network"
+        },
+        {
+          "fr": "Empêcher les boucles de couche 2 dans un réseau commuté comportant des liens redondants",
+          "en": "Prevent layer 2 loops in a switched network with redundant links"
+        },
+        {
+          "fr": "Traduire les noms de domaine en adresses IP pour les clients d'un réseau local",
+          "en": "Translate domain names into IP addresses for the clients of a local network"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "BGP est le protocole de routage inter-domaine d'Internet : il échange des préfixes entre systèmes autonomes (AS) et applique des politiques (préférences, filtrage), plutôt que de chercher la métrique la plus faible.",
+        "en": "BGP is the Internet's inter-domain routing protocol: it exchanges prefixes between autonomous systems (AS) and applies policies (preferences, filtering) rather than seeking the lowest metric."
+      }
+    },
+    {
+      "code": "RSW-023",
+      "difficulty": "medium",
+      "tags": [
+        "stp",
+        "root-bridge",
+        "election"
+      ],
+      "text": {
+        "fr": "Comment STP élit-il le pont racine (root bridge) ?",
+        "en": "How does STP elect the root bridge?"
+      },
+      "options": [
+        {
+          "fr": "Le commutateur qui possède le plus grand nombre de ports actifs sur le réseau",
+          "en": "The switch with the highest number of active ports on the network"
+        },
+        {
+          "fr": "Celui qui a le Bridge ID le plus bas (priorité, puis adresse MAC)",
+          "en": "The one with the lowest Bridge ID (priority, then MAC address)"
+        },
+        {
+          "fr": "Le premier commutateur mis sous tension, sans autre critère de comparaison",
+          "en": "The first switch powered on, with no other comparison criterion"
+        },
+        {
+          "fr": "Le commutateur qui a le Bridge ID le plus élevé parmi tous ceux du réseau",
+          "en": "The switch with the highest Bridge ID among all those on the network"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Le Bridge ID combine la priorité (32768 par défaut) et l'adresse MAC. Le plus bas gagne : on abaisse volontairement la priorité du commutateur de cœur pour qu'il devienne racine, plutôt que de laisser un vieux commutateur d'accès l'être.",
+        "en": "The Bridge ID combines the priority (32768 by default) and the MAC address. The lowest wins: the core switch's priority is deliberately lowered so it becomes root, rather than letting an old access switch win."
+      }
+    },
+    {
+      "code": "RSW-024",
+      "difficulty": "medium",
+      "tags": [
+        "rstp",
+        "stp",
+        "convergence"
+      ],
+      "text": {
+        "fr": "Quel est l'avantage principal de RSTP (802.1w) sur le STP classique (802.1D) ?",
+        "en": "What is the main advantage of RSTP (802.1w) over classic STP (802.1D)?"
+      },
+      "options": [
+        {
+          "fr": "Il supprime la nécessité d'élire un pont racine dans le réseau commuté",
+          "en": "It removes the need to elect a root bridge in the switched network"
+        },
+        {
+          "fr": "Il permet de conserver des boucles de couche 2 actives sans aucun risque pour le réseau",
+          "en": "It allows layer 2 loops to remain active without any risk to the network"
+        },
+        {
+          "fr": "Il converge bien plus vite après un changement de topologie, en quelques secondes",
+          "en": "It converges much faster after a topology change, in a few seconds"
+        },
+        {
+          "fr": "Il remplace les VLAN en segmentant le réseau au niveau des ports automatiquement",
+          "en": "It replaces VLANs by automatically segmenting the network at the port level"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Le STP classique peut mettre 30 à 50 s (listening et learning) à rétablir la connectivité. RSTP négocie directement l'état des ports par échange de propositions et accords, avec un rôle de secours (alternate) prêt à prendre le relais.",
+        "en": "Classic STP can take 30 to 50 s (listening and learning) to restore connectivity. RSTP negotiates port states directly through proposals and agreements, with a backup (alternate) role ready to take over."
+      }
+    },
+    {
+      "code": "RSW-025",
+      "difficulty": "medium",
+      "tags": [
+        "etherchannel",
+        "lacp",
+        "link-aggregation"
+      ],
+      "text": {
+        "fr": "À quoi sert l'agrégation de liens (EtherChannel / LACP) entre deux commutateurs ?",
+        "en": "What is link aggregation (EtherChannel / LACP) between two switches used for?"
+      },
+      "options": [
+        {
+          "fr": "Regrouper plusieurs liens physiques en un lien logique, sans blocage par STP des liens membres",
+          "en": "Bundle several physical links into one logical link, without STP blocking the member links"
+        },
+        {
+          "fr": "Fusionner deux VLAN distincts en un seul domaine de diffusion plus grand",
+          "en": "Merge two separate VLANs into a single, larger broadcast domain"
+        },
+        {
+          "fr": "Augmenter la longueur maximale du câble autorisée entre les deux commutateurs",
+          "en": "Increase the maximum cable length allowed between the two switches"
+        },
+        {
+          "fr": "Chiffrer les trames échangées entre les deux commutateurs avec une clé partagée",
+          "en": "Encrypt the frames exchanged between the two switches with a shared key"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "STP voit le groupe comme un seul lien : aucun lien membre n'est bloqué. La charge est répartie par hachage (adresses MAC, IP, ports) et la panne d'un lien membre ne coupe pas la communication.",
+        "en": "STP sees the bundle as a single link: no member link is blocked. Load is spread by hashing (MAC, IP, ports) and the failure of one member link does not cut communication."
+      }
+    },
+    {
+      "code": "RSW-026",
+      "difficulty": "medium",
+      "tags": [
+        "hsrp",
+        "vrrp",
+        "first-hop-redundancy"
+      ],
+      "text": {
+        "fr": "Quel est le rôle de protocoles comme HSRP ou VRRP ?",
+        "en": "What is the role of protocols such as HSRP or VRRP?"
+      },
+      "options": [
+        {
+          "fr": "Attribuer automatiquement des adresses MAC aux hôtes qui rejoignent un VLAN",
+          "en": "Automatically assign MAC addresses to hosts joining a VLAN"
+        },
+        {
+          "fr": "Fournir une passerelle par défaut redondante via une IP virtuelle partagée entre routeurs",
+          "en": "Provide a redundant default gateway through a virtual IP shared among routers"
+        },
+        {
+          "fr": "Éliminer les boucles de couche 2 en bloquant certains ports de commutateurs",
+          "en": "Eliminate layer 2 loops by blocking some switch ports"
+        },
+        {
+          "fr": "Traduire les noms de domaine en adresses IP pour les clients du réseau local",
+          "en": "Translate domain names into IP addresses for the local network's clients"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Les hôtes utilisent l'IP virtuelle comme passerelle. Si le routeur actif tombe en panne, un routeur de secours reprend cette IP et les hôtes n'ont rien à reconfigurer.",
+        "en": "Hosts use the virtual IP as their gateway. If the active router fails, a standby router takes over that IP and hosts need no reconfiguration."
+      }
+    },
+    {
+      "code": "RSW-027",
+      "difficulty": "medium",
+      "tags": [
+        "vlan",
+        "inter-vlan",
+        "layer3"
+      ],
+      "text": {
+        "fr": "Pourquoi deux hôtes de VLAN différents ne peuvent-ils pas communiquer à travers un commutateur de niveau 2 seul ?",
+        "en": "Why can't two hosts in different VLANs communicate through a layer 2 switch alone?"
+      },
+      "options": [
+        {
+          "fr": "Parce que les VLAN utilisent des types de câbles incompatibles entre eux",
+          "en": "Because VLANs use cable types that are incompatible with one another"
+        },
+        {
+          "fr": "Chaque VLAN est un domaine de diffusion et un sous-réseau distincts : il faut un équipement de niveau 3",
+          "en": "Each VLAN is a separate broadcast domain and subnet: a layer 3 device is required"
+        },
+        {
+          "fr": "Parce que le commutateur bloque toute adresse MAC qu'il n'a pas encore apprise",
+          "en": "Because the switch blocks any MAC address it has not yet learned"
+        },
+        {
+          "fr": "Parce que les VLAN n'ont pas d'adresse IP et ne peuvent donc pas communiquer",
+          "en": "Because VLANs have no IP addresses and therefore cannot communicate"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Le trafic d'un VLAN à l'autre doit être routé : routeur avec sous-interfaces 802.1Q (router on a stick) ou commutateur L3 avec interfaces VLAN. La passerelle de chaque VLAN est son interface sur ce routeur.",
+        "en": "Traffic from one VLAN to another must be routed: a router with 802.1Q subinterfaces (router on a stick) or a layer 3 switch with VLAN interfaces. Each VLAN's gateway is its interface on that router."
+      }
+    },
+    {
+      "code": "RSW-028",
+      "difficulty": "medium",
+      "tags": [
+        "routing",
+        "convergence"
+      ],
+      "text": {
+        "fr": "Que désigne la convergence d'un protocole de routage ?",
+        "en": "What does the convergence of a routing protocol designate?"
+      },
+      "options": [
+        {
+          "fr": "Le nombre total de routeurs participant au protocole dans le réseau",
+          "en": "The total number of routers taking part in the protocol in the network"
+        },
+        {
+          "fr": "Le temps nécessaire pour que tous les routeurs aient une vision cohérente de la topologie",
+          "en": "The time needed for all routers to have a consistent view of the topology"
+        },
+        {
+          "fr": "La vitesse maximale que peut atteindre une interface de routeur donnée",
+          "en": "The maximum speed that a given router interface can reach"
+        },
+        {
+          "fr": "La compression des tables de routage échangées entre routeurs voisins",
+          "en": "The compression of routing tables exchanged between neighboring routers"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Tant que les routeurs ne sont pas convergés, des boucles ou des trous noirs temporaires peuvent apparaître. Une convergence rapide est donc cruciale pour la disponibilité.",
+        "en": "Until routers have converged, temporary loops or black holes may appear. Fast convergence is therefore crucial for availability."
+      }
+    },
+    {
+      "code": "RSW-029",
+      "difficulty": "medium",
+      "tags": [
+        "administrative-distance",
+        "static",
+        "ospf"
+      ],
+      "text": {
+        "fr": "Un routeur apprend le même préfixe 10.5.0.0/16 par une route statique (AD 1), par OSPF (AD 110) et par RIP (AD 120). Laquelle est installée dans la table de routage ?",
+        "en": "A router learns the same prefix 10.5.0.0/16 through a static route (AD 1), OSPF (AD 110) and RIP (AD 120). Which one is installed in the routing table?"
+      },
+      "options": [
+        {
+          "fr": "La route OSPF",
+          "en": "The OSPF route"
+        },
+        {
+          "fr": "La route RIP",
+          "en": "The RIP route"
+        },
+        {
+          "fr": "Les trois, avec répartition de charge",
+          "en": "All three, with load balancing"
+        },
+        {
+          "fr": "La route statique",
+          "en": "The static route"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Pour un même préfixe et une même longueur, la distance administrative (fiabilité de la source) départage les protocoles : la plus faible l'emporte. La métrique n'intervient qu'entre routes issues d'un même protocole.",
+        "en": "For the same prefix and length, the administrative distance (reliability of the source) decides between protocols: the lowest wins. The metric only compares routes from the same protocol."
+      }
+    },
+    {
+      "code": "RSW-030",
+      "difficulty": "hard",
+      "tags": [
+        "summarization",
+        "cidr",
+        "subnetting"
+      ],
+      "text": {
+        "fr": "Quelle route de synthèse (summary route) résume exactement les réseaux 172.16.8.0/24, 172.16.9.0/24, 172.16.10.0/24 et 172.16.11.0/24 ?",
+        "en": "Which summary route exactly summarizes the networks 172.16.8.0/24, 172.16.9.0/24, 172.16.10.0/24 and 172.16.11.0/24?"
+      },
+      "options": [
+        {
+          "fr": "172.16.8.0/21",
+          "en": "172.16.8.0/21"
+        },
+        {
+          "fr": "172.16.8.0/22",
+          "en": "172.16.8.0/22"
+        },
+        {
+          "fr": "172.16.8.0/23",
+          "en": "172.16.8.0/23"
+        },
+        {
+          "fr": "172.16.0.0/20",
+          "en": "172.16.0.0/20"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Le troisième octet va de 8 à 11 : quatre valeurs, soit 2 bits d'hôtes supplémentaires. Le masque passe de /24 à /22 (255.255.252.0), et 8 est bien multiple de 4, donc 172.16.8.0/22 couvre exactement 8 à 11.",
+        "en": "The third octet runs from 8 to 11: four values, i.e. 2 extra host bits. The mask goes from /24 to /22 (255.255.252.0), and 8 is a multiple of 4, so 172.16.8.0/22 covers exactly 8 to 11."
+      }
+    },
+    {
+      "code": "RSW-031",
+      "difficulty": "hard",
+      "tags": [
+        "summarization",
+        "cidr",
+        "alignment"
+      ],
+      "text": {
+        "fr": "Pourquoi les quatre réseaux 192.168.1.0/24 à 192.168.4.0/24 ne se résument-ils pas exactement en une seule route /22 ?",
+        "en": "Why can't the four networks 192.168.1.0/24 to 192.168.4.0/24 be summarized exactly into a single /22 route?"
+      },
+      "options": [
+        {
+          "fr": "Parce qu'un préfixe /22 ne peut jamais regrouper des réseaux de taille /24",
+          "en": "Because a /22 prefix can never group networks of size /24"
+        },
+        {
+          "fr": "Parce que la plage 192.168.x.x est publique et donc non résumable par un routeur",
+          "en": "Because the 192.168.x.x range is public and therefore cannot be summarized by a router"
+        },
+        {
+          "fr": "Parce que le masque /22 est invalide pour une adresse de classe C comme celle-ci",
+          "en": "Because the /22 mask is invalid for a class C address such as this one"
+        },
+        {
+          "fr": "Parce que la plage n'est pas alignée sur une frontière /22 (0–3 ou 4–7)",
+          "en": "Because the range is not aligned on a /22 boundary (0–3 or 4–7)"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Un bloc /22 commence à un multiple de 4 sur le troisième octet. Résumer 1 à 4 avec 192.168.0.0/21 inclurait des réseaux en trop (0, 5, 6, 7) ; mieux vaut plusieurs routes : 192.168.1.0/24 + 192.168.2.0/23 + 192.168.4.0/24, ou un /21 si l'excès est acceptable.",
+        "en": "A /22 block starts at a multiple of 4 in the third octet. Summarizing 1 to 4 with 192.168.0.0/21 would include extra networks (0, 5, 6, 7); better to use several routes: 192.168.1.0/24 + 192.168.2.0/23 + 192.168.4.0/24, or a /21 if the excess is acceptable."
+      }
+    },
+    {
+      "code": "RSW-032",
+      "difficulty": "hard",
+      "tags": [
+        "ospf",
+        "areas",
+        "scalability"
+      ],
+      "text": {
+        "fr": "Pourquoi découpe-t-on un grand réseau OSPF en plusieurs aires (areas) reliées à l'aire 0 ?",
+        "en": "Why is a large OSPF network divided into several areas connected to area 0?"
+      },
+      "options": [
+        {
+          "fr": "Limiter la taille des LSDB et la fréquence des calculs SPF, en confinant les changements à une aire",
+          "en": "Limit the size of LSDBs and the frequency of SPF runs, by confining changes to one area"
+        },
+        {
+          "fr": "Pour que chaque aire utilise un protocole de routage différent, adapté à sa taille",
+          "en": "So that each area uses a different routing protocol suited to its size"
+        },
+        {
+          "fr": "Pour supprimer la nécessité des routeurs en reliant les aires par des commutateurs",
+          "en": "To remove the need for routers by linking areas through switches"
+        },
+        {
+          "fr": "Pour doubler la bande passante des liens en répartissant la charge entre les aires",
+          "en": "To double the links' bandwidth by spreading the load across areas"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "À l'intérieur d'une aire, tous les routeurs ont la même LSDB. Les routeurs de bordure (ABR) résument les routes entre aires, ce qui réduit la charge mémoire et CPU et stabilise le réseau. Toutes les aires doivent se connecter à l'aire 0 (backbone).",
+        "en": "Within an area, all routers share the same LSDB. Area border routers (ABRs) summarize routes between areas, which reduces memory and CPU load and stabilizes the network. All areas must connect to area 0 (the backbone)."
+      }
+    },
+    {
+      "code": "RSW-033",
+      "difficulty": "hard",
+      "tags": [
+        "ospf",
+        "cost",
+        "calculation"
+      ],
+      "text": {
+        "fr": "Avec la bande passante de référence par défaut d'OSPF (100 Mbit/s), un chemin traverse des liens de 100 Mbit/s, 10 Mbit/s et 100 Mbit/s. Quel est le coût total du chemin ?",
+        "en": "With OSPF's default reference bandwidth (100 Mbit/s), a path crosses links of 100 Mbit/s, 10 Mbit/s and 100 Mbit/s. What is the total path cost?"
+      },
+      "options": [
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "12",
+          "en": "12"
+        },
+        {
+          "fr": "21",
+          "en": "21"
+        },
+        {
+          "fr": "111",
+          "en": "111"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Coût = 100 / bande passante (en Mbit/s) : 1 + 10 + 1 = 12. La somme des coûts des interfaces de sortie est celle qui sert à comparer les chemins ; sur des liens plus rapides que la référence, on relève cette référence pour éviter des coûts tous égaux à 1.",
+        "en": "Cost = 100 / bandwidth (in Mbit/s): 1 + 10 + 1 = 12. The sum of the outgoing interfaces' costs is what compares paths; on links faster than the reference, this reference is raised to avoid all costs being 1."
+      }
+    },
+    {
+      "code": "RSW-034",
+      "difficulty": "hard",
+      "tags": [
+        "stp",
+        "loops",
+        "broadcast-storm"
+      ],
+      "text": {
+        "fr": "Un lien redondant est ajouté entre deux commutateurs alors que STP est désactivé. Pourquoi le réseau s'effondre-t-il rapidement ?",
+        "en": "A redundant link is added between two switches while STP is disabled. Why does the network quickly collapse?"
+      },
+      "options": [
+        {
+          "fr": "Parce que les adresses IP des deux commutateurs sont automatiquement supprimées",
+          "en": "Because the two switches' IP addresses are automatically deleted"
+        },
+        {
+          "fr": "Parce que les diffusions bouclent indéfiniment et se multiplient, l'en-tête Ethernet n'ayant pas de TTL",
+          "en": "Because broadcasts loop endlessly and multiply, as the Ethernet header has no TTL"
+        },
+        {
+          "fr": "Parce que le second lien n'est jamais utilisé et fait donc chuter la bande passante",
+          "en": "Because the second link is never used and therefore causes bandwidth to drop"
+        },
+        {
+          "fr": "Parce que les VLAN des deux commutateurs fusionnent et saturent la table MAC",
+          "en": "Because the VLANs of the two switches merge and saturate the MAC table"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Un commutateur inonde les diffusions sur tous les ports sauf celui d'arrivée. Avec une boucle, la trame revient indéfiniment, saturant liens et CPU (tempête de diffusion) et déstabilisant les tables MAC. STP bloque un des liens pour casser la boucle.",
+        "en": "A switch floods broadcasts out of all ports except the arrival one. With a loop, the frame returns endlessly, saturating links and CPUs (broadcast storm) and destabilizing MAC tables. STP blocks one of the links to break the loop."
+      }
+    },
+    {
+      "code": "RSW-035",
+      "difficulty": "hard",
+      "tags": [
+        "distance-vector",
+        "count-to-infinity",
+        "rip"
+      ],
+      "text": {
+        "fr": "Qu'est-ce que le problème du « comptage à l'infini » (count-to-infinity) dans un protocole à vecteur de distance ?",
+        "en": "What is the 'count-to-infinity' problem in a distance-vector protocol?"
+      },
+      "options": [
+        {
+          "fr": "Un dépassement du nombre maximal de VLAN que le commutateur peut gérer simultanément",
+          "en": "An overflow of the maximum number of VLANs the switch can handle at once"
+        },
+        {
+          "fr": "Des routeurs échangent des routes périmées et augmentent pas à pas la métrique d'un réseau disparu jusqu'à « l'infini »",
+          "en": "Routers exchange stale routes and raise a vanished network's metric step by step up to 'infinity'"
+        },
+        {
+          "fr": "Une table de routage qui contient un nombre infini de routes et sature la mémoire",
+          "en": "A routing table containing an infinite number of routes that exhausts memory"
+        },
+        {
+          "fr": "Un lien dont la bande passante tend vers l'infini et fausse le calcul des coûts",
+          "en": "A link whose bandwidth tends toward infinity and distorts cost calculation"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Quand un réseau devient inaccessible, deux voisins peuvent chacun croire l'atteindre via l'autre et incrémenter la métrique à chaque échange. RIP fixe l'infini à 16 et utilise split horizon, route poisoning et temporisations pour limiter le phénomène.",
+        "en": "When a network becomes unreachable, two neighbors may each believe they reach it via the other and increment the metric at each exchange. RIP sets infinity to 16 and uses split horizon, route poisoning and hold-down timers to limit the effect."
+      }
     }
   ]
 }

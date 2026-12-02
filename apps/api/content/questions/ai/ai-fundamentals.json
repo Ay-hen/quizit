@@ -354,6 +354,889 @@
         "fr": "L'atelier de Dartmouth (1956) est généralement considéré comme l'acte de naissance du domaine.",
         "en": "The Dartmouth workshop (1956) is generally regarded as the birth of the field."
       }
+    },
+    {
+      "code": "AIF-011",
+      "difficulty": "easy",
+      "tags": [
+        "agents",
+        "peas"
+      ],
+      "text": {
+        "fr": "Que signifie l'acronyme PEAS utilisé pour décrire la tâche d'un agent intelligent ?",
+        "en": "What does the acronym PEAS, used to describe an intelligent agent's task, stand for?"
+      },
+      "options": [
+        {
+          "fr": "Mesure de performance, Environnement, Actionneurs, Capteurs",
+          "en": "Performance measure, Environment, Actuators, Sensors"
+        },
+        {
+          "fr": "Planification, Évaluation, Apprentissage, Simulation de scénarios",
+          "en": "Planning, Evaluation, Learning, Scenario simulation"
+        },
+        {
+          "fr": "Perception, Exploration, Action, Stockage de connaissances",
+          "en": "Perception, Exploration, Action, Knowledge storage"
+        },
+        {
+          "fr": "Probabilité, Entropie, Algorithme, Seuil",
+          "en": "Probability, Entropy, Algorithm, Threshold"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "PEAS décrit un problème d'agent : comment on mesure sa réussite, dans quel environnement il évolue, par quels actionneurs il agit et par quels capteurs il perçoit.",
+        "en": "PEAS frames an agent problem: how success is measured, which environment it operates in, which actuators it acts with and which sensors it perceives with."
+      }
+    },
+    {
+      "code": "AIF-012",
+      "difficulty": "easy",
+      "tags": [
+        "agents",
+        "reflex"
+      ],
+      "text": {
+        "fr": "Sur quoi se base un agent réflexe simple pour choisir son action ?",
+        "en": "What does a simple reflex agent base its action choice on?"
+      },
+      "options": [
+        {
+          "fr": "Sur un modèle interne du monde mis à jour à partir de tout l'historique des percepts",
+          "en": "On an internal world model updated from the whole history of percepts"
+        },
+        {
+          "fr": "Sur la percept courante, via des règles condition-action",
+          "en": "On the current percept only, through condition-action rules"
+        },
+        {
+          "fr": "Sur une recherche de plan jusqu'à un but explicite",
+          "en": "On a plan search toward an explicit goal"
+        },
+        {
+          "fr": "Sur l'optimisation d'une fonction d'utilité espérée",
+          "en": "On optimizing an expected utility function"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "L'agent réflexe simple ignore l'historique : il applique des règles du type « si condition alors action » à ce qu'il perçoit maintenant. Il échoue si l'environnement n'est que partiellement observable.",
+        "en": "A simple reflex agent ignores history: it applies 'if condition then action' rules to what it perceives now. It fails when the environment is only partially observable."
+      }
+    },
+    {
+      "code": "AIF-013",
+      "difficulty": "medium",
+      "tags": [
+        "agents",
+        "utility"
+      ],
+      "text": {
+        "fr": "Un agent doit choisir entre plusieurs buts atteignables, avec des compromis (rapidité contre sécurité) et de l'incertitude. Quel type d'agent est le plus adapté ?",
+        "en": "An agent must choose among several reachable goals, with trade-offs (speed versus safety) and uncertainty. Which type of agent fits best?"
+      },
+      "options": [
+        {
+          "fr": "Un agent réflexe simple",
+          "en": "A simple reflex agent"
+        },
+        {
+          "fr": "Un agent basé sur des buts, avec un seul but binaire",
+          "en": "A goal-based agent with a single binary goal"
+        },
+        {
+          "fr": "Un agent basé sur l'utilité",
+          "en": "A utility-based agent"
+        },
+        {
+          "fr": "Un agent à table de correspondance statique",
+          "en": "An agent using a static lookup table"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Un but binaire ne distingue que « atteint » ou « non atteint ». La fonction d'utilité quantifie la désirabilité des états et permet d'arbitrer entre objectifs concurrents et de maximiser l'utilité espérée sous incertitude.",
+        "en": "A binary goal only distinguishes 'achieved' from 'not achieved'. A utility function quantifies how desirable states are, so the agent can trade off competing objectives and maximize expected utility under uncertainty."
+      }
+    },
+    {
+      "code": "AIF-014",
+      "difficulty": "easy",
+      "tags": [
+        "agents",
+        "environment",
+        "observability"
+      ],
+      "text": {
+        "fr": "Lequel de ces environnements est partiellement observable ?",
+        "en": "Which of these environments is partially observable?"
+      },
+      "options": [
+        {
+          "fr": "Une partie d'échecs",
+          "en": "A chess game"
+        },
+        {
+          "fr": "Un puzzle de taquin (8-puzzle)",
+          "en": "An 8-puzzle"
+        },
+        {
+          "fr": "Un morpion (tic-tac-toe)",
+          "en": "A tic-tac-toe game"
+        },
+        {
+          "fr": "Une partie de poker",
+          "en": "A poker game"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Au poker, les cartes des adversaires sont cachées : l'agent ne perçoit pas l'état complet. Aux échecs, au taquin (8-puzzle) et au morpion, tout l'état est visible à chaque instant.",
+        "en": "In poker, opponents' cards are hidden, so the agent does not perceive the full state. In chess, the 8-puzzle and tic-tac-toe the whole state is visible at all times."
+      }
+    },
+    {
+      "code": "AIF-015",
+      "difficulty": "easy",
+      "tags": [
+        "search",
+        "dfs",
+        "data-structures"
+      ],
+      "text": {
+        "fr": "Quelle structure de données est naturellement associée à un parcours en profondeur (DFS) itératif ?",
+        "en": "Which data structure is naturally associated with an iterative depth-first search (DFS)?"
+      },
+      "options": [
+        {
+          "fr": "Une file (FIFO)",
+          "en": "A queue (FIFO)"
+        },
+        {
+          "fr": "Une pile (LIFO)",
+          "en": "A stack (LIFO)"
+        },
+        {
+          "fr": "Une file de priorité triée par coût",
+          "en": "A priority queue sorted by cost"
+        },
+        {
+          "fr": "Une table de hachage seule",
+          "en": "A hash table alone"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Le DFS explore le dernier nœud ajouté en premier, ce qui correspond à une pile (ou à la récursion). Le BFS utilise une file, et la recherche à coût uniforme une file de priorité.",
+        "en": "DFS explores the most recently added node first, which matches a stack (or recursion). BFS uses a queue and uniform-cost search uses a priority queue."
+      }
+    },
+    {
+      "code": "AIF-016",
+      "difficulty": "medium",
+      "tags": [
+        "search",
+        "uniform-cost"
+      ],
+      "text": {
+        "fr": "Quel nœud de la frontière la recherche à coût uniforme développe-t-elle en premier ?",
+        "en": "Which frontier node does uniform-cost search expand first?"
+      },
+      "options": [
+        {
+          "fr": "Celui dont le coût du chemin g(n) depuis l'état initial est le plus faible",
+          "en": "The one with the lowest path cost g(n) from the initial state"
+        },
+        {
+          "fr": "Celui dont l'heuristique h(n) estimant la distance au but est la plus faible",
+          "en": "The one with the lowest heuristic h(n) estimating the distance to the goal"
+        },
+        {
+          "fr": "Celui qui a été inséré le plus récemment",
+          "en": "The one inserted most recently"
+        },
+        {
+          "fr": "Celui qui possède le plus grand nombre de successeurs",
+          "en": "The one with the largest number of successors"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "La recherche à coût uniforme trie la frontière par g(n). Avec des coûts d'action strictement positifs, elle est complète et optimale, même quand les actions n'ont pas le même coût.",
+        "en": "Uniform-cost search orders the frontier by g(n). With strictly positive action costs it is complete and optimal, even when actions have different costs."
+      }
+    },
+    {
+      "code": "AIF-017",
+      "difficulty": "hard",
+      "tags": [
+        "search",
+        "iterative-deepening"
+      ],
+      "text": {
+        "fr": "Quel avantage principal offre l'approfondissement itératif (IDDFS) par rapport au BFS pur ?",
+        "en": "What is the main advantage of iterative deepening (IDDFS) over plain BFS?"
+      },
+      "options": [
+        {
+          "fr": "Il garantit un chemin optimal même avec des coûts d'actions quelconques, contrairement au BFS",
+          "en": "It guarantees an optimal path even with arbitrary action costs, unlike BFS"
+        },
+        {
+          "fr": "Il évite totalement de re-développer des nœuds déjà visités, quel que soit le graphe",
+          "en": "It completely avoids re-expanding already visited nodes, whatever the graph"
+        },
+        {
+          "fr": "Il trouve la solution la moins profonde en n'utilisant qu'une mémoire proportionnelle à b·d",
+          "en": "It finds the shallowest solution while using memory only proportional to b·d"
+        },
+        {
+          "fr": "Il utilise une heuristique pour couper les branches peu prometteuses",
+          "en": "It uses a heuristic to cut unpromising branches"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "L'IDDFS répète des DFS de profondeur limite croissante : il garde la complétude et l'optimalité du BFS (coûts unitaires) avec la mémoire O(b·d) du DFS. Il re-développe certains nœuds, mais le surcoût reste modeste car les niveaux profonds dominent.",
+        "en": "IDDFS repeats depth-limited DFS with growing limits: it keeps BFS's completeness and optimality (unit costs) with DFS's O(b·d) memory. It does re-expand some nodes, but the overhead is small because the deepest levels dominate."
+      }
+    },
+    {
+      "code": "AIF-018",
+      "difficulty": "medium",
+      "tags": [
+        "search",
+        "greedy",
+        "heuristic"
+      ],
+      "text": {
+        "fr": "Pourquoi la recherche gloutonne du meilleur d'abord (f(n) = h(n)) n'est-elle pas optimale en général ?",
+        "en": "Why is greedy best-first search (f(n) = h(n)) not optimal in general?"
+      },
+      "options": [
+        {
+          "fr": "Elle ignore le coût déjà parcouru g(n) et peut suivre un chemin coûteux",
+          "en": "It ignores the cost already incurred g(n) and can follow an expensive path"
+        },
+        {
+          "fr": "Elle n'utilise aucune fonction d'estimation",
+          "en": "It does not use any estimation function"
+        },
+        {
+          "fr": "Elle développe toujours tous les nœuds d'un niveau avant de passer au suivant, comme le BFS",
+          "en": "It always expands all nodes of one level before moving to the next, like BFS"
+        },
+        {
+          "fr": "Elle ne fonctionne que sur des graphes sans cycle",
+          "en": "It only works on cycle-free graphs"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Seule h(n) guide la recherche : un chemin qui paraît proche du but peut avoir un coût total bien supérieur. A* corrige cela en utilisant f(n) = g(n) + h(n).",
+        "en": "Only h(n) guides the search: a path that looks close to the goal can have a much higher total cost. A* fixes this by using f(n) = g(n) + h(n)."
+      }
+    },
+    {
+      "code": "AIF-019",
+      "difficulty": "medium",
+      "tags": [
+        "local-search",
+        "hill-climbing"
+      ],
+      "text": {
+        "fr": "Quel est le principal défaut de l'algorithme de montée de colline (hill climbing) ?",
+        "en": "What is the main weakness of the hill-climbing algorithm?"
+      },
+      "options": [
+        {
+          "fr": "Il consomme une mémoire exponentielle en la profondeur",
+          "en": "It uses memory that is exponential in the depth"
+        },
+        {
+          "fr": "Il ne peut pas être appliqué à des problèmes d'optimisation",
+          "en": "It cannot be applied to optimization problems"
+        },
+        {
+          "fr": "Il exige que l'espace d'états soit entièrement connu à l'avance",
+          "en": "It requires the state space to be fully known in advance"
+        },
+        {
+          "fr": "Il peut rester bloqué sur un maximum local ou un plateau",
+          "en": "It can get stuck on a local maximum or a plateau"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Le hill climbing ne garde que l'état courant et se déplace vers le meilleur voisin : si aucun voisin n'est meilleur, il s'arrête, même si l'optimum global est ailleurs. Les redémarrages aléatoires atténuent ce problème.",
+        "en": "Hill climbing keeps only the current state and moves to the best neighbor: when no neighbor is better it stops, even if the global optimum lies elsewhere. Random restarts mitigate the problem."
+      }
+    },
+    {
+      "code": "AIF-020",
+      "difficulty": "medium",
+      "tags": [
+        "local-search",
+        "simulated-annealing"
+      ],
+      "text": {
+        "fr": "Comment le recuit simulé (simulated annealing) échappe-t-il aux optima locaux ?",
+        "en": "How does simulated annealing escape local optima?"
+      },
+      "options": [
+        {
+          "fr": "En acceptant parfois un mouvement défavorable, avec une probabilité décroissant avec la température",
+          "en": "By sometimes accepting a worsening move, with a probability that decreases with temperature"
+        },
+        {
+          "fr": "En relançant systématiquement la recherche depuis le meilleur état connu, sans jamais accepter de dégradation",
+          "en": "By systematically restarting the search from the best known state, never accepting any worsening move"
+        },
+        {
+          "fr": "En évaluant simultanément tous les voisins et en choisissant la moyenne",
+          "en": "By evaluating all neighbors at once and choosing their average"
+        },
+        {
+          "fr": "En augmentant la température à chaque itération",
+          "en": "By raising the temperature at every iteration"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Au début, la température élevée autorise de nombreux mouvements défavorables, ce qui permet d'explorer. En refroidissant, l'algorithme devient de plus en plus sélectif et converge vers une bonne solution.",
+        "en": "At first, a high temperature allows many unfavorable moves, which enables exploration. As it cools, the algorithm becomes increasingly selective and converges toward a good solution."
+      }
+    },
+    {
+      "code": "AIF-021",
+      "difficulty": "medium",
+      "tags": [
+        "genetic-algorithms",
+        "evolutionary"
+      ],
+      "text": {
+        "fr": "Dans un algorithme génétique, quel est le rôle de l'opérateur de croisement (crossover) ?",
+        "en": "In a genetic algorithm, what is the role of the crossover operator?"
+      },
+      "options": [
+        {
+          "fr": "Supprimer les individus ayant la plus mauvaise fitness",
+          "en": "Removing the individuals with the worst fitness"
+        },
+        {
+          "fr": "Modifier aléatoirement un seul gène pour maintenir la diversité",
+          "en": "Randomly changing a single gene to maintain diversity"
+        },
+        {
+          "fr": "Combiner des parties de deux parents pour produire des descendants",
+          "en": "Combining parts of two parents to produce offspring"
+        },
+        {
+          "fr": "Calculer la fitness de chaque individu de la population",
+          "en": "Computing the fitness of each individual in the population"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Le croisement mélange le matériel génétique de deux parents, ce qui peut assembler de bonnes caractéristiques. La mutation, elle, modifie aléatoirement des gènes, et la sélection choisit les parents selon leur fitness.",
+        "en": "Crossover mixes the genetic material of two parents and can assemble good traits together. Mutation randomly alters genes, and selection picks the parents according to their fitness."
+      }
+    },
+    {
+      "code": "AIF-022",
+      "difficulty": "hard",
+      "tags": [
+        "search",
+        "heuristic",
+        "8-puzzle",
+        "admissible"
+      ],
+      "text": {
+        "fr": "Pourquoi la somme des distances de Manhattan des tuiles est-elle une heuristique admissible pour le taquin (8-puzzle) ?",
+        "en": "Why is the sum of the tiles' Manhattan distances an admissible heuristic for the 8-puzzle?"
+      },
+      "options": [
+        {
+          "fr": "Parce qu'elle est toujours égale au nombre exact de coups restants dans n'importe quelle configuration",
+          "en": "Because it always equals the exact number of remaining moves in any configuration"
+        },
+        {
+          "fr": "Parce qu'un coup déplace une seule tuile d'une case : il faut donc au moins cette somme de coups",
+          "en": "Because one move shifts a single tile by one square, so at least that many moves are needed"
+        },
+        {
+          "fr": "Parce qu'elle ignore les tuiles déjà bien placées et surestime ainsi le coût des autres",
+          "en": "Because it ignores correctly placed tiles and therefore overestimates the cost of the others"
+        },
+        {
+          "fr": "Parce qu'elle est calculée par un réseau de neurones entraîné",
+          "en": "Because it is computed by a trained neural network"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Chaque coup déplace une tuile d'une seule case, ce qui réduit la somme des distances d'au plus 1. Le nombre de coups restants est donc au moins égal à la somme : l'heuristique ne surestime jamais, mais elle est rarement exacte.",
+        "en": "Each move shifts one tile by one square, reducing the sum of distances by at most 1. The remaining number of moves is therefore at least the sum: the heuristic never overestimates, though it is rarely exact."
+      }
+    },
+    {
+      "code": "AIF-023",
+      "difficulty": "medium",
+      "tags": [
+        "games",
+        "minimax"
+      ],
+      "text": {
+        "fr": "Un arbre de jeu a une racine MAX avec trois enfants MIN. Les feuilles sont (7, 4) sous le premier, (9, 6) sous le deuxième et (5, 8) sous le troisième. Quelle est la valeur minimax de la racine ?",
+        "en": "A game tree has a MAX root with three MIN children. The leaves are (7, 4) under the first, (9, 6) under the second and (5, 8) under the third. What is the minimax value of the root?"
+      },
+      "options": [
+        {
+          "fr": "4",
+          "en": "4"
+        },
+        {
+          "fr": "5",
+          "en": "5"
+        },
+        {
+          "fr": "6",
+          "en": "6"
+        },
+        {
+          "fr": "9",
+          "en": "9"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Chaque nœud MIN prend le minimum de ses feuilles : 4, 6 et 5. La racine MAX prend le maximum de ces valeurs, soit 6.",
+        "en": "Each MIN node takes the minimum of its leaves: 4, 6 and 5. The MAX root takes the maximum of these values, which is 6."
+      }
+    },
+    {
+      "code": "AIF-024",
+      "difficulty": "hard",
+      "tags": [
+        "games",
+        "alpha-beta",
+        "pruning"
+      ],
+      "text": {
+        "fr": "Racine MAX, trois enfants MIN explorés de gauche à droite. Feuilles : (6, 7), (4, 9) et (8, 5). Avec l'élagage alpha-bêta, combien de feuilles ne sont pas évaluées ?",
+        "en": "MAX root, three MIN children explored left to right. Leaves: (6, 7), (4, 9) and (8, 5). With alpha-beta pruning, how many leaves are not evaluated?"
+      },
+      "options": [
+        {
+          "fr": "0",
+          "en": "0"
+        },
+        {
+          "fr": "1",
+          "en": "1"
+        },
+        {
+          "fr": "2",
+          "en": "2"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Le premier nœud MIN vaut 6, donc alpha = 6 à la racine. Dans le deuxième, la feuille 4 donne déjà une valeur ≤ 4 < 6 : la feuille 9 est élaguée. Le troisième nœud doit être exploré entièrement (8 puis 5). Une seule feuille est ignorée.",
+        "en": "The first MIN node is worth 6, so alpha = 6 at the root. In the second one, leaf 4 already caps the value at ≤ 4 < 6, so leaf 9 is pruned. The third node must be fully explored (8 then 5). Only one leaf is skipped."
+      }
+    },
+    {
+      "code": "AIF-025",
+      "difficulty": "hard",
+      "tags": [
+        "csp",
+        "arc-consistency"
+      ],
+      "text": {
+        "fr": "Dans un problème de satisfaction de contraintes (CSP), à quoi sert la cohérence d'arc (algorithme AC-3) ?",
+        "en": "In a constraint satisfaction problem (CSP), what is arc consistency (the AC-3 algorithm) used for?"
+      },
+      "options": [
+        {
+          "fr": "Trier les variables selon leur nombre de contraintes avant l'affectation",
+          "en": "Sort variables by their number of constraints before assignment"
+        },
+        {
+          "fr": "Retirer des domaines les valeurs sans support pour une contrainte binaire",
+          "en": "Remove domain values that have no support for a binary constraint"
+        },
+        {
+          "fr": "Transformer le CSP en un problème d'apprentissage supervisé entraîné sur des exemples",
+          "en": "Turn the CSP into a supervised learning problem trained on examples"
+        },
+        {
+          "fr": "À garantir qu'une solution existe toujours",
+          "en": "To guarantee that a solution always exists"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Pour chaque arc (X, Y), on retire de dom(X) toute valeur sans valeur compatible dans dom(Y). Cela élague l'espace de recherche, mais ne garantit pas l'existence d'une solution : un domaine vide prouve seulement l'insatisfiabilité.",
+        "en": "For each arc (X, Y), any value in dom(X) with no compatible value in dom(Y) is removed. This prunes the search space but does not guarantee a solution exists: an empty domain only proves unsatisfiability."
+      }
+    },
+    {
+      "code": "AIF-026",
+      "difficulty": "easy",
+      "tags": [
+        "symbolic",
+        "connectionist"
+      ],
+      "text": {
+        "fr": "Quelle est la différence essentielle entre IA symbolique et approche connexionniste ?",
+        "en": "What is the key difference between symbolic AI and the connectionist approach?"
+      },
+      "options": [
+        {
+          "fr": "L'IA symbolique manipule des règles explicites ; le connexionnisme apprend à partir de données",
+          "en": "Symbolic AI manipulates explicit rules; connectionism learns from data"
+        },
+        {
+          "fr": "L'IA symbolique exige toujours des GPU, alors que le connexionnisme s'exécute uniquement sur CPU",
+          "en": "Symbolic AI always requires GPUs, whereas connectionism runs on CPUs only"
+        },
+        {
+          "fr": "L'IA symbolique est apparue après le deep learning",
+          "en": "Symbolic AI appeared after deep learning"
+        },
+        {
+          "fr": "Le connexionnisme ne fonctionne qu'avec des données textuelles",
+          "en": "Connectionism only works with text data"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Les systèmes experts et la logique relèvent du symbolique (connaissances écrites à la main), les réseaux de neurones du connexionnisme (connaissances apprises à partir des données). Les approches neuro-symboliques tentent de combiner les deux.",
+        "en": "Expert systems and logic belong to symbolic AI (hand-written knowledge), neural networks to connectionism (knowledge learned from data). Neuro-symbolic approaches try to combine both."
+      }
+    },
+    {
+      "code": "AIF-027",
+      "difficulty": "easy",
+      "tags": [
+        "history",
+        "ai-winter"
+      ],
+      "text": {
+        "fr": "Que désigne l'expression « hiver de l'IA » (AI winter) ?",
+        "en": "What does the expression 'AI winter' refer to?"
+      },
+      "options": [
+        {
+          "fr": "Une technique de refroidissement des serveurs de centre de données qui entraînent les modèles",
+          "en": "A cooling technique for the data-center servers used to train models"
+        },
+        {
+          "fr": "Un algorithme de recherche qui explore en priorité les états froids",
+          "en": "A search algorithm that explores cold states first"
+        },
+        {
+          "fr": "Une saison de compétitions annuelles de machine learning",
+          "en": "A seasonal machine learning competition"
+        },
+        {
+          "fr": "Une période de baisse de l'intérêt et des financements après des promesses non tenues",
+          "en": "A period of reduced interest and funding after unmet promises"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Des hivers de l'IA ont eu lieu dans les années 1970 et à la fin des années 1980, quand les résultats sont restés en deçà des attentes, notamment à cause de la puissance de calcul limitée et de la fragilité des systèmes experts.",
+        "en": "AI winters occurred in the 1970s and the late 1980s, when results fell short of expectations, notably because of limited computing power and brittle expert systems."
+      }
+    },
+    {
+      "code": "AIF-028",
+      "difficulty": "medium",
+      "tags": [
+        "philosophy",
+        "chinese-room"
+      ],
+      "text": {
+        "fr": "Quelle idée l'argument de la chambre chinoise de Searle cherche-t-il à défendre ?",
+        "en": "What idea is Searle's Chinese room argument meant to support?"
+      },
+      "options": [
+        {
+          "fr": "Qu'un programme qui manipule des symboles selon des règles ne comprend pas forcément leur sens",
+          "en": "That a program manipulating symbols by rules does not necessarily understand their meaning"
+        },
+        {
+          "fr": "Que les ordinateurs finiront nécessairement par penser exactement comme les humains, avec assez de puissance de calcul",
+          "en": "That computers will inevitably end up thinking exactly like humans, given enough computing power"
+        },
+        {
+          "fr": "Que le test de Turing est impossible à passer",
+          "en": "That the Turing test is impossible to pass"
+        },
+        {
+          "fr": "Que la traduction automatique est impossible entre le chinois et l'anglais",
+          "en": "That machine translation between Chinese and English is impossible"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Searle imagine une personne qui applique un manuel de règles pour répondre en chinois sans comprendre cette langue. Selon lui, la manipulation syntaxique ne suffit pas à produire de la compréhension sémantique : passer le test de Turing ne prouverait donc pas la compréhension.",
+        "en": "Searle imagines a person applying a rulebook to answer in Chinese without understanding the language. In his view, syntactic manipulation is not enough for semantic understanding, so passing the Turing test would not prove understanding."
+      }
+    },
+    {
+      "code": "AIF-029",
+      "difficulty": "medium",
+      "tags": [
+        "ethics",
+        "bias",
+        "fairness"
+      ],
+      "text": {
+        "fr": "Un modèle de présélection de CV, entraîné sur dix ans de recrutements passés, défavorise systématiquement un groupe de candidats. Quelle est la cause la plus probable ?",
+        "en": "A résumé-screening model trained on ten years of past hiring systematically disadvantages one group of candidates. What is the most likely cause?"
+      },
+      "options": [
+        {
+          "fr": "Les données historiques reflètent des biais humains que le modèle reproduit",
+          "en": "The historical data reflect human biases that the model reproduces"
+        },
+        {
+          "fr": "Le taux d'apprentissage était trop faible",
+          "en": "The learning rate was too low"
+        },
+        {
+          "fr": "Le modèle a trop peu de paramètres pour traiter du texte",
+          "en": "The model has too few parameters to process text"
+        },
+        {
+          "fr": "Le GPU utilisé introduit des erreurs d'arrondi qui touchent un groupe particulier",
+          "en": "The GPU used introduces rounding errors that affect one particular group"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Un modèle apprend les régularités des données, y compris les biais historiques. Supprimer l'attribut sensible ne suffit pas toujours, car d'autres variables peuvent en être des proxys : il faut auditer les données et mesurer l'équité des résultats.",
+        "en": "A model learns the regularities in its data, including historical biases. Removing the sensitive attribute is not always enough because other variables can act as proxies: data must be audited and outcome fairness measured."
+      }
+    },
+    {
+      "code": "AIF-030",
+      "difficulty": "easy",
+      "tags": [
+        "xai",
+        "explainability"
+      ],
+      "text": {
+        "fr": "Une banque doit justifier auprès d'un client le refus d'un crédit décidé par un modèle. Quel domaine répond à ce besoin ?",
+        "en": "A bank must justify to a customer a loan refusal decided by a model. Which field addresses this need?"
+      },
+      "options": [
+        {
+          "fr": "La compression de modèles",
+          "en": "Model compression"
+        },
+        {
+          "fr": "L'IA explicable (XAI)",
+          "en": "Explainable AI (XAI)"
+        },
+        {
+          "fr": "L'augmentation de données",
+          "en": "Data augmentation"
+        },
+        {
+          "fr": "L'apprentissage par renforcement",
+          "en": "Reinforcement learning"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "L'IA explicable regroupe des méthodes (LIME, SHAP, importance des variables) qui rendent les décisions d'un modèle compréhensibles. C'est souvent exigé par la réglementation pour les décisions automatisées à fort impact.",
+        "en": "Explainable AI covers methods (LIME, SHAP, feature importance) that make a model's decisions understandable. It is often required by regulation for high-impact automated decisions."
+      }
+    },
+    {
+      "code": "AIF-031",
+      "difficulty": "medium",
+      "tags": [
+        "search",
+        "bfs",
+        "complexity"
+      ],
+      "text": {
+        "fr": "Dans un arbre où chaque nœud a 2 enfants, le BFS cherche un but situé à la profondeur 10. Combien de nœuds (racine incluse) contient l'arbre jusqu'à la profondeur 10 ?",
+        "en": "In a tree where each node has 2 children, BFS looks for a goal at depth 10. How many nodes (root included) does the tree contain down to depth 10?"
+      },
+      "options": [
+        {
+          "fr": "1 023",
+          "en": "1,023"
+        },
+        {
+          "fr": "1 024",
+          "en": "1,024"
+        },
+        {
+          "fr": "2 047",
+          "en": "2,047"
+        },
+        {
+          "fr": "2 048",
+          "en": "2,048"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Le nombre de nœuds est 1 + 2 + 4 + … + 2^10 = 2^11 − 1 = 2 047. Cette croissance exponentielle explique que la mémoire est le facteur limitant du BFS.",
+        "en": "The number of nodes is 1 + 2 + 4 + … + 2^10 = 2^11 − 1 = 2,047. This exponential growth is why memory is BFS's limiting factor."
+      }
+    },
+    {
+      "code": "AIF-032",
+      "difficulty": "easy",
+      "tags": [
+        "search",
+        "heuristic"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'une heuristique dans un algorithme de recherche ?",
+        "en": "What is a heuristic in a search algorithm?"
+      },
+      "options": [
+        {
+          "fr": "Une fonction qui estime le coût restant jusqu'au but et guide l'exploration",
+          "en": "A function estimating the remaining cost to the goal that guides exploration"
+        },
+        {
+          "fr": "Une règle qui interdit de revisiter un état déjà exploré pendant la recherche",
+          "en": "A rule forbidding the revisit of an already explored state during the search"
+        },
+        {
+          "fr": "Le nombre maximal de successeurs d'un état",
+          "en": "The maximum number of successors of a state"
+        },
+        {
+          "fr": "Le coût exact du chemin optimal calculé à l'avance",
+          "en": "The exact cost of the optimal path computed in advance"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Une heuristique h(n) est une estimation peu coûteuse de la distance au but. Une bonne heuristique réduit fortement le nombre de nœuds développés sans nécessiter de connaître la solution.",
+        "en": "A heuristic h(n) is a cheap estimate of the distance to the goal. A good heuristic greatly reduces the number of expanded nodes without requiring knowledge of the solution."
+      }
+    },
+    {
+      "code": "AIF-033",
+      "difficulty": "hard",
+      "tags": [
+        "probability",
+        "bayes"
+      ],
+      "text": {
+        "fr": "Un test détecte une maladie présente chez 1 % de la population. Sa sensibilité est de 90 % et son taux de faux positifs de 9 %. Un patient est positif : quelle est approximativement la probabilité qu'il soit malade ?",
+        "en": "A test detects a disease present in 1% of the population. Its sensitivity is 90% and its false-positive rate is 9%. A patient tests positive: what is approximately the probability that they are ill?"
+      },
+      "options": [
+        {
+          "fr": "90 %",
+          "en": "90%"
+        },
+        {
+          "fr": "50 %",
+          "en": "50%"
+        },
+        {
+          "fr": "9 %",
+          "en": "9%"
+        },
+        {
+          "fr": "1 %",
+          "en": "1%"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Bayes : P(M|+) = 0,9×0,01 / (0,9×0,01 + 0,09×0,99) = 0,009 / 0,0981 ≈ 9 %. La faible prévalence fait que la plupart des positifs sont de faux positifs.",
+        "en": "Bayes: P(D|+) = 0.9×0.01 / (0.9×0.01 + 0.09×0.99) = 0.009 / 0.0981 ≈ 9%. With such low prevalence, most positives are false positives."
+      }
+    },
+    {
+      "code": "AIF-034",
+      "difficulty": "easy",
+      "tags": [
+        "mdp",
+        "reinforcement"
+      ],
+      "text": {
+        "fr": "Quels éléments définissent un processus de décision markovien (MDP) ?",
+        "en": "Which elements define a Markov decision process (MDP)?"
+      },
+      "options": [
+        {
+          "fr": "Un jeu de données, un modèle et une métrique d'évaluation des prédictions",
+          "en": "A dataset, a model and a metric to evaluate predictions"
+        },
+        {
+          "fr": "Un encodeur, un décodeur et un mécanisme d'attention",
+          "en": "An encoder, a decoder and an attention mechanism"
+        },
+        {
+          "fr": "Un graphe, des arêtes pondérées et un nœud source",
+          "en": "A graph, weighted edges and a source node"
+        },
+        {
+          "fr": "Des états, des actions, des probabilités de transition et des récompenses",
+          "en": "States, actions, transition probabilities and rewards"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Un MDP modélise une décision séquentielle : l'état suivant ne dépend que de l'état et de l'action courants (propriété de Markov). Un facteur d'actualisation γ complète en général la définition.",
+        "en": "An MDP models sequential decision making: the next state depends only on the current state and action (Markov property). A discount factor γ usually completes the definition."
+      }
+    },
+    {
+      "code": "AIF-035",
+      "difficulty": "hard",
+      "tags": [
+        "logic",
+        "resolution"
+      ],
+      "text": {
+        "fr": "Soit la base de clauses (A ∨ B), (¬A ∨ C) et (¬B ∨ C). Quelle clause peut-on en déduire par résolution ?",
+        "en": "Given the clauses (A ∨ B), (¬A ∨ C) and (¬B ∨ C), which clause can be derived by resolution?"
+      },
+      "options": [
+        {
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "fr": "¬C",
+          "en": "¬C"
+        },
+        {
+          "fr": "A ∨ ¬B",
+          "en": "A ∨ ¬B"
+        },
+        {
+          "fr": "B",
+          "en": "B"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Résoudre (A ∨ B) et (¬A ∨ C) sur A donne (B ∨ C). Résoudre ensuite (B ∨ C) et (¬B ∨ C) sur B donne (C ∨ C) = C. Intuitivement, que A ou B soit vrai, C l'est dans les deux cas.",
+        "en": "Resolving (A ∨ B) and (¬A ∨ C) on A gives (B ∨ C). Resolving (B ∨ C) and (¬B ∨ C) on B gives (C ∨ C) = C. Intuitively, whether A or B holds, C holds in both cases."
+      }
     }
   ]
 }

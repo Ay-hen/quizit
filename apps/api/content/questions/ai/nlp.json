@@ -276,6 +276,957 @@
         "fr": "« Le chien mord l'homme » et « L'homme mord le chien » ont le même sac de mots.",
         "en": "\"The dog bites the man\" and \"The man bites the dog\" have the same bag of words."
       }
+    },
+    {
+      "code": "NLP-009",
+      "difficulty": "easy",
+      "tags": [
+        "corpus"
+      ],
+      "text": {
+        "fr": "Qu'appelle-t-on un corpus en traitement du langage naturel ?",
+        "en": "What is called a corpus in natural language processing?"
+      },
+      "options": [
+        {
+          "fr": "Une collection de textes utilisée pour entraîner ou évaluer un modèle",
+          "en": "A collection of texts used to train or evaluate a model"
+        },
+        {
+          "fr": "Un algorithme de compression de texte",
+          "en": "A text compression algorithm"
+        },
+        {
+          "fr": "Un dictionnaire de synonymes uniquement",
+          "en": "A dictionary of synonyms only"
+        },
+        {
+          "fr": "Le processeur qui exécute le modèle pendant l'entraînement et l'inférence",
+          "en": "The processor that runs the model during training and inference"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Un corpus peut être brut (articles, tweets) ou annoté (étiquettes grammaticales, entités nommées, sentiments). Sa qualité et sa représentativité conditionnent celles du modèle.",
+        "en": "A corpus may be raw (articles, tweets) or annotated (grammatical tags, named entities, sentiments). Its quality and representativeness shape those of the model."
+      }
+    },
+    {
+      "code": "NLP-010",
+      "difficulty": "easy",
+      "tags": [
+        "normalization",
+        "lowercasing"
+      ],
+      "text": {
+        "fr": "Pourquoi met-on souvent le texte en minuscules lors du prétraitement NLP ?",
+        "en": "Why is text often lowercased during NLP preprocessing?"
+      },
+      "options": [
+        {
+          "fr": "Pour traduire automatiquement le texte dans une autre langue avant l'analyse",
+          "en": "To automatically translate the text into another language before analysis"
+        },
+        {
+          "fr": "Pour que « Chat » et « chat » soient un même mot et réduire le vocabulaire",
+          "en": "So that 'Cat' and 'cat' count as one word and the vocabulary shrinks"
+        },
+        {
+          "fr": "Pour supprimer toutes les fautes d'orthographe",
+          "en": "To remove all spelling mistakes"
+        },
+        {
+          "fr": "Pour chiffrer le texte avant l'entraînement",
+          "en": "To encrypt the text before training"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "La normalisation de la casse regroupe des variantes d'un même mot. Elle peut toutefois faire perdre de l'information (« Apple » l'entreprise contre « apple » le fruit), d'où son abandon dans certains modèles modernes.",
+        "en": "Case normalization merges variants of the same word. It may however lose information ('Apple' the company versus 'apple' the fruit), which is why some modern models drop it."
+      }
+    },
+    {
+      "code": "NLP-011",
+      "difficulty": "easy",
+      "tags": [
+        "n-gram"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'un bigramme dans un modèle n-gramme ?",
+        "en": "What is a bigram in an n-gram model?"
+      },
+      "options": [
+        {
+          "fr": "Un mot de deux lettres",
+          "en": "A two-letter word"
+        },
+        {
+          "fr": "Une phrase contenant exactement deux verbes",
+          "en": "A sentence containing exactly two verbs"
+        },
+        {
+          "fr": "Une suite de deux tokens consécutifs",
+          "en": "A sequence of two consecutive tokens"
+        },
+        {
+          "fr": "Un document écrit en deux langues",
+          "en": "A document written in two languages"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Dans « le chat dort », les bigrammes sont « le chat » et « chat dort ». Les n-grammes capturent un peu de contexte local que le sac de mots ignore.",
+        "en": "In 'the cat sleeps', the bigrams are 'the cat' and 'cat sleeps'. N-grams capture some local context that bag-of-words ignores."
+      }
+    },
+    {
+      "code": "NLP-012",
+      "difficulty": "easy",
+      "tags": [
+        "pos-tagging"
+      ],
+      "text": {
+        "fr": "Que fait l'étiquetage morpho-syntaxique (POS tagging) ?",
+        "en": "What does part-of-speech (POS) tagging do?"
+      },
+      "options": [
+        {
+          "fr": "Il traduit chaque mot dans une autre langue",
+          "en": "It translates each word into another language"
+        },
+        {
+          "fr": "Il compte le nombre de phrases d'un texte pour estimer sa longueur moyenne",
+          "en": "It counts the number of sentences in a text to estimate its average length"
+        },
+        {
+          "fr": "Il résume le document en une phrase",
+          "en": "It summarizes the document in one sentence"
+        },
+        {
+          "fr": "Il attribue à chaque mot sa catégorie grammaticale (nom, verbe, adjectif…)",
+          "en": "It assigns each word its grammatical category (noun, verb, adjective…)"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Le POS tagging est souvent une étape intermédiaire (analyse syntaxique, extraction d'information). Il doit lever des ambiguïtés : un même mot peut appartenir à plusieurs catégories selon la phrase.",
+        "en": "POS tagging is often an intermediate step (parsing, information extraction). It must resolve ambiguities: the same word may belong to several categories depending on the sentence."
+      }
+    },
+    {
+      "code": "NLP-013",
+      "difficulty": "easy",
+      "tags": [
+        "sentiment-analysis"
+      ],
+      "text": {
+        "fr": "Quel est l'objectif de l'analyse de sentiments ?",
+        "en": "What is the goal of sentiment analysis?"
+      },
+      "options": [
+        {
+          "fr": "Déterminer la polarité d'un texte (positif, négatif, neutre)",
+          "en": "Determining the polarity of a text (positive, negative, neutral)"
+        },
+        {
+          "fr": "Détecter la langue d'un document avant de choisir le modèle à utiliser",
+          "en": "Detecting the language of a document before choosing the model to use"
+        },
+        {
+          "fr": "Corriger l'orthographe d'un message",
+          "en": "Correcting the spelling of a message"
+        },
+        {
+          "fr": "Extraire les dates d'un texte",
+          "en": "Extracting dates from a text"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Utilisée sur les avis clients ou les réseaux sociaux, elle classe l'opinion exprimée. L'ironie, la négation (« pas mauvais ») et le contexte en rendent la tâche délicate.",
+        "en": "Used on customer reviews or social media, it classifies the opinion expressed. Irony, negation ('not bad') and context make the task tricky."
+      }
+    },
+    {
+      "code": "NLP-014",
+      "difficulty": "easy",
+      "tags": [
+        "text-classification"
+      ],
+      "text": {
+        "fr": "Lequel de ces exemples est une tâche de classification de texte ?",
+        "en": "Which of these examples is a text classification task?"
+      },
+      "options": [
+        {
+          "fr": "Générer une image à partir d'une description textuelle fournie par l'utilisateur",
+          "en": "Generating an image from a textual description provided by the user"
+        },
+        {
+          "fr": "Attribuer à un article de presse une rubrique (sport, économie, politique)",
+          "en": "Assigning a news article a section (sports, economy, politics)"
+        },
+        {
+          "fr": "Mesurer la vitesse d'une connexion réseau",
+          "en": "Measuring the speed of a network connection"
+        },
+        {
+          "fr": "Compresser un fichier texte",
+          "en": "Compressing a text file"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "La classification de texte associe un document à une ou plusieurs classes prédéfinies : thème, spam ou non, langue, intention. Elle s'appuie sur une représentation numérique du texte et un classifieur.",
+        "en": "Text classification maps a document to one or more predefined classes: topic, spam or not, language, intent. It relies on a numeric text representation and a classifier."
+      }
+    },
+    {
+      "code": "NLP-015",
+      "difficulty": "easy",
+      "tags": [
+        "vocabulary",
+        "bag-of-words"
+      ],
+      "text": {
+        "fr": "Que désigne le vocabulaire d'un modèle de sac de mots ?",
+        "en": "What does the vocabulary of a bag-of-words model designate?"
+      },
+      "options": [
+        {
+          "fr": "Le nombre total de phrases du corpus d'entraînement",
+          "en": "The total number of sentences in the training corpus"
+        },
+        {
+          "fr": "La liste des mots rares uniquement",
+          "en": "The list of rare words only"
+        },
+        {
+          "fr": "Les tokens distincts retenus, qui définissent les dimensions du vecteur",
+          "en": "The distinct tokens kept, which define the vector's dimensions"
+        },
+        {
+          "fr": "La grammaire de la langue étudiée",
+          "en": "The grammar of the language studied"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Chaque token du vocabulaire correspond à une dimension du vecteur de comptage. Un vocabulaire de 50 000 mots donne des vecteurs de dimension 50 000, très creux.",
+        "en": "Each vocabulary token corresponds to one dimension of the count vector. A 50,000-word vocabulary gives 50,000-dimensional vectors that are very sparse."
+      }
+    },
+    {
+      "code": "NLP-016",
+      "difficulty": "medium",
+      "tags": [
+        "oov",
+        "subword",
+        "bpe"
+      ],
+      "text": {
+        "fr": "Un mot rare absent du vocabulaire d'entraînement apparaît à l'inférence. Quelle approche de tokenisation évite de le perdre complètement ?",
+        "en": "A rare word absent from the training vocabulary appears at inference. Which tokenization approach avoids losing it entirely?"
+      },
+      "options": [
+        {
+          "fr": "La tokenisation en sous-mots (par exemple BPE), qui le découpe en morceaux connus",
+          "en": "Subword tokenization (for example BPE), splitting it into known pieces"
+        },
+        {
+          "fr": "La suppression systématique des mots inconnus",
+          "en": "Systematically deleting unknown words"
+        },
+        {
+          "fr": "Le remplacement par un seul jeton « inconnu » dans tous les cas",
+          "en": "Replacing it with a single 'unknown' token in every case"
+        },
+        {
+          "fr": "Étendre le vocabulaire à tous les mots trouvés dans l'intégralité du dictionnaire de la langue",
+          "en": "Extending the vocabulary to every word found in the language's whole dictionary"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Avec des sous-mots, un mot long et rare devient une suite de fragments déjà vus pendant l'entraînement. Le problème des mots hors vocabulaire (OOV) disparaît presque, tout en gardant un vocabulaire de taille raisonnable.",
+        "en": "With subwords, a long rare word becomes a sequence of fragments already seen during training. The out-of-vocabulary (OOV) problem almost vanishes while keeping a reasonably sized vocabulary."
+      }
+    },
+    {
+      "code": "NLP-017",
+      "difficulty": "easy",
+      "tags": [
+        "intent-recognition",
+        "chatbot"
+      ],
+      "text": {
+        "fr": "Dans un agent conversationnel, que désigne la reconnaissance d'intention ?",
+        "en": "In a conversational agent, what does intent recognition mean?"
+      },
+      "options": [
+        {
+          "fr": "Mesurer le temps de réponse du serveur",
+          "en": "Measuring the server's response time"
+        },
+        {
+          "fr": "Identifier ce que l'utilisateur veut faire, par exemple « réserver un vol »",
+          "en": "Identifying what the user wants to do, for example 'book a flight'"
+        },
+        {
+          "fr": "Chiffrer les messages de l'utilisateur avant de les envoyer au serveur d'application",
+          "en": "Encrypting the user's messages before sending them to the application server"
+        },
+        {
+          "fr": "Traduire le message en anglais",
+          "en": "Translating the message into English"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "L'intention (réserver, annuler, demander le solde) est généralement associée à des entités extraites (dates, villes). Le système choisit ensuite l'action ou la réponse adaptée.",
+        "en": "The intent (book, cancel, ask for the balance) is usually paired with extracted entities (dates, cities). The system then picks the appropriate action or answer."
+      }
+    },
+    {
+      "code": "NLP-018",
+      "difficulty": "easy",
+      "tags": [
+        "language-model"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'un modèle de langage ?",
+        "en": "What is a language model?"
+      },
+      "options": [
+        {
+          "fr": "Un dictionnaire bilingue associant chaque mot d'une langue à son équivalent dans une autre",
+          "en": "A bilingual dictionary mapping each word of one language to its equivalent in another"
+        },
+        {
+          "fr": "Un programme qui détecte les virus dans un texte",
+          "en": "A program that detects viruses in a text"
+        },
+        {
+          "fr": "Un modèle attribuant une probabilité à des suites de mots, par exemple pour prédire la suite",
+          "en": "A model assigning a probability to word sequences, for example to predict what follows"
+        },
+        {
+          "fr": "Une règle de grammaire écrite à la main par des linguistes pour corriger les phrases",
+          "en": "A hand-written grammar rule created by linguists to correct sentences"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Du simple modèle n-gramme aux grands modèles de langage (LLM), le principe est le même : estimer P(mot | contexte). Il sert à la saisie prédictive, à la traduction ou à la génération.",
+        "en": "From the simple n-gram model to large language models (LLMs), the principle is the same: estimate P(word | context). It is used for predictive typing, translation or generation."
+      }
+    },
+    {
+      "code": "NLP-019",
+      "difficulty": "easy",
+      "tags": [
+        "ambiguity",
+        "polysemy"
+      ],
+      "text": {
+        "fr": "Pourquoi la polysémie rend-elle le traitement du langage difficile ?",
+        "en": "Why does polysemy make language processing difficult?"
+      },
+      "options": [
+        {
+          "fr": "Parce que les mots n'ont jamais de sens stable d'une phrase à l'autre",
+          "en": "Because words never have a stable meaning from one sentence to the next"
+        },
+        {
+          "fr": "Parce qu'un même mot peut avoir plusieurs sens selon le contexte",
+          "en": "Because the same word can have several meanings depending on context"
+        },
+        {
+          "fr": "Parce que les phrases sont toujours trop courtes",
+          "en": "Because sentences are always too short"
+        },
+        {
+          "fr": "Parce que les ordinateurs ne lisent que les chiffres pairs",
+          "en": "Because computers only read even numbers"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Le sens dépend du contexte : un système doit désambiguïser. C'est une des motivations des représentations contextuelles (BERT), qui donnent un vecteur différent à un même mot selon la phrase.",
+        "en": "Meaning depends on context: a system must disambiguate. This is one motivation for contextual representations (BERT), which give the same word a different vector depending on the sentence."
+      }
+    },
+    {
+      "code": "NLP-020",
+      "difficulty": "medium",
+      "tags": [
+        "embeddings",
+        "cosine-similarity"
+      ],
+      "text": {
+        "fr": "Comment mesure-t-on généralement la proximité sémantique entre deux plongements de mots ?",
+        "en": "How is semantic closeness between two word embeddings generally measured?"
+      },
+      "options": [
+        {
+          "fr": "Par la similarité cosinus entre leurs vecteurs",
+          "en": "By the cosine similarity between their vectors"
+        },
+        {
+          "fr": "Par le nombre de lettres que les deux mots ont en commun",
+          "en": "By the number of letters that the two words have in common"
+        },
+        {
+          "fr": "Par la longueur des mots",
+          "en": "By the length of the words"
+        },
+        {
+          "fr": "Par l'ordre alphabétique",
+          "en": "By alphabetical order"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "La similarité cosinus compare l'angle entre deux vecteurs : proche de 1 pour des directions voisines (sens proches), proche de 0 pour des vecteurs orthogonaux. Elle ne dépend pas de la norme des vecteurs.",
+        "en": "Cosine similarity compares the angle between two vectors: near 1 for similar directions (close meanings), near 0 for orthogonal vectors. It does not depend on the vectors' norm."
+      }
+    },
+    {
+      "code": "NLP-021",
+      "difficulty": "medium",
+      "tags": [
+        "one-hot",
+        "embeddings",
+        "sparsity"
+      ],
+      "text": {
+        "fr": "Quelle limite principale a l'encodage one-hot des mots par rapport aux plongements denses ?",
+        "en": "What is the main limitation of one-hot word encoding compared with dense embeddings?"
+      },
+      "options": [
+        {
+          "fr": "Il est impossible à utiliser avec un ordinateur",
+          "en": "It cannot be used with a computer"
+        },
+        {
+          "fr": "Il produit des vecteurs creux de grande dimension où tous les mots sont équidistants",
+          "en": "It produces sparse high-dimensional vectors where all words are equidistant"
+        },
+        {
+          "fr": "Il nécessite d'entraîner un réseau de neurones spécifique pour chaque mot du vocabulaire",
+          "en": "It requires training a dedicated neural network for each word of the vocabulary"
+        },
+        {
+          "fr": "Il fait perdre l'identité exacte de chaque mot",
+          "en": "It loses the exact identity of each word"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Deux vecteurs one-hot distincts sont orthogonaux : « chat » est aussi éloigné de « félin » que de « voiture ». Les plongements denses placent les mots proches dans un espace de dimension réduite, par exemple 300.",
+        "en": "Two distinct one-hot vectors are orthogonal: 'cat' is as far from 'feline' as from 'car'. Dense embeddings place related words close together in a low-dimensional space, for example 300."
+      }
+    },
+    {
+      "code": "NLP-022",
+      "difficulty": "medium",
+      "tags": [
+        "bpe",
+        "tokenization",
+        "subword"
+      ],
+      "text": {
+        "fr": "Comment fonctionne, dans son principe, l'algorithme BPE (Byte Pair Encoding) de tokenisation ?",
+        "en": "How does the BPE (Byte Pair Encoding) tokenization algorithm work in principle?"
+      },
+      "options": [
+        {
+          "fr": "Il découpe toujours le texte mot par mot selon les espaces",
+          "en": "It always splits text word by word on spaces"
+        },
+        {
+          "fr": "Il fusionne répétitivement la paire de symboles adjacents la plus fréquente",
+          "en": "It repeatedly merges the most frequent pair of adjacent symbols"
+        },
+        {
+          "fr": "Il supprime les caractères les plus rares du corpus",
+          "en": "It deletes the rarest characters of the corpus"
+        },
+        {
+          "fr": "Il trie les mots par ordre alphabétique et les numérote pour construire le vocabulaire",
+          "en": "It sorts the words alphabetically and numbers them to build the vocabulary"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "On part des caractères, puis on fusionne par exemple « t » + « h » en « th », puis « th » + « e » en « the », jusqu'à atteindre la taille de vocabulaire voulue. Les mots fréquents deviennent un seul token, les mots rares plusieurs.",
+        "en": "Starting from characters, one merges for example 't' + 'h' into 'th', then 'th' + 'e' into 'the', until the desired vocabulary size is reached. Frequent words become a single token, rare words several."
+      }
+    },
+    {
+      "code": "NLP-023",
+      "difficulty": "medium",
+      "tags": [
+        "word2vec",
+        "cbow",
+        "skip-gram"
+      ],
+      "text": {
+        "fr": "Quelle est la différence entre CBOW et skip-gram dans Word2Vec ?",
+        "en": "What is the difference between CBOW and skip-gram in Word2Vec?"
+      },
+      "options": [
+        {
+          "fr": "CBOW n'utilise pas de réseau de neurones, contrairement à skip-gram",
+          "en": "CBOW uses no neural network, unlike skip-gram"
+        },
+        {
+          "fr": "CBOW traite des images, skip-gram du texte",
+          "en": "CBOW processes images, skip-gram processes text"
+        },
+        {
+          "fr": "CBOW prédit le mot cible depuis le contexte ; skip-gram, le contexte depuis le mot",
+          "en": "CBOW predicts the target from the context; skip-gram, the context from the target"
+        },
+        {
+          "fr": "CBOW produit des phrases entières à partir d'un mot, skip-gram des paragraphes à partir d'une phrase",
+          "en": "CBOW produces whole sentences from a word, skip-gram produces whole paragraphs from a sentence"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "CBOW moyenne les vecteurs du contexte pour deviner le mot central, et il est rapide. Skip-gram fait l'inverse, ce qui représente mieux les mots rares au prix d'un entraînement plus lent.",
+        "en": "CBOW averages the context vectors to guess the center word, and is fast. Skip-gram does the opposite, which represents rare words better at the cost of slower training."
+      }
+    },
+    {
+      "code": "NLP-024",
+      "difficulty": "medium",
+      "tags": [
+        "bleu",
+        "machine-translation",
+        "evaluation"
+      ],
+      "text": {
+        "fr": "Que mesure le score BLEU en traduction automatique ?",
+        "en": "What does the BLEU score measure in machine translation?"
+      },
+      "options": [
+        {
+          "fr": "La vitesse de traduction du système, en mots traduits par seconde sur un seul serveur GPU",
+          "en": "The system's translation speed, in words translated per second on a single GPU server"
+        },
+        {
+          "fr": "La taille du modèle en mémoire",
+          "en": "The model's size in memory"
+        },
+        {
+          "fr": "Le nombre de langues prises en charge",
+          "en": "The number of supported languages"
+        },
+        {
+          "fr": "Le recouvrement de n-grammes entre la traduction produite et des traductions de référence",
+          "en": "The n-gram overlap between the produced translation and reference translations"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "BLEU calcule des précisions de n-grammes avec une pénalité de brièveté. Il est facile à automatiser mais ne comprend pas le sens : une bonne paraphrase peut recevoir un score faible.",
+        "en": "BLEU computes n-gram precisions with a brevity penalty. It is easy to automate but does not understand meaning: a good paraphrase can receive a low score."
+      }
+    },
+    {
+      "code": "NLP-025",
+      "difficulty": "medium",
+      "tags": [
+        "seq2seq",
+        "encoder-decoder"
+      ],
+      "text": {
+        "fr": "Quel est le rôle de l'encodeur et du décodeur dans une architecture séquence-à-séquence (traduction) ?",
+        "en": "What are the roles of the encoder and decoder in a sequence-to-sequence (translation) architecture?"
+      },
+      "options": [
+        {
+          "fr": "L'encodeur chiffre le texte, le décodeur le déchiffre pour sécuriser la transmission",
+          "en": "The encoder encrypts the text, the decoder decrypts it to secure transmission"
+        },
+        {
+          "fr": "L'encodeur affiche le texte source à l'utilisateur, le décodeur l'efface ensuite de l'écran une fois traduit",
+          "en": "The encoder displays the source text to the user, the decoder then erases it from the screen once translated"
+        },
+        {
+          "fr": "L'encodeur représente la phrase source ; le décodeur génère la phrase cible mot à mot",
+          "en": "The encoder represents the source sentence; the decoder generates the target sentence word by word"
+        },
+        {
+          "fr": "L'encodeur choisit la langue, le décodeur choisit la police",
+          "en": "The encoder chooses the language, the decoder chooses the font"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "L'encodeur lit la séquence d'entrée ; le décodeur produit la sortie token par token en s'appuyant sur ces représentations, souvent via un mécanisme d'attention. C'est le schéma de la traduction ou du résumé automatique.",
+        "en": "The encoder reads the input sequence; the decoder produces the output token by token using these representations, often through an attention mechanism. This is the pattern for translation or automatic summarization."
+      }
+    },
+    {
+      "code": "NLP-026",
+      "difficulty": "medium",
+      "tags": [
+        "tf-idf",
+        "calculation"
+      ],
+      "text": {
+        "fr": "Un terme apparaît 3 fois dans un document de 100 mots (TF = 3/100) et dans 10 documents sur 1 000 (IDF = log₁₀(1000/10)). Quel est son TF-IDF ?",
+        "en": "A term appears 3 times in a 100-word document (TF = 3/100) and in 10 documents out of 1,000 (IDF = log₁₀(1000/10)). What is its TF-IDF?"
+      },
+      "options": [
+        {
+          "fr": "0,03",
+          "en": "0.03"
+        },
+        {
+          "fr": "0,06",
+          "en": "0.06"
+        },
+        {
+          "fr": "0,6",
+          "en": "0.6"
+        },
+        {
+          "fr": "2",
+          "en": "2"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "TF = 3/100 = 0,03 et IDF = log₁₀(100) = 2, donc TF-IDF = 0,03 × 2 = 0,06. Un terme fréquent dans le document mais rare dans le corpus obtient un poids élevé.",
+        "en": "TF = 3/100 = 0.03 and IDF = log₁₀(100) = 2, so TF-IDF = 0.03 × 2 = 0.06. A term frequent in the document but rare in the corpus gets a high weight."
+      }
+    },
+    {
+      "code": "NLP-027",
+      "difficulty": "medium",
+      "tags": [
+        "contextual-embeddings",
+        "bert",
+        "word2vec"
+      ],
+      "text": {
+        "fr": "Quelle différence y a-t-il entre un plongement statique (Word2Vec) et un plongement contextuel (BERT) ?",
+        "en": "What is the difference between a static embedding (Word2Vec) and a contextual embedding (BERT)?"
+      },
+      "options": [
+        {
+          "fr": "Statique : un seul vecteur par mot ; contextuel : un vecteur différent selon la phrase",
+          "en": "Static: one vector per word; contextual: a different vector depending on the sentence"
+        },
+        {
+          "fr": "Statique : un vecteur calculé à partir de toute la phrase ; contextuel : un vecteur fixe par mot",
+          "en": "Static: a vector computed from the whole sentence; contextual: one fixed vector per word"
+        },
+        {
+          "fr": "Le plongement contextuel ne fonctionne que sur des mots rares",
+          "en": "The contextual embedding only works on rare words"
+        },
+        {
+          "fr": "Les deux sont strictement identiques",
+          "en": "The two are strictly identical"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Avec Word2Vec, « souris » a le même vecteur dans « la souris mange du fromage » et « la souris est sans fil ». BERT calcule le vecteur à partir de toute la phrase et sépare donc les deux sens.",
+        "en": "With Word2Vec, 'mouse' has the same vector in 'the mouse eats cheese' and 'the mouse is wireless'. BERT computes the vector from the whole sentence and therefore separates the two senses."
+      }
+    },
+    {
+      "code": "NLP-028",
+      "difficulty": "medium",
+      "tags": [
+        "dependency-parsing",
+        "syntax"
+      ],
+      "text": {
+        "fr": "Que produit un analyseur en dépendances (dependency parser) ?",
+        "en": "What does a dependency parser produce?"
+      },
+      "options": [
+        {
+          "fr": "Un arbre de relations grammaticales entre mots, chacun rattaché à sa tête",
+          "en": "A tree of grammatical relations between words, each attached to its head"
+        },
+        {
+          "fr": "La liste des mots du texte triés par fréquence décroissante d'apparition",
+          "en": "The list of the text's words sorted by decreasing frequency of occurrence"
+        },
+        {
+          "fr": "Un résumé du texte en une phrase",
+          "en": "A one-sentence summary of the text"
+        },
+        {
+          "fr": "Un score de sentiment global",
+          "en": "An overall sentiment score"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Dans « Le chat mange la souris », « mange » est la tête ; « chat » est son sujet et « souris » son objet. Cette structure aide l'extraction de relations et la compréhension de la phrase.",
+        "en": "In 'The cat eats the mouse', 'eats' is the head; 'cat' is its subject and 'mouse' its object. This structure helps relation extraction and sentence understanding."
+      }
+    },
+    {
+      "code": "NLP-029",
+      "difficulty": "hard",
+      "tags": [
+        "perplexity",
+        "language-model",
+        "evaluation"
+      ],
+      "text": {
+        "fr": "Que signifie une perplexité plus faible pour un modèle de langage ?",
+        "en": "What does a lower perplexity mean for a language model?"
+      },
+      "options": [
+        {
+          "fr": "Le modèle est moins sûr de ses prédictions et hésite entre davantage de mots",
+          "en": "The model is less certain of its predictions and hesitates between more words"
+        },
+        {
+          "fr": "Le modèle prédit mieux les mots du texte évalué, il est moins surpris",
+          "en": "The model predicts the evaluated text's words better, it is less surprised"
+        },
+        {
+          "fr": "Le modèle contient moins de paramètres",
+          "en": "The model has fewer parameters"
+        },
+        {
+          "fr": "Le texte évalué est plus court",
+          "en": "The evaluated text is shorter"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "La perplexité vaut exp(− moyenne des log-probabilités des mots). Elle s'interprète comme le nombre moyen de choix équiprobables que le modèle hésite à faire : plus elle est basse, meilleur est le modèle, à vocabulaire et jeu de données comparables.",
+        "en": "Perplexity equals exp(− average log-probability of the words). It can be read as the average number of equally likely choices the model hesitates between: the lower it is, the better the model, for comparable vocabulary and data."
+      }
+    },
+    {
+      "code": "NLP-030",
+      "difficulty": "hard",
+      "tags": [
+        "attention",
+        "rnn",
+        "long-range-dependencies"
+      ],
+      "text": {
+        "fr": "Pourquoi l'auto-attention gère-t-elle mieux les dépendances à longue distance qu'un RNN ?",
+        "en": "Why does self-attention handle long-range dependencies better than an RNN?"
+      },
+      "options": [
+        {
+          "fr": "Parce qu'elle consomme moins de mémoire que le RNN, quelle que soit la longueur",
+          "en": "Because it uses less memory than the RNN, whatever the sequence length"
+        },
+        {
+          "fr": "Parce qu'elle relie directement deux positions quelconques en une seule étape",
+          "en": "Because it connects any two positions directly, in a single step"
+        },
+        {
+          "fr": "Parce qu'elle ignore l'ordre des mots",
+          "en": "Because it ignores word order"
+        },
+        {
+          "fr": "Parce qu'elle élimine la nécessité d'entraîner le modèle",
+          "en": "Because it removes the need to train the model"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Dans un RNN, l'information entre deux mots éloignés de n positions traverse n étapes, avec risque d'atténuation du gradient. L'attention donne un chemin de longueur 1, et les calculs se parallélisent sur toute la séquence.",
+        "en": "In an RNN, information between two words n positions apart passes through n steps, with a risk of gradient attenuation. Attention gives a path of length 1, and computation can be parallelized over the whole sequence."
+      }
+    },
+    {
+      "code": "NLP-031",
+      "difficulty": "hard",
+      "tags": [
+        "bert",
+        "gpt",
+        "architecture"
+      ],
+      "text": {
+        "fr": "Quelle différence architecturale fondamentale existe-t-il entre BERT et GPT ?",
+        "en": "What is the fundamental architectural difference between BERT and GPT?"
+      },
+      "options": [
+        {
+          "fr": "BERT est un décodeur autorégressif et GPT est un encodeur bidirectionnel à langage masqué",
+          "en": "BERT is an autoregressive decoder and GPT is a bidirectional encoder with masked language modeling"
+        },
+        {
+          "fr": "BERT est un encodeur bidirectionnel (langage masqué) ; GPT, un décodeur autorégressif causal",
+          "en": "BERT is a bidirectional encoder (masked LM); GPT is a causal autoregressive decoder"
+        },
+        {
+          "fr": "BERT n'utilise pas d'attention, GPT oui",
+          "en": "BERT uses no attention, GPT does"
+        },
+        {
+          "fr": "BERT traite des images, GPT du texte",
+          "en": "BERT processes images, GPT processes text"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "BERT voit tout le contexte gauche et droit, ce qui convient à la compréhension (classification, NER). GPT ne voit que les tokens précédents grâce au masque causal, ce qui le rend naturellement apte à générer du texte.",
+        "en": "BERT sees both left and right context, which suits understanding (classification, NER). GPT only sees previous tokens thanks to the causal mask, which naturally suits text generation."
+      }
+    },
+    {
+      "code": "NLP-032",
+      "difficulty": "hard",
+      "tags": [
+        "bert",
+        "fine-tuning",
+        "cls"
+      ],
+      "text": {
+        "fr": "Comment adapte-t-on typiquement BERT à une tâche de classification de phrases ?",
+        "en": "How is BERT typically adapted to a sentence classification task?"
+      },
+      "options": [
+        {
+          "fr": "On ajoute une petite couche de classification sur le jeton [CLS] et on entraîne le tout",
+          "en": "A small classification layer is added on the [CLS] token and everything is trained"
+        },
+        {
+          "fr": "On supprime toutes les couches d'attention",
+          "en": "All attention layers are removed"
+        },
+        {
+          "fr": "On réentraîne BERT depuis zéro sur la tâche seule, sans aucun pré-entraînement préalable",
+          "en": "BERT is retrained from scratch on the task alone, with no prior pretraining of any kind"
+        },
+        {
+          "fr": "On remplace BERT par un modèle n-gramme",
+          "en": "BERT is replaced by an n-gram model"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Le pré-entraînement a déjà appris des représentations générales du langage. Un fine-tuning léger, avec un faible taux d'apprentissage, suffit en général pour spécialiser le modèle avec peu d'exemples étiquetés.",
+        "en": "Pretraining has already learned general language representations. A light fine-tuning with a small learning rate is generally enough to specialize the model with few labeled examples."
+      }
+    },
+    {
+      "code": "NLP-033",
+      "difficulty": "hard",
+      "tags": [
+        "attention",
+        "complexity",
+        "long-context"
+      ],
+      "text": {
+        "fr": "Pourquoi la longueur de séquence est-elle un facteur limitant des Transformers classiques ?",
+        "en": "Why is sequence length a limiting factor for classic Transformers?"
+      },
+      "options": [
+        {
+          "fr": "Parce que le vocabulaire augmente avec la longueur",
+          "en": "Because the vocabulary grows with the length"
+        },
+        {
+          "fr": "Parce que l'attention coûte un temps et une mémoire quadratiques en la longueur n",
+          "en": "Because attention costs quadratic time and memory in the length n"
+        },
+        {
+          "fr": "Parce que les Transformers ne savent lire que des phrases de moins de dix mots",
+          "en": "Because Transformers can only read sentences of fewer than ten words"
+        },
+        {
+          "fr": "Parce que le nombre de couches doit être égal à la longueur de la séquence traitée",
+          "en": "Because the number of layers must equal the length of the processed sequence"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "La matrice d'attention compare chaque token à tous les autres : n × n scores. Doubler la longueur multiplie donc par quatre le coût, ce qui motive les attentions creuses, fenêtrées ou approchées pour les longs contextes.",
+        "en": "The attention matrix compares each token with all the others: n × n scores. Doubling the length therefore multiplies the cost by four, which motivates sparse, windowed or approximate attention for long contexts."
+      }
+    },
+    {
+      "code": "NLP-034",
+      "difficulty": "hard",
+      "tags": [
+        "decoding",
+        "beam-search",
+        "greedy"
+      ],
+      "text": {
+        "fr": "Quel est l'avantage de la recherche en faisceau (beam search) sur le décodage glouton ?",
+        "en": "What is the advantage of beam search over greedy decoding?"
+      },
+      "options": [
+        {
+          "fr": "Elle choisit toujours le mot le plus probable à chaque étape, sans alternative",
+          "en": "It always picks the most probable word at each step, with no alternative"
+        },
+        {
+          "fr": "Elle supprime le besoin d'un modèle de langage",
+          "en": "It removes the need for a language model"
+        },
+        {
+          "fr": "Elle garantit de trouver la séquence de probabilité maximale dans tous les cas, sans exception",
+          "en": "It guarantees finding the maximum-probability sequence in every case, without exception"
+        },
+        {
+          "fr": "Elle conserve plusieurs hypothèses partielles et trouve souvent des séquences globalement plus probables",
+          "en": "It keeps several partial hypotheses and often finds globally more probable sequences"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Le glouton peut s'engager sur un mot localement probable qui mène à une mauvaise phrase. Un faisceau de largeur k garde les k meilleures hypothèses à chaque étape ; ce n'est pas exhaustif, donc l'optimum global n'est pas garanti.",
+        "en": "Greedy decoding can commit to a locally probable word that leads to a poor sentence. A beam of width k keeps the k best hypotheses at each step; it is not exhaustive, so the global optimum is not guaranteed."
+      }
+    },
+    {
+      "code": "NLP-035",
+      "difficulty": "hard",
+      "tags": [
+        "word2vec",
+        "negative-sampling"
+      ],
+      "text": {
+        "fr": "À quoi sert l'échantillonnage négatif (negative sampling) dans Word2Vec ?",
+        "en": "What is negative sampling used for in Word2Vec?"
+      },
+      "options": [
+        {
+          "fr": "Retirer les mots négatifs du vocabulaire pour ne garder que le vocabulaire positif",
+          "en": "To remove negative words from the vocabulary, keeping only the positive vocabulary"
+        },
+        {
+          "fr": "Éviter un softmax complet en ne mettant à jour que quelques mots tirés au hasard",
+          "en": "To avoid a full softmax by updating only a few randomly drawn words"
+        },
+        {
+          "fr": "À détecter les avis négatifs dans un corpus",
+          "en": "To detect negative reviews in a corpus"
+        },
+        {
+          "fr": "À augmenter la taille de l'ensemble de test",
+          "en": "To enlarge the test set"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Un softmax complet coûte O(|V|) par exemple d'entraînement, avec |V| de l'ordre de plusieurs centaines de milliers. L'échantillonnage négatif transforme le problème en quelques classifications binaires : « vrai voisin » contre quelques mots aléatoires.",
+        "en": "A full softmax costs O(|V|) per example, with |V| in the hundreds of thousands. Negative sampling turns the problem into a few binary classifications: 'true neighbor' versus a few random words."
+      }
     }
   ]
 }

@@ -690,6 +690,539 @@
         "fr": "À l'inverse, k-NN, SVM, réseaux de neurones et régressions régularisées sont sensibles à l'échelle.",
         "en": "Conversely, k-NN, SVM, neural networks and regularized regressions are scale-sensitive."
       }
+    },
+    {
+      "code": "MLE-021",
+      "difficulty": "easy",
+      "tags": [
+        "regression",
+        "classification",
+        "task-types"
+      ],
+      "text": {
+        "fr": "Lequel de ces problèmes est un problème de régression ?",
+        "en": "Which of these problems is a regression problem?"
+      },
+      "options": [
+        {
+          "fr": "Détecter si un e-mail reçu est un spam ou un message légitime, d'après son contenu",
+          "en": "Detecting whether a received email is spam or a legitimate message, from its content"
+        },
+        {
+          "fr": "Prédire le prix de vente d'un appartement à partir de sa surface et de son quartier",
+          "en": "Predicting an apartment's selling price from its area and neighborhood"
+        },
+        {
+          "fr": "Reconnaître un chiffre manuscrit parmi 0 à 9",
+          "en": "Recognizing a handwritten digit from 0 to 9"
+        },
+        {
+          "fr": "Décider si une transaction est frauduleuse ou non",
+          "en": "Deciding whether a transaction is fraudulent or not"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "La régression prédit une valeur numérique continue (un prix). Les trois autres cas consistent à choisir une classe parmi un ensemble fini : ce sont des problèmes de classification.",
+        "en": "Regression predicts a continuous numeric value (a price). The other three cases choose a class from a finite set, so they are classification problems."
+      }
+    },
+    {
+      "code": "MLE-022",
+      "difficulty": "easy",
+      "tags": [
+        "validation-set",
+        "hyperparameters"
+      ],
+      "text": {
+        "fr": "À quoi sert principalement l'ensemble de validation, distinct de l'ensemble de test ?",
+        "en": "What is the validation set, distinct from the test set, mainly used for?"
+      },
+      "options": [
+        {
+          "fr": "À entraîner les poids du modèle une seconde fois",
+          "en": "To train the model weights a second time"
+        },
+        {
+          "fr": "À remplacer l'ensemble d'entraînement quand il est trop petit",
+          "en": "To replace the training set when it is too small"
+        },
+        {
+          "fr": "Estimer la performance finale annoncée au client avant la mise en production",
+          "en": "Estimating the final performance reported to the customer before deployment"
+        },
+        {
+          "fr": "À régler les hyperparamètres et comparer des modèles sans toucher au test",
+          "en": "To tune hyperparameters and compare models without touching the test set"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Si l'on règle le modèle sur l'ensemble de test, celui-ci n'est plus indépendant et la performance finale est surestimée. Le test reste donc réservé à l'évaluation finale, une seule fois.",
+        "en": "If the model is tuned on the test set, it is no longer independent and the final performance is overestimated. The test set is therefore kept for a single final evaluation."
+      }
+    },
+    {
+      "code": "MLE-023",
+      "difficulty": "easy",
+      "tags": [
+        "loss",
+        "mse"
+      ],
+      "text": {
+        "fr": "Que calcule l'erreur quadratique moyenne (MSE) d'un modèle de régression ?",
+        "en": "What does the mean squared error (MSE) of a regression model compute?"
+      },
+      "options": [
+        {
+          "fr": "La moyenne des écarts absolus entre prédictions et valeurs réelles",
+          "en": "The mean of the absolute gaps between predictions and true values"
+        },
+        {
+          "fr": "La moyenne des carrés des écarts entre prédictions et valeurs réelles",
+          "en": "The mean of the squared gaps between predictions and true values"
+        },
+        {
+          "fr": "La proportion de prédictions exactement égales aux valeurs réelles",
+          "en": "The share of predictions exactly equal to the true values"
+        },
+        {
+          "fr": "La corrélation entre les prédictions et les variables d'entrée",
+          "en": "The correlation between predictions and input variables"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "MSE = (1/n) Σ (yᵢ − ŷᵢ)². Le carré rend l'erreur toujours positive et pénalise fortement les grands écarts.",
+        "en": "MSE = (1/n) Σ (yᵢ − ŷᵢ)². Squaring makes errors always positive and penalizes large gaps heavily."
+      }
+    },
+    {
+      "code": "MLE-024",
+      "difficulty": "easy",
+      "tags": [
+        "baseline",
+        "evaluation"
+      ],
+      "text": {
+        "fr": "Pourquoi construit-on un modèle de référence (baseline) simple avant un modèle complexe ?",
+        "en": "Why build a simple baseline model before a complex one?"
+      },
+      "options": [
+        {
+          "fr": "Parce que les modèles simples sont toujours plus précis que les modèles complexes",
+          "en": "Because simple models are always more accurate than complex models"
+        },
+        {
+          "fr": "Pour ne plus avoir besoin d'un ensemble de test lors de l'évaluation finale",
+          "en": "So that no test set is needed anymore for the final evaluation"
+        },
+        {
+          "fr": "Pour avoir un point de comparaison qui montre si la complexité apporte un gain",
+          "en": "To have a comparison point showing whether complexity brings a gain"
+        },
+        {
+          "fr": "Pour éviter de choisir des hyperparamètres",
+          "en": "To avoid having to choose hyperparameters"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Un baseline (prédire la moyenne, la classe majoritaire, une régression linéaire…) donne un seuil minimal. Un modèle complexe qui ne le bat pas nettement n'est pas justifié.",
+        "en": "A baseline (predicting the mean, the majority class, a linear regression…) sets a minimum bar. A complex model that does not clearly beat it is not justified."
+      }
+    },
+    {
+      "code": "MLE-025",
+      "difficulty": "easy",
+      "tags": [
+        "feature-engineering"
+      ],
+      "text": {
+        "fr": "Qu'appelle-t-on « ingénierie des caractéristiques » (feature engineering) ?",
+        "en": "What is meant by 'feature engineering'?"
+      },
+      "options": [
+        {
+          "fr": "Créer ou transformer des variables d'entrée pour mieux décrire le problème",
+          "en": "Creating or transforming input variables to better describe the problem"
+        },
+        {
+          "fr": "Choisir le matériel sur lequel entraîner le modèle",
+          "en": "Choosing the hardware on which to train the model"
+        },
+        {
+          "fr": "Réduire le nombre d'époques d'entraînement",
+          "en": "Reducing the number of training epochs"
+        },
+        {
+          "fr": "Rédiger la documentation technique complète du modèle, de ses données et de son déploiement",
+          "en": "Writing the full technical documentation of the model, its data and its deployment"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Exemples : extraire le jour de la semaine d'une date, créer un ratio entre deux colonnes, regrouper des catégories rares. De bonnes variables améliorent souvent davantage les résultats qu'un modèle plus complexe.",
+        "en": "Examples: extracting the weekday from a date, creating a ratio between two columns, grouping rare categories. Good features often improve results more than a more complex model."
+      }
+    },
+    {
+      "code": "MLE-026",
+      "difficulty": "medium",
+      "tags": [
+        "accuracy",
+        "imbalanced",
+        "metrics"
+      ],
+      "text": {
+        "fr": "Un jeu de données contient 98 % d'exemples négatifs. Un classifieur prédit toujours « négatif ». Quelle est son exactitude (accuracy) et que révèle-t-elle ?",
+        "en": "A dataset contains 98% negative examples. A classifier always predicts 'negative'. What is its accuracy and what does it reveal?"
+      },
+      "options": [
+        {
+          "fr": "50 %, ce qui montre un modèle aléatoire",
+          "en": "50%, showing a random model"
+        },
+        {
+          "fr": "98 %, mais le rappel de la classe positive est nul : trompeur",
+          "en": "98%, but recall of the positive class is zero: misleading"
+        },
+        {
+          "fr": "2 %, car le modèle rate presque tous les exemples de l'ensemble de test",
+          "en": "2%, because the model misses almost every example in the test set"
+        },
+        {
+          "fr": "100 %, car il ne fait jamais de faux positif",
+          "en": "100%, because it never produces a false positive"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Le modèle a raison pour les 98 % de négatifs, d'où une accuracy de 98 %, mais il ne détecte aucun positif. Sur des classes déséquilibrées, on préfère le rappel, la précision, le F1 ou l'AUC-PR.",
+        "en": "The model is right on the 98% negatives, hence 98% accuracy, yet it detects no positive. With imbalanced classes, recall, precision, F1 or PR AUC are preferred."
+      }
+    },
+    {
+      "code": "MLE-027",
+      "difficulty": "medium",
+      "tags": [
+        "gradient-descent",
+        "sgd",
+        "mini-batch"
+      ],
+      "text": {
+        "fr": "Quelle est la différence entre la descente de gradient stochastique (SGD) et la descente de gradient par lot complet (batch) ?",
+        "en": "What is the difference between stochastic gradient descent (SGD) and full-batch gradient descent?"
+      },
+      "options": [
+        {
+          "fr": "Le batch utilise un seul exemple, le SGD utilise tout le jeu de données",
+          "en": "Batch uses a single example, SGD uses the whole dataset"
+        },
+        {
+          "fr": "Le SGD n'utilise pas de taux d'apprentissage",
+          "en": "SGD does not use a learning rate"
+        },
+        {
+          "fr": "Le SGD estime le gradient sur un exemple ou un petit lot : plus rapide par mise à jour, mais bruité",
+          "en": "SGD estimates the gradient on one example or a small batch: faster per update, but noisy"
+        },
+        {
+          "fr": "Le SGD garantit de trouver le minimum global d'une fonction non convexe en seulement quelques itérations",
+          "en": "SGD guarantees finding the global minimum of a non-convex function in only a few iterations"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Le batch calcule le gradient exact sur tout le jeu, ce qui est coûteux. Le SGD (ou mini-batch) fait des mises à jour fréquentes avec un gradient approximatif ; ce bruit peut même aider à sortir de minima locaux peu profonds.",
+        "en": "Batch computes the exact gradient over the whole dataset, which is expensive. SGD (or mini-batch) makes frequent updates with an approximate gradient; this noise can even help escape shallow local minima."
+      }
+    },
+    {
+      "code": "MLE-028",
+      "difficulty": "medium",
+      "tags": [
+        "learning-curves",
+        "overfitting",
+        "diagnosis"
+      ],
+      "text": {
+        "fr": "L'erreur d'entraînement d'un modèle est très faible mais son erreur de validation est élevée, avec un grand écart entre les deux. Quelle action est la plus pertinente ?",
+        "en": "A model's training error is very low but its validation error is high, with a large gap between them. Which action is most relevant?"
+      },
+      "options": [
+        {
+          "fr": "Ajouter de la régularisation ou davantage de données d'entraînement",
+          "en": "Add regularization or more training data"
+        },
+        {
+          "fr": "Augmenter fortement la complexité du modèle",
+          "en": "Strongly increase the model's complexity"
+        },
+        {
+          "fr": "Supprimer l'ensemble de validation",
+          "en": "Remove the validation set"
+        },
+        {
+          "fr": "Entraîner plus longtemps avec le même modèle",
+          "en": "Train longer with the same model"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Un grand écart indique un surapprentissage (variance élevée). Régularisation, plus de données, simplification du modèle ou arrêt précoce réduisent cet écart ; complexifier ou entraîner plus longtemps l'aggrave.",
+        "en": "A large gap indicates overfitting (high variance). Regularization, more data, a simpler model or early stopping reduce it; adding complexity or training longer makes it worse."
+      }
+    },
+    {
+      "code": "MLE-029",
+      "difficulty": "medium",
+      "tags": [
+        "elastic-net",
+        "regularization"
+      ],
+      "text": {
+        "fr": "Que combine la régularisation Elastic Net ?",
+        "en": "What does Elastic Net regularization combine?"
+      },
+      "options": [
+        {
+          "fr": "Une pénalité L1 et une pénalité L2",
+          "en": "An L1 penalty and an L2 penalty"
+        },
+        {
+          "fr": "Le dropout et la normalisation par lot",
+          "en": "Dropout and batch normalization"
+        },
+        {
+          "fr": "L'arrêt précoce et la validation croisée",
+          "en": "Early stopping and cross-validation"
+        },
+        {
+          "fr": "Le bagging et le boosting",
+          "en": "Bagging and boosting"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Elastic Net additionne les pénalités L1 (parcimonie, sélection de variables) et L2 (stabilité face aux variables corrélées). Il est utile quand plusieurs variables sont corrélées : Lasso seul tend alors à en choisir une arbitrairement.",
+        "en": "Elastic Net adds the L1 (sparsity, feature selection) and L2 (stability with correlated variables) penalties. It helps when several variables are correlated, where Lasso alone tends to pick one arbitrarily."
+      }
+    },
+    {
+      "code": "MLE-030",
+      "difficulty": "medium",
+      "tags": [
+        "hyperparameters",
+        "random-search",
+        "grid-search"
+      ],
+      "text": {
+        "fr": "Pourquoi la recherche aléatoire d'hyperparamètres est-elle souvent plus efficace que la recherche sur grille à budget égal ?",
+        "en": "Why is random hyperparameter search often more efficient than grid search for the same budget?"
+      },
+      "options": [
+        {
+          "fr": "Parce qu'elle garantit de trouver l'optimum global dans l'espace des hyperparamètres",
+          "en": "Because it guarantees finding the global optimum of the hyperparameter space"
+        },
+        {
+          "fr": "Parce qu'elle teste plus de valeurs distinctes des hyperparamètres décisifs",
+          "en": "Because it tests more distinct values of the decisive hyperparameters"
+        },
+        {
+          "fr": "Parce qu'elle n'a pas besoin d'évaluer les modèles",
+          "en": "Because it does not need to evaluate the models"
+        },
+        {
+          "fr": "Parce qu'elle réutilise l'ensemble de test à chaque essai",
+          "en": "Because it reuses the test set at every trial"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Souvent, seuls quelques hyperparamètres influencent fortement le résultat. Une grille répète les mêmes valeurs de ceux-ci, alors que le tirage aléatoire en explore une valeur différente à chaque essai.",
+        "en": "Often only a few hyperparameters strongly affect the result. A grid repeats the same values of those, while random sampling explores a different value for each trial."
+      }
+    },
+    {
+      "code": "MLE-031",
+      "difficulty": "medium",
+      "tags": [
+        "imbalanced",
+        "class-weights",
+        "smote"
+      ],
+      "text": {
+        "fr": "Lequel de ces moyens est une façon valide de traiter un déséquilibre de classes ?",
+        "en": "Which of these is a valid way to handle class imbalance?"
+      },
+      "options": [
+        {
+          "fr": "Supprimer tous les exemples de la classe minoritaire",
+          "en": "Removing all examples of the minority class"
+        },
+        {
+          "fr": "Évaluer uniquement avec l'exactitude globale, qui reflète parfaitement bien la classe rare",
+          "en": "Evaluating only with overall accuracy, which reflects the rare class perfectly well"
+        },
+        {
+          "fr": "Dupliquer l'ensemble de test pour équilibrer les classes",
+          "en": "Duplicating the test set to balance the classes"
+        },
+        {
+          "fr": "Pondérer la perte par classe ou rééchantillonner l'entraînement (par exemple SMOTE)",
+          "en": "Weighting the loss by class or resampling training data (for example SMOTE)"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Le rééchantillonnage ou la pondération rendent les erreurs sur la classe rare plus coûteuses pendant l'entraînement. Le rééquilibrage ne doit s'appliquer qu'à l'entraînement : le test garde la distribution réelle.",
+        "en": "Resampling or weighting makes errors on the rare class more costly during training. Rebalancing must apply to training only: the test set keeps the real distribution."
+      }
+    },
+    {
+      "code": "MLE-032",
+      "difficulty": "hard",
+      "tags": [
+        "time-series",
+        "cross-validation",
+        "leakage"
+      ],
+      "text": {
+        "fr": "Pourquoi une validation croisée k-fold avec mélange aléatoire est-elle inadaptée à la prévision de séries temporelles ?",
+        "en": "Why is shuffled k-fold cross-validation unsuitable for time-series forecasting?"
+      },
+      "options": [
+        {
+          "fr": "Parce qu'elle utilise trop peu d'exemples dans chaque pli pour entraîner le modèle",
+          "en": "Because it uses too few examples in each fold to train the model"
+        },
+        {
+          "fr": "Parce que des observations futures se retrouvent dans l'ensemble d'entraînement",
+          "en": "Because future observations end up in the training set"
+        },
+        {
+          "fr": "Parce que les séries temporelles n'ont pas de variable cible",
+          "en": "Because time series have no target variable"
+        },
+        {
+          "fr": "Parce qu'elle ne fonctionne qu'avec des variables catégorielles",
+          "en": "Because it only works with categorical variables"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Le mélange permet au modèle de s'entraîner sur des données postérieures à celles qu'il doit prédire : c'est une fuite d'information temporelle. On utilise une validation « glissante » (forward chaining) qui respecte l'ordre chronologique.",
+        "en": "Shuffling lets the model train on data later than what it must predict, a temporal information leak. A rolling (forward-chaining) validation that respects chronological order is used instead."
+      }
+    },
+    {
+      "code": "MLE-033",
+      "difficulty": "hard",
+      "tags": [
+        "bootstrap",
+        "sampling"
+      ],
+      "text": {
+        "fr": "On tire n exemples avec remise dans un jeu de n exemples (bootstrap), avec n grand. Quelle proportion d'exemples distincts contient en moyenne l'échantillon ?",
+        "en": "n examples are drawn with replacement from a dataset of n examples (bootstrap), with n large. What share of distinct examples does the sample contain on average?"
+      },
+      "options": [
+        {
+          "fr": "50,0 %",
+          "en": "50.0%"
+        },
+        {
+          "fr": "63,2 %",
+          "en": "63.2%"
+        },
+        {
+          "fr": "80 %",
+          "en": "80%"
+        },
+        {
+          "fr": "100 %",
+          "en": "100%"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "La probabilité qu'un exemple ne soit jamais tiré est (1 − 1/n)ⁿ → 1/e ≈ 36,8 %. Il apparaît donc dans environ 63,2 % des cas. Les ~36,8 % restants forment l'échantillon « out-of-bag ».",
+        "en": "The probability that an example is never drawn is (1 − 1/n)ⁿ → 1/e ≈ 36.8%. It therefore appears in about 63.2% of samples. The remaining ~36.8% form the 'out-of-bag' set."
+      }
+    },
+    {
+      "code": "MLE-034",
+      "difficulty": "hard",
+      "tags": [
+        "linear-regression",
+        "normal-equation",
+        "gradient-descent"
+      ],
+      "text": {
+        "fr": "Pour une régression linéaire avec un très grand nombre de variables, pourquoi préfère-t-on souvent la descente de gradient à l'équation normale θ = (XᵀX)⁻¹Xᵀy ?",
+        "en": "For a linear regression with a very large number of features, why is gradient descent often preferred to the normal equation θ = (XᵀX)⁻¹Xᵀy?"
+      },
+      "options": [
+        {
+          "fr": "Parce que l'équation normale ne donne pas la solution des moindres carrés",
+          "en": "Because the normal equation does not give the least-squares solution"
+        },
+        {
+          "fr": "Parce que la descente de gradient donne toujours un résultat plus précis que la solution exacte",
+          "en": "Because gradient descent always gives a more accurate result than the exact solution"
+        },
+        {
+          "fr": "Parce que l'inversion de XᵀX coûte environ O(d³) et devient prohibitive quand d est grand",
+          "en": "Because inverting XᵀX costs roughly O(d³) and becomes prohibitive when d is large"
+        },
+        {
+          "fr": "Parce que la descente de gradient ne nécessite aucun taux d'apprentissage",
+          "en": "Because gradient descent needs no learning rate"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "L'équation normale donne la solution exacte en une étape mais inverse une matrice d × d, au coût cubique en d (et XᵀX peut être singulière). La descente de gradient passe mieux à l'échelle, au prix du réglage du taux d'apprentissage.",
+        "en": "The normal equation gives the exact solution in one step but inverts a d × d matrix at cubic cost in d (and XᵀX may be singular). Gradient descent scales better, at the cost of tuning the learning rate."
+      }
+    },
+    {
+      "code": "MLE-035",
+      "difficulty": "medium",
+      "tags": [
+        "mse",
+        "mae",
+        "outliers"
+      ],
+      "text": {
+        "fr": "Un jeu de données contient quelques valeurs aberrantes très éloignées. Quelle affirmation sur MSE et MAE est correcte ?",
+        "en": "A dataset contains a few very distant outliers. Which statement about MSE and MAE is correct?"
+      },
+      "options": [
+        {
+          "fr": "Le MAE est plus sensible aux valeurs aberrantes car il utilise une valeur absolue",
+          "en": "MAE is more sensitive to outliers because it uses an absolute value"
+        },
+        {
+          "fr": "MSE et MAE sont toujours égaux",
+          "en": "MSE and MAE are always equal"
+        },
+        {
+          "fr": "Le MSE est plus sensible aux valeurs aberrantes car il met les écarts au carré",
+          "en": "MSE is more sensitive to outliers because it squares the gaps"
+        },
+        {
+          "fr": "Ni le MSE ni le MAE ne dépendent des écarts",
+          "en": "Neither MSE nor MAE depends on the gaps"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Un écart de 10 compte 100 dans le MSE mais seulement 10 dans le MAE : le MSE est dominé par les grands écarts. Le MAE (ou la perte de Huber) est plus robuste quand des valeurs aberrantes sont présentes.",
+        "en": "A gap of 10 counts 100 in MSE but only 10 in MAE: MSE is dominated by large gaps. MAE (or Huber loss) is more robust when outliers are present."
+      }
     }
   ]
 }

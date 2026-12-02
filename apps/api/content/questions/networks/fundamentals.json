@@ -547,6 +547,739 @@
         "fr": "La famille 802.11 (802.11n, ac, ax...) définit le Wi-Fi. 802.3 est celle d'Ethernet filaire, 802.15 celle des réseaux personnels comme Bluetooth, et 802.1Q celle du marquage des VLAN.",
         "en": "The 802.11 family (802.11n, ac, ax...) defines Wi-Fi. 802.3 is that of wired Ethernet, 802.15 that of personal networks such as Bluetooth, and 802.1Q that of VLAN tagging."
       }
+    },
+    {
+      "code": "NF-016",
+      "difficulty": "easy",
+      "tags": [
+        "networking",
+        "topologies",
+        "bus"
+      ],
+      "text": {
+        "fr": "Dans une topologie en bus, comment les machines sont-elles reliées ?",
+        "en": "In a bus topology, how are the machines connected?"
+      },
+      "options": [
+        {
+          "fr": "À un seul câble partagé, le long duquel elles se connectent",
+          "en": "To a single shared cable along which they connect"
+        },
+        {
+          "fr": "À un équipement central unique via un câble chacune",
+          "en": "To a single central device through one cable each"
+        },
+        {
+          "fr": "En anneau, chaque machine n'étant reliée qu'à ses deux voisines",
+          "en": "In a ring, each machine connected only to its two neighbors"
+        },
+        {
+          "fr": "À toutes les autres machines par des liaisons directes",
+          "en": "To every other machine through direct links"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Toutes les stations partagent le même support : une coupure du câble principal peut isoler des segments, et les collisions sont fréquentes. Cette topologie a été supplantée par l'étoile.",
+        "en": "All stations share the same medium: a break in the main cable can isolate segments, and collisions are frequent. This topology has been superseded by the star."
+      }
+    },
+    {
+      "code": "NF-017",
+      "difficulty": "easy",
+      "tags": [
+        "networking",
+        "client-server",
+        "p2p"
+      ],
+      "text": {
+        "fr": "Quelle est la différence entre le modèle client-serveur et le modèle pair-à-pair (P2P) ?",
+        "en": "What is the difference between the client-server model and the peer-to-peer (P2P) model?"
+      },
+      "options": [
+        {
+          "fr": "Le P2P exige toujours un serveur central qui coordonne les échanges, ce que le client-serveur évite",
+          "en": "P2P always requires a central server coordinating exchanges, which client-server avoids"
+        },
+        {
+          "fr": "Le client-serveur ne fonctionne que sur Internet, alors que le P2P fonctionne aussi sur un réseau local",
+          "en": "Client-server only works on the Internet, whereas P2P also works on a local network"
+        },
+        {
+          "fr": "En P2P, chaque machine est à la fois cliente et serveuse ; en client-serveur, un serveur dédié fournit le service",
+          "en": "In P2P, each machine is both client and server; in client-server, a dedicated server provides the service"
+        },
+        {
+          "fr": "Les deux modèles sont strictement identiques",
+          "en": "The two models are strictly identical"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Le client-serveur centralise les ressources et l'administration (web, messagerie). Le P2P répartit le partage entre les pairs (BitTorrent) : il résiste mieux à la panne d'un nœud, mais est plus difficile à contrôler.",
+        "en": "Client-server centralizes resources and administration (web, email). P2P distributes sharing among peers (BitTorrent): it tolerates node failure better but is harder to control."
+      }
+    },
+    {
+      "code": "NF-018",
+      "difficulty": "easy",
+      "tags": [
+        "networking",
+        "cabling",
+        "ethernet",
+        "distance"
+      ],
+      "text": {
+        "fr": "Quelle est la longueur maximale d'un segment de câble Ethernet à paires torsadées (par exemple Cat5e ou Cat6) entre deux équipements ?",
+        "en": "What is the maximum length of a twisted-pair Ethernet cable segment (for example Cat5e or Cat6) between two devices?"
+      },
+      "options": [
+        {
+          "fr": "10 m",
+          "en": "10 m"
+        },
+        {
+          "fr": "100 m",
+          "en": "100 m"
+        },
+        {
+          "fr": "1 km",
+          "en": "1 km"
+        },
+        {
+          "fr": "10 km",
+          "en": "10 km"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "La limite est de 100 m (90 m de câblage permanent plus les cordons de brassage). Au-delà, l'atténuation du signal impose un répéteur, un commutateur intermédiaire ou de la fibre optique.",
+        "en": "The limit is 100 m (90 m of permanent cabling plus patch cords). Beyond that, signal attenuation requires a repeater, an intermediate switch or optical fiber."
+      }
+    },
+    {
+      "code": "NF-019",
+      "difficulty": "medium",
+      "tags": [
+        "networking",
+        "topologies",
+        "mesh",
+        "calculation"
+      ],
+      "text": {
+        "fr": "Combien de liaisons directes faut-il pour un maillage complet (full mesh) de 6 équipements ?",
+        "en": "How many direct links does a full mesh of 6 devices require?"
+      },
+      "options": [
+        {
+          "fr": "12",
+          "en": "12"
+        },
+        {
+          "fr": "15",
+          "en": "15"
+        },
+        {
+          "fr": "30",
+          "en": "30"
+        },
+        {
+          "fr": "36",
+          "en": "36"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Un maillage complet relie chaque paire d'équipements : n(n − 1)/2 = 6 × 5 / 2 = 15 liaisons. Le nombre croît environ comme n², d'où son coût élevé.",
+        "en": "A full mesh links every pair of devices: n(n − 1)/2 = 6 × 5 / 2 = 15 links. The number grows roughly as n², hence its high cost."
+      }
+    },
+    {
+      "code": "NF-020",
+      "difficulty": "medium",
+      "tags": [
+        "networking",
+        "wireless",
+        "wi-fi",
+        "frequency"
+      ],
+      "text": {
+        "fr": "Quelle comparaison entre les bandes Wi-Fi 2,4 GHz et 5 GHz est correcte ?",
+        "en": "Which comparison between the 2.4 GHz and 5 GHz Wi-Fi bands is correct?"
+      },
+      "options": [
+        {
+          "fr": "Le 5 GHz traverse mieux les murs et porte plus loin grâce à sa fréquence plus élevée",
+          "en": "5 GHz penetrates walls better and carries farther thanks to its higher frequency"
+        },
+        {
+          "fr": "Les deux bandes offrent exactement la même portée et les mêmes débits",
+          "en": "Both bands offer exactly the same range and speeds"
+        },
+        {
+          "fr": "Le 2,4 GHz offre une meilleure portée mais est plus encombré et moins rapide",
+          "en": "2.4 GHz offers better range but is more crowded and slower"
+        },
+        {
+          "fr": "Le 2,4 GHz est réservé aux réseaux filaires, le 5 GHz aux réseaux sans fil uniquement",
+          "en": "2.4 GHz is reserved for wired networks, 5 GHz for wireless networks only"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Les basses fréquences se propagent et traversent mieux les obstacles. Le 2,4 GHz a peu de canaux non chevauchants et subit des interférences (micro-ondes, Bluetooth) ; le 5 GHz offre davantage de canaux et de débit mais une portée moindre.",
+        "en": "Lower frequencies propagate and penetrate obstacles better. 2.4 GHz has few non-overlapping channels and suffers interference (microwaves, Bluetooth); 5 GHz offers more channels and throughput but a shorter range."
+      }
+    },
+    {
+      "code": "NF-021",
+      "difficulty": "medium",
+      "tags": [
+        "networking",
+        "ethernet",
+        "csma-ca",
+        "csma-cd"
+      ],
+      "text": {
+        "fr": "Pourquoi le Wi-Fi utilise-t-il CSMA/CA plutôt que CSMA/CD ?",
+        "en": "Why does Wi-Fi use CSMA/CA rather than CSMA/CD?"
+      },
+      "options": [
+        {
+          "fr": "Parce qu'une station radio ne peut pas détecter une collision pendant qu'elle émet : il faut les éviter",
+          "en": "Because a radio station cannot detect a collision while transmitting, so they must be avoided"
+        },
+        {
+          "fr": "Parce que CSMA/CD est réservé aux réseaux en fibre optique et ne fonctionne pas sur du cuivre",
+          "en": "Because CSMA/CD is reserved for optical fiber networks and does not work on copper"
+        },
+        {
+          "fr": "Parce que le Wi-Fi n'a jamais de collisions grâce à la modulation utilisée par les points d'accès",
+          "en": "Because Wi-Fi never has collisions thanks to the modulation used by access points"
+        },
+        {
+          "fr": "Parce que CSMA/CA chiffre les trames avant de les émettre, ce qui évite toute collision",
+          "en": "Because CSMA/CA encrypts frames before transmitting them, which avoids any collision"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "En radio, une station ne peut pas émettre et écouter simultanément avec fiabilité. Elle attend donc que le canal soit libre, tire un délai aléatoire et attend un acquittement ; CSMA/CD n'était utile qu'en Ethernet half-duplex.",
+        "en": "In radio, a station cannot reliably transmit and listen at the same time. It therefore waits for the channel to be idle, draws a random backoff and waits for an acknowledgment; CSMA/CD was only useful in half-duplex Ethernet."
+      }
+    },
+    {
+      "code": "NF-022",
+      "difficulty": "medium",
+      "tags": [
+        "networking",
+        "switching",
+        "packet-switching",
+        "circuit-switching"
+      ],
+      "text": {
+        "fr": "Quelle est la différence entre la commutation de circuits et la commutation de paquets ?",
+        "en": "What is the difference between circuit switching and packet switching?"
+      },
+      "options": [
+        {
+          "fr": "La commutation de paquets réserve un chemin dédié pendant toute la durée de la communication",
+          "en": "Packet switching reserves a dedicated path for the whole duration of the communication"
+        },
+        {
+          "fr": "Circuits : chemin dédié réservé ; paquets : données découpées, acheminées indépendamment sur des liens partagés",
+          "en": "Circuit: a dedicated path reserved; packet: data split and routed independently over shared links"
+        },
+        {
+          "fr": "La commutation de circuits n'existe que dans les réseaux sans fil, jamais dans les réseaux filaires",
+          "en": "Circuit switching only exists in wireless networks, never in wired networks"
+        },
+        {
+          "fr": "Les deux utilisent exactement le même mécanisme",
+          "en": "Both use exactly the same mechanism"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Le téléphone traditionnel réserve un circuit même pendant les silences. Internet utilise la commutation de paquets, plus efficace pour un trafic par rafales, au prix d'un délai et d'une qualité de service variables.",
+        "en": "Traditional telephony reserves a circuit even during silences. The Internet uses packet switching, more efficient for bursty traffic, at the cost of variable delay and service quality."
+      }
+    },
+    {
+      "code": "NF-023",
+      "difficulty": "medium",
+      "tags": [
+        "networking",
+        "troubleshooting",
+        "dns",
+        "ping"
+      ],
+      "text": {
+        "fr": "Un utilisateur peut faire un ping vers 8.8.8.8 avec succès, mais pas vers www.example.com. Quelle est la cause la plus probable ?",
+        "en": "A user can successfully ping 8.8.8.8 but not www.example.com. What is the most likely cause?"
+      },
+      "options": [
+        {
+          "fr": "Le câble réseau est débranché ou endommagé entre le poste et le commutateur",
+          "en": "The network cable is unplugged or damaged between the host and the switch"
+        },
+        {
+          "fr": "La carte réseau du poste est défectueuse et ne transmet plus aucun paquet",
+          "en": "The host's network card is faulty and no longer transmits any packet"
+        },
+        {
+          "fr": "Un problème de résolution de noms, comme un serveur DNS mal configuré ou injoignable",
+          "en": "A name resolution problem, such as a misconfigured or unreachable DNS server"
+        },
+        {
+          "fr": "L'adresse IP du poste est 127.0.0.1, ce qui l'empêche de joindre les autres hôtes",
+          "en": "The host's IP address is 127.0.0.1, which prevents it from reaching other hosts"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Le ping vers une adresse IP réussit : la connectivité IP et la sortie vers Internet fonctionnent. Seule la traduction du nom en adresse échoue, ce qui désigne le DNS.",
+        "en": "The ping to an IP address succeeds: IP connectivity and Internet access work. Only the translation of the name into an address fails, which points to DNS."
+      }
+    },
+    {
+      "code": "NF-024",
+      "difficulty": "medium",
+      "tags": [
+        "networking",
+        "troubleshooting",
+        "default-gateway"
+      ],
+      "text": {
+        "fr": "Une machine communique avec les autres machines de son réseau local mais pas avec Internet. Quelle configuration faut-il vérifier en premier ?",
+        "en": "A machine communicates with other machines on its local network but not with the Internet. Which configuration should be checked first?"
+      },
+      "options": [
+        {
+          "fr": "Le nom d'hôte de la machine",
+          "en": "The machine's hostname"
+        },
+        {
+          "fr": "La passerelle par défaut",
+          "en": "The default gateway"
+        },
+        {
+          "fr": "La résolution d'écran",
+          "en": "The screen resolution"
+        },
+        {
+          "fr": "La longueur du câble du voisin",
+          "en": "The length of the neighbor's cable"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Le trafic local ne nécessite pas de routeur, contrairement au trafic vers d'autres réseaux. Une passerelle absente ou erronée (ou un routeur hors service) explique ce symptôme typique.",
+        "en": "Local traffic does not need a router, unlike traffic to other networks. A missing or wrong gateway (or a failed router) explains this typical symptom."
+      }
+    },
+    {
+      "code": "NF-025",
+      "difficulty": "medium",
+      "tags": [
+        "networking",
+        "ethernet",
+        "duplex"
+      ],
+      "text": {
+        "fr": "Quelle est la différence entre une liaison half-duplex et full-duplex ?",
+        "en": "What is the difference between a half-duplex and a full-duplex link?"
+      },
+      "options": [
+        {
+          "fr": "Full-duplex : émission et réception simultanées ; half-duplex : alternance entre les deux",
+          "en": "Full-duplex: simultaneous sending and receiving; half-duplex: alternating between the two"
+        },
+        {
+          "fr": "Le half-duplex est deux fois plus rapide que le full-duplex sur un même support physique",
+          "en": "Half-duplex is twice as fast as full-duplex on the same physical medium"
+        },
+        {
+          "fr": "Le full-duplex ne fonctionne qu'avec des concentrateurs (hubs) partageant un même bus",
+          "en": "Full-duplex only works with hubs sharing a single bus"
+        },
+        {
+          "fr": "Les deux modes sont des types de câbles",
+          "en": "Both modes are types of cables"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Entre un PC et un commutateur, le full-duplex (paires séparées pour émettre et recevoir) supprime les collisions : CSMA/CD n'est plus nécessaire. Le half-duplex subsiste avec des hubs ou en radio.",
+        "en": "Between a PC and a switch, full-duplex (separate pairs for transmit and receive) removes collisions: CSMA/CD is no longer needed. Half-duplex remains with hubs or in radio."
+      }
+    },
+    {
+      "code": "NF-026",
+      "difficulty": "medium",
+      "tags": [
+        "networking",
+        "nat",
+        "private-addresses"
+      ],
+      "text": {
+        "fr": "À quoi sert principalement la traduction d'adresses NAT sur un routeur d'accès à Internet ?",
+        "en": "What is NAT (network address translation) mainly used for on an Internet access router?"
+      },
+      "options": [
+        {
+          "fr": "Chiffrer tout le trafic sortant du réseau local pour empêcher son interception",
+          "en": "Encrypting all outgoing traffic of the local network to prevent its interception"
+        },
+        {
+          "fr": "Remplacer le protocole DNS pour résoudre les noms de domaine à l'intérieur du réseau",
+          "en": "Replacing the DNS protocol to resolve domain names inside the network"
+        },
+        {
+          "fr": "Augmenter la bande passante de la liaison d'accès en agrégeant plusieurs adresses publiques",
+          "en": "Increasing the access link's bandwidth by aggregating several public addresses"
+        },
+        {
+          "fr": "Permettre à des machines en adresses privées d'accéder à Internet via une ou quelques adresses publiques",
+          "en": "Letting machines with private addresses reach the Internet through one or a few public addresses"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Le routeur remplace l'adresse source privée par son adresse publique (souvent avec le port source, c'est le PAT) et mémorise la correspondance pour les réponses. Cela économise les adresses IPv4, mais ne constitue pas un chiffrement.",
+        "en": "The router replaces the private source address with its public address (often with the source port, which is PAT) and remembers the mapping for replies. It saves IPv4 addresses, but it is not encryption."
+      }
+    },
+    {
+      "code": "NF-027",
+      "difficulty": "hard",
+      "tags": [
+        "networking",
+        "performance",
+        "propagation-delay",
+        "calculation"
+      ],
+      "text": {
+        "fr": "Un signal parcourt 3 000 km de fibre optique à 2 × 10⁸ m/s. Quel est le délai de propagation ?",
+        "en": "A signal travels 3,000 km of optical fiber at 2 × 10⁸ m/s. What is the propagation delay?"
+      },
+      "options": [
+        {
+          "fr": "1,5 ms",
+          "en": "1.5 ms"
+        },
+        {
+          "fr": "15 ms",
+          "en": "15 ms"
+        },
+        {
+          "fr": "150 ms",
+          "en": "150 ms"
+        },
+        {
+          "fr": "1,5 s",
+          "en": "1.5 s"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Délai = distance / vitesse = 3 × 10⁶ m / 2 × 10⁸ m/s = 0,015 s = 15 ms. Ce délai est incompressible et ne dépend pas du débit du lien.",
+        "en": "Delay = distance / speed = 3 × 10⁶ m / 2 × 10⁸ m/s = 0.015 s = 15 ms. This delay is irreducible and does not depend on the link's rate."
+      }
+    },
+    {
+      "code": "NF-028",
+      "difficulty": "hard",
+      "tags": [
+        "networking",
+        "performance",
+        "transmission-delay",
+        "calculation"
+      ],
+      "text": {
+        "fr": "Quel est le temps de transmission d'un paquet de 1 500 octets sur un lien de 10 Mbit/s (1 Mbit = 10⁶ bits) ?",
+        "en": "What is the transmission time of a 1,500-byte packet on a 10 Mbit/s link (1 Mbit = 10⁶ bits)?"
+      },
+      "options": [
+        {
+          "fr": "0,12 ms",
+          "en": "0.12 ms"
+        },
+        {
+          "fr": "1,2 ms",
+          "en": "1.2 ms"
+        },
+        {
+          "fr": "12 ms",
+          "en": "12 ms"
+        },
+        {
+          "fr": "120 ms",
+          "en": "120 ms"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "1 500 octets = 12 000 bits. Temps = 12 000 / 10 000 000 = 0,0012 s = 1,2 ms. Il se distingue du délai de propagation, qui dépend de la distance.",
+        "en": "1,500 bytes = 12,000 bits. Time = 12,000 / 10,000,000 = 0.0012 s = 1.2 ms. It differs from propagation delay, which depends on distance."
+      }
+    },
+    {
+      "code": "NF-029",
+      "difficulty": "hard",
+      "tags": [
+        "networking",
+        "performance",
+        "store-and-forward",
+        "calculation"
+      ],
+      "text": {
+        "fr": "Un paquet de 1 000 octets traverse deux liens de 1 Mbit/s en série (A → routeur → B), le routeur fonctionnant en stockage-retransmission. En ignorant la propagation et les files d'attente, quel est le temps total ?",
+        "en": "A 1,000-byte packet crosses two 1 Mbit/s links in series (A → router → B), the router using store-and-forward. Ignoring propagation and queueing, what is the total time?"
+      },
+      "options": [
+        {
+          "fr": "8 ms",
+          "en": "8 ms"
+        },
+        {
+          "fr": "16 ms",
+          "en": "16 ms"
+        },
+        {
+          "fr": "32 ms",
+          "en": "32 ms"
+        },
+        {
+          "fr": "64 ms",
+          "en": "64 ms"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "1 000 octets = 8 000 bits, soit 8 ms par lien. Le routeur doit recevoir le paquet entier avant de le retransmettre : 8 ms + 8 ms = 16 ms.",
+        "en": "1,000 bytes = 8,000 bits, i.e. 8 ms per link. The router must receive the whole packet before forwarding it: 8 ms + 8 ms = 16 ms."
+      }
+    },
+    {
+      "code": "NF-030",
+      "difficulty": "hard",
+      "tags": [
+        "networking",
+        "performance",
+        "bottleneck",
+        "throughput"
+      ],
+      "text": {
+        "fr": "Un chemin traverse trois liens de 100 Mbit/s, 10 Mbit/s et 1 000 Mbit/s. Quel débit maximal peut-on espérer de bout en bout ?",
+        "en": "A path crosses three links of 100 Mbit/s, 10 Mbit/s and 1,000 Mbit/s. What maximum end-to-end throughput can be expected?"
+      },
+      "options": [
+        {
+          "fr": "10 Mbit/s",
+          "en": "10 Mbit/s"
+        },
+        {
+          "fr": "100 Mbit/s",
+          "en": "100 Mbit/s"
+        },
+        {
+          "fr": "370 Mbit/s",
+          "en": "370 Mbit/s"
+        },
+        {
+          "fr": "1 000 Mbit/s",
+          "en": "1,000 Mbit/s"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Le débit de bout en bout est limité par le lien le plus lent (goulot d'étranglement), soit 10 Mbit/s. Améliorer les autres liens n'y change rien.",
+        "en": "End-to-end throughput is capped by the slowest link (bottleneck), i.e. 10 Mbit/s. Upgrading the other links changes nothing."
+      }
+    },
+    {
+      "code": "NF-031",
+      "difficulty": "hard",
+      "tags": [
+        "networking",
+        "performance",
+        "bandwidth-delay-product"
+      ],
+      "text": {
+        "fr": "Un lien de 100 Mbit/s a un temps d'aller-retour (RTT) de 40 ms. Quel est son produit débit × délai (quantité de données « en vol ») ?",
+        "en": "A 100 Mbit/s link has a round-trip time (RTT) of 40 ms. What is its bandwidth-delay product (amount of data 'in flight')?"
+      },
+      "options": [
+        {
+          "fr": "4 000 bits",
+          "en": "4,000 bits"
+        },
+        {
+          "fr": "40 kB",
+          "en": "40 kB"
+        },
+        {
+          "fr": "500 kB",
+          "en": "500 kB"
+        },
+        {
+          "fr": "4 MB",
+          "en": "4 MB"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "100 × 10⁶ bit/s × 0,04 s = 4 × 10⁶ bits = 500 000 octets, soit 500 kB. L'émetteur doit pouvoir envoyer autant de données sans acquittement (fenêtre) pour remplir le lien.",
+        "en": "100 × 10⁶ bit/s × 0.04 s = 4 × 10⁶ bits = 500,000 bytes, i.e. 500 kB. The sender must be able to send that much data without acknowledgment (window) to fill the link."
+      }
+    },
+    {
+      "code": "NF-032",
+      "difficulty": "hard",
+      "tags": [
+        "networking",
+        "design",
+        "hierarchical-model"
+      ],
+      "text": {
+        "fr": "Quelles sont les trois couches du modèle hiérarchique de conception de réseau d'entreprise ?",
+        "en": "What are the three layers of the hierarchical enterprise network design model?"
+      },
+      "options": [
+        {
+          "fr": "Physique, liaison et réseau",
+          "en": "Physical, data link and network"
+        },
+        {
+          "fr": "Accès, distribution et cœur",
+          "en": "Access, distribution and core"
+        },
+        {
+          "fr": "Client, serveur et base de données",
+          "en": "Client, server and database"
+        },
+        {
+          "fr": "Présentation, session et transport",
+          "en": "Presentation, session and transport"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "L'accès connecte les terminaux, la distribution agrège les liens et applique les politiques (VLAN, filtrage), le cœur transporte rapidement le trafic. Cette modularité facilite l'évolution et le dépannage.",
+        "en": "Access connects end devices, distribution aggregates links and applies policies (VLANs, filtering), core moves traffic quickly. This modularity eases growth and troubleshooting."
+      }
+    },
+    {
+      "code": "NF-033",
+      "difficulty": "hard",
+      "tags": [
+        "networking",
+        "troubleshooting",
+        "duplicate-ip",
+        "arp"
+      ],
+      "text": {
+        "fr": "Deux machines d'un même réseau local ont reçu par erreur la même adresse IP. Quel symptôme observe-t-on typiquement ?",
+        "en": "Two machines on the same local network were mistakenly given the same IP address. Which symptom is typically observed?"
+      },
+      "options": [
+        {
+          "fr": "Une connectivité intermittente et des alertes de conflit d'adresse, car deux machines répondent en ARP",
+          "en": "Intermittent connectivity and address-conflict alerts, since two machines answer in ARP"
+        },
+        {
+          "fr": "Une connexion stable et deux fois plus rapide, car les deux machines partagent la même identité",
+          "en": "A stable connection that is twice as fast, since both machines share the same identity"
+        },
+        {
+          "fr": "L'arrêt immédiat du commutateur, qui se verrouille dès qu'il détecte deux adresses identiques",
+          "en": "An immediate shutdown of the switch, which locks up as soon as it detects two identical addresses"
+        },
+        {
+          "fr": "Un changement automatique du masque de sous-réseau",
+          "en": "An automatic change of the subnet mask"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Les autres machines apprennent tantôt l'adresse MAC de l'une, tantôt celle de l'autre pour la même IP : les paquets arrivent à la mauvaise machine. Systèmes d'exploitation et DHCP détectent souvent ce conflit.",
+        "en": "Other machines learn now the MAC address of one, now of the other for the same IP: packets reach the wrong machine. Operating systems and DHCP often detect this conflict."
+      }
+    },
+    {
+      "code": "NF-034",
+      "difficulty": "hard",
+      "tags": [
+        "networking",
+        "qos",
+        "voip",
+        "jitter"
+      ],
+      "text": {
+        "fr": "Quel paramètre, en plus du délai, est particulièrement critique pour la qualité d'un appel VoIP ?",
+        "en": "Which parameter, in addition to delay, is particularly critical for VoIP call quality?"
+      },
+      "options": [
+        {
+          "fr": "La couleur des câbles utilisés entre les téléphones IP et le commutateur d'accès",
+          "en": "The color of the cables used between the IP phones and the access switch"
+        },
+        {
+          "fr": "La gigue (variation du délai d'un paquet à l'autre) ",
+          "en": "Jitter (variation of delay from one packet to the next)"
+        },
+        {
+          "fr": "Le nombre de pages web consultées simultanément par les utilisateurs du réseau",
+          "en": "The number of web pages simultaneously viewed by the network's users"
+        },
+        {
+          "fr": "La taille du disque du serveur de fichiers de l'entreprise sur le même sous-réseau",
+          "en": "The disk size of the company's file server on the same subnet"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "La voix est sensible au délai, à la gigue et aux pertes, mais tolère de petites pertes que TCP corrigerait trop tard. La QoS (priorisation, files d'attente dédiées) protège ces flux face au trafic de données.",
+        "en": "Voice is sensitive to delay, jitter and loss, but tolerates small losses that TCP would repair too late. QoS (prioritization, dedicated queues) protects these flows against data traffic."
+      }
+    },
+    {
+      "code": "NF-035",
+      "difficulty": "hard",
+      "tags": [
+        "networking",
+        "wireless",
+        "hidden-node",
+        "rts-cts"
+      ],
+      "text": {
+        "fr": "Dans un réseau Wi-Fi, deux stations ne s'entendent pas mais émettent toutes deux vers le même point d'accès, provoquant des collisions. Comment appelle-t-on ce problème et quel mécanisme l'atténue ?",
+        "en": "In a Wi-Fi network, two stations cannot hear each other but both transmit to the same access point, causing collisions. What is this problem called and which mechanism mitigates it?"
+      },
+      "options": [
+        {
+          "fr": "Le nœud caché ; l'échange RTS/CTS",
+          "en": "The hidden node problem; RTS/CTS"
+        },
+        {
+          "fr": "Le problème du nœud exposé ; le chiffrement WPA3 des trames échangées",
+          "en": "The exposed node problem; WPA3 encryption of the exchanged frames"
+        },
+        {
+          "fr": "Le problème de boucle de commutation ; le protocole STP sur les points d'accès",
+          "en": "The switching loop problem; the STP protocol on the access points"
+        },
+        {
+          "fr": "Le problème d'empoisonnement DNS ; le déploiement de DNSSEC sur le serveur",
+          "en": "The DNS poisoning problem; DNSSEC deployment on the server"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Chaque station croit le canal libre car elle n'entend pas l'autre. Avec RTS/CTS, une station demande l'autorisation, et le CTS du point d'accès, entendu de toutes, réserve le canal pour la durée de l'émission.",
+        "en": "Each station thinks the channel is free because it cannot hear the other. With RTS/CTS, a station asks for permission, and the access point's CTS, heard by all, reserves the channel for the duration of the transmission."
+      }
     }
   ]
 }

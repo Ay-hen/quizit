@@ -420,6 +420,837 @@
         "fr": "Zero Trust abandonne la confiance fondée sur l'emplacement réseau : chaque requête est authentifiée, autorisée et évaluée selon le contexte, avec des privilèges minimaux.",
         "en": "Zero Trust drops trust based on network location: each request is authenticated, authorized and evaluated in context, with least privilege."
       }
+    },
+    {
+      "code": "NSE-013",
+      "difficulty": "easy",
+      "tags": [
+        "port-scan",
+        "nmap",
+        "reconnaissance"
+      ],
+      "text": {
+        "fr": "En quoi consiste un balayage de ports (port scan), par exemple avec nmap ?",
+        "en": "What does a port scan, for example with nmap, consist of?"
+      },
+      "options": [
+        {
+          "fr": "Sonder une machine pour savoir quels ports sont ouverts et quels services répondent",
+          "en": "Probing a machine to find which ports are open and which services answer"
+        },
+        {
+          "fr": "Chiffrer tous les ports ouverts d'une machine pour empêcher les connexions entrantes",
+          "en": "Encrypting all open ports of a machine to prevent incoming connections"
+        },
+        {
+          "fr": "Réparer à distance les ports défectueux d'un commutateur après une panne matérielle",
+          "en": "Remotely repairing a switch's faulty ports after a hardware failure"
+        },
+        {
+          "fr": "Mesurer la vitesse du câble réseau",
+          "en": "Measuring the network cable's speed"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "C'est une étape de reconnaissance, utilisée aussi bien par les attaquants que par les administrateurs pour auditer leur exposition. Les IDS détectent souvent des balayages massifs.",
+        "en": "It is a reconnaissance step, used by attackers and administrators alike to audit exposure. IDSs often detect massive scans."
+      }
+    },
+    {
+      "code": "NSE-014",
+      "difficulty": "easy",
+      "tags": [
+        "telnet",
+        "ssh",
+        "clear-text"
+      ],
+      "text": {
+        "fr": "Pourquoi Telnet doit-il être remplacé par SSH pour l'administration à distance ?",
+        "en": "Why should Telnet be replaced by SSH for remote administration?"
+      },
+      "options": [
+        {
+          "fr": "Parce que Telnet est trop rapide et sature la bande passante des liaisons d'administration",
+          "en": "Because Telnet is too fast and saturates the bandwidth of management links"
+        },
+        {
+          "fr": "Parce que Telnet envoie identifiants et commandes en clair, alors que SSH chiffre la session",
+          "en": "Because Telnet sends credentials and commands in clear text, whereas SSH encrypts the session"
+        },
+        {
+          "fr": "Parce que SSH n'utilise aucun port et ne peut donc pas être filtré par un pare-feu",
+          "en": "Because SSH uses no port and therefore cannot be filtered by a firewall"
+        },
+        {
+          "fr": "Parce que Telnet ne fonctionne que sur Wi-Fi",
+          "en": "Because Telnet only works on Wi-Fi"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Quiconque capture le trafic Telnet lit les mots de passe. SSH (port 22) chiffre la connexion et authentifie le serveur, et permet l'authentification par clés.",
+        "en": "Anyone capturing Telnet traffic reads the passwords. SSH (port 22) encrypts the connection, authenticates the server and supports key-based authentication."
+      }
+    },
+    {
+      "code": "NSE-015",
+      "difficulty": "easy",
+      "tags": [
+        "mac-filtering",
+        "wifi",
+        "spoofing"
+      ],
+      "text": {
+        "fr": "Pourquoi le filtrage par adresse MAC est-il une protection faible pour un réseau Wi-Fi ?",
+        "en": "Why is MAC address filtering weak protection for a Wi-Fi network?"
+      },
+      "options": [
+        {
+          "fr": "Parce qu'il bloque sans exception tous les appareils, y compris les appareils légitimes",
+          "en": "Because it blocks every device without exception, including legitimate ones"
+        },
+        {
+          "fr": "Parce qu'il chiffre les données avec une clé trop courte pour résister longtemps",
+          "en": "Because it encrypts data with a key that is too short to resist for long"
+        },
+        {
+          "fr": "Parce qu'une adresse MAC autorisée s'observe dans l'air et peut être usurpée",
+          "en": "Because an authorized MAC address can be observed over the air and spoofed"
+        },
+        {
+          "fr": "Parce que les adresses MAC changent toutes les secondes",
+          "en": "Because MAC addresses change every second"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Les adresses MAC circulent en clair dans les trames Wi-Fi. Un attaquant écoute, copie l'adresse d'un appareil autorisé et la configure sur sa carte. Le filtrage peut compléter, mais jamais remplacer, WPA2/WPA3.",
+        "en": "MAC addresses travel in clear in Wi-Fi frames. An attacker listens, copies an authorized device's address and sets it on their own card. Filtering can supplement, but never replace, WPA2/WPA3."
+      }
+    },
+    {
+      "code": "NSE-016",
+      "difficulty": "easy",
+      "tags": [
+        "wep",
+        "wifi",
+        "rc4"
+      ],
+      "text": {
+        "fr": "Pourquoi WEP ne doit-il plus être utilisé pour sécuriser un réseau Wi-Fi ?",
+        "en": "Why should WEP no longer be used to secure a Wi-Fi network?"
+      },
+      "options": [
+        {
+          "fr": "Parce qu'il est trop récent pour avoir été éprouvé par la communauté de sécurité",
+          "en": "Because it is too recent to have been tested by the security community"
+        },
+        {
+          "fr": "Parce qu'il n'est compatible qu'avec la fibre optique et pas avec les liaisons radio",
+          "en": "Because it is only compatible with optical fiber and not with radio links"
+        },
+        {
+          "fr": "Parce qu'il consomme trop de bande passante et ralentit tous les clients du réseau",
+          "en": "Because it consumes too much bandwidth and slows down every client of the network"
+        },
+        {
+          "fr": "Parce que ses faiblesses cryptographiques permettent de retrouver la clé en quelques minutes",
+          "en": "Because its cryptographic weaknesses allow the key to be recovered in minutes"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "WEP utilise RC4 avec un vecteur d'initialisation de 24 bits trop court, ce qui entraîne des réutilisations de flux de clé. Des outils publics retrouvent la clé en peu de temps ; WPA2 (AES-CCMP) ou WPA3 doivent être utilisés.",
+        "en": "WEP uses RC4 with a too-short 24-bit initialization vector, which leads to keystream reuse. Public tools recover the key quickly; WPA2 (AES-CCMP) or WPA3 should be used."
+      }
+    },
+    {
+      "code": "NSE-017",
+      "difficulty": "easy",
+      "tags": [
+        "ddos",
+        "botnet",
+        "dos"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qui distingue une attaque DDoS d'une attaque DoS simple ?",
+        "en": "What distinguishes a DDoS attack from a simple DoS attack?"
+      },
+      "options": [
+        {
+          "fr": "Elle provient de nombreuses machines distribuées, souvent un botnet, donc plus dure à bloquer",
+          "en": "It comes from many distributed machines, often a botnet, so it is harder to block"
+        },
+        {
+          "fr": "Elle ne cible que les mots de passe des comptes administrateurs par force brute",
+          "en": "It only targets administrator account passwords by brute force"
+        },
+        {
+          "fr": "Elle vise toujours exclusivement le réseau Wi-Fi d'un particulier ou d'un petit bureau",
+          "en": "It always targets exclusively the Wi-Fi network of a home or small office"
+        },
+        {
+          "fr": "Elle n'utilise qu'une seule machine très puissante",
+          "en": "It uses only a single very powerful machine"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Bloquer une adresse source suffit contre un DoS, pas contre des milliers de sources légitimes en apparence. Les parades combinent filtrage en amont, limitation de débit, CDN et services de nettoyage du trafic.",
+        "en": "Blocking one source address is enough against a DoS, not against thousands of seemingly legitimate sources. Countermeasures combine upstream filtering, rate limiting, CDNs and traffic-scrubbing services."
+      }
+    },
+    {
+      "code": "NSE-018",
+      "difficulty": "easy",
+      "tags": [
+        "rogue-ap",
+        "wifi",
+        "wireless"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'un point d'accès pirate (rogue access point) ?",
+        "en": "What is a rogue access point?"
+      },
+      "options": [
+        {
+          "fr": "Un point d'accès officiel de l'entreprise, correctement géré et configuré par l'équipe réseau",
+          "en": "An official company access point, properly managed and configured by the network team"
+        },
+        {
+          "fr": "Un point d'accès non autorisé branché au réseau, qui contourne les contrôles de sécurité",
+          "en": "An unauthorized access point plugged into the network that bypasses security controls"
+        },
+        {
+          "fr": "Un routeur de secours en veille, prêt à prendre le relais du routeur principal en cas de panne",
+          "en": "A standby backup router, ready to take over from the main router on failure"
+        },
+        {
+          "fr": "Un câble de test Ethernet",
+          "en": "An Ethernet test cable"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Un employé qui branche un routeur Wi-Fi personnel au réseau crée une porte dérobée sans chiffrement ni filtrage adaptés. La détection s'appuie sur la surveillance radio et la sécurité des ports (802.1X, port security).",
+        "en": "An employee plugging a personal Wi-Fi router into the network creates a backdoor without suitable encryption or filtering. Detection relies on radio monitoring and port security (802.1X, port security)."
+      }
+    },
+    {
+      "code": "NSE-019",
+      "difficulty": "easy",
+      "tags": [
+        "vpn",
+        "remote-access",
+        "site-to-site"
+      ],
+      "text": {
+        "fr": "Quelle est la différence entre un VPN d'accès à distance et un VPN site à site ?",
+        "en": "What is the difference between a remote-access VPN and a site-to-site VPN?"
+      },
+      "options": [
+        {
+          "fr": "Le site à site connecte un poste isolé, tandis que l'accès à distance relie deux routeurs",
+          "en": "Site-to-site connects a single host, whereas remote-access links two routers"
+        },
+        {
+          "fr": "L'accès à distance relie l'appareil d'un utilisateur au réseau ; le site à site relie deux réseaux",
+          "en": "Remote-access links a user's device to the network; site-to-site links two networks"
+        },
+        {
+          "fr": "Seul le VPN d'accès à distance est chiffré, le site à site circule toujours en clair",
+          "en": "Only the remote-access VPN is encrypted, site-to-site always travels in clear text"
+        },
+        {
+          "fr": "Les deux sont identiques et n'ont jamais de client",
+          "en": "The two are identical and never have a client"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Le VPN d'accès à distance (client VPN, SSL/TLS ou IPsec) sert au télétravail. Le site à site, souvent IPsec entre deux passerelles, relie agences et siège de façon transparente pour les postes.",
+        "en": "Remote-access VPN (VPN client, SSL/TLS or IPsec) serves teleworking. Site-to-site, often IPsec between two gateways, links branches and headquarters transparently for the hosts."
+      }
+    },
+    {
+      "code": "NSE-020",
+      "difficulty": "easy",
+      "tags": [
+        "https",
+        "tls",
+        "certificates"
+      ],
+      "text": {
+        "fr": "Que garantit le cadenas affiché par un navigateur pour un site HTTPS ?",
+        "en": "What does the padlock displayed by a browser for an HTTPS site guarantee?"
+      },
+      "options": [
+        {
+          "fr": "Que le site est digne de confiance et que son contenu a été vérifié par le navigateur",
+          "en": "That the site is trustworthy and its content has been verified by the browser"
+        },
+        {
+          "fr": "Que la connexion est chiffrée et le serveur authentifié par un certificat valide, pas que le site est honnête",
+          "en": "That the connection is encrypted and the server authenticated by a valid certificate, not that the site is honest"
+        },
+        {
+          "fr": "Que l'ordinateur de l'utilisateur est protégé contre les virus pendant toute la navigation",
+          "en": "That the user's computer is protected against viruses throughout browsing"
+        },
+        {
+          "fr": "Que le site n'enregistre aucune donnée personnelle sur ses visiteurs et ne la revend pas",
+          "en": "That the site records no personal data about its visitors and does not resell it"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Un site de phishing peut disposer d'un certificat valide pour son propre domaine. Le cadenas protège le canal contre l'écoute et l'usurpation du nom de domaine, pas contre l'intention malveillante du site lui-même.",
+        "en": "A phishing site can hold a valid certificate for its own domain. The padlock protects the channel against eavesdropping and domain impersonation, not against the site's own malicious intent."
+      }
+    },
+    {
+      "code": "NSE-021",
+      "difficulty": "easy",
+      "tags": [
+        "default-credentials",
+        "hardening",
+        "routers"
+      ],
+      "text": {
+        "fr": "Pourquoi faut-il changer les identifiants par défaut d'un routeur ou d'un équipement réseau ?",
+        "en": "Why must the default credentials of a router or network device be changed?"
+      },
+      "options": [
+        {
+          "fr": "Parce qu'ils figurent dans la documentation publique et sont testés systématiquement par les attaquants",
+          "en": "Because they appear in public documentation and are systematically tried by attackers"
+        },
+        {
+          "fr": "Parce qu'ils expirent automatiquement après un jour et verrouillent alors l'équipement",
+          "en": "Because they automatically expire after one day and then lock the device"
+        },
+        {
+          "fr": "Parce qu'ils ralentissent le routeur en consommant une part importante de son processeur",
+          "en": "Because they slow the router down by consuming a large share of its processor"
+        },
+        {
+          "fr": "Parce qu'ils sont toujours chiffrés avec un algorithme qui n'est plus considéré comme sûr",
+          "en": "Because they are always encrypted with an algorithm no longer considered safe"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Les couples du type admin/admin sont listés publiquement et les botnets (Mirai) les testent sur Internet. Le durcissement comprend aussi la désactivation des services inutiles, la mise à jour du firmware et l'administration chiffrée.",
+        "en": "Pairs such as admin/admin are publicly listed and botnets (Mirai) try them across the Internet. Hardening also includes disabling unneeded services, updating firmware and encrypted administration."
+      }
+    },
+    {
+      "code": "NSE-022",
+      "difficulty": "easy",
+      "tags": [
+        "botnet",
+        "c2",
+        "malware"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'un botnet ?",
+        "en": "What is a botnet?"
+      },
+      "options": [
+        {
+          "fr": "Un logiciel de sauvegarde automatique des fichiers vers un serveur distant sécurisé",
+          "en": "An automatic backup software copying files to a secure remote server"
+        },
+        {
+          "fr": "Un protocole de routage utilisé pour échanger des préfixes entre opérateurs de transit",
+          "en": "A routing protocol used to exchange prefixes between transit operators"
+        },
+        {
+          "fr": "Un ensemble de machines infectées contrôlées à distance via un serveur de commande et de contrôle",
+          "en": "A set of infected machines remotely controlled through a command-and-control server"
+        },
+        {
+          "fr": "Un pare-feu à intelligence artificielle qui apprend à bloquer les attaques inconnues",
+          "en": "An AI-powered firewall that learns to block unknown attacks"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Les machines compromises (« zombies ») servent à lancer des DDoS, envoyer du spam ou miner des cryptomonnaies. Leur découverte passe par l'analyse du trafic vers les serveurs C2 connus.",
+        "en": "Compromised machines ('zombies') are used to launch DDoS, send spam or mine cryptocurrency. They are discovered by analyzing traffic to known C2 servers."
+      }
+    },
+    {
+      "code": "NSE-023",
+      "difficulty": "medium",
+      "tags": [
+        "mac-flooding",
+        "port-security",
+        "cam-overflow"
+      ],
+      "text": {
+        "fr": "Une attaque de saturation de la table MAC (MAC flooding) vise à quoi, et quelle contre-mesure s'applique ?",
+        "en": "What does a MAC flooding attack aim at, and which countermeasure applies?"
+      },
+      "options": [
+        {
+          "fr": "Faire se comporter le commutateur comme un hub pour écouter ; la sécurité des ports limite les MAC par port",
+          "en": "Making the switch behave like a hub to eavesdrop; port security limits MACs per port"
+        },
+        {
+          "fr": "Chiffrer la table MAC du commutateur ; le remède consiste à la supprimer régulièrement",
+          "en": "Encrypting the switch's MAC table; the remedy is to delete it regularly"
+        },
+        {
+          "fr": "Remplir le disque du serveur DNS avec de fausses zones ; le remède est de purger le cache",
+          "en": "Filling the DNS server's disk with fake zones; the remedy is to purge the cache"
+        },
+        {
+          "fr": "Désactiver le Wi-Fi des points d'accès voisins ; le remède est de passer à WPA3 partout",
+          "en": "Disabling neighboring access points' Wi-Fi; the remedy is to move to WPA3 everywhere"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "L'attaquant envoie des milliers de trames avec de fausses adresses MAC sources. Quand la table est pleine, le commutateur inonde les trames sur tous les ports, ce qui permet d'écouter. Port security (maximum de MAC, violation) ou 802.1X atténuent l'attaque.",
+        "en": "The attacker sends thousands of frames with fake source MAC addresses. When the table is full, the switch floods frames out of all ports, which allows eavesdropping. Port security (MAC maximum, violation action) or 802.1X mitigate the attack."
+      }
+    },
+    {
+      "code": "NSE-024",
+      "difficulty": "medium",
+      "tags": [
+        "dhcp-snooping",
+        "rogue-dhcp",
+        "starvation"
+      ],
+      "text": {
+        "fr": "À quoi sert le DHCP snooping sur un commutateur ?",
+        "en": "What is DHCP snooping used for on a switch?"
+      },
+      "options": [
+        {
+          "fr": "Accélérer le chiffrement des trames échangées entre le commutateur et les postes clients",
+          "en": "Speeding up the encryption of frames exchanged between the switch and client hosts"
+        },
+        {
+          "fr": "Remplacer le serveur DHCP par une table statique d'adresses stockée dans le commutateur",
+          "en": "Replacing the DHCP server with a static address table stored in the switch"
+        },
+        {
+          "fr": "Bloquer les réponses DHCP venant de ports non approuvés, ce qui empêche un faux serveur DHCP",
+          "en": "Blocking DHCP replies coming from untrusted ports, which prevents a rogue DHCP server"
+        },
+        {
+          "fr": "Allonger automatiquement la durée des baux pour réduire la charge sur le serveur DHCP",
+          "en": "Automatically lengthening lease times to reduce the load on the DHCP server"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Seuls les ports de confiance (vers le vrai serveur) peuvent émettre des Offer/Ack. Le commutateur construit aussi une table de correspondances MAC–IP–port exploitée par d'autres protections (Dynamic ARP Inspection, IP Source Guard).",
+        "en": "Only trusted ports (toward the real server) may send Offer/Ack. The switch also builds a MAC–IP–port binding table used by other protections (Dynamic ARP Inspection, IP Source Guard)."
+      }
+    },
+    {
+      "code": "NSE-025",
+      "difficulty": "medium",
+      "tags": [
+        "vlan-hopping",
+        "double-tagging",
+        "native-vlan"
+      ],
+      "text": {
+        "fr": "Comment une attaque de VLAN hopping par double étiquetage (double tagging) fonctionne-t-elle, et comment la contrer ?",
+        "en": "How does a double-tagging VLAN hopping attack work, and how can it be countered?"
+      },
+      "options": [
+        {
+          "fr": "Elle double la vitesse apparente d'un port pour saturer le commutateur ; on la contre en limitant le débit",
+          "en": "It doubles a port's apparent speed to saturate the switch; it is countered by limiting the rate"
+        },
+        {
+          "fr": "Elle exploite le VLAN natif d'un trunk pour injecter une trame dans un autre VLAN ; on change le VLAN natif",
+          "en": "It exploits a trunk's native VLAN to inject a frame into another VLAN; the native VLAN is changed"
+        },
+        {
+          "fr": "Elle falsifie un certificat TLS présenté par le serveur ; on la contre avec un VPN d'entreprise",
+          "en": "It forges a TLS certificate presented by the server; it is countered with a corporate VPN"
+        },
+        {
+          "fr": "Elle installe un virus de démarrage sur le commutateur ; on la contre avec un BIOS à jour",
+          "en": "It installs a boot virus on the switch; it is countered with an up-to-date BIOS"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "L'attaquant, sur le VLAN natif, envoie une trame avec deux étiquettes 802.1Q : le premier commutateur retire la première (VLAN natif) et transmet la trame avec la seconde, celle du VLAN cible. On neutralise l'attaque en utilisant un VLAN natif inutilisé et en désactivant la négociation de trunk (DTP).",
+        "en": "The attacker, on the native VLAN, sends a frame with two 802.1Q tags: the first switch strips the first (native VLAN) and forwards the frame with the second, that of the target VLAN. The attack is neutralized by using an unused native VLAN and disabling trunk negotiation (DTP)."
+      }
+    },
+    {
+      "code": "NSE-026",
+      "difficulty": "medium",
+      "tags": [
+        "ipsec",
+        "esp",
+        "ah"
+      ],
+      "text": {
+        "fr": "Quelle différence y a-t-il entre les protocoles IPsec AH et ESP ?",
+        "en": "What is the difference between the IPsec protocols AH and ESP?"
+      },
+      "options": [
+        {
+          "fr": "AH chiffre les données de la charge utile ; ESP se limite à la compression des paquets",
+          "en": "AH encrypts the payload data; ESP is limited to packet compression"
+        },
+        {
+          "fr": "AH ne fonctionne qu'avec IPv6 et ESP qu'avec IPv4, chacun sur sa version du protocole",
+          "en": "AH only works with IPv6 and ESP only with IPv4, each on its own protocol version"
+        },
+        {
+          "fr": "AH et ESP sont strictement équivalents, et seul l'historique de leur publication les distingue",
+          "en": "AH and ESP are strictly equivalent, and only their publication history distinguishes them"
+        },
+        {
+          "fr": "ESP assure confidentialité, intégrité et authentification ; AH seulement intégrité et authentification",
+          "en": "ESP provides confidentiality, integrity and authentication; AH only integrity and authentication"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "ESP chiffre la charge utile et peut l'authentifier. AH protège l'intégrité de l'en-tête IP et des données mais n'offre aucun chiffrement ; il est en outre incompatible avec le NAT car il couvre des champs d'en-tête modifiés. ESP est donc le choix usuel.",
+        "en": "ESP encrypts the payload and can authenticate it. AH protects the integrity of the IP header and data but offers no encryption; it is also incompatible with NAT since it covers header fields that get modified. ESP is therefore the usual choice."
+      }
+    },
+    {
+      "code": "NSE-027",
+      "difficulty": "medium",
+      "tags": [
+        "ipsec",
+        "tunnel-mode",
+        "transport-mode"
+      ],
+      "text": {
+        "fr": "Quelle est la différence entre les modes transport et tunnel d'IPsec ?",
+        "en": "What is the difference between IPsec transport mode and tunnel mode?"
+      },
+      "options": [
+        {
+          "fr": "Le mode transport ne peut être utilisé que sur les réseaux Wi-Fi, le tunnel que sur les réseaux filaires",
+          "en": "Transport mode can only be used on Wi-Fi networks, tunnel mode only on wired networks"
+        },
+        {
+          "fr": "Tunnel : protège la charge utile en gardant l'en-tête IP d'origine ; transport : encapsule tout le paquet",
+          "en": "Tunnel: protects the payload keeping the original IP header; transport: encapsulates the whole packet"
+        },
+        {
+          "fr": "Transport : protège la charge utile en gardant l'en-tête IP d'origine ; tunnel : encapsule tout le paquet",
+          "en": "Transport: protects the payload keeping the original IP header; tunnel: encapsulates the whole packet"
+        },
+        {
+          "fr": "Les deux modes sont identiques, seule la terminologie change selon le constructeur de l'équipement",
+          "en": "The two modes are identical, only the terminology changes depending on the device vendor"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "En mode tunnel, les adresses des réseaux internes sont cachées dans le paquet chiffré et seuls les points d'extrémité (passerelles) apparaissent dans le nouvel en-tête. Le mode transport sert surtout entre deux hôtes.",
+        "en": "In tunnel mode, internal network addresses are hidden inside the encrypted packet and only the endpoints (gateways) appear in the new header. Transport mode is mostly used between two hosts."
+      }
+    },
+    {
+      "code": "NSE-028",
+      "difficulty": "medium",
+      "tags": [
+        "evil-twin",
+        "wifi",
+        "8021x"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'une attaque « evil twin » sur un réseau Wi-Fi ?",
+        "en": "What is an 'evil twin' attack on a Wi-Fi network?"
+      },
+      "options": [
+        {
+          "fr": "Un point d'accès contrôlé par l'attaquant qui imite le SSID d'un réseau légitime",
+          "en": "An attacker-controlled access point that imitates a legitimate network's SSID"
+        },
+        {
+          "fr": "Une surcharge du serveur DHCP provoquée par un grand nombre de requêtes de bail simultanées",
+          "en": "An overload of the DHCP server caused by a large number of simultaneous lease requests"
+        },
+        {
+          "fr": "Le vol physique d'un routeur ou d'un point d'accès dans les locaux de l'entreprise",
+          "en": "The physical theft of a router or an access point from the company's premises"
+        },
+        {
+          "fr": "Une mise à jour automatique du firmware déclenchée à distance par le fabricant du point d'accès",
+          "en": "An automatic firmware update triggered remotely by the access point's manufacturer"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Les appareils se connectent au signal le plus fort portant un SSID connu, puis l'attaquant observe ou modifie le trafic (MITM). Se défendre : valider le certificat du serveur RADIUS (WPA2/3-Enterprise), utiliser HTTPS et un VPN sur les réseaux publics.",
+        "en": "Devices connect to the strongest signal carrying a known SSID, then the attacker observes or modifies traffic (MITM). Defenses: validate the RADIUS server certificate (WPA2/3-Enterprise), use HTTPS and a VPN on public networks."
+      }
+    },
+    {
+      "code": "NSE-029",
+      "difficulty": "medium",
+      "tags": [
+        "dns",
+        "amplification",
+        "ddos",
+        "spoofing"
+      ],
+      "text": {
+        "fr": "Comment fonctionne une attaque DDoS par amplification DNS ?",
+        "en": "How does a DNS amplification DDoS attack work?"
+      },
+      "options": [
+        {
+          "fr": "L'attaquant envoie de petites requêtes à des résolveurs ouverts en usurpant la source de la victime",
+          "en": "The attacker sends small queries to open resolvers spoofing the victim's source address"
+        },
+        {
+          "fr": "L'attaquant chiffre les réponses DNS de la victime pour qu'elles ne soient plus lisibles",
+          "en": "The attacker encrypts the victim's DNS responses so they are no longer readable"
+        },
+        {
+          "fr": "L'attaquant supprime la zone DNS de la victime en exploitant un transfert de zone ouvert",
+          "en": "The attacker deletes the victim's DNS zone by exploiting an open zone transfer"
+        },
+        {
+          "fr": "L'attaquant ralentit volontairement le serveur DNS de la victime en envoyant des paquets malformés",
+          "en": "The attacker deliberately slows the victim's DNS server by sending malformed packets"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "DNS utilise UDP, sans handshake : la source est facile à usurper. Une requête de quelques dizaines d'octets peut déclencher une réponse plusieurs dizaines de fois plus grosse. Les remèdes : filtrage anti-usurpation (BCP 38), résolveurs fermés et limitation de débit des réponses.",
+        "en": "DNS uses UDP, with no handshake: the source is easy to spoof. A query of a few dozen bytes can trigger a response dozens of times larger. Remedies: anti-spoofing filtering (BCP 38), closed resolvers and response rate limiting."
+      }
+    },
+    {
+      "code": "NSE-030",
+      "difficulty": "medium",
+      "tags": [
+        "ids",
+        "signature",
+        "anomaly"
+      ],
+      "text": {
+        "fr": "Quelle est la différence entre un IDS à signatures et un IDS à détection d'anomalies ?",
+        "en": "What is the difference between a signature-based IDS and an anomaly-based IDS?"
+      },
+      "options": [
+        {
+          "fr": "À signatures : compare le trafic à des motifs connus ; à anomalies : détecte les écarts par rapport à un comportement appris, avec plus de faux positifs",
+          "en": "Signature-based: compares traffic with known patterns; anomaly-based: detects deviations from learned behavior, with more false positives"
+        },
+        {
+          "fr": "Les deux types de systèmes ne détectent que des attaques inconnues et jamais des attaques déjà répertoriées",
+          "en": "Both types of systems only detect unknown attacks and never already catalogued ones"
+        },
+        {
+          "fr": "Un IDS à signatures n'a besoin d'aucune mise à jour, puisque les motifs sont fixés une fois pour toutes",
+          "en": "A signature-based IDS needs no updates, since the patterns are fixed once and for all"
+        },
+        {
+          "fr": "Un IDS à anomalies ne produit jamais de fausses alertes, car il apprend le comportement normal du réseau",
+          "en": "An anomaly-based IDS never produces false alerts, because it learns the network's normal behavior"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Les signatures sont précises sur les menaces connues mais aveugles aux attaques nouvelles (zero-day) et exigent des mises à jour. La détection d'anomalies peut repérer l'inédit, mais un changement légitime de comportement déclenche des alertes.",
+        "en": "Signatures are precise on known threats but blind to new attacks (zero-day) and need updates. Anomaly detection can spot the unprecedented, but a legitimate change in behavior triggers alerts."
+      }
+    },
+    {
+      "code": "NSE-031",
+      "difficulty": "hard",
+      "tags": [
+        "tls",
+        "forward-secrecy",
+        "ecdhe"
+      ],
+      "text": {
+        "fr": "Qu'apporte la confidentialité persistante (forward secrecy, par exemple avec ECDHE) à TLS ?",
+        "en": "What does forward secrecy (for example with ECDHE) bring to TLS?"
+      },
+      "options": [
+        {
+          "fr": "Elle supprime le besoin de certificats en authentifiant le serveur par échange de clés seul",
+          "en": "It removes the need for certificates by authenticating the server through key exchange alone"
+        },
+        {
+          "fr": "Elle accélère la session en désactivant le chiffrement des données après la poignée de main",
+          "en": "It speeds up the session by disabling data encryption after the handshake"
+        },
+        {
+          "fr": "Elle permet de réutiliser la même clé de session pour tous les clients connectés au serveur",
+          "en": "It allows the same session key to be reused for all clients connected to the server"
+        },
+        {
+          "fr": "La compromission ultérieure de la clé privée du serveur ne permet pas de déchiffrer les sessions passées",
+          "en": "A later compromise of the server's private key does not allow past sessions to be decrypted"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Avec un échange Diffie-Hellman éphémère, chaque session dérive une clé à partir de valeurs temporaires détruites ensuite. Un attaquant qui enregistre le trafic puis vole la clé privée du serveur ne peut pas rejouer le déchiffrement. TLS 1.3 impose cette propriété.",
+        "en": "With an ephemeral Diffie-Hellman exchange, each session derives a key from temporary values destroyed afterwards. An attacker who records traffic and later steals the server's private key cannot replay the decryption. TLS 1.3 mandates this property."
+      }
+    },
+    {
+      "code": "NSE-032",
+      "difficulty": "hard",
+      "tags": [
+        "smurf",
+        "icmp",
+        "amplification",
+        "broadcast"
+      ],
+      "text": {
+        "fr": "Comment fonctionne une attaque Smurf et comment la prévenir ?",
+        "en": "How does a Smurf attack work and how can it be prevented?"
+      },
+      "options": [
+        {
+          "fr": "Elle injecte des requêtes SQL dans un formulaire web ; on la prévient avec des requêtes préparées",
+          "en": "It injects SQL queries into a web form; it is prevented with prepared statements"
+        },
+        {
+          "fr": "Elle falsifie des enregistrements MX pour détourner le courrier ; on la prévient avec SPF et DKIM",
+          "en": "It forges MX records to divert email; it is prevented with SPF and DKIM"
+        },
+        {
+          "fr": "Elle envoie des ICMP echo vers une adresse de broadcast avec la source de la victime ; on coupe les broadcasts dirigés",
+          "en": "It sends ICMP echo requests to a broadcast address with the victim's source; directed broadcasts are disabled"
+        },
+        {
+          "fr": "Elle vole les cookies de session d'un utilisateur connecté ; on la prévient avec l'attribut HttpOnly",
+          "en": "It steals a logged-in user's session cookies; it is prevented with the HttpOnly attribute"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Tous les hôtes du réseau amplificateur répondent à la victime, qui est submergée. Les routeurs modernes n'acheminent plus les broadcasts dirigés par défaut, et les hôtes peuvent ignorer les echo envoyés en broadcast.",
+        "en": "All hosts of the amplifier network answer to the victim, which is overwhelmed. Modern routers no longer forward directed broadcasts by default, and hosts can ignore echo requests sent to broadcast."
+      }
+    },
+    {
+      "code": "NSE-033",
+      "difficulty": "hard",
+      "tags": [
+        "8021x",
+        "radius",
+        "eap",
+        "authenticator"
+      ],
+      "text": {
+        "fr": "Dans l'architecture 802.1X, quel équipement relaie l'authentification entre le poste (supplicant) et le serveur RADIUS et contrôle l'état du port ?",
+        "en": "In the 802.1X architecture, which device relays authentication between the host (supplicant) and the RADIUS server and controls the port state?"
+      },
+      "options": [
+        {
+          "fr": "Le serveur DNS, qui traduit le nom du poste en adresse IP avant l'authentification",
+          "en": "The DNS server, which translates the host's name into an IP address before authentication"
+        },
+        {
+          "fr": "Le commutateur ou le point d'accès, appelé authenticator, qui relaie l'authentification",
+          "en": "The switch or access point, called the authenticator, which relays the authentication"
+        },
+        {
+          "fr": "Le routeur de bordure vers Internet, qui relaie l'authentification vers le fournisseur d'accès",
+          "en": "The edge router to the Internet, which relays authentication to the service provider"
+        },
+        {
+          "fr": "L'imprimante réseau partagée, qui conserve les identifiants des utilisateurs autorisés",
+          "en": "The shared network printer, which stores the credentials of authorized users"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Le port reste en état non autorisé : seul le trafic EAPOL passe. L'authenticator encapsule les échanges EAP dans RADIUS vers le serveur d'authentification, puis ouvre le port (éventuellement sur un VLAN dynamique) si l'accès est accordé.",
+        "en": "The port stays unauthorized: only EAPOL traffic passes. The authenticator wraps the EAP exchanges in RADIUS toward the authentication server, then opens the port (possibly into a dynamic VLAN) if access is granted."
+      }
+    },
+    {
+      "code": "NSE-034",
+      "difficulty": "hard",
+      "tags": [
+        "bgp",
+        "hijacking",
+        "rpki"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'un détournement BGP (BGP hijacking) et quelle mesure contribue à le limiter ?",
+        "en": "What is BGP hijacking and which measure helps limit it?"
+      },
+      "options": [
+        {
+          "fr": "Le vol d'un câble sous-marin entre deux continents ; on le limite par une alarme physique renforcée",
+          "en": "The theft of a submarine cable between two continents; it is limited by an upgraded physical alarm"
+        },
+        {
+          "fr": "Un système autonome annonce à tort des préfixes qui ne lui appartiennent pas ; la validation RPKI aide",
+          "en": "An autonomous system wrongly announces prefixes it does not own; RPKI validation helps"
+        },
+        {
+          "fr": "La saturation d'un serveur web par un afflux de requêtes ; on la limite par un CDN et un filtrage",
+          "en": "The saturation of a web server by a flood of requests; it is limited by a CDN and filtering"
+        },
+        {
+          "fr": "Une usurpation d'adresse MAC sur un commutateur d'accès ; on la limite par l'authentification 802.1X",
+          "en": "A MAC address spoof on an access switch; it is limited by 802.1X authentication"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "BGP repose historiquement sur la confiance : une annonce erronée, volontaire ou non, peut rediriger le trafic d'un préfixe. Le RPKI associe un préfixe à l'AS autorisé à l'annoncer, et les routeurs rejettent les annonces invalides.",
+        "en": "BGP historically relies on trust: a wrong announcement, deliberate or not, can redirect a prefix's traffic. RPKI binds a prefix to the AS authorized to announce it, and routers reject invalid announcements."
+      }
+    },
+    {
+      "code": "NSE-035",
+      "difficulty": "hard",
+      "tags": [
+        "urpf",
+        "anti-spoofing",
+        "ingress-filtering"
+      ],
+      "text": {
+        "fr": "Que vérifie le mécanisme uRPF (Unicast Reverse Path Forwarding) sur un routeur ?",
+        "en": "What does the uRPF (Unicast Reverse Path Forwarding) mechanism check on a router?"
+      },
+      "options": [
+        {
+          "fr": "Que le paquet est chiffré avec IPsec avant d'être transmis vers l'interface de sortie",
+          "en": "That the packet is encrypted with IPsec before being forwarded to the exit interface"
+        },
+        {
+          "fr": "Que la taille du paquet respecte la MTU de l'interface de sortie, sinon il est fragmenté",
+          "en": "That the packet size respects the exit interface's MTU, otherwise it is fragmented"
+        },
+        {
+          "fr": "Que l'adresse source du paquet est joignable via l'interface d'arrivée, sinon le paquet est rejeté comme usurpé",
+          "en": "That the packet's source address is reachable via the arrival interface, otherwise it is dropped as spoofed"
+        },
+        {
+          "fr": "Que le TTL du paquet est supérieur à 64, faute de quoi le paquet est considéré comme suspect",
+          "en": "That the packet's TTL is greater than 64, otherwise the packet is considered suspect"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Le routeur consulte sa table de routage pour l'adresse source : si le chemin de retour ne passe pas par l'interface d'arrivée, la source est probablement falsifiée. C'est une application de BCP 38 contre les attaques par réflexion et amplification.",
+        "en": "The router consults its routing table for the source address: if the return path does not go through the arrival interface, the source is probably forged. It implements BCP 38 against reflection and amplification attacks."
+      }
     }
   ]
 }

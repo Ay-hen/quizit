@@ -656,6 +656,624 @@
         "fr": "La fenêtre de réception réalise le contrôle de flux : à 0, le tampon du récepteur est plein et l'émetteur suspend l'envoi, en sondant périodiquement jusqu'à l'annonce d'une fenêtre non nulle.",
         "en": "The receive window implements flow control: at 0 the receiver's buffer is full and the sender pauses, periodically probing until a non-zero window is advertised."
       }
+    },
+    {
+      "code": "OSI-016",
+      "difficulty": "easy",
+      "tags": [
+        "arp",
+        "data-link",
+        "ip-mac"
+      ],
+      "text": {
+        "fr": "Quel protocole permet de retrouver l'adresse MAC correspondant à une adresse IP sur un réseau local ?",
+        "en": "Which protocol finds the MAC address corresponding to an IP address on a local network?"
+      },
+      "options": [
+        {
+          "fr": "ARP",
+          "en": "ARP"
+        },
+        {
+          "fr": "DNS",
+          "en": "DNS"
+        },
+        {
+          "fr": "DHCP",
+          "en": "DHCP"
+        },
+        {
+          "fr": "ICMP",
+          "en": "ICMP"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "ARP diffuse en broadcast « qui possède l'adresse IP X ? » et le propriétaire répond avec son adresse MAC. Le résultat est mis en cache dans la table ARP.",
+        "en": "ARP broadcasts 'who has IP address X?' and the owner replies with its MAC address. The result is cached in the ARP table."
+      }
+    },
+    {
+      "code": "OSI-017",
+      "difficulty": "easy",
+      "tags": [
+        "ports",
+        "tcp-udp",
+        "transport"
+      ],
+      "text": {
+        "fr": "Sur combien de bits est codé un numéro de port TCP ou UDP, et quelle plage de valeurs cela donne-t-il ?",
+        "en": "How many bits encode a TCP or UDP port number, and what range of values does this give?"
+      },
+      "options": [
+        {
+          "fr": "8 bits, soit 0 à 255",
+          "en": "8 bits, i.e. 0 to 255"
+        },
+        {
+          "fr": "16 bits, soit 0 à 65 535",
+          "en": "16 bits, i.e. 0 to 65,535"
+        },
+        {
+          "fr": "32 bits, soit 0 à plus de 4 milliards",
+          "en": "32 bits, i.e. 0 to over 4 billion"
+        },
+        {
+          "fr": "12 bits, soit 0 à 4 095",
+          "en": "12 bits, i.e. 0 to 4,095"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Un champ de 16 bits donne 2¹⁶ = 65 536 valeurs (0 à 65 535). Les ports 0–1023 sont « bien connus », 1024–49151 enregistrés, et le reste dynamique ou éphémère.",
+        "en": "A 16-bit field gives 2¹⁶ = 65,536 values (0 to 65,535). Ports 0–1023 are 'well known', 1024–49151 registered, and the rest dynamic or ephemeral."
+      }
+    },
+    {
+      "code": "OSI-018",
+      "difficulty": "easy",
+      "tags": [
+        "tcp-ip",
+        "layers",
+        "application"
+      ],
+      "text": {
+        "fr": "Quelles couches du modèle OSI la couche application du modèle TCP/IP regroupe-t-elle ?",
+        "en": "Which OSI layers does the application layer of the TCP/IP model cover?"
+      },
+      "options": [
+        {
+          "fr": "Les couches 1 et 2 (physique et liaison de données)",
+          "en": "Layers 1 and 2 (physical and data link)"
+        },
+        {
+          "fr": "Les couches 3 et 4 (réseau et transport)",
+          "en": "Layers 3 and 4 (network and transport)"
+        },
+        {
+          "fr": "Les couches 5, 6 et 7 (session, présentation, application)",
+          "en": "Layers 5, 6 and 7 (session, presentation, application)"
+        },
+        {
+          "fr": "La seule couche 7 (application) de l'ancien modèle",
+          "en": "Only layer 7 (application) of the older model"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Le modèle TCP/IP est plus compact : application (OSI 5–7), transport (4), internet (3) et accès réseau (1–2). Les fonctions de session et de présentation sont gérées dans les applications elles-mêmes.",
+        "en": "The TCP/IP model is more compact: application (OSI 5–7), transport (4), internet (3) and network access (1–2). Session and presentation functions are handled within the applications themselves."
+      }
+    },
+    {
+      "code": "OSI-019",
+      "difficulty": "easy",
+      "tags": [
+        "smtp",
+        "email",
+        "application"
+      ],
+      "text": {
+        "fr": "Quel protocole est utilisé pour envoyer un e-mail d'un client vers un serveur de messagerie, ou entre serveurs ?",
+        "en": "Which protocol is used to send an email from a client to a mail server, or between servers?"
+      },
+      "options": [
+        {
+          "fr": "IMAP",
+          "en": "IMAP"
+        },
+        {
+          "fr": "SMTP",
+          "en": "SMTP"
+        },
+        {
+          "fr": "SNMP",
+          "en": "SNMP"
+        },
+        {
+          "fr": "FTP",
+          "en": "FTP"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "SMTP est dédié à l'envoi et au transfert des messages. IMAP et POP3 servent à les relever ; SNMP à superviser des équipements, et FTP à transférer des fichiers.",
+        "en": "SMTP is dedicated to sending and relaying messages. IMAP and POP3 are for retrieving them; SNMP for monitoring devices, and FTP for transferring files."
+      }
+    },
+    {
+      "code": "OSI-020",
+      "difficulty": "easy",
+      "tags": [
+        "ipv4",
+        "ttl",
+        "header"
+      ],
+      "text": {
+        "fr": "Quel champ de l'en-tête IPv4 est décrémenté par chaque routeur et empêche un paquet de circuler indéfiniment ?",
+        "en": "Which IPv4 header field is decremented by each router and prevents a packet from circulating indefinitely?"
+      },
+      "options": [
+        {
+          "fr": "Le champ Protocol (type du protocole)",
+          "en": "The Protocol field (protocol type)"
+        },
+        {
+          "fr": "Le champ Checksum (somme de contrôle)",
+          "en": "The Checksum field (header checksum)"
+        },
+        {
+          "fr": "Le champ Version (numéro de version IP)",
+          "en": "The Version field (IP version number)"
+        },
+        {
+          "fr": "Le champ TTL (Time To Live)",
+          "en": "The TTL (Time To Live) field"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Quand le TTL atteint 0, le routeur détruit le paquet et renvoie un message ICMP « Time Exceeded » à la source. Cela protège contre les boucles de routage et est exploité par traceroute.",
+        "en": "When the TTL reaches 0, the router discards the packet and sends an ICMP 'Time Exceeded' message to the source. This protects against routing loops and is exploited by traceroute."
+      }
+    },
+    {
+      "code": "OSI-021",
+      "difficulty": "medium",
+      "tags": [
+        "tcp",
+        "termination",
+        "fin"
+      ],
+      "text": {
+        "fr": "Comment une connexion TCP est-elle normalement fermée de façon ordonnée ?",
+        "en": "How is a TCP connection normally closed in an orderly way?"
+      },
+      "options": [
+        {
+          "fr": "Par un échange SYN, SYN-ACK, ACK dans l'ordre inverse",
+          "en": "By a SYN, SYN-ACK, ACK exchange in reverse order"
+        },
+        {
+          "fr": "Par l'envoi d'un unique paquet UDP vers l'autre extrémité",
+          "en": "By sending a single UDP packet to the other end"
+        },
+        {
+          "fr": "Chaque sens est fermé par un FIN acquitté par un ACK",
+          "en": "Each direction is closed by a FIN acknowledged by an ACK"
+        },
+        {
+          "fr": "Par l'expiration forcée du TTL des paquets de la connexion",
+          "en": "By forced expiry of the TTL of the connection's packets"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "La fermeture dure typiquement quatre segments : FIN/ACK pour un sens, puis FIN/ACK pour l'autre, car chaque sens est fermé indépendamment (demi-fermeture possible). Un RST, lui, interrompt brutalement la connexion.",
+        "en": "Closing typically takes four segments: FIN/ACK for one direction, then FIN/ACK for the other, since each direction closes independently (half-close is possible). A RST, by contrast, abruptly aborts the connection."
+      }
+    },
+    {
+      "code": "OSI-022",
+      "difficulty": "medium",
+      "tags": [
+        "tcp",
+        "sequence-numbers",
+        "reliability"
+      ],
+      "text": {
+        "fr": "À quoi servent les numéros de séquence et d'acquittement de TCP ?",
+        "en": "What are TCP's sequence and acknowledgment numbers used for?"
+      },
+      "options": [
+        {
+          "fr": "Identifier l'application de destination sur la machine qui reçoit les segments",
+          "en": "Identify the destination application on the machine receiving the segments"
+        },
+        {
+          "fr": "Remettre les données dans l'ordre, détecter les pertes et confirmer la réception",
+          "en": "Deliver data in order, detect losses and confirm reception"
+        },
+        {
+          "fr": "Chiffrer les données échangées entre les deux extrémités de la connexion",
+          "en": "Encrypt the data exchanged between the two ends of the connection"
+        },
+        {
+          "fr": "Choisir la route empruntée par les segments à travers les routeurs intermédiaires",
+          "en": "Choose the route taken by the segments through the intermediate routers"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Chaque octet est numéroté ; l'ACK indique le prochain octet attendu. Un octet non acquitté dans un certain délai est retransmis, et le récepteur réordonne les segments arrivés dans le désordre.",
+        "en": "Each byte is numbered; the ACK indicates the next byte expected. A byte not acknowledged within a certain delay is retransmitted, and the receiver reorders segments that arrive out of order."
+      }
+    },
+    {
+      "code": "OSI-023",
+      "difficulty": "medium",
+      "tags": [
+        "tcp",
+        "handshake",
+        "isn"
+      ],
+      "text": {
+        "fr": "Quel est l'intérêt de la poignée de main en trois temps TCP, au-delà de « ouvrir la connexion » ?",
+        "en": "What is the point of the TCP three-way handshake, beyond 'opening the connection'?"
+      },
+      "options": [
+        {
+          "fr": "Mesurer la bande passante disponible entre le client et le serveur avant l'envoi",
+          "en": "Measure the available bandwidth between client and server before sending"
+        },
+        {
+          "fr": "Chiffrer la session avant l'envoi des données à l'aide d'un secret partagé",
+          "en": "Encrypt the session before data is sent using a shared secret"
+        },
+        {
+          "fr": "Choisir la meilleure route vers le serveur parmi plusieurs chemins possibles",
+          "en": "Choose the best route to the server among several possible paths"
+        },
+        {
+          "fr": "Synchroniser les numéros de séquence initiaux et vérifier que chaque côté peut émettre et recevoir",
+          "en": "Synchronize initial sequence numbers and check that each side can send and receive"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Chaque extrémité annonce son numéro de séquence initial (ISN) et l'autre l'acquitte. Le dialogue SYN, SYN-ACK, ACK confirme aussi la joignabilité dans les deux sens avant tout échange de données.",
+        "en": "Each endpoint announces its initial sequence number (ISN) and the other acknowledges it. The SYN, SYN-ACK, ACK dialogue also confirms reachability in both directions before any data exchange."
+      }
+    },
+    {
+      "code": "OSI-024",
+      "difficulty": "medium",
+      "tags": [
+        "ip",
+        "fragmentation",
+        "mtu",
+        "calculation"
+      ],
+      "text": {
+        "fr": "Un datagramme IPv4 de 4 000 octets au total (en-tête de 20 octets inclus) traverse un lien de MTU 1 500. En combien de fragments est-il découpé ?",
+        "en": "A 4,000-byte IPv4 datagram in total (20-byte header included) crosses a link with an MTU of 1,500. Into how many fragments is it split?"
+      },
+      "options": [
+        {
+          "fr": "2",
+          "en": "2"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "4",
+          "en": "4"
+        },
+        {
+          "fr": "5",
+          "en": "5"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Les données utiles font 3 980 octets. Chaque fragment porte au plus 1 480 octets de données (multiple de 8) : 1 480 + 1 480 + 1 020 = 3 980, soit 3 fragments, chacun avec son propre en-tête de 20 octets.",
+        "en": "The payload is 3,980 bytes. Each fragment carries at most 1,480 data bytes (a multiple of 8): 1,480 + 1,480 + 1,020 = 3,980, i.e. 3 fragments, each with its own 20-byte header."
+      }
+    },
+    {
+      "code": "OSI-025",
+      "difficulty": "medium",
+      "tags": [
+        "tcp",
+        "connection",
+        "socket",
+        "tuple"
+      ],
+      "text": {
+        "fr": "Quels éléments identifient de façon unique une connexion TCP entre deux machines ?",
+        "en": "Which elements uniquely identify a TCP connection between two machines?"
+      },
+      "options": [
+        {
+          "fr": "Les adresses MAC source et destination des deux machines uniquement",
+          "en": "Only the source and destination MAC addresses of the two machines"
+        },
+        {
+          "fr": "Le nom d'hôte de chaque machine et le fuseau horaire de la connexion",
+          "en": "The hostname of each machine and the connection's time zone"
+        },
+        {
+          "fr": "Adresse IP source, port source, adresse IP destination et port destination",
+          "en": "Source IP address, source port, destination IP address and destination port"
+        },
+        {
+          "fr": "Le numéro de séquence initial choisi par l'émetteur du premier segment SYN",
+          "en": "The initial sequence number chosen by the sender of the first SYN segment"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Ce quadruplet (avec le protocole, on parle de 5-uplet) permet à un serveur web de gérer des milliers de clients sur le même port 443 : chaque connexion diffère par l'IP ou le port source du client.",
+        "en": "This four-element tuple (with the protocol, a 5-tuple) lets a web server handle thousands of clients on the same port 443: each connection differs by the client's source IP or port."
+      }
+    },
+    {
+      "code": "OSI-026",
+      "difficulty": "medium",
+      "tags": [
+        "traceroute",
+        "icmp",
+        "ttl"
+      ],
+      "text": {
+        "fr": "Comment la commande traceroute découvre-t-elle les routeurs d'un chemin ?",
+        "en": "How does the traceroute command discover the routers along a path?"
+      },
+      "options": [
+        {
+          "fr": "Elle envoie des paquets au TTL croissant et lit les ICMP Time Exceeded renvoyés par les routeurs",
+          "en": "It sends packets with an increasing TTL and reads the ICMP Time Exceeded replies from routers"
+        },
+        {
+          "fr": "Elle interroge la table de routage de chaque routeur du chemin par SNMP, saut après saut",
+          "en": "It queries each router's routing table along the path through SNMP, hop after hop"
+        },
+        {
+          "fr": "Elle lit le cache DNS de la machine locale pour retrouver les routeurs déjà visités",
+          "en": "It reads the local machine's DNS cache to find routers already visited"
+        },
+        {
+          "fr": "Elle diffuse une requête ARP sur Internet pour recenser les routeurs qui répondent",
+          "en": "It broadcasts an ARP request across the Internet to list the routers that answer"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Avec TTL = 1, le premier routeur détruit le paquet et répond ; avec TTL = 2, le deuxième, et ainsi de suite jusqu'à la destination. On reconstitue ainsi chaque saut et son délai.",
+        "en": "With TTL = 1, the first router discards the packet and replies; with TTL = 2, the second one, and so on until the destination. Each hop and its delay are thus reconstructed."
+      }
+    },
+    {
+      "code": "OSI-027",
+      "difficulty": "hard",
+      "tags": [
+        "tcp",
+        "congestion-control",
+        "slow-start",
+        "calculation"
+      ],
+      "text": {
+        "fr": "Une connexion TCP démarre en slow start avec cwnd = 1 MSS, sans perte ni dépassement du seuil. Quelle est la valeur de cwnd après 4 RTT ?",
+        "en": "A TCP connection starts in slow start with cwnd = 1 MSS, with no loss and without reaching the threshold. What is cwnd after 4 RTTs?"
+      },
+      "options": [
+        {
+          "fr": "4 MSS",
+          "en": "4 MSS"
+        },
+        {
+          "fr": "8 MSS",
+          "en": "8 MSS"
+        },
+        {
+          "fr": "16 MSS",
+          "en": "16 MSS"
+        },
+        {
+          "fr": "32 MSS",
+          "en": "32 MSS"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "En slow start, cwnd double à chaque RTT : 1 → 2 → 4 → 8 → 16. Après 4 RTT, cwnd vaut 16 MSS. Au-delà du seuil ssthresh, la croissance devient linéaire (évitement de congestion).",
+        "en": "In slow start, cwnd doubles each RTT: 1 → 2 → 4 → 8 → 16. After 4 RTTs, cwnd is 16 MSS. Beyond the ssthresh threshold, growth becomes linear (congestion avoidance)."
+      }
+    },
+    {
+      "code": "OSI-028",
+      "difficulty": "hard",
+      "tags": [
+        "tcp",
+        "fast-retransmit",
+        "duplicate-ack"
+      ],
+      "text": {
+        "fr": "Que déclenche la réception de trois ACK dupliqués par un émetteur TCP ?",
+        "en": "What does the reception of three duplicate ACKs trigger in a TCP sender?"
+      },
+      "options": [
+        {
+          "fr": "La fermeture immédiate de la connexion par l'émetteur, qui considère le récepteur perdu",
+          "en": "The immediate closing of the connection by the sender, which considers the receiver lost"
+        },
+        {
+          "fr": "Un basculement automatique vers UDP pour terminer le transfert plus rapidement",
+          "en": "An automatic switch to UDP to finish the transfer faster"
+        },
+        {
+          "fr": "Une retransmission rapide du segment présumé perdu, sans attendre le timer",
+          "en": "A fast retransmission of the presumed lost segment, without waiting for the timer"
+        },
+        {
+          "fr": "Une réinitialisation du numéro de port pour contourner le chemin congestionné",
+          "en": "A reset of the port number to bypass the congested path"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Des ACK identiques signalent qu'un segment manque alors que des suivants arrivent. L'émetteur retransmet sans attendre le timeout (fast retransmit) et réduit sa fenêtre de congestion, de manière moins brutale qu'après un timeout.",
+        "en": "Identical ACKs signal that a segment is missing while later ones arrive. The sender retransmits without waiting for the timeout (fast retransmit) and reduces its congestion window, less drastically than after a timeout."
+      }
+    },
+    {
+      "code": "OSI-029",
+      "difficulty": "hard",
+      "tags": [
+        "tcp",
+        "window",
+        "throughput",
+        "calculation"
+      ],
+      "text": {
+        "fr": "Une fenêtre TCP fixe de 64 Kio (65 536 octets) et un RTT de 100 ms : quel débit maximal approximatif peut-on atteindre ?",
+        "en": "With a fixed TCP window of 64 KiB (65,536 bytes) and an RTT of 100 ms, what approximate maximum throughput can be reached?"
+      },
+      "options": [
+        {
+          "fr": "0,5 Mbit/s",
+          "en": "0.5 Mbit/s"
+        },
+        {
+          "fr": "5,2 Mbit/s",
+          "en": "5.2 Mbit/s"
+        },
+        {
+          "fr": "52 Mbit/s",
+          "en": "52 Mbit/s"
+        },
+        {
+          "fr": "524 Mbit/s",
+          "en": "524 Mbit/s"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Débit ≤ fenêtre / RTT = 65 536 × 8 bits / 0,1 s ≈ 5,24 Mbit/s, quelle que soit la capacité du lien. D'où l'intérêt du window scaling sur les liens à fort produit débit × délai.",
+        "en": "Throughput ≤ window / RTT = 65,536 × 8 bits / 0.1 s ≈ 5.24 Mbit/s, whatever the link capacity. Hence the value of window scaling on links with a high bandwidth-delay product."
+      }
+    },
+    {
+      "code": "OSI-030",
+      "difficulty": "hard",
+      "tags": [
+        "tcp",
+        "rst",
+        "ports",
+        "troubleshooting"
+      ],
+      "text": {
+        "fr": "Un client envoie un SYN vers un port TCP où aucun service n'écoute, sur un serveur sans pare-feu filtrant. Que répond typiquement le serveur ?",
+        "en": "A client sends a SYN to a TCP port where no service is listening, on a server with no filtering firewall. What does the server typically reply?"
+      },
+      "options": [
+        {
+          "fr": "Un segment SYN-ACK suivi d'une fermeture immédiate de la connexion",
+          "en": "A SYN-ACK segment followed by an immediate connection close"
+        },
+        {
+          "fr": "Un segment RST, d'où un refus de connexion immédiat",
+          "en": "A RST segment, hence an immediate connection refusal"
+        },
+        {
+          "fr": "Rien : le client attend alors l'expiration d'un délai de connexion",
+          "en": "Nothing: the client then waits for a connection timeout"
+        },
+        {
+          "fr": "Un message d'erreur DNS indiquant que le service est introuvable",
+          "en": "A DNS error message indicating that the service cannot be found"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Le RST signifie « pas de service ici » : le client obtient « connection refused » aussitôt. Un silence suivi d'un timeout évoque plutôt un pare-feu qui jette le paquet (DROP) ou un hôte injoignable.",
+        "en": "The RST means 'no service here': the client gets 'connection refused' right away. Silence followed by a timeout rather suggests a firewall dropping the packet (DROP) or an unreachable host."
+      }
+    },
+    {
+      "code": "OSI-031",
+      "difficulty": "hard",
+      "tags": [
+        "tcp",
+        "time-wait",
+        "termination"
+      ],
+      "text": {
+        "fr": "Pourquoi l'état TIME_WAIT existe-t-il après la fermeture d'une connexion TCP ?",
+        "en": "Why does the TIME_WAIT state exist after a TCP connection is closed?"
+      },
+      "options": [
+        {
+          "fr": "Laisser expirer les segments retardataires et pouvoir ré-acquitter un FIN retransmis",
+          "en": "Let stray delayed segments expire and be able to re-acknowledge a retransmitted FIN"
+        },
+        {
+          "fr": "Chiffrer les dernières données échangées avant de libérer définitivement la connexion",
+          "en": "Encrypt the last data exchanged before permanently releasing the connection"
+        },
+        {
+          "fr": "Recalculer la table de routage après la fermeture de la connexion entre les deux hôtes",
+          "en": "Recompute the routing table after the connection between the two hosts closes"
+        },
+        {
+          "fr": "Attendre une nouvelle requête DHCP avant de libérer l'adresse du client",
+          "en": "Wait for a new DHCP request before releasing the client's address"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "L'extrémité qui ferme en dernier attend environ 2 × MSL. Ainsi, un ancien segment encore en transit ne sera pas pris pour une donnée d'une nouvelle connexion utilisant le même quadruplet, et le dernier ACK perdu peut être renvoyé.",
+        "en": "The endpoint that closes last waits about 2 × MSL. That way, an old segment still in transit will not be mistaken for data of a new connection using the same four-element tuple, and a lost final ACK can be resent."
+      }
+    },
+    {
+      "code": "OSI-032",
+      "difficulty": "hard",
+      "tags": [
+        "troubleshooting",
+        "osi",
+        "firewall",
+        "tcp"
+      ],
+      "text": {
+        "fr": "Un ping vers l'adresse IP d'un serveur réussit, mais la connexion TCP vers son port 443 expire sans réponse. Quelle hypothèse est la plus plausible ?",
+        "en": "A ping to a server's IP address succeeds, but the TCP connection to its port 443 times out with no answer. Which hypothesis is most plausible?"
+      },
+      "options": [
+        {
+          "fr": "Le câble du serveur est débranché, ce qui coupe toute communication avec lui",
+          "en": "The server's cable is unplugged, which cuts all communication with it"
+        },
+        {
+          "fr": "Les couches 1 à 3 sont en cause, par exemple une adresse IP de serveur invalide",
+          "en": "Layers 1 to 3 are at fault, for example an invalid server IP address"
+        },
+        {
+          "fr": "Un filtrage (pare-feu, ACL) bloque le port 443, ou le service est inaccessible",
+          "en": "Filtering (firewall, ACL) blocks port 443, or the service is unreachable"
+        },
+        {
+          "fr": "Le serveur DNS a renvoyé une adresse MAC erronée pour le nom du serveur demandé",
+          "en": "The DNS server returned a wrong MAC address for the requested server name"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Le ping réussi valide les couches 1 à 3 jusqu'au serveur. Le blocage se situe donc au niveau transport/application : filtrage du port, service arrêté ou écoutant seulement en local. Un RST indiquerait plutôt un port fermé, un timeout un DROP.",
+        "en": "The successful ping validates layers 1 to 3 up to the server. The block is therefore at the transport/application level: port filtering, a stopped service, or one listening only locally. A RST would rather indicate a closed port, a timeout a DROP."
+      }
     }
   ]
 }

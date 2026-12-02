@@ -521,6 +521,715 @@
         "fr": "Adam combine momentum et mise à l'échelle adaptative (type RMSProp) et reste l'un des optimiseurs les plus utilisés.",
         "en": "Adam combines momentum and adaptive scaling (RMSProp-style) and remains one of the most widely used optimizers."
       }
+    },
+    {
+      "code": "DLN-016",
+      "difficulty": "easy",
+      "tags": [
+        "hidden-layer",
+        "architecture"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'une couche cachée dans un réseau de neurones ?",
+        "en": "What is a hidden layer in a neural network?"
+      },
+      "options": [
+        {
+          "fr": "La couche qui reçoit directement les données brutes et les transmet au réseau",
+          "en": "The layer that directly receives the raw data and passes it to the network"
+        },
+        {
+          "fr": "Une couche entre l'entrée et la sortie, qui apprend des représentations intermédiaires",
+          "en": "A layer between input and output that learns intermediate representations"
+        },
+        {
+          "fr": "La couche qui affiche le résultat final à l'utilisateur",
+          "en": "The layer that displays the final result to the user"
+        },
+        {
+          "fr": "Une couche dont les poids ne sont jamais modifiés",
+          "en": "A layer whose weights are never modified"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Les couches cachées transforment progressivement l'entrée en représentations de plus en plus abstraites. Un réseau « profond » en comporte plusieurs.",
+        "en": "Hidden layers progressively transform the input into increasingly abstract representations. A 'deep' network has several of them."
+      }
+    },
+    {
+      "code": "DLN-017",
+      "difficulty": "easy",
+      "tags": [
+        "loss",
+        "cross-entropy",
+        "classification"
+      ],
+      "text": {
+        "fr": "Quelle fonction de perte utilise-t-on typiquement pour une classification multiclasse avec une sortie softmax ?",
+        "en": "Which loss function is typically used for multiclass classification with a softmax output?"
+      },
+      "options": [
+        {
+          "fr": "L'erreur quadratique moyenne (MSE)",
+          "en": "The mean squared error (MSE)"
+        },
+        {
+          "fr": "L'entropie croisée catégorielle",
+          "en": "The categorical cross-entropy"
+        },
+        {
+          "fr": "L'erreur absolue moyenne (MAE)",
+          "en": "The mean absolute error (MAE)"
+        },
+        {
+          "fr": "La distance de Manhattan",
+          "en": "The Manhattan distance"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "L'entropie croisée compare la distribution prédite à la classe réelle, et pénalise fortement une faible probabilité attribuée à la bonne classe. Associée au softmax, elle donne un gradient simple et stable.",
+        "en": "Cross-entropy compares the predicted distribution with the true class and heavily penalizes a low probability given to the right class. Paired with softmax, it yields a simple, stable gradient."
+      }
+    },
+    {
+      "code": "DLN-018",
+      "difficulty": "easy",
+      "tags": [
+        "learning-rate",
+        "optimization"
+      ],
+      "text": {
+        "fr": "Que contrôle le taux d'apprentissage (learning rate) ?",
+        "en": "What does the learning rate control?"
+      },
+      "options": [
+        {
+          "fr": "Le nombre de neurones de chaque couche cachée du réseau",
+          "en": "The number of neurons in each hidden layer of the network"
+        },
+        {
+          "fr": "Le nombre d'exemples du jeu de données",
+          "en": "The number of examples in the dataset"
+        },
+        {
+          "fr": "La taille du pas des mises à jour des poids à chaque itération",
+          "en": "The step size of the weight updates at each iteration"
+        },
+        {
+          "fr": "La fonction d'activation utilisée",
+          "en": "The activation function used"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Un taux trop élevé fait diverger ou osciller l'entraînement, un taux trop faible le ralentit fortement. On le réduit souvent progressivement (learning rate schedule).",
+        "en": "A rate that is too high makes training diverge or oscillate, one that is too low slows it down heavily. It is often reduced progressively (learning rate schedule)."
+      }
+    },
+    {
+      "code": "DLN-019",
+      "difficulty": "easy",
+      "tags": [
+        "cnn",
+        "pooling"
+      ],
+      "text": {
+        "fr": "À quoi sert une couche de pooling (par exemple max pooling) dans un CNN ?",
+        "en": "What is a pooling layer (for example max pooling) used for in a CNN?"
+      },
+      "options": [
+        {
+          "fr": "À ajouter des couleurs aux images",
+          "en": "To add colors to images"
+        },
+        {
+          "fr": "Augmenter la résolution des cartes de caractéristiques afin de détecter des détails plus fins dans l'image",
+          "en": "Increase the resolution of feature maps in order to detect finer details in the image"
+        },
+        {
+          "fr": "À chiffrer les poids du réseau",
+          "en": "To encrypt the network weights"
+        },
+        {
+          "fr": "Réduire la taille spatiale des cartes de caractéristiques et apporter une robustesse aux petits décalages",
+          "en": "Shrink the spatial size of feature maps and add robustness to small shifts"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Le max pooling garde la valeur maximale d'une petite fenêtre : cela diminue le nombre de calculs et de paramètres suivants, et apporte une légère invariance à la translation.",
+        "en": "Max pooling keeps the maximum value of a small window: this reduces later computation and parameters, and brings slight translation invariance."
+      }
+    },
+    {
+      "code": "DLN-020",
+      "difficulty": "easy",
+      "tags": [
+        "gpu",
+        "hardware"
+      ],
+      "text": {
+        "fr": "Pourquoi les GPU accélèrent-ils fortement l'entraînement des réseaux de neurones ?",
+        "en": "Why do GPUs greatly speed up neural network training?"
+      },
+      "options": [
+        {
+          "fr": "Ils exécutent massivement en parallèle les multiplications de matrices dont dépendent les réseaux",
+          "en": "They run in massive parallel the matrix multiplications that networks rely on"
+        },
+        {
+          "fr": "Ils ont une fréquence d'horloge bien supérieure à celle d'un CPU, ce qui accélère chaque opération",
+          "en": "They have a much higher clock frequency than a CPU, which speeds up each operation"
+        },
+        {
+          "fr": "Ils évitent d'avoir à calculer les gradients",
+          "en": "They avoid having to compute gradients"
+        },
+        {
+          "fr": "Ils remplacent les données d'entraînement par des données synthétiques",
+          "en": "They replace training data with synthetic data"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Les opérations d'un réseau sont surtout des produits matriciels, très parallélisables. Un GPU dispose de milliers de petits cœurs adaptés à ce calcul, alors qu'un CPU en compte quelques dizaines au plus.",
+        "en": "A network's operations are mostly matrix products, which parallelize very well. A GPU has thousands of small cores suited to this, while a CPU has a few dozen at most."
+      }
+    },
+    {
+      "code": "DLN-021",
+      "difficulty": "easy",
+      "tags": [
+        "activation",
+        "sigmoid"
+      ],
+      "text": {
+        "fr": "Dans quel intervalle se situe la sortie de la fonction sigmoïde ?",
+        "en": "In which interval does the sigmoid function's output lie?"
+      },
+      "options": [
+        {
+          "fr": "]−1, 1[",
+          "en": "(−1, 1)"
+        },
+        {
+          "fr": "[0, +∞[",
+          "en": "[0, +∞)"
+        },
+        {
+          "fr": "]0, 1[",
+          "en": "(0, 1)"
+        },
+        {
+          "fr": "]−∞, +∞[",
+          "en": "(−∞, +∞)"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "σ(x) = 1 / (1 + e^(−x)) est toujours strictement comprise entre 0 et 1, d'où son usage pour modéliser une probabilité. Elle sature pour de grandes valeurs absolues, ce qui peut ralentir l'apprentissage.",
+        "en": "σ(x) = 1 / (1 + e^(−x)) always lies strictly between 0 and 1, hence its use to model a probability. It saturates for large absolute values, which can slow learning."
+      }
+    },
+    {
+      "code": "DLN-022",
+      "difficulty": "easy",
+      "tags": [
+        "transfer-learning",
+        "pretrained"
+      ],
+      "text": {
+        "fr": "En quoi consiste l'apprentissage par transfert (transfer learning) ?",
+        "en": "What does transfer learning consist of?"
+      },
+      "options": [
+        {
+          "fr": "Copier les données d'un serveur vers un autre afin d'équilibrer la charge d'entraînement entre les machines",
+          "en": "Copying data from one server to another in order to balance the training load across machines"
+        },
+        {
+          "fr": "Réutiliser un réseau pré-entraîné sur une grande base pour l'adapter à une nouvelle tâche",
+          "en": "Reusing a network pretrained on a large dataset and adapting it to a new task"
+        },
+        {
+          "fr": "Transférer le jeu de test dans le jeu d'entraînement",
+          "en": "Moving the test set into the training set"
+        },
+        {
+          "fr": "Entraîner un réseau avec des poids tous égaux à zéro",
+          "en": "Training a network with all weights equal to zero"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Les premières couches apprennent des caractéristiques génériques (contours, textures) réutilisables. On les conserve, puis on réentraîne (fine-tuning) les dernières couches sur peu de données propres à la nouvelle tâche.",
+        "en": "Early layers learn generic features (edges, textures) that are reusable. They are kept, then the last layers are retrained (fine-tuned) on little data specific to the new task."
+      }
+    },
+    {
+      "code": "DLN-023",
+      "difficulty": "easy",
+      "tags": [
+        "overfitting",
+        "loss-curves"
+      ],
+      "text": {
+        "fr": "Pendant l'entraînement, la perte d'entraînement diminue mais la perte de validation recommence à augmenter. Que cela indique-t-il ?",
+        "en": "During training, the training loss keeps decreasing but the validation loss starts rising again. What does this indicate?"
+      },
+      "options": [
+        {
+          "fr": "Un surapprentissage du réseau sur les données d'entraînement",
+          "en": "The network is overfitting the training data"
+        },
+        {
+          "fr": "Que le taux d'apprentissage est nul et que les poids ne changent plus",
+          "en": "That the learning rate is zero and the weights no longer change"
+        },
+        {
+          "fr": "Que le réseau sous-apprend",
+          "en": "That the network is underfitting"
+        },
+        {
+          "fr": "Que les données de validation sont parfaites",
+          "en": "That the validation data are perfect"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Le réseau commence à mémoriser le bruit de l'entraînement au lieu de généraliser. On utilise alors l'arrêt précoce, le dropout, la régularisation ou davantage de données.",
+        "en": "The network starts memorizing training noise instead of generalizing. Early stopping, dropout, regularization or more data are then used."
+      }
+    },
+    {
+      "code": "DLN-024",
+      "difficulty": "medium",
+      "tags": [
+        "cnn",
+        "output-size",
+        "stride",
+        "padding"
+      ],
+      "text": {
+        "fr": "Une image de 64×64 passe dans une convolution 3×3 avec un pas (stride) de 2 et un remplissage (padding) de 1. Quelle est la taille de la sortie ?",
+        "en": "A 64×64 image goes through a 3×3 convolution with stride 2 and padding 1. What is the output size?"
+      },
+      "options": [
+        {
+          "fr": "31×31",
+          "en": "31×31"
+        },
+        {
+          "fr": "32×32",
+          "en": "32×32"
+        },
+        {
+          "fr": "33×33",
+          "en": "33×33"
+        },
+        {
+          "fr": "64×64",
+          "en": "64×64"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Sortie = ⌊(N − F + 2P) / S⌋ + 1 = ⌊(64 − 3 + 2) / 2⌋ + 1 = ⌊31,5⌋ + 1 = 32. La sortie est donc de 32×32.",
+        "en": "Output = ⌊(N − F + 2P) / S⌋ + 1 = ⌊(64 − 3 + 2) / 2⌋ + 1 = ⌊31.5⌋ + 1 = 32. The output is therefore 32×32."
+      }
+    },
+    {
+      "code": "DLN-025",
+      "difficulty": "hard",
+      "tags": [
+        "cnn",
+        "parameters"
+      ],
+      "text": {
+        "fr": "Une couche convolutive reçoit une image à 3 canaux, utilise 16 filtres 3×3 et un biais par filtre. Combien de paramètres entraînables contient-elle ?",
+        "en": "A convolutional layer receives a 3-channel image, uses 16 filters of size 3×3 and one bias per filter. How many trainable parameters does it have?"
+      },
+      "options": [
+        {
+          "fr": "144",
+          "en": "144"
+        },
+        {
+          "fr": "432",
+          "en": "432"
+        },
+        {
+          "fr": "448",
+          "en": "448"
+        },
+        {
+          "fr": "512",
+          "en": "512"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Chaque filtre a 3×3×3 = 27 poids plus 1 biais, soit 28 paramètres. Avec 16 filtres : 28 × 16 = 448. Ce nombre ne dépend pas de la taille de l'image, grâce au partage des poids.",
+        "en": "Each filter has 3×3×3 = 27 weights plus 1 bias, i.e. 28 parameters. With 16 filters: 28 × 16 = 448. This number does not depend on the image size, thanks to weight sharing."
+      }
+    },
+    {
+      "code": "DLN-026",
+      "difficulty": "medium",
+      "tags": [
+        "resnet",
+        "skip-connection"
+      ],
+      "text": {
+        "fr": "Quel est l'apport principal des connexions résiduelles (skip connections) d'un ResNet ?",
+        "en": "What is the main contribution of the residual (skip) connections of a ResNet?"
+      },
+      "options": [
+        {
+          "fr": "Elles réduisent le nombre de classes à prédire en regroupant les sorties du réseau",
+          "en": "They reduce the number of classes to predict by grouping the network outputs"
+        },
+        {
+          "fr": "Elles remplacent la fonction de perte",
+          "en": "They replace the loss function"
+        },
+        {
+          "fr": "Elles suppriment le besoin de données d'entraînement",
+          "en": "They remove the need for training data"
+        },
+        {
+          "fr": "Elles laissent le gradient circuler directement, ce qui permet d'entraîner des réseaux très profonds",
+          "en": "They let the gradient flow directly, making very deep networks trainable"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Un bloc calcule y = F(x) + x : le chemin identité propage l'information et le gradient sans atténuation. La couche n'a qu'à apprendre un résidu, ce qui atténue le problème de dégradation et de gradient évanescent.",
+        "en": "A block computes y = F(x) + x: the identity path propagates information and gradient without attenuation. The layer only has to learn a residual, which eases the degradation and vanishing-gradient problems."
+      }
+    },
+    {
+      "code": "DLN-027",
+      "difficulty": "medium",
+      "tags": [
+        "initialization",
+        "symmetry"
+      ],
+      "text": {
+        "fr": "Pourquoi est-il problématique d'initialiser tous les poids d'un réseau à zéro (ou à une même valeur) ?",
+        "en": "Why is it problematic to initialize all the weights of a network to zero (or to the same value)?"
+      },
+      "options": [
+        {
+          "fr": "Les neurones d'une couche restent identiques et apprennent la même chose (symétrie)",
+          "en": "Neurons in a layer stay identical and learn the same thing (symmetry)"
+        },
+        {
+          "fr": "Le réseau ne peut plus calculer de prédiction car toutes les sorties sont nulles",
+          "en": "The network can no longer compute a prediction because every output is zero"
+        },
+        {
+          "fr": "La mémoire utilisée devient infinie",
+          "en": "The memory used becomes infinite"
+        },
+        {
+          "fr": "Les biais deviennent obligatoirement négatifs",
+          "en": "The biases necessarily become negative"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Avec des poids identiques, tous les neurones d'une couche reçoivent le même gradient et restent égaux : la couche se comporte comme un seul neurone. Une initialisation aléatoire adaptée (Xavier, He) brise cette symétrie.",
+        "en": "With identical weights, all neurons in a layer receive the same gradient and stay equal: the layer behaves like a single neuron. A suitable random initialization (Xavier, He) breaks this symmetry."
+      }
+    },
+    {
+      "code": "DLN-028",
+      "difficulty": "medium",
+      "tags": [
+        "exploding-gradient",
+        "clipping",
+        "rnn"
+      ],
+      "text": {
+        "fr": "Pendant l'entraînement d'un RNN, la perte devient soudain NaN à cause de gradients très grands. Quelle technique est couramment utilisée pour y remédier ?",
+        "en": "During RNN training, the loss suddenly becomes NaN because of very large gradients. Which technique is commonly used to remedy this?"
+      },
+      "options": [
+        {
+          "fr": "Doubler le nombre d'époques et la taille du lot",
+          "en": "Doubling the number of epochs and the batch size"
+        },
+        {
+          "fr": "Supprimer la fonction d'activation",
+          "en": "Removing the activation function"
+        },
+        {
+          "fr": "Écrêter les gradients (gradient clipping) à une norme maximale",
+          "en": "Clipping the gradients to a maximum norm"
+        },
+        {
+          "fr": "Augmenter le taux d'apprentissage",
+          "en": "Increasing the learning rate"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Le gradient peut exploser en se propageant à travers de nombreux pas de temps. L'écrêtage limite la norme du gradient avant la mise à jour, ce qui stabilise l'entraînement sans changer sa direction.",
+        "en": "The gradient can explode while propagating across many time steps. Clipping limits the gradient norm before the update, which stabilizes training without changing its direction."
+      }
+    },
+    {
+      "code": "DLN-029",
+      "difficulty": "hard",
+      "tags": [
+        "transformer",
+        "positional-encoding"
+      ],
+      "text": {
+        "fr": "Pourquoi un Transformer a-t-il besoin d'encodages positionnels ?",
+        "en": "Why does a Transformer need positional encodings?"
+      },
+      "options": [
+        {
+          "fr": "Pour réduire la taille du vocabulaire et accélérer le calcul de l'attention",
+          "en": "To reduce the vocabulary size and speed up the attention computation"
+        },
+        {
+          "fr": "Parce que l'auto-attention seule ignore l'ordre des éléments de la séquence",
+          "en": "Because self-attention alone ignores the order of sequence elements"
+        },
+        {
+          "fr": "Pour remplacer la couche de sortie softmax",
+          "en": "To replace the softmax output layer"
+        },
+        {
+          "fr": "Pour convertir les mots en minuscules",
+          "en": "To convert words to lowercase"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "L'auto-attention traite l'entrée comme un ensemble : permuter les tokens permute simplement la sortie. Ajouter une information de position (sinusoïdale ou apprise) permet au modèle de distinguer « le chat mange la souris » de l'inverse.",
+        "en": "Self-attention treats the input like a set: permuting the tokens simply permutes the output. Adding position information (sinusoidal or learned) lets the model tell 'the cat eats the mouse' from its reverse."
+      }
+    },
+    {
+      "code": "DLN-030",
+      "difficulty": "medium",
+      "tags": [
+        "autoencoder",
+        "bottleneck"
+      ],
+      "text": {
+        "fr": "Quel est le principe d'un autoencodeur ?",
+        "en": "What is the principle of an autoencoder?"
+      },
+      "options": [
+        {
+          "fr": "Un encodeur compresse l'entrée en un goulot d'étranglement, un décodeur la reconstruit",
+          "en": "An encoder compresses the input into a bottleneck, a decoder reconstructs it"
+        },
+        {
+          "fr": "Un générateur et un discriminateur s'affrontent afin de produire des données synthétiques réalistes",
+          "en": "A generator and a discriminator compete in order to produce realistic synthetic data"
+        },
+        {
+          "fr": "Un agent maximise une récompense dans un environnement",
+          "en": "An agent maximizes a reward in an environment"
+        },
+        {
+          "fr": "Un réseau classe les images en deux catégories uniquement",
+          "en": "A network classifies images into only two categories"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "L'autoencodeur apprend sans étiquettes à reconstruire son entrée à travers une représentation de dimension réduite. Il sert à la compression, au débruitage ou à la détection d'anomalies (erreur de reconstruction élevée).",
+        "en": "The autoencoder learns without labels to reconstruct its input through a reduced-dimension representation. It is used for compression, denoising or anomaly detection (high reconstruction error)."
+      }
+    },
+    {
+      "code": "DLN-031",
+      "difficulty": "medium",
+      "tags": [
+        "relu",
+        "dying-relu",
+        "leaky-relu"
+      ],
+      "text": {
+        "fr": "Qu'est-ce que le problème des « ReLU mourants » et quelle variante l'atténue ?",
+        "en": "What is the 'dying ReLU' problem and which variant mitigates it?"
+      },
+      "options": [
+        {
+          "fr": "Des neurones dont la sortie reste à 0 et bloque le gradient ; Leaky ReLU garde une petite pente négative",
+          "en": "Neurons whose output stays at 0 and blocks the gradient; Leaky ReLU keeps a small negative slope"
+        },
+        {
+          "fr": "Une perte de précision numérique des calculs ; la variante est la sigmoïde, bornée entre 0 et 1",
+          "en": "A loss of numerical precision in computations; the variant is the sigmoid, bounded between 0 and 1"
+        },
+        {
+          "fr": "Un manque de mémoire GPU à l'entraînement ; la variante est le dropout, qui retire des neurones",
+          "en": "A lack of GPU memory during training; the variant is dropout, which removes neurons"
+        },
+        {
+          "fr": "Une explosion du nombre de paramètres ; la variante est le pooling",
+          "en": "An explosion in the number of parameters; the variant is pooling"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Si l'entrée pondérée d'un ReLU est toujours négative, sa sortie et son gradient valent 0 et il cesse d'apprendre. Leaky ReLU (f(x) = 0,01x pour x < 0) conserve un gradient non nul.",
+        "en": "If a ReLU's weighted input is always negative, its output and gradient are 0 and it stops learning. Leaky ReLU (f(x) = 0.01x for x < 0) keeps a non-zero gradient."
+      }
+    },
+    {
+      "code": "DLN-032",
+      "difficulty": "hard",
+      "tags": [
+        "attention",
+        "scaling",
+        "softmax"
+      ],
+      "text": {
+        "fr": "Pourquoi le produit scalaire QKᵀ est-il divisé par √d_k dans l'attention de Transformer ?",
+        "en": "Why is the dot product QKᵀ divided by √d_k in Transformer attention?"
+      },
+      "options": [
+        {
+          "fr": "Pour que le résultat soit toujours un entier, ce qui accélère les calculs matriciels sur GPU",
+          "en": "So that the result is always an integer, which makes matrix computations run faster on GPUs"
+        },
+        {
+          "fr": "Pour supprimer la nécessité des têtes d'attention multiples",
+          "en": "To remove the need for multiple attention heads"
+        },
+        {
+          "fr": "Pour éviter que de grandes valeurs ne saturent le softmax et n'annulent presque les gradients",
+          "en": "To prevent large values from saturating the softmax and almost zeroing the gradients"
+        },
+        {
+          "fr": "Pour réduire le nombre de paramètres du modèle",
+          "en": "To reduce the number of model parameters"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "La variance du produit scalaire croît avec la dimension d_k. Sans mise à l'échelle, le softmax devient quasi « dur » (une valeur proche de 1, les autres proches de 0) et ses gradients deviennent minuscules.",
+        "en": "The variance of the dot product grows with the dimension d_k. Without scaling, the softmax becomes almost 'hard' (one value near 1, the others near 0) and its gradients become tiny."
+      }
+    },
+    {
+      "code": "DLN-033",
+      "difficulty": "hard",
+      "tags": [
+        "softmax",
+        "cross-entropy",
+        "gradient"
+      ],
+      "text": {
+        "fr": "Avec une sortie softmax et une perte d'entropie croisée, quel est le gradient de la perte par rapport aux logits z ?",
+        "en": "With a softmax output and a cross-entropy loss, what is the gradient of the loss with respect to the logits z?"
+      },
+      "options": [
+        {
+          "fr": "z − ŷ",
+          "en": "z − ŷ"
+        },
+        {
+          "fr": "y × ŷ",
+          "en": "y × ŷ"
+        },
+        {
+          "fr": "1 / ŷ",
+          "en": "1 / ŷ"
+        },
+        {
+          "fr": "ŷ − y",
+          "en": "ŷ − y"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "La combinaison softmax + entropie croisée se simplifie en ∂L/∂zᵢ = ŷᵢ − yᵢ (probabilité prédite moins cible one-hot). C'est l'une des raisons pour lesquelles cette association est universelle en classification.",
+        "en": "The softmax + cross-entropy combination simplifies to ∂L/∂zᵢ = ŷᵢ − yᵢ (predicted probability minus one-hot target). This is one reason the pairing is universal in classification."
+      }
+    },
+    {
+      "code": "DLN-034",
+      "difficulty": "hard",
+      "tags": [
+        "batch-norm",
+        "inference",
+        "running-statistics"
+      ],
+      "text": {
+        "fr": "Lors de l'inférence, quelles statistiques la normalisation par lot (batch norm) utilise-t-elle ?",
+        "en": "At inference time, which statistics does batch normalization use?"
+      },
+      "options": [
+        {
+          "fr": "La moyenne et la variance du mini-lot de test courant, recalculées à chaque appel",
+          "en": "The mean and variance of the current test mini-batch, recomputed at each call"
+        },
+        {
+          "fr": "Des moyennes et variances mobiles accumulées pendant l'entraînement",
+          "en": "Moving averages of means and variances accumulated during training"
+        },
+        {
+          "fr": "Aucune statistique : la couche est supprimée",
+          "en": "None: the layer is removed"
+        },
+        {
+          "fr": "La moyenne et la variance du jeu de validation uniquement",
+          "en": "The mean and variance of the validation set only"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Pendant l'entraînement, la couche normalise avec les statistiques du mini-lot et met à jour des estimations mobiles. À l'inférence, ces estimations fixes rendent la sortie déterministe, même pour un seul exemple.",
+        "en": "During training, the layer normalizes with mini-batch statistics and updates running estimates. At inference, these fixed estimates make the output deterministic, even for a single example."
+      }
+    },
+    {
+      "code": "DLN-035",
+      "difficulty": "medium",
+      "tags": [
+        "lstm",
+        "gates",
+        "forget-gate"
+      ],
+      "text": {
+        "fr": "Dans une cellule LSTM, quelle porte décide quelle partie de l'état de cellule précédent est conservée ou oubliée ?",
+        "en": "In an LSTM cell, which gate decides which part of the previous cell state is kept or forgotten?"
+      },
+      "options": [
+        {
+          "fr": "La porte d'entrée (input gate)",
+          "en": "The input gate"
+        },
+        {
+          "fr": "La porte de sortie (output gate)",
+          "en": "The output gate"
+        },
+        {
+          "fr": "La porte d'oubli (forget gate)",
+          "en": "The forget gate"
+        },
+        {
+          "fr": "La porte de normalisation",
+          "en": "The normalization gate"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "La porte d'oubli produit, par une sigmoïde, des valeurs entre 0 (oublier) et 1 (conserver) appliquées à l'état de cellule. La porte d'entrée contrôle ce qui est ajouté, et la porte de sortie ce qui est exposé comme état caché.",
+        "en": "The forget gate outputs, through a sigmoid, values between 0 (forget) and 1 (keep) applied to the cell state. The input gate controls what is added, and the output gate what is exposed as the hidden state."
+      }
     }
   ]
 }
