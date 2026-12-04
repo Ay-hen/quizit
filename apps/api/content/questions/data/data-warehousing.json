@@ -345,6 +345,296 @@
         "fr": "Exemple : une ligne par ticket de caisse ou par jour et par magasin. Fixer la granularité est la première étape de la modélisation dimensionnelle.",
         "en": "Example: one row per receipt or per day and per store. Fixing the grain is the first step of dimensional modeling."
       }
+    },
+    {
+      "code": "DWH-011",
+      "difficulty": "easy",
+      "tags": [
+        "data-warehouse",
+        "olap",
+        "slice"
+      ],
+      "text": {
+        "fr": "Que fait l'opération OLAP « slice » ?",
+        "en": "What does the OLAP “slice” operation do?"
+      },
+      "options": [
+        {
+          "fr": "Elle agrège les données à un niveau plus général de la hiérarchie",
+          "en": "It aggregates data to a more general level of the hierarchy"
+        },
+        {
+          "fr": "Elle descend vers un niveau plus détaillé de la hiérarchie",
+          "en": "It drills down to a more detailed level of the hierarchy"
+        },
+        {
+          "fr": "Elle fixe une valeur d'une dimension pour extraire une tranche",
+          "en": "It fixes one dimension value to extract a sub-cube"
+        },
+        {
+          "fr": "Elle supprime définitivement les faits les plus anciens du cube",
+          "en": "It permanently deletes the oldest facts from the cube"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Slice fixe une seule valeur d'une dimension (par exemple l'année 2026) et produit une tranche du cube. Agréger vers un niveau plus général est un roll-up, descendre vers le détail un drill-down, et ces opérations ne suppriment aucun fait.",
+        "en": "Slice fixes a single value of one dimension (for example the year 2026) and produces a slice of the cube. Aggregating to a more general level is a roll-up, going down to detail is a drill-down, and these operations delete no fact."
+      }
+    },
+    {
+      "code": "DWH-012",
+      "difficulty": "easy",
+      "tags": [
+        "data-warehouse",
+        "date-dimension",
+        "dimensional-modeling"
+      ],
+      "text": {
+        "fr": "Pourquoi crée-t-on une dimension date dans un entrepôt de données ?",
+        "en": "Why is a date dimension created in a data warehouse?"
+      },
+      "options": [
+        {
+          "fr": "Pour offrir des attributs d'analyse (mois, trimestre, jour férié)",
+          "en": "To offer analysis attributes (month, quarter, holiday)"
+        },
+        {
+          "fr": "Pour remplacer toute la table de faits par une simple table calendrier",
+          "en": "To replace the whole fact table by a simple calendar table"
+        },
+        {
+          "fr": "Pour chiffrer tous les horodatages stockés dans l'entrepôt",
+          "en": "To encrypt all the timestamps stored in the warehouse"
+        },
+        {
+          "fr": "Pour éviter totalement l'usage de clés étrangères",
+          "en": "To avoid the use of foreign keys altogether"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Une dimension date, générée à l'avance, fournit pour chaque jour des attributs (mois, trimestre, semaine, jour férié, exercice fiscal) difficiles à déduire d'une simple date. Elle permet de regrouper et filtrer les faits par période. Elle ne remplace pas la table de faits et ne chiffre rien.",
+        "en": "A date dimension, generated in advance, provides for each day attributes (month, quarter, week, holiday, fiscal year) that are hard to derive from a plain date. It lets facts be grouped and filtered by period. It does not replace the fact table and encrypts nothing."
+      }
+    },
+    {
+      "code": "DWH-013",
+      "difficulty": "medium",
+      "tags": [
+        "data-warehouse",
+        "kimball",
+        "inmon",
+        "methodology"
+      ],
+      "text": {
+        "fr": "Quelle phrase décrit l'approche de Kimball pour construire un entrepôt de données ?",
+        "en": "Which sentence describes Kimball's approach to building a data warehouse?"
+      },
+      "options": [
+        {
+          "fr": "Construire d'abord un entrepôt d'entreprise normalisé, puis en dériver des marts",
+          "en": "Build a normalized enterprise warehouse first, then derive marts from it"
+        },
+        {
+          "fr": "Ne jamais utiliser de modèle dimensionnel dans l'entrepôt",
+          "en": "Never use a dimensional model in the warehouse"
+        },
+        {
+          "fr": "Stocker les données uniquement dans des fichiers texte plats",
+          "en": "Store the data only in flat text files"
+        },
+        {
+          "fr": "Bâtir des data marts dimensionnels reliés par des dimensions conformes",
+          "en": "Build dimensional data marts linked by conformed dimensions"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Kimball adopte une approche ascendante : on construit des data marts dimensionnels (schémas en étoile) par processus métier, que l'on intègre grâce à des dimensions conformes. Inmon, à l'inverse, part d'un entrepôt d'entreprise normalisé dont on dérive les marts.",
+        "en": "Kimball takes a bottom-up approach: dimensional data marts (star schemas) are built per business process and integrated through conformed dimensions. Inmon, on the contrary, starts from a normalized enterprise warehouse from which the marts are derived."
+      }
+    },
+    {
+      "code": "DWH-014",
+      "difficulty": "medium",
+      "tags": [
+        "data-warehouse",
+        "conformed-dimension",
+        "dimensional-modeling"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'une dimension conforme (conformed dimension) ?",
+        "en": "What is a conformed dimension?"
+      },
+      "options": [
+        {
+          "fr": "Une dimension qui ne contient aucune clé d'aucune sorte dans sa structure",
+          "en": "A dimension that does not contain any key of any kind at all"
+        },
+        {
+          "fr": "Une dimension partagée par plusieurs tables de faits avec le même sens",
+          "en": "A dimension shared by several fact tables with the same meaning"
+        },
+        {
+          "fr": "Une dimension supprimée puis recréée après chaque chargement",
+          "en": "A dimension deleted then recreated after each load"
+        },
+        {
+          "fr": "Une dimension réservée à la plus petite des tables de faits",
+          "en": "A dimension reserved for the smallest of the fact tables"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Une dimension conforme (par exemple Client ou Date) a la même structure et le même sens dans tous les data marts : elle permet d'associer des faits issus de processus différents et de comparer leurs résultats. C'est le ciment de l'approche de Kimball.",
+        "en": "A conformed dimension (for example Customer or Date) has the same structure and meaning in all data marts: it makes it possible to combine facts from different processes and compare their results. It is the glue of Kimball's approach."
+      }
+    },
+    {
+      "code": "DWH-015",
+      "difficulty": "medium",
+      "tags": [
+        "data-warehouse",
+        "scd",
+        "history"
+      ],
+      "text": {
+        "fr": "Comment une dimension à variation lente de type 1 (SCD1) traite-t-elle un attribut modifié ?",
+        "en": "How does a Type 1 slowly changing dimension (SCD1) handle a modified attribute?"
+      },
+      "options": [
+        {
+          "fr": "Elle écrase l'ancienne valeur, sans garder d'historique",
+          "en": "It overwrites the old value, keeping no history"
+        },
+        {
+          "fr": "Elle ajoute une nouvelle ligne avec des dates de validité",
+          "en": "It adds a new row with validity dates"
+        },
+        {
+          "fr": "Elle ajoute une colonne pour conserver l'ancienne valeur",
+          "en": "It adds a column to keep the old value"
+        },
+        {
+          "fr": "Elle refuse la modification et garde la ligne inchangée",
+          "en": "It rejects the change and keeps the row unchanged"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Dans le type 1, la nouvelle valeur remplace simplement l'ancienne : l'historique est perdu mais la dimension reste simple. Le type 2 ajoute une ligne avec des dates de validité et le type 3 une colonne « valeur précédente ».",
+        "en": "In Type 1, the new value simply replaces the old one: history is lost but the dimension stays simple. Type 2 adds a row with validity dates and Type 3 adds a “previous value” column."
+      }
+    },
+    {
+      "code": "DWH-016",
+      "difficulty": "hard",
+      "tags": [
+        "data-warehouse",
+        "degenerate-dimension",
+        "dimensional-modeling"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'une dimension dégénérée (par exemple un numéro de facture) ?",
+        "en": "What is a degenerate dimension (for example an invoice number)?"
+      },
+      "options": [
+        {
+          "fr": "Une dimension corrompue qu'il faut supprimer de l'entrepôt",
+          "en": "A corrupted dimension that must be deleted from the warehouse"
+        },
+        {
+          "fr": "Une dimension dont tous les attributs sont nuls",
+          "en": "A dimension whose attributes are all null"
+        },
+        {
+          "fr": "Une dimension stockée dans une base distincte et chiffrée",
+          "en": "A dimension stored in a separate encrypted database"
+        },
+        {
+          "fr": "Une clé gardée dans la table de faits, sans table de dimension",
+          "en": "A key stored in the fact table, with no dimension table"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Une dimension dégénérée est un identifiant, comme un numéro de facture ou de commande, conservé directement dans la table de faits car il n'a pas d'attributs propres justifiant une table de dimension. Il sert à regrouper les lignes d'une même transaction. Le mot « dégénérée » n'indique pas une corruption.",
+        "en": "A degenerate dimension is an identifier, such as an invoice or order number, kept directly in the fact table because it has no attributes of its own to justify a dimension table. It is used to group the lines of a single transaction. The word “degenerate” does not mean corruption."
+      }
+    },
+    {
+      "code": "DWH-017",
+      "difficulty": "hard",
+      "tags": [
+        "data-warehouse",
+        "factless-fact-table",
+        "dimensional-modeling"
+      ],
+      "text": {
+        "fr": "À quoi sert une table de faits sans mesure (factless fact table) ?",
+        "en": "What is a factless fact table used for?"
+      },
+      "options": [
+        {
+          "fr": "À stocker uniquement des montants financiers en une seule devise",
+          "en": "To store only financial amounts in a single currency"
+        },
+        {
+          "fr": "À enregistrer des événements, comme la présence d'étudiants",
+          "en": "To record events, such as student attendance"
+        },
+        {
+          "fr": "À remplacer toutes les dimensions du schéma en étoile",
+          "en": "To replace all of the dimensions of the star schema"
+        },
+        {
+          "fr": "À conserver le journal des erreurs produites par l'ETL",
+          "en": "To save the log of errors raised by the ETL process"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Une table de faits sans mesure ne contient que des clés de dimensions : elle enregistre qu'un événement a eu lieu (présence d'un étudiant à un cours) ou qu'une association existe (produits en promotion). On l'interroge en comptant les lignes. Elle ne contient pas de montants et ne remplace pas les dimensions.",
+        "en": "A factless fact table only contains dimension keys: it records that an event took place (a student attending a class) or that an association exists (products on promotion). It is queried by counting rows. It contains no amounts and does not replace the dimensions."
+      }
+    },
+    {
+      "code": "DWH-018",
+      "difficulty": "hard",
+      "tags": [
+        "data-warehouse",
+        "olap",
+        "data-cube",
+        "calculation"
+      ],
+      "text": {
+        "fr": "Un cube a 3 dimensions sans hiérarchie. Combien de cuboïdes (du cube de base au cuboïde apex inclus) peut-on calculer ?",
+        "en": "A cube has 3 dimensions with no hierarchy. How many cuboids (from the base cuboid to the apex cuboid inclusive) can be computed?"
+      },
+      "options": [
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "6",
+          "en": "6"
+        },
+        {
+          "fr": "8",
+          "en": "8"
+        },
+        {
+          "fr": "9",
+          "en": "9"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Chaque dimension peut être présente ou agrégée : cela donne 2 puissance 3 = 8 cuboïdes, du cube de base (3 dimensions) à l'apex (aucune dimension, total général). Avec des hiérarchies, ce nombre serait encore plus grand.",
+        "en": "Each dimension can be present or aggregated: this gives 2 to the power of 3 = 8 cuboids, from the base cuboid (3 dimensions) to the apex (no dimension, grand total). With hierarchies, this number would be even larger."
+      }
     }
   ]
 }

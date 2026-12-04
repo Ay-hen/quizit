@@ -274,6 +274,298 @@
         "fr": "Talend, Informatica, SSIS et Apache NiFi sont des outils d'intégration de données ; Wireshark analyse les paquets réseau.",
         "en": "Talend, Informatica, SSIS and Apache NiFi are data integration tools; Wireshark analyzes network packets."
       }
+    },
+    {
+      "code": "ETL-009",
+      "difficulty": "easy",
+      "tags": [
+        "etl",
+        "data-profiling",
+        "data-quality"
+      ],
+      "text": {
+        "fr": "Qu'est-ce que le profilage des données (data profiling) avant un projet ETL ?",
+        "en": "What is data profiling before an ETL project?"
+      },
+      "options": [
+        {
+          "fr": "Chiffrer toutes les données pour les protéger des attaques",
+          "en": "Encrypting all the data to protect it from attackers"
+        },
+        {
+          "fr": "Analyser les sources pour connaître structure et qualité",
+          "en": "Analyzing sources to learn structure and quality"
+        },
+        {
+          "fr": "Supprimer toutes les données les plus anciennes du système source",
+          "en": "Deleting all of the oldest data from the source system"
+        },
+        {
+          "fr": "Créer des sauvegardes régulières des bases sources",
+          "en": "Creating regular backups of the source databases"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Le profilage explore les sources (types, valeurs nulles, doublons, plages de valeurs, formats) pour détecter les problèmes de qualité avant de concevoir les transformations. Il ne chiffre, ne supprime et ne sauvegarde rien.",
+        "en": "Profiling explores the sources (types, null values, duplicates, value ranges, formats) to detect quality problems before designing the transformations. It does not encrypt, delete or back up anything."
+      }
+    },
+    {
+      "code": "ETL-010",
+      "difficulty": "easy",
+      "tags": [
+        "etl",
+        "transformation",
+        "standardization"
+      ],
+      "text": {
+        "fr": "Deux sources fournissent des dates aux formats `31/12/2026` et `2026-12-31`. Quelle étape ETL doit les harmoniser ?",
+        "en": "Two sources provide dates in the formats `31/12/2026` and `2026-12-31`. Which ETL step must harmonize them?"
+      },
+      "options": [
+        {
+          "fr": "Le chargement, en les écrivant dans deux colonnes différentes",
+          "en": "The load step, by writing them into two different columns"
+        },
+        {
+          "fr": "L'extraction, en refusant l'une des deux sources",
+          "en": "The extraction step, by rejecting one of the two sources"
+        },
+        {
+          "fr": "La sauvegarde, en les stockant en texte brut",
+          "en": "The backup step, by storing them as plain text"
+        },
+        {
+          "fr": "La transformation : conversion vers un format unique",
+          "en": "The transformation: conversion to a single format"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "La standardisation des formats (dates, devises, casse) est une opération typique de la phase de transformation : on convertit toutes les valeurs vers un format unique avant le chargement. Écrire les deux formats tels quels dégraderait la qualité de l'entrepôt.",
+        "en": "Standardizing formats (dates, currencies, case) is a typical operation of the transformation phase: all values are converted to a single format before loading. Writing both formats as they are would degrade the quality of the warehouse."
+      }
+    },
+    {
+      "code": "ETL-011",
+      "difficulty": "medium",
+      "tags": [
+        "etl",
+        "load-order",
+        "referential-integrity",
+        "data-warehouse"
+      ],
+      "text": {
+        "fr": "Pourquoi charge-t-on les tables de dimensions avant la table de faits dans un entrepôt de données ?",
+        "en": "Why are dimension tables loaded before the fact table in a data warehouse?"
+      },
+      "options": [
+        {
+          "fr": "Les lignes de faits référencent les clés des dimensions",
+          "en": "Fact rows reference the dimension keys"
+        },
+        {
+          "fr": "Les dimensions sont toujours bien plus volumineuses que les faits",
+          "en": "Dimensions are always much larger than the fact table"
+        },
+        {
+          "fr": "Les faits n'ont pas le droit de contenir de valeurs numériques",
+          "en": "Facts are not allowed to contain any numeric values"
+        },
+        {
+          "fr": "L'ordre de chargement n'a aucune importance pour l'intégrité",
+          "en": "The loading order has no importance for integrity"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Chaque ligne de faits contient des clés étrangères vers les dimensions (clients, produits, dates) : ces dernières doivent donc exister avant le chargement des faits, sinon l'intégrité référentielle est rompue. La taille des tables n'est pas la raison, et les faits portent justement des mesures numériques.",
+        "en": "Each fact row contains foreign keys to the dimensions (customers, products, dates): the latter must therefore exist before the facts are loaded, otherwise referential integrity is broken. Table size is not the reason, and facts precisely carry numeric measures."
+      }
+    },
+    {
+      "code": "ETL-012",
+      "difficulty": "medium",
+      "tags": [
+        "etl",
+        "incremental-load",
+        "watermark"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'un filigrane (high-water mark) dans une extraction incrémentale ?",
+        "en": "What is a high-water mark in an incremental extraction?"
+      },
+      "options": [
+        {
+          "fr": "La taille maximale autorisée pour un fichier pendant toute l'extraction",
+          "en": "The maximum size allowed for a single file during the whole extraction"
+        },
+        {
+          "fr": "Un mot de passe qui protège l'accès à la base source",
+          "en": "A password that protects access to the source database"
+        },
+        {
+          "fr": "Le dernier horodatage ou ID traité, pour n'extraire que le nouveau",
+          "en": "The last processed timestamp or ID, to fetch only new rows"
+        },
+        {
+          "fr": "Le nombre d'erreurs toléré avant l'arrêt du job",
+          "en": "The number of errors tolerated before the job stops"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Le high-water mark mémorise jusqu'où l'on a lu (par exemple le dernier `updated_at` ou le plus grand identifiant). À l'exécution suivante, on n'extrait que les lignes plus récentes, ce qui évite de relire toute la source.",
+        "en": "The high-water mark remembers how far the reading went (for example the last `updated_at` or the largest identifier). On the next run, only more recent rows are extracted, which avoids rereading the whole source."
+      }
+    },
+    {
+      "code": "ETL-013",
+      "difficulty": "medium",
+      "tags": [
+        "etl",
+        "reconciliation",
+        "data-quality",
+        "validation"
+      ],
+      "text": {
+        "fr": "À quoi sert la réconciliation des nombres de lignes après un chargement ETL ?",
+        "en": "What is row-count reconciliation after an ETL load used for?"
+      },
+      "options": [
+        {
+          "fr": "À rendre le chargement suivant nettement plus rapide",
+          "en": "To make the following load run noticeably faster"
+        },
+        {
+          "fr": "À compresser les tables de l'entrepôt",
+          "en": "To compress the warehouse tables"
+        },
+        {
+          "fr": "À supprimer les lignes rejetées sans même les compter",
+          "en": "To delete rejected rows without even counting them"
+        },
+        {
+          "fr": "Vérifier lignes lues = chargées + rejetées",
+          "en": "To check read = loaded + rejected rows"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "La réconciliation compare les volumes entre la source et la cible : le nombre de lignes lues doit égaler celles chargées plus celles rejetées (et journalisées). Un écart révèle une perte ou une duplication de données. Elle n'accélère ni ne compresse rien.",
+        "en": "Reconciliation compares volumes between source and target: the number of rows read must equal those loaded plus those rejected (and logged). A gap reveals a loss or duplication of data. It neither speeds up nor compresses anything."
+      }
+    },
+    {
+      "code": "ETL-014",
+      "difficulty": "medium",
+      "tags": [
+        "etl",
+        "audit-columns",
+        "lineage"
+      ],
+      "text": {
+        "fr": "Quel est l'intérêt d'ajouter des colonnes d'audit (date de chargement, système source) aux tables chargées ?",
+        "en": "What is the benefit of adding audit columns (load date, source system) to the loaded tables?"
+      },
+      "options": [
+        {
+          "fr": "Tracer l'origine et l'heure de chargement de chaque ligne",
+          "en": "Tracing the origin and load time of each row"
+        },
+        {
+          "fr": "Réduire automatiquement la taille physique des tables",
+          "en": "Automatically reducing the physical size of the tables"
+        },
+        {
+          "fr": "Remplacer les clés primaires des tables cibles",
+          "en": "Replacing the primary keys of the target tables"
+        },
+        {
+          "fr": "Chiffrer les données sensibles contenues dans les colonnes",
+          "en": "Encrypting the sensitive data held in the columns"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Des colonnes comme `load_date` ou `source_system` assurent la traçabilité (lineage) : on sait d'où vient chaque ligne et quand elle a été chargée, ce qui facilite le diagnostic des erreurs et les rechargements ciblés. Elles ne réduisent pas la taille, ne remplacent pas les clés et ne chiffrent rien.",
+        "en": "Columns such as `load_date` or `source_system` ensure traceability (lineage): we know where each row comes from and when it was loaded, which eases error diagnosis and targeted reloads. They do not reduce size, replace keys or encrypt anything."
+      }
+    },
+    {
+      "code": "ETL-015",
+      "difficulty": "hard",
+      "tags": [
+        "etl",
+        "unknown-member",
+        "referential-integrity",
+        "scenario"
+      ],
+      "text": {
+        "fr": "Une ligne de faits référence un code client absent de la dimension client. Quelle bonne pratique appliquer ?",
+        "en": "A fact row references a customer code missing from the customer dimension. Which good practice should be applied?"
+      },
+      "options": [
+        {
+          "fr": "Supprimer silencieusement la ligne pour que les totaux paraissent plus propres",
+          "en": "Silently delete the fact row so totals look cleaner"
+        },
+        {
+          "fr": "Arrêter définitivement tout le chargement, y compris pour les autres lignes",
+          "en": "Permanently stop the entire load for all other rows too"
+        },
+        {
+          "fr": "L'associer à un membre « Inconnu » et la journaliser",
+          "en": "Link it to an “Unknown” dimension member and log it"
+        },
+        {
+          "fr": "Inventer un nom de client plausible pour combler le vide",
+          "en": "Invent a plausible customer name to fill the gap"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Supprimer la ligne fausserait les totaux, et bloquer tout le chargement pénaliserait les autres lignes. On affecte donc la ligne à un membre « Inconnu » (clé par défaut) de la dimension, on journalise l'anomalie et on corrigera plus tard, quand le client arrive. Inventer une valeur introduirait de fausses données.",
+        "en": "Deleting the row would distort the totals, and blocking the whole load would penalize the other rows. The row is therefore assigned to an “Unknown” member (default key) of the dimension, the anomaly is logged and fixed later, when the customer arrives. Inventing a value would introduce false data."
+      }
+    },
+    {
+      "code": "ETL-016",
+      "difficulty": "hard",
+      "tags": [
+        "etl",
+        "deduplication",
+        "fuzzy-matching",
+        "data-cleansing"
+      ],
+      "text": {
+        "fr": "Un même client apparaît sous les noms « Mohamed Alami » et « Mohammed Alami ». Quelle technique aide à détecter ce doublon ?",
+        "en": "The same customer appears under the names “Mohamed Alami” and “Mohammed Alami”. Which technique helps detect this duplicate?"
+      },
+      "options": [
+        {
+          "fr": "Un tri alphabétique suivi d'une suppression exacte des doublons",
+          "en": "An alphabetical sort followed by exact duplicate removal"
+        },
+        {
+          "fr": "La mise en correspondance approximative (fuzzy matching)",
+          "en": "Approximate matching (fuzzy matching)"
+        },
+        {
+          "fr": "Un chiffrement des noms avant le chargement",
+          "en": "Encrypting the names before loading"
+        },
+        {
+          "fr": "Une jointure sur la date de chargement",
+          "en": "A join on the load date"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Les deux noms diffèrent d'une lettre : une déduplication exacte ne les voit pas comme identiques. Le fuzzy matching (distance de Levenshtein, similarité phonétique) mesure la proximité des chaînes et, combiné à d'autres attributs, permet de fusionner les doublons. Un chiffrement ou une jointure sur la date de chargement n'ont aucun lien.",
+        "en": "The two names differ by one letter: exact deduplication does not see them as identical. Fuzzy matching (Levenshtein distance, phonetic similarity) measures how close strings are and, combined with other attributes, allows duplicates to be merged. Encryption or a join on the load date have no connection."
+      }
     }
   ]
 }

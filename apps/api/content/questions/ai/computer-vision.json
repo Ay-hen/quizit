@@ -140,6 +140,294 @@
         "fr": "IoU = aire d'intersection ÷ aire d'union = 20 / 50 = 0,4. Elle varie entre 0 et 1 ; un seuil de 0,5 est courant pour valider une détection.",
         "en": "IoU = intersection area ÷ union area = 20 / 50 = 0.4. It ranges from 0 to 1; a 0.5 threshold is common to validate a detection."
       }
+    },
+    {
+      "code": "CVS-005",
+      "difficulty": "easy",
+      "tags": [
+        "computer-vision",
+        "grayscale",
+        "preprocessing"
+      ],
+      "text": {
+        "fr": "Pourquoi convertit-on souvent une image couleur en niveaux de gris avant certains traitements ?",
+        "en": "Why is a color image often converted to grayscale before certain processing steps?"
+      },
+      "options": [
+        {
+          "fr": "Augmenter la résolution de l'image d'origine",
+          "en": "Increase the resolution of the original image"
+        },
+        {
+          "fr": "Passer de trois canaux à un seul canal",
+          "en": "Go from three channels to a single one"
+        },
+        {
+          "fr": "Ajouter de l'information de couleur à chaque pixel",
+          "en": "Add extra color information to every pixel"
+        },
+        {
+          "fr": "Compresser l'image sans aucune perte d'information",
+          "en": "Compress the image without any information loss"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Les niveaux de gris ne conservent que l'intensité de chaque pixel : l'image passe de trois canaux (rouge, vert, bleu) à un seul, ce qui réduit la mémoire et le calcul. De nombreux algorithmes, comme la détection de contours, n'ont besoin que de l'intensité. La conversion n'augmente pas la résolution et n'ajoute aucune couleur.",
+        "en": "Grayscale only keeps the intensity of each pixel: the image goes from three channels (red, green, blue) to a single one, which reduces memory and computation. Many algorithms, such as edge detection, only need intensity. The conversion does not increase resolution and adds no color."
+      }
+    },
+    {
+      "code": "CVS-006",
+      "difficulty": "medium",
+      "tags": [
+        "computer-vision",
+        "segmentation"
+      ],
+      "text": {
+        "fr": "Que produit la segmentation sémantique d'une image ?",
+        "en": "What does semantic segmentation of an image produce?"
+      },
+      "options": [
+        {
+          "fr": "Une seule étiquette de classe pour toute l'image",
+          "en": "A single class label for the whole image"
+        },
+        {
+          "fr": "Un cadre englobant autour de chaque objet",
+          "en": "A bounding box around each object"
+        },
+        {
+          "fr": "Une légende décrivant l'image en une phrase",
+          "en": "A caption describing the image in one sentence"
+        },
+        {
+          "fr": "Une étiquette de classe pour chaque pixel",
+          "en": "A class label for every pixel"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "La segmentation sémantique attribue une classe à chaque pixel (route, voiture, ciel...). La classification donne une étiquette par image, la détection d'objets des cadres englobants et la génération de légendes du texte. La segmentation d'instances distingue en plus les objets individuels d'une même classe.",
+        "en": "Semantic segmentation assigns a class to every pixel (road, car, sky...). Classification gives one label per image, object detection gives bounding boxes and captioning generates text. Instance segmentation additionally separates the individual objects of the same class."
+      }
+    },
+    {
+      "code": "CVS-007",
+      "difficulty": "medium",
+      "tags": [
+        "computer-vision",
+        "edge-detection",
+        "image-processing"
+      ],
+      "text": {
+        "fr": "Que recherchent les algorithmes de détection de contours comme Sobel ou Canny ?",
+        "en": "What do edge detection algorithms such as Sobel or Canny look for?"
+      },
+      "options": [
+        {
+          "fr": "Les variations brusques d'intensité des pixels",
+          "en": "Sharp changes in pixel intensity"
+        },
+        {
+          "fr": "La couleur la plus fréquente de l'image entière",
+          "en": "The most frequent color in the whole image"
+        },
+        {
+          "fr": "Les zones de luminosité strictement identique",
+          "en": "Areas of strictly identical brightness"
+        },
+        {
+          "fr": "Le nombre total d'objets présents dans la scène",
+          "en": "The total number of objects present in the scene"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Un contour correspond à une variation brusque d'intensité, mesurée par le gradient : Sobel calcule les gradients horizontal et vertical, Canny ajoute lissage, suppression des non-maxima et seuillage. Ces algorithmes ne cherchent ni la couleur dominante, ni les zones uniformes, et ne comptent pas les objets.",
+        "en": "An edge corresponds to a sharp change in intensity, measured by the gradient: Sobel computes the horizontal and vertical gradients, Canny adds smoothing, non-maximum suppression and thresholding. These algorithms look neither for the dominant color nor for uniform areas, and they do not count objects."
+      }
+    },
+    {
+      "code": "CVS-008",
+      "difficulty": "medium",
+      "tags": [
+        "computer-vision",
+        "object-detection",
+        "nms"
+      ],
+      "text": {
+        "fr": "À quoi sert la suppression des non-maxima (NMS) en détection d'objets ?",
+        "en": "What is non-maximum suppression (NMS) used for in object detection?"
+      },
+      "options": [
+        {
+          "fr": "Agrandir les cadres détectés pour couvrir tout l'objet",
+          "en": "Enlarge the detected boxes so they cover the whole object"
+        },
+        {
+          "fr": "Faire pivoter les cadres pour les aligner sur les contours",
+          "en": "Rotate the boxes so they align with object edges"
+        },
+        {
+          "fr": "Garder le meilleur cadre et supprimer les doublons qui se chevauchent",
+          "en": "Keep the best box and remove overlapping duplicates"
+        },
+        {
+          "fr": "Ajouter des cadres supplémentaires autour des petits objets",
+          "en": "Add extra boxes around small objects"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Un détecteur renvoie souvent plusieurs cadres qui se chevauchent pour un même objet. La NMS conserve le cadre de plus forte confiance et élimine ceux dont l'IoU avec lui dépasse un seuil. Elle ne redimensionne, ne fait pivoter et n'ajoute aucun cadre.",
+        "en": "A detector often returns several overlapping boxes for the same object. NMS keeps the box with the highest confidence and removes those whose IoU with it exceeds a threshold. It does not resize, rotate or add any box."
+      }
+    },
+    {
+      "code": "CVS-009",
+      "difficulty": "hard",
+      "tags": [
+        "computer-vision",
+        "image-size",
+        "calculation"
+      ],
+      "text": {
+        "fr": "Combien d'octets occupe une image RVB non compressée de 640 × 480 pixels, à 8 bits par canal ?",
+        "en": "How many bytes does an uncompressed RGB image of 640 × 480 pixels take, with 8 bits per channel?"
+      },
+      "options": [
+        {
+          "fr": "307 200 octets",
+          "en": "307,200 bytes"
+        },
+        {
+          "fr": "614 400 octets",
+          "en": "614,400 bytes"
+        },
+        {
+          "fr": "2 457 600 octets",
+          "en": "2,457,600 bytes"
+        },
+        {
+          "fr": "921 600 octets",
+          "en": "921,600 bytes"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Chaque pixel compte 3 canaux de 8 bits, soit 3 octets. L'image contient 640 × 480 = 307 200 pixels, donc 307 200 × 3 = 921 600 octets. 307 200 correspond à une image en niveaux de gris, 614 400 à deux octets par pixel et 2 457 600 au nombre de bits d'une image en niveaux de gris de même taille.",
+        "en": "Each pixel has 3 channels of 8 bits, i.e. 3 bytes. The image contains 640 × 480 = 307,200 pixels, so 307,200 × 3 = 921,600 bytes. 307,200 corresponds to a grayscale image, 614,400 to two bytes per pixel and 2,457,600 to the number of bits of a grayscale image of the same size."
+      }
+    },
+    {
+      "code": "CVS-010",
+      "difficulty": "hard",
+      "tags": [
+        "computer-vision",
+        "object-detection",
+        "yolo"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qui distingue les détecteurs à une étape comme YOLO des détecteurs à deux étapes comme Faster R-CNN ?",
+        "en": "What distinguishes single-stage detectors such as YOLO from two-stage detectors such as Faster R-CNN?"
+      },
+      "options": [
+        {
+          "fr": "Ils prédisent cadres et classes en un seul passage",
+          "en": "They predict boxes and classes in one pass"
+        },
+        {
+          "fr": "Ils exigent un réseau distinct pour proposer d'abord des régions",
+          "en": "They need a separate network to propose regions first"
+        },
+        {
+          "fr": "Ils ne fonctionnent que sur des images en niveaux de gris",
+          "en": "They only work on grayscale images"
+        },
+        {
+          "fr": "Ils ne peuvent détecter qu'un seul objet par image",
+          "en": "They can only detect one object per image"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "YOLO et SSD prédisent cadres et classes directement en un seul passage, ce qui les rend rapides et adaptés au temps réel, souvent au prix d'une précision un peu moindre sur les petits objets. Les détecteurs à deux étapes comme Faster R-CNN proposent d'abord des régions, puis les classent.",
+        "en": "YOLO and SSD predict boxes and classes directly in a single pass, which makes them fast and suited to real time, often at the cost of slightly lower accuracy on small objects. Two-stage detectors such as Faster R-CNN first propose regions, then classify them."
+      }
+    },
+    {
+      "code": "CVS-011",
+      "difficulty": "easy",
+      "tags": [
+        "computer-vision",
+        "face-recognition",
+        "detection"
+      ],
+      "text": {
+        "fr": "Quelle tâche correspond à la reconnaissance faciale, par opposition à la détection de visages ?",
+        "en": "Which task corresponds to face recognition, as opposed to face detection?"
+      },
+      "options": [
+        {
+          "fr": "Localiser les endroits où apparaissent des visages",
+          "en": "Locating where faces appear in an image"
+        },
+        {
+          "fr": "Compter les visages présents sur une photo",
+          "en": "Counting the faces present in a photo"
+        },
+        {
+          "fr": "Identifier à qui appartient le visage",
+          "en": "Identifying whose face it is"
+        },
+        {
+          "fr": "Flouter les visages pour protéger la vie privée",
+          "en": "Blurring the faces to protect privacy"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "La détection de visages trouve et localise les visages ; la reconnaissance va plus loin et identifie ou vérifie la personne en comparant ses traits à des identités connues. Compter s'appuie sur la détection, et flouter est un traitement ultérieur.",
+        "en": "Face detection finds and locates faces; recognition goes further and identifies or verifies the person by comparing their features with known identities. Counting relies on detection, and blurring is a later processing step."
+      }
+    },
+    {
+      "code": "CVS-012",
+      "difficulty": "hard",
+      "tags": [
+        "computer-vision",
+        "object-detection",
+        "map",
+        "metrics"
+      ],
+      "text": {
+        "fr": "En détection d'objets, que signifie la métrique `mAP@0.5` ?",
+        "en": "In object detection, what does the `mAP@0.5` metric mean?"
+      },
+      "options": [
+        {
+          "fr": "Exactitude de classification calculée sur la moitié des images de test",
+          "en": "Classification accuracy computed on half of the test images"
+        },
+        {
+          "fr": "Précision moyenne, un cadre étant correct si IoU ≥ 0,5",
+          "en": "Mean average precision, a box being correct if IoU ≥ 0.5"
+        },
+        {
+          "fr": "Pourcentage de cadres couvrant moins de la moitié de l'image",
+          "en": "Percentage of boxes covering less than half of the image"
+        },
+        {
+          "fr": "Temps d'inférence moyen d'une demi-seconde par image",
+          "en": "Average inference time of half a second per image"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "L'AP résume la courbe précision-rappel d'une classe, et la mAP en fait la moyenne sur toutes les classes. Le suffixe `@0.5` indique qu'un cadre prédit est un vrai positif si son IoU avec la vérité terrain atteint au moins 0,5. Ce n'est ni une part d'images, ni une taille de cadre, ni un temps.",
+        "en": "AP summarizes the precision-recall curve of one class, and mAP averages it over all classes. The suffix `@0.5` indicates that a predicted box is a true positive if its IoU with the ground truth reaches at least 0.5. It is neither a share of images, nor a box size, nor a time."
+      }
     }
   ]
 }

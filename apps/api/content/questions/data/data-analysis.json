@@ -176,6 +176,296 @@
         "fr": "La boîte couvre Q1 à Q3 (IQR), la ligne centrale est la médiane et les points hors moustaches sont des valeurs aberrantes.",
         "en": "The box spans Q1 to Q3 (IQR), the central line is the median, and points beyond the whiskers are outliers."
       }
+    },
+    {
+      "code": "DAN-006",
+      "difficulty": "easy",
+      "tags": [
+        "pandas",
+        "dataframe",
+        "shape"
+      ],
+      "text": {
+        "fr": "Que renvoie `df.shape` pour un DataFrame pandas ?",
+        "en": "What does `df.shape` return for a pandas DataFrame?"
+      },
+      "options": [
+        {
+          "fr": "Le nom de chaque colonne",
+          "en": "The name of each column"
+        },
+        {
+          "fr": "Le type de données de chaque colonne",
+          "en": "The data type of each column"
+        },
+        {
+          "fr": "Un tuple (nombre de lignes, nombre de colonnes)",
+          "en": "A tuple (number of rows, number of columns)"
+        },
+        {
+          "fr": "Les cinq premières lignes",
+          "en": "The first five rows"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "`df.shape` renvoie un tuple (lignes, colonnes), par exemple `(150, 4)` pour 150 lignes et 4 colonnes. Les noms des colonnes viennent de `df.columns`, les types de `df.dtypes` et les premières lignes de `df.head()`.",
+        "en": "`df.shape` returns a tuple (rows, columns), for example `(150, 4)` for 150 rows and 4 columns. Column names come from `df.columns`, types from `df.dtypes` and the first rows from `df.head()`."
+      }
+    },
+    {
+      "code": "DAN-007",
+      "difficulty": "easy",
+      "tags": [
+        "pandas",
+        "value-counts",
+        "exploration"
+      ],
+      "text": {
+        "fr": "Que renvoie `df['ville'].value_counts()` ?",
+        "en": "What does `df['ville'].value_counts()` return?"
+      },
+      "options": [
+        {
+          "fr": "Le nombre d'apparitions de chaque valeur distincte",
+          "en": "How many times each distinct value appears"
+        },
+        {
+          "fr": "La somme de toutes les valeurs de la colonne",
+          "en": "The sum of all the values in the column"
+        },
+        {
+          "fr": "Les valeurs manquantes de la colonne",
+          "en": "The missing values of the column"
+        },
+        {
+          "fr": "La colonne triée par ordre alphabétique",
+          "en": "The column sorted alphabetically"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "`value_counts()` compte combien de fois chaque valeur distincte apparaît et trie le résultat par fréquence décroissante. Pour la somme on utiliserait `sum()`, pour les valeurs manquantes `isna()` et pour un tri alphabétique `sort_values()`.",
+        "en": "`value_counts()` counts how many times each distinct value appears and sorts the result by decreasing frequency. For the sum `sum()` would be used, for missing values `isna()` and for an alphabetical sort `sort_values()`."
+      }
+    },
+    {
+      "code": "DAN-008",
+      "difficulty": "hard",
+      "tags": [
+        "pandas",
+        "loc",
+        "iloc",
+        "indexing"
+      ],
+      "text": {
+        "fr": "Avec l'index par défaut (0, 1, 2, ...), combien de lignes renvoie `df.loc[0:2]` ?",
+        "en": "With the default index (0, 1, 2, ...), how many rows does `df.loc[0:2]` return?"
+      },
+      "options": [
+        {
+          "fr": "1 ligne",
+          "en": "1 row"
+        },
+        {
+          "fr": "2 lignes",
+          "en": "2 rows"
+        },
+        {
+          "fr": "4 lignes",
+          "en": "4 rows"
+        },
+        {
+          "fr": "3 lignes",
+          "en": "3 rows"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "`loc` fonctionne par étiquettes et inclut la borne de fin : `df.loc[0:2]` renvoie les lignes d'étiquettes 0, 1 et 2, soit 3 lignes. `df.iloc[0:2]`, qui fonctionne par positions, exclut la borne de fin et n'en renverrait que 2.",
+        "en": "`loc` works by labels and includes the end bound: `df.loc[0:2]` returns the rows labeled 0, 1 and 2, i.e. 3 rows. `df.iloc[0:2]`, which works by positions, excludes the end bound and would return only 2."
+      }
+    },
+    {
+      "code": "DAN-009",
+      "difficulty": "medium",
+      "tags": [
+        "pandas",
+        "merge",
+        "joins"
+      ],
+      "text": {
+        "fr": "Que fait `pd.merge(a, b, on='id', how='left')` ?",
+        "en": "What does `pd.merge(a, b, on='id', how='left')` do?"
+      },
+      "options": [
+        {
+          "fr": "Il ne garde que les lignes dont l'id est présent dans a et dans b",
+          "en": "It only keeps the rows whose id is present in both a and b"
+        },
+        {
+          "fr": "Il garde toutes les lignes de a, avec b si l'id correspond",
+          "en": "It keeps all rows of a, adding b where id matches"
+        },
+        {
+          "fr": "Il empile les lignes de b sous les lignes de a",
+          "en": "It stacks the rows of b underneath the rows of a"
+        },
+        {
+          "fr": "Il garde toutes les lignes de b et écarte celles de a sans correspondance",
+          "en": "It keeps all the rows of b and drops unmatched ones of a"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "`how='left'` effectue une jointure externe gauche : toutes les lignes de a sont conservées et complétées par les colonnes de b lorsque l'`id` correspond (sinon `NaN`). Ne garder que les lignes communes correspond à `how='inner'`, et empiler des lignes à `pd.concat`.",
+        "en": "`how='left'` performs a left outer join: all rows of a are kept and completed with b's columns when the `id` matches (otherwise `NaN`). Keeping only common rows corresponds to `how='inner'`, and stacking rows to `pd.concat`."
+      }
+    },
+    {
+      "code": "DAN-010",
+      "difficulty": "medium",
+      "tags": [
+        "statistics",
+        "correlation",
+        "interpretation"
+      ],
+      "text": {
+        "fr": "Deux variables ont un coefficient de corrélation de −0,9. Que peut-on en conclure ?",
+        "en": "Two variables have a correlation coefficient of −0.9. What can be concluded?"
+      },
+      "options": [
+        {
+          "fr": "Elles varient en sens inverse, avec un fort lien linéaire",
+          "en": "They move oppositely, with a strong linear link"
+        },
+        {
+          "fr": "L'une cause nécessairement la variation de l'autre",
+          "en": "One necessarily causes the change in the other"
+        },
+        {
+          "fr": "Elles sont indépendantes l'une de l'autre",
+          "en": "They are independent of each other"
+        },
+        {
+          "fr": "Le lien linéaire entre elles est très faible",
+          "en": "The linear relationship between them is very weak"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Un coefficient proche de −1 indique une forte relation linéaire négative : quand l'une augmente, l'autre tend à diminuer. La corrélation ne prouve pas la causalité, et un coefficient proche de 0, et non de −0,9, signalerait l'absence de lien linéaire.",
+        "en": "A coefficient close to −1 indicates a strong negative linear relationship: when one increases, the other tends to decrease. Correlation does not prove causation, and a coefficient close to 0, rather than −0.9, would indicate no linear relationship."
+      }
+    },
+    {
+      "code": "DAN-011",
+      "difficulty": "medium",
+      "tags": [
+        "statistics",
+        "mean",
+        "median",
+        "skewness"
+      ],
+      "text": {
+        "fr": "Dans une distribution de salaires asymétrique à droite, quelle relation est la plus probable ?",
+        "en": "In a right-skewed distribution of salaries, which relationship is the most likely?"
+      },
+      "options": [
+        {
+          "fr": "La moyenne est égale à la médiane",
+          "en": "The mean equals the median"
+        },
+        {
+          "fr": "La moyenne est inférieure à la médiane",
+          "en": "The mean is lower than the median"
+        },
+        {
+          "fr": "La médiane est égale au maximum",
+          "en": "The median equals the maximum"
+        },
+        {
+          "fr": "La moyenne est supérieure à la médiane",
+          "en": "The mean is greater than the median"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Quelques salaires très élevés tirent la moyenne vers le haut, alors que la médiane, qui ne dépend que de la valeur centrale, y est peu sensible. Dans une distribution asymétrique à droite, on a donc moyenne supérieure à médiane ; l'égalité caractérise plutôt une distribution symétrique.",
+        "en": "A few very high salaries pull the mean upward, whereas the median, which only depends on the central value, is barely sensitive to them. In a right-skewed distribution, the mean is therefore greater than the median; equality rather characterizes a symmetric distribution."
+      }
+    },
+    {
+      "code": "DAN-012",
+      "difficulty": "hard",
+      "tags": [
+        "pandas",
+        "pivot-table",
+        "code-reading"
+      ],
+      "text": {
+        "fr": "Que produit `df.pivot_table(values='ventes', index='ville', columns='mois', aggfunc='sum')` ?",
+        "en": "What does `df.pivot_table(values='ventes', index='ville', columns='mois', aggfunc='sum')` produce?"
+      },
+      "options": [
+        {
+          "fr": "Une seule colonne avec le total général de toutes les ventes",
+          "en": "A single column containing the overall total of all sales"
+        },
+        {
+          "fr": "Une ligne par ville, une colonne par mois, les ventes totales",
+          "en": "One row per city, one column per month, total sales"
+        },
+        {
+          "fr": "Une copie entière du DataFrame triée par ordre alphabétique de ville",
+          "en": "A copy of the whole DataFrame sorted alphabetically by city"
+        },
+        {
+          "fr": "Le nombre de lignes enregistrées pour chaque mois de l'année",
+          "en": "The number of rows recorded for each month of the year"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "`pivot_table` réorganise les données : `index` définit les lignes (villes), `columns` les colonnes (mois) et `aggfunc='sum'` additionne la colonne `ventes` dans chaque case. Ce n'est ni une colonne unique, ni un simple tri, ni un comptage de lignes.",
+        "en": "`pivot_table` reshapes the data: `index` defines the rows (cities), `columns` the columns (months) and `aggfunc='sum'` adds up the `ventes` column in each cell. It is neither a single column, nor a simple sort, nor a row count."
+      }
+    },
+    {
+      "code": "DAN-013",
+      "difficulty": "hard",
+      "tags": [
+        "statistics",
+        "simpson-paradox",
+        "interpretation"
+      ],
+      "text": {
+        "fr": "Une tendance observée dans chaque sous-groupe s'inverse lorsque les groupes sont combinés. Comment nomme-t-on ce phénomène ?",
+        "en": "A trend observed in each subgroup reverses when the groups are combined. What is this phenomenon called?"
+      },
+      "options": [
+        {
+          "fr": "Le biais de survie",
+          "en": "Survivorship bias"
+        },
+        {
+          "fr": "La loi des grands nombres",
+          "en": "The law of large numbers"
+        },
+        {
+          "fr": "Le paradoxe de Simpson",
+          "en": "Simpson's paradox"
+        },
+        {
+          "fr": "La régression vers la moyenne",
+          "en": "Regression to the mean"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Dans le paradoxe de Simpson, une variable cachée (comme la taille des groupes) fait changer, voire s'inverser, la tendance lorsqu'on agrège les données. Il rappelle qu'il faut examiner les sous-groupes avant de conclure. Les autres notions décrivent d'autres phénomènes statistiques.",
+        "en": "In Simpson's paradox, a hidden variable (such as group size) changes, even reverses, the trend when data are aggregated. It is a reminder to examine subgroups before concluding. The other notions describe other statistical phenomena."
+      }
     }
   ]
 }

@@ -276,6 +276,297 @@
         "fr": "Redis est clé-valeur, Cassandra orienté colonnes, MongoDB orienté documents ; Neo4j modélise nœuds et relations.",
         "en": "Redis is key-value, Cassandra column-oriented, MongoDB document-oriented; Neo4j models nodes and relationships."
       }
+    },
+    {
+      "code": "BGD-009",
+      "difficulty": "easy",
+      "tags": [
+        "big-data",
+        "data-types",
+        "semi-structured"
+      ],
+      "text": {
+        "fr": "Lequel de ces exemples correspond à des données semi-structurées ?",
+        "en": "Which of these examples corresponds to semi-structured data?"
+      },
+      "options": [
+        {
+          "fr": "Une table relationnelle dont le schéma est fixé à l'avance",
+          "en": "A relational table whose schema is fixed in advance"
+        },
+        {
+          "fr": "Une vidéo ou un enregistrement audio",
+          "en": "A video file or an audio recording"
+        },
+        {
+          "fr": "Un document JSON dont les champs peuvent varier",
+          "en": "A JSON document whose fields may vary"
+        },
+        {
+          "fr": "Un fichier binaire chiffré",
+          "en": "An encrypted binary file"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Les données semi-structurées (JSON, XML) portent leur propre structure sous forme de balises ou de champs, sans schéma rigide imposé à l'avance. Une table relationnelle est structurée, tandis que les vidéos, l'audio et les contenus binaires sont généralement non structurés.",
+        "en": "Semi-structured data (JSON, XML) carries its own structure in the form of tags or fields, without a rigid schema imposed in advance. A relational table is structured, whereas videos, audio and binary content are generally unstructured."
+      }
+    },
+    {
+      "code": "BGD-010",
+      "difficulty": "easy",
+      "tags": [
+        "big-data",
+        "scalability",
+        "scale-out"
+      ],
+      "text": {
+        "fr": "Qu'est-ce que le passage à l'échelle horizontal (scale out) ?",
+        "en": "What is horizontal scaling (scale out)?"
+      },
+      "options": [
+        {
+          "fr": "Ajouter des machines pour répartir la charge",
+          "en": "Adding machines to share the load"
+        },
+        {
+          "fr": "Remplacer un serveur par un seul serveur plus puissant",
+          "en": "Replacing a server with one single more powerful server"
+        },
+        {
+          "fr": "Réduire la quantité de données stockées",
+          "en": "Reducing the amount of data stored"
+        },
+        {
+          "fr": "Désactiver les sauvegardes pour gagner de la place",
+          "en": "Disabling backups to save space"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Le scale out (horizontal) consiste à ajouter des nœuds pour répartir données et traitements : c'est le modèle des systèmes Big Data comme HDFS ou Spark. Le scale up (vertical) consiste au contraire à renforcer une seule machine.",
+        "en": "Scale out (horizontal) consists in adding nodes to distribute data and processing: this is the model of Big Data systems such as HDFS or Spark. Scale up (vertical) on the contrary consists in strengthening a single machine."
+      }
+    },
+    {
+      "code": "BGD-011",
+      "difficulty": "medium",
+      "tags": [
+        "big-data",
+        "hdfs",
+        "replication",
+        "calculation"
+      ],
+      "text": {
+        "fr": "Un fichier de 300 Mo est stocké dans HDFS avec des blocs de 128 Mo et un facteur de réplication de 3. Combien de blocs (répliques comprises) sont stockés au total ?",
+        "en": "A 300 MB file is stored in HDFS with 128 MB blocks and a replication factor of 3. How many blocks (replicas included) are stored in total?"
+      },
+      "options": [
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "6",
+          "en": "6"
+        },
+        {
+          "fr": "12",
+          "en": "12"
+        },
+        {
+          "fr": "9",
+          "en": "9"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "300 Mo donnent 3 blocs : 128 Mo, 128 Mo et un dernier bloc de 44 Mo (qui n'occupe que sa taille réelle). Avec un facteur de réplication de 3, chaque bloc existe en 3 exemplaires : 3 × 3 = 9 répliques. Le nombre 3 ignore la réplication et 12 suppose à tort 4 blocs.",
+        "en": "300 MB make 3 blocks: 128 MB, 128 MB and a last 44 MB block (which only takes up its actual size). With a replication factor of 3, each block exists in 3 copies: 3 × 3 = 9 replicas. The number 3 ignores replication and 12 wrongly assumes 4 blocks."
+      }
+    },
+    {
+      "code": "BGD-012",
+      "difficulty": "medium",
+      "tags": [
+        "big-data",
+        "hdfs",
+        "namenode"
+      ],
+      "text": {
+        "fr": "Que stocke le NameNode dans HDFS ?",
+        "en": "What does the NameNode store in HDFS?"
+      },
+      "options": [
+        {
+          "fr": "Le contenu complet de chaque fichier stocké dans le cluster",
+          "en": "The complete content of every file stored in the cluster"
+        },
+        {
+          "fr": "Les métadonnées : arborescence et emplacement des blocs",
+          "en": "Metadata: the file tree and block locations"
+        },
+        {
+          "fr": "Uniquement les journaux d'erreurs produits par les nœuds",
+          "en": "Only the error logs produced by the cluster's nodes"
+        },
+        {
+          "fr": "Les résultats finaux de tous les jobs MapReduce déjà exécutés",
+          "en": "The final results of all the MapReduce jobs ever run"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Le NameNode est le maître qui conserve les métadonnées du système de fichiers : l'arborescence, les permissions et l'emplacement des blocs sur les DataNodes. Les données elles-mêmes sont stockées par les DataNodes, pas par le NameNode.",
+        "en": "The NameNode is the master that keeps the file system metadata: the directory tree, permissions and the location of blocks on the DataNodes. The data itself is stored by the DataNodes, not by the NameNode."
+      }
+    },
+    {
+      "code": "BGD-013",
+      "difficulty": "medium",
+      "tags": [
+        "big-data",
+        "hive",
+        "sql-on-hadoop"
+      ],
+      "text": {
+        "fr": "Que propose Apache Hive ?",
+        "en": "What does Apache Hive offer?"
+      },
+      "options": [
+        {
+          "fr": "Un langage de type SQL (HiveQL) pour interroger des données Hadoop",
+          "en": "A SQL-like language (HiveQL) to query Hadoop data"
+        },
+        {
+          "fr": "Un système de messagerie pour des flux d'événements en temps réel",
+          "en": "A messaging system for real-time event streams between apps"
+        },
+        {
+          "fr": "Un outil de visualisation dédié au dessin de grands graphes",
+          "en": "A visualization tool dedicated to drawing large graphs"
+        },
+        {
+          "fr": "Un système de fichiers distribué concurrent d'HDFS",
+          "en": "A distributed file system that competes with HDFS"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Hive offre un langage proche du SQL (HiveQL) dont les requêtes sont traduites en traitements distribués (MapReduce, Tez ou Spark) sur des données stockées dans HDFS. La messagerie temps réel relève de Kafka, et le stockage distribué de HDFS.",
+        "en": "Hive offers a SQL-like language (HiveQL) whose queries are translated into distributed jobs (MapReduce, Tez or Spark) on data stored in HDFS. Real-time messaging is Kafka's domain, and distributed storage is HDFS's."
+      }
+    },
+    {
+      "code": "BGD-014",
+      "difficulty": "medium",
+      "tags": [
+        "big-data",
+        "nosql",
+        "cassandra",
+        "wide-column"
+      ],
+      "text": {
+        "fr": "À quelle famille NoSQL appartient Apache Cassandra ?",
+        "en": "Which NoSQL family does Apache Cassandra belong to?"
+      },
+      "options": [
+        {
+          "fr": "Clé-valeur pur",
+          "en": "Pure key-value"
+        },
+        {
+          "fr": "Orientée documents",
+          "en": "Document-oriented"
+        },
+        {
+          "fr": "Orientée graphes",
+          "en": "Graph-oriented"
+        },
+        {
+          "fr": "Orientée colonnes larges",
+          "en": "Wide-column"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Cassandra est une base orientée colonnes larges : les données sont organisées en familles de colonnes, réparties sur de nombreux nœuds sans maître unique et adaptées à de très gros volumes en écriture. MongoDB est orientée documents, Redis clé-valeur et Neo4j orientée graphes.",
+        "en": "Cassandra is a wide-column database: data is organized into column families, spread across many nodes with no single master and suited to very high write volumes. MongoDB is document-oriented, Redis key-value and Neo4j graph-oriented."
+      }
+    },
+    {
+      "code": "BGD-015",
+      "difficulty": "hard",
+      "tags": [
+        "big-data",
+        "nosql",
+        "base",
+        "consistency"
+      ],
+      "text": {
+        "fr": "Que signifie l'acronyme BASE, souvent opposé à ACID dans les bases NoSQL distribuées ?",
+        "en": "What does the acronym BASE, often contrasted with ACID in distributed NoSQL databases, stand for?"
+      },
+      "options": [
+        {
+          "fr": "Sauvegarde, archive, synchronisation et outils de chiffrement",
+          "en": "Backup, Archive, Synchronization and Encryption tools"
+        },
+        {
+          "fr": "Basically Available, Soft state, Eventual consistency",
+          "en": "Basically Available, Soft state, Eventual consistency"
+        },
+        {
+          "fr": "Binaire, atomique, sécurisé et éventuel par conception",
+          "en": "Binary, Atomic, Secure and Eventual by design"
+        },
+        {
+          "fr": "Architecture équilibrée, disponible, stable et efficace",
+          "en": "Balanced, Available, Stable and Efficient architecture"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "BASE signifie Basically Available, Soft state, Eventual consistency : le système reste disponible, son état peut évoluer sans nouvelle écriture le temps que les réplicas convergent, et la cohérence n'est obtenue qu'à terme. C'est le compromis inverse d'ACID, qui privilégie la cohérence immédiate (voir le théorème CAP).",
+        "en": "BASE stands for Basically Available, Soft state, Eventual consistency: the system remains available, its state may evolve without new writes while replicas converge, and consistency is only reached eventually. It is the opposite trade-off to ACID, which favors immediate consistency (see the CAP theorem)."
+      }
+    },
+    {
+      "code": "BGD-016",
+      "difficulty": "hard",
+      "tags": [
+        "big-data",
+        "lakehouse",
+        "architecture"
+      ],
+      "text": {
+        "fr": "Que combine une architecture « lakehouse » ?",
+        "en": "What does a “lakehouse” architecture combine?"
+      },
+      "options": [
+        {
+          "fr": "Un entrepôt de données et un serveur de files de messages pour le streaming",
+          "en": "A data warehouse together with a message-queue server for streaming"
+        },
+        {
+          "fr": "Une base relationnelle et une application de tableur",
+          "en": "A relational database and a spreadsheet application"
+        },
+        {
+          "fr": "Le stockage bon marché d'un data lake et la gestion d'un entrepôt",
+          "en": "A data lake's cheap storage with warehouse-style management"
+        },
+        {
+          "fr": "Deux data lakes sans aucune gouvernance",
+          "en": "Two data lakes with no governance at all"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Un lakehouse stocke les données sur un stockage objet bon marché comme un data lake, mais ajoute des tables transactionnelles (ACID), la gestion de schéma et des performances proches d'un entrepôt, grâce à des formats comme Delta Lake ou Apache Iceberg. Il vise à éviter de dupliquer les données entre lac et entrepôt.",
+        "en": "A lakehouse stores data on cheap object storage like a data lake, but adds transactional tables (ACID), schema management and warehouse-like performance, thanks to formats such as Delta Lake or Apache Iceberg. It aims to avoid duplicating data between lake and warehouse."
+      }
     }
   ]
 }

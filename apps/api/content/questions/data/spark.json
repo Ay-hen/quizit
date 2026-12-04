@@ -243,6 +243,298 @@
         "fr": "On écrit des requêtes DataFrame/SQL identiques au batch ; le moteur les exécute en continu sur les nouvelles données.",
         "en": "DataFrame/SQL queries identical to batch are written; the engine runs them continuously on new data."
       }
+    },
+    {
+      "code": "SPK-008",
+      "difficulty": "easy",
+      "tags": [
+        "spark",
+        "architecture",
+        "driver"
+      ],
+      "text": {
+        "fr": "Quel est le rôle du programme driver dans une application Spark ?",
+        "en": "What is the role of the driver program in a Spark application?"
+      },
+      "options": [
+        {
+          "fr": "Stocker définitivement toutes les données détenues par le cluster",
+          "en": "Permanently storing every piece of data held by the cluster"
+        },
+        {
+          "fr": "Planifier l'application et envoyer les tâches aux exécuteurs",
+          "en": "Planning the application and sending tasks to executors"
+        },
+        {
+          "fr": "Exécuter seul tous les calculs distribués",
+          "en": "Running all the distributed computations by itself"
+        },
+        {
+          "fr": "Remplacer le gestionnaire de cluster",
+          "en": "Replacing the cluster manager"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Le driver exécute la fonction principale, construit le plan d'exécution et distribue les tâches aux exécuteurs, qui effectuent réellement les calculs et conservent les partitions. Il ne stocke pas toutes les données et ne remplace pas le gestionnaire de cluster.",
+        "en": "The driver runs the main function, builds the execution plan and distributes tasks to the executors, which actually perform the computations and hold the partitions. It does not store all the data and does not replace the cluster manager."
+      }
+    },
+    {
+      "code": "SPK-009",
+      "difficulty": "easy",
+      "tags": [
+        "spark",
+        "spark-sql",
+        "dataframe"
+      ],
+      "text": {
+        "fr": "À quoi sert `spark.sql(...)` ?",
+        "en": "What is `spark.sql(...)` used for?"
+      },
+      "options": [
+        {
+          "fr": "À démarrer un cluster Spark sur plusieurs machines",
+          "en": "To start a Spark cluster across several machines"
+        },
+        {
+          "fr": "À installer des bibliothèques Python",
+          "en": "To install Python libraries"
+        },
+        {
+          "fr": "À arrêter une application Spark en cours",
+          "en": "To stop a running Spark application"
+        },
+        {
+          "fr": "À exécuter une requête SQL et obtenir un DataFrame",
+          "en": "To run a SQL query and get a DataFrame"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "`spark.sql(...)` exécute une requête SQL sur des tables ou des vues temporaires enregistrées dans Spark et renvoie un DataFrame que l'on peut ensuite transformer. Elle ne démarre pas de cluster, n'installe pas de bibliothèque et n'arrête pas d'application.",
+        "en": "`spark.sql(...)` runs a SQL query on tables or temporary views registered in Spark and returns a DataFrame that can then be transformed. It does not start a cluster, install a library or stop an application."
+      }
+    },
+    {
+      "code": "SPK-010",
+      "difficulty": "medium",
+      "tags": [
+        "spark",
+        "cache",
+        "lazy-evaluation"
+      ],
+      "text": {
+        "fr": "Que fait l'appel `df.cache()` en Spark ?",
+        "en": "What does the `df.cache()` call do in Spark?"
+      },
+      "options": [
+        {
+          "fr": "Il garde le DataFrame en mémoire après son premier calcul",
+          "en": "It keeps the DataFrame in memory after first use"
+        },
+        {
+          "fr": "Il écrit immédiatement tout le DataFrame dans un fichier sur disque",
+          "en": "It immediately writes the whole DataFrame to a file on disk"
+        },
+        {
+          "fr": "Il supprime le DataFrame de la mémoire",
+          "en": "It removes the DataFrame from memory"
+        },
+        {
+          "fr": "Il copie le DataFrame entier sur chaque exécuteur",
+          "en": "It copies the whole DataFrame onto every executor"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "`cache()` est paresseux : il ne calcule rien immédiatement mais indique à Spark de conserver le résultat en mémoire lors de la première action, pour le réutiliser sans tout recalculer. C'est utile quand un même DataFrame sert à plusieurs actions. Il n'écrit pas de fichier et ne supprime rien (c'est le rôle de `unpersist()`).",
+        "en": "`cache()` is lazy: it computes nothing immediately but tells Spark to keep the result in memory during the first action, to reuse it without recomputing everything. It is useful when the same DataFrame serves several actions. It writes no file and removes nothing (that is the role of `unpersist()`)."
+      }
+    },
+    {
+      "code": "SPK-011",
+      "difficulty": "medium",
+      "tags": [
+        "spark",
+        "partitions",
+        "coalesce",
+        "repartition"
+      ],
+      "text": {
+        "fr": "À quoi sert la méthode `coalesce(n)` sur un DataFrame Spark ?",
+        "en": "What is the `coalesce(n)` method on a Spark DataFrame used for?"
+      },
+      "options": [
+        {
+          "fr": "À augmenter le nombre de partitions avec un shuffle complet",
+          "en": "To increase the number of partitions with a full shuffle"
+        },
+        {
+          "fr": "À fusionner deux DataFrames en un seul",
+          "en": "To merge two DataFrames into one"
+        },
+        {
+          "fr": "À réduire les partitions en évitant un shuffle complet",
+          "en": "To reduce partitions while avoiding a full shuffle"
+        },
+        {
+          "fr": "À remplacer les valeurs nulles par une valeur par défaut",
+          "en": "To replace null values with a default value"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "`coalesce(n)` diminue le nombre de partitions en regroupant des partitions existantes sans shuffle complet, ce qui est efficace après un filtre qui a vidé beaucoup de partitions. Augmenter le nombre de partitions se fait avec `repartition(n)`. Remplacer des valeurs nulles relève de la fonction SQL `coalesce` appliquée à des colonnes, pas de cette méthode.",
+        "en": "`coalesce(n)` decreases the number of partitions by grouping existing partitions without a full shuffle, which is efficient after a filter that emptied many partitions. Increasing the number of partitions is done with `repartition(n)`. Replacing null values is the job of the SQL function `coalesce` applied to columns, not of this method."
+      }
+    },
+    {
+      "code": "SPK-012",
+      "difficulty": "medium",
+      "tags": [
+        "spark",
+        "sparksession",
+        "api"
+      ],
+      "text": {
+        "fr": "Que représente `SparkSession` dans une application PySpark ?",
+        "en": "What does `SparkSession` represent in a PySpark application?"
+      },
+      "options": [
+        {
+          "fr": "Un fichier de configuration du système d'exploitation stocké sur chaque nœud",
+          "en": "An operating system configuration file stored on each node"
+        },
+        {
+          "fr": "Un type de partition propre aux données stockées au format CSV",
+          "en": "A kind of partition specific to data stored as CSV files"
+        },
+        {
+          "fr": "Un algorithme de compression appliqué aux fichiers de shuffle",
+          "en": "A data compression algorithm applied to shuffle files"
+        },
+        {
+          "fr": "Le point d'entrée pour créer des DataFrames et exécuter du SQL",
+          "en": "The entry point to create DataFrames and run SQL"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "`SparkSession` est le point d'entrée unifié de l'API DataFrame et de Spark SQL : on l'utilise pour lire des données, créer des DataFrames et exécuter des requêtes. Ce n'est ni un fichier de configuration, ni un type de partition, ni un algorithme de compression.",
+        "en": "`SparkSession` is the unified entry point of the DataFrame API and Spark SQL: it is used to read data, create DataFrames and run queries. It is neither a configuration file, nor a partition type, nor a compression algorithm."
+      }
+    },
+    {
+      "code": "SPK-013",
+      "difficulty": "hard",
+      "tags": [
+        "spark",
+        "rdd",
+        "shuffle",
+        "performance"
+      ],
+      "text": {
+        "fr": "Pourquoi préférer `reduceByKey` à `groupByKey` pour calculer une somme par clé sur un RDD ?",
+        "en": "Why prefer `reduceByKey` over `groupByKey` to compute a sum per key on an RDD?"
+      },
+      "options": [
+        {
+          "fr": "Il combine d'abord localement, ce qui réduit le shuffle",
+          "en": "It combines locally first, which reduces shuffled data"
+        },
+        {
+          "fr": "`groupByKey` ne peut pas traiter plus d'une clé à la fois",
+          "en": "`groupByKey` cannot handle more than one key at a time"
+        },
+        {
+          "fr": "`reduceByKey` conserve toutes les valeurs de chaque clé en mémoire",
+          "en": "`reduceByKey` keeps all the values of each key in memory"
+        },
+        {
+          "fr": "`groupByKey` est une action alors que `reduceByKey` est une transformation",
+          "en": "`groupByKey` is an action whereas `reduceByKey` is a transformation"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "`reduceByKey` effectue une pré-agrégation sur chaque partition avant le shuffle, donc beaucoup moins de données circulent sur le réseau ; `groupByKey` envoie toutes les valeurs de chaque clé puis les regroupe, ce qui consomme mémoire et réseau. Les deux sont des transformations et gèrent de nombreuses clés.",
+        "en": "`reduceByKey` pre-aggregates on each partition before the shuffle, so much less data travels over the network; `groupByKey` sends all the values of each key then groups them, which consumes memory and network. Both are transformations and handle many keys."
+      }
+    },
+    {
+      "code": "SPK-014",
+      "difficulty": "hard",
+      "tags": [
+        "spark",
+        "joins",
+        "broadcast",
+        "optimization"
+      ],
+      "text": {
+        "fr": "Dans quel cas une jointure par diffusion (broadcast join) est-elle avantageuse ?",
+        "en": "When is a broadcast join advantageous?"
+      },
+      "options": [
+        {
+          "fr": "Quand les deux tables sont énormes et de taille à peu près identique",
+          "en": "When both tables are huge and of roughly the same size as each other"
+        },
+        {
+          "fr": "Quand ni l'une ni l'autre des tables ne tient en mémoire",
+          "en": "When neither of the two tables fits in memory"
+        },
+        {
+          "fr": "Quand une table est assez petite pour aller sur chaque exécuteur",
+          "en": "When one table is small enough to go on every executor"
+        },
+        {
+          "fr": "Quand les tables n'ont aucune colonne en commun",
+          "en": "When the tables do not share any common column"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Dans un broadcast join, la petite table est copiée sur chaque exécuteur : la grande table n'a plus besoin d'être redistribuée par shuffle, ce qui accélère nettement la jointure. Cela suppose que la petite table tienne en mémoire.",
+        "en": "In a broadcast join, the small table is copied onto every executor: the large table no longer needs to be redistributed by shuffle, which speeds up the join considerably. This assumes the small table fits in memory."
+      }
+    },
+    {
+      "code": "SPK-015",
+      "difficulty": "hard",
+      "tags": [
+        "spark",
+        "data-skew",
+        "troubleshooting",
+        "scenario"
+      ],
+      "text": {
+        "fr": "Dans une étape Spark, une seule tâche dure bien plus longtemps que les autres. Quelle est la cause la plus probable ?",
+        "en": "In a Spark stage, a single task takes far longer than the others. What is the most likely cause?"
+      },
+      "options": [
+        {
+          "fr": "Le DataFrame a été mis en cache",
+          "en": "The DataFrame was cached"
+        },
+        {
+          "fr": "Un déséquilibre : une partition contient bien plus de données",
+          "en": "Data skew: one partition holds far more data"
+        },
+        {
+          "fr": "Spark exécute les transformations dans le désordre",
+          "en": "Spark runs the transformations out of order"
+        },
+        {
+          "fr": "Le code est écrit en Python plutôt qu'en Scala",
+          "en": "The code is written in Python rather than Scala"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Un déséquilibre de données (data skew), par exemple une clé très fréquente lors d'un `groupBy` ou d'une jointure, concentre beaucoup de lignes dans une partition : sa tâche traîne et retarde toute l'étape. On le traite par salage des clés ou en répartissant mieux les données. Le cache, l'ordre des transformations ou le langage n'en sont pas la cause habituelle.",
+        "en": "Data skew, for example a very frequent key during a `groupBy` or a join, concentrates many rows in one partition: its task lags and delays the whole stage. It is handled by salting keys or distributing the data better. Caching, the order of transformations or the language are not the usual cause."
+      }
     }
   ]
 }

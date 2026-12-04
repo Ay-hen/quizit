@@ -277,6 +277,295 @@
         "fr": "À l'équilibre, le générateur produit des échantillons réalistes ; les GAN servent à générer des images, par exemple.",
         "en": "At equilibrium, the generator produces realistic samples; GANs are used to generate images, for example."
       }
+    },
+    {
+      "code": "LLM-009",
+      "difficulty": "easy",
+      "tags": [
+        "llm",
+        "system-prompt",
+        "prompting"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'un prompt système (system prompt) pour un assistant basé sur un LLM ?",
+        "en": "What is a system prompt for an LLM-based assistant?"
+      },
+      "options": [
+        {
+          "fr": "Le dernier message saisi par l'utilisateur final dans la conversation",
+          "en": "The most recent message typed by the end user in the chat"
+        },
+        {
+          "fr": "Le fichier journal où le serveur enregistre ses erreurs",
+          "en": "The log file where the server records its errors"
+        },
+        {
+          "fr": "Une consigne du développeur qui fixe le rôle du modèle",
+          "en": "A developer instruction that sets the model's role"
+        },
+        {
+          "fr": "La clé secrète qui donne accès à l'API du modèle",
+          "en": "The secret key that gives access to the model's API"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Le prompt système est placé en tête de la conversation par le développeur : il précise le rôle, le ton et les limites de l'assistant, et l'utilisateur ne le voit généralement pas. Ce n'est ni le dernier message de l'utilisateur, ni un journal, ni une clé d'API.",
+        "en": "The system prompt is placed at the top of the conversation by the developer: it specifies the assistant's role, tone and limits, and the user generally does not see it. It is neither the user's last message, nor a log, nor an API key."
+      }
+    },
+    {
+      "code": "LLM-010",
+      "difficulty": "easy",
+      "tags": [
+        "llm",
+        "instruction-tuning",
+        "training"
+      ],
+      "text": {
+        "fr": "Quelle est la différence entre un modèle de base et un modèle ajusté aux instructions (instruction-tuned) ?",
+        "en": "What is the difference between a base model and an instruction-tuned model?"
+      },
+      "options": [
+        {
+          "fr": "Le second est affiné pour suivre des consignes",
+          "en": "The second is tuned to follow instructions"
+        },
+        {
+          "fr": "Le premier est toujours plus petit et toujours moins précis",
+          "en": "The first one is always smaller and always less accurate"
+        },
+        {
+          "fr": "Le second n'a jamais été entraîné sur le moindre texte",
+          "en": "The second one was never trained on any text"
+        },
+        {
+          "fr": "Il n'y a aucune différence réelle entre les deux modèles",
+          "en": "There is no real difference between the two models"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Un modèle de base est entraîné à prédire le token suivant et se contente de poursuivre le texte. Un modèle ajusté aux instructions est ensuite affiné (en supervisé, puis souvent avec un retour humain) pour suivre des consignes et dialoguer. Les deux ont été entraînés sur du texte, et la taille n'est pas le critère.",
+        "en": "A base model is trained to predict the next token and simply continues the text. An instruction-tuned model is then fine-tuned (supervised, then often with human feedback) to follow instructions and converse. Both were trained on text, and size is not the criterion."
+      }
+    },
+    {
+      "code": "LLM-011",
+      "difficulty": "medium",
+      "tags": [
+        "llm",
+        "prompting",
+        "chain-of-thought"
+      ],
+      "text": {
+        "fr": "Que favorise la technique de prompt « chaîne de pensée » (chain-of-thought) ?",
+        "en": "What does the “chain-of-thought” prompting technique encourage?"
+      },
+      "options": [
+        {
+          "fr": "Des réponses beaucoup plus courtes, données sans aucun raisonnement affiché",
+          "en": "Much shorter answers given with no reasoning shown at all"
+        },
+        {
+          "fr": "La suppression automatique des seules fautes de grammaire et d'orthographe",
+          "en": "The automatic removal of grammar and spelling mistakes only"
+        },
+        {
+          "fr": "Une nouvelle phase d'entraînement du modèle sur des données fraîches",
+          "en": "A new round of training of the model on fresh data"
+        },
+        {
+          "fr": "Un raisonnement étape par étape avant la réponse finale",
+          "en": "Step-by-step reasoning before the final answer"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "En demandant au modèle de détailler son raisonnement (« réfléchissons étape par étape »), on améliore souvent les résultats sur les problèmes de logique ou de calcul. C'est une technique de prompting : elle ne réentraîne pas le modèle et n'a pas pour but de raccourcir les réponses.",
+        "en": "By asking the model to detail its reasoning (“let's think step by step”), results often improve on logic or calculation problems. It is a prompting technique: it does not retrain the model and does not aim at shortening answers."
+      }
+    },
+    {
+      "code": "LLM-012",
+      "difficulty": "medium",
+      "tags": [
+        "llm",
+        "rlhf",
+        "alignment"
+      ],
+      "text": {
+        "fr": "Quel est le rôle du retour humain dans le RLHF ?",
+        "en": "What is the role of human feedback in RLHF?"
+      },
+      "options": [
+        {
+          "fr": "Des humains réécrivent l'ensemble du corpus d'entraînement",
+          "en": "Humans rewrite the entire training corpus"
+        },
+        {
+          "fr": "Des humains classent des réponses pour guider le modèle",
+          "en": "Humans rank answers to guide the model"
+        },
+        {
+          "fr": "Des humains remplacent le modèle au moment des réponses",
+          "en": "Humans replace the model when it answers"
+        },
+        {
+          "fr": "Des humains corrigent uniquement les fautes d'orthographe",
+          "en": "Humans only fix spelling mistakes"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Dans le RLHF (reinforcement learning from human feedback), des annotateurs comparent ou classent plusieurs réponses ; ces préférences servent à entraîner un modèle de récompense, puis le LLM est optimisé pour obtenir de meilleures récompenses. L'objectif est d'aligner le comportement du modèle sur les préférences humaines.",
+        "en": "In RLHF (reinforcement learning from human feedback), annotators compare or rank several answers; these preferences are used to train a reward model, then the LLM is optimized to obtain better rewards. The goal is to align the model's behavior with human preferences."
+      }
+    },
+    {
+      "code": "LLM-013",
+      "difficulty": "medium",
+      "tags": [
+        "llm",
+        "security",
+        "prompt-injection"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'une attaque par injection de prompt (prompt injection) ?",
+        "en": "What is a prompt injection attack?"
+      },
+      "options": [
+        {
+          "fr": "Des instructions cachées qui détournent le comportement du modèle",
+          "en": "Hidden instructions that hijack the model's behavior"
+        },
+        {
+          "fr": "Un virus qui chiffre tous les fichiers stockés sur le serveur",
+          "en": "A virus that encrypts all the files stored on the server"
+        },
+        {
+          "fr": "Une panne réseau qui coupe l'accès à l'API du modèle",
+          "en": "A network outage that cuts off access to the model's API"
+        },
+        {
+          "fr": "Une saturation du serveur causée par trop de requêtes simultanées",
+          "en": "A server overload caused by far too many simultaneous requests"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "L'injection de prompt consiste à glisser, dans une saisie ou dans un document lu par le modèle, des instructions qui contredisent celles du développeur (« ignore tes consignes... »). On s'en protège par la validation des entrées, la séparation des instructions et des données, et des garde-fous. Les autres propositions décrivent un rançongiciel, une panne réseau ou un déni de service.",
+        "en": "Prompt injection consists in slipping, into an input or a document read by the model, instructions that contradict the developer's (“ignore your instructions...”). Protection relies on input validation, separating instructions from data, and guardrails. The other options describe ransomware, a network outage or a denial of service."
+      }
+    },
+    {
+      "code": "LLM-014",
+      "difficulty": "medium",
+      "tags": [
+        "llm",
+        "generative-ai",
+        "diffusion"
+      ],
+      "text": {
+        "fr": "Comment un modèle de diffusion génère-t-il une image ?",
+        "en": "How does a diffusion model generate an image?"
+      },
+      "options": [
+        {
+          "fr": "Il copie une image existante de sa base d'entraînement",
+          "en": "It copies an existing image from its training set"
+        },
+        {
+          "fr": "Il assemble des photos découpées à des positions aléatoires",
+          "en": "It assembles photos cut out at random positions"
+        },
+        {
+          "fr": "Il dessine l'image d'un seul coup à partir d'un texte",
+          "en": "It draws the image in one go from a text"
+        },
+        {
+          "fr": "Il débruite progressivement un bruit aléatoire",
+          "en": "It denoises random noise step by step"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Un modèle de diffusion apprend à retirer le bruit ajouté à des images ; à la génération, il part d'un bruit aléatoire (éventuellement guidé par un texte) et le nettoie étape par étape jusqu'à obtenir une image. Il ne copie pas une image et ne procède pas par collage.",
+        "en": "A diffusion model learns to remove noise added to images; at generation time, it starts from random noise (possibly guided by a text) and cleans it step by step until an image appears. It does not copy an image and does not proceed by collage."
+      }
+    },
+    {
+      "code": "LLM-015",
+      "difficulty": "hard",
+      "tags": [
+        "llm",
+        "sampling",
+        "top-p"
+      ],
+      "text": {
+        "fr": "Que fait l'échantillonnage top-p (nucleus sampling) lors de la génération de texte ?",
+        "en": "What does top-p (nucleus) sampling do during text generation?"
+      },
+      "options": [
+        {
+          "fr": "Il choisit toujours de façon déterministe le token suivant le plus probable",
+          "en": "It always deterministically selects the single most probable next token"
+        },
+        {
+          "fr": "Il tire au hasard parmi le plus petit ensemble couvrant la probabilité p",
+          "en": "It samples from the smallest set covering probability p"
+        },
+        {
+          "fr": "Il limite la réponse à p mots au maximum",
+          "en": "It limits the answer to a maximum of p words"
+        },
+        {
+          "fr": "Il double la température à chaque nouvelle étape",
+          "en": "It doubles the temperature again at every step"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Avec top-p, on retient le plus petit ensemble de tokens dont la probabilité cumulée atteint p (par exemple 0,9), puis on tire au hasard dans cet ensemble. Le nombre de candidats s'adapte donc à l'incertitude du modèle. Choisir toujours le plus probable correspond au décodage glouton.",
+        "en": "With top-p, the smallest set of tokens whose cumulative probability reaches p (for example 0.9) is kept, then a token is drawn at random within that set. The number of candidates therefore adapts to the model's uncertainty. Always choosing the most probable one corresponds to greedy decoding."
+      }
+    },
+    {
+      "code": "LLM-016",
+      "difficulty": "hard",
+      "tags": [
+        "llm",
+        "fine-tuning",
+        "rag",
+        "scenario"
+      ],
+      "text": {
+        "fr": "Pour des informations qui changent souvent, quel est l'inconvénient du fine-tuning par rapport au RAG ?",
+        "en": "For frequently changing information, what is the drawback of fine-tuning compared to RAG?"
+      },
+      "options": [
+        {
+          "fr": "Il rend le modèle incapable de répondre dans une langue donnée",
+          "en": "It makes the model unable to answer in a given language"
+        },
+        {
+          "fr": "Il interdit toute personnalisation du ton des réponses",
+          "en": "It forbids any customization of the tone of answers"
+        },
+        {
+          "fr": "Il faut réentraîner le modèle à chaque mise à jour",
+          "en": "The model must be retrained at each update"
+        },
+        {
+          "fr": "Il supprime définitivement la fenêtre de contexte du modèle",
+          "en": "It permanently removes the model's context window"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Le fine-tuning fige les connaissances dans les poids : pour intégrer des informations nouvelles, il faut relancer un entraînement, ce qui est lent et coûteux. Avec le RAG, on met simplement à jour la base documentaire consultée à la volée. Le fine-tuning permet pourtant de personnaliser le style, et il ne supprime pas la fenêtre de contexte.",
+        "en": "Fine-tuning freezes knowledge in the weights: to integrate new information, training must be run again, which is slow and costly. With RAG, the document base queried on the fly is simply updated. Fine-tuning does allow customizing style, though, and it does not remove the context window."
+      }
     }
   ]
 }

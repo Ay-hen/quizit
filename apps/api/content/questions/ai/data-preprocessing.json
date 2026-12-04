@@ -211,6 +211,297 @@
         "fr": "SMOTE (Synthetic Minority Over-sampling Technique) s'applique uniquement sur l'entraînement, jamais sur le test, afin d'éviter toute fuite de données.",
         "en": "SMOTE (Synthetic Minority Over-sampling Technique) applies to the training set only, never the test set, to avoid data leakage."
       }
+    },
+    {
+      "code": "DPP-007",
+      "difficulty": "easy",
+      "tags": [
+        "preprocessing",
+        "duplicates",
+        "data-cleaning"
+      ],
+      "text": {
+        "fr": "Pourquoi supprime-t-on les enregistrements en double avant l'entraînement d'un modèle ?",
+        "en": "Why are duplicate records removed before training a model?"
+      },
+      "options": [
+        {
+          "fr": "Pour augmenter artificiellement la taille du jeu de données",
+          "en": "To artificially increase the size of the dataset"
+        },
+        {
+          "fr": "Pour ajouter des valeurs manquantes à compléter plus tard",
+          "en": "To add missing values to fill in later"
+        },
+        {
+          "fr": "Pour ne pas compter une observation deux fois",
+          "en": "To avoid counting an observation twice"
+        },
+        {
+          "fr": "Pour transformer toutes les variables en valeurs numériques",
+          "en": "To turn all the variables into numeric values"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Des doublons donnent un poids excessif à certaines observations, faussent les statistiques et peuvent faire apparaître dans l'ensemble de test des exemples déjà vus à l'entraînement. Les supprimer n'augmente pas la taille des données et n'a aucun rapport avec l'encodage.",
+        "en": "Duplicates give excessive weight to some observations, distort statistics and can make the test set contain examples already seen during training. Removing them does not increase the data size and has nothing to do with encoding."
+      }
+    },
+    {
+      "code": "DPP-008",
+      "difficulty": "easy",
+      "tags": [
+        "preprocessing",
+        "encoding",
+        "ordinal"
+      ],
+      "text": {
+        "fr": "Quel encodage convient à une variable ordonnée comme « faible < moyen < élevé » ?",
+        "en": "Which encoding suits an ordered variable such as “low < medium < high”?"
+      },
+      "options": [
+        {
+          "fr": "Un encodage ordinal (0, 1, 2)",
+          "en": "Ordinal encoding (0, 1, 2)"
+        },
+        {
+          "fr": "Un encodage one-hot sans notion d'ordre",
+          "en": "One-hot encoding with no notion of order"
+        },
+        {
+          "fr": "Un hachage aléatoire des valeurs",
+          "en": "A random hash of the values"
+        },
+        {
+          "fr": "Une suppression pure de la variable",
+          "en": "A plain removal of the variable"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "L'encodage ordinal associe des entiers croissants aux modalités et conserve la relation d'ordre. Le one-hot supposerait des catégories sans ordre et multiplierait les colonnes. Un hachage aléatoire détruirait l'information, et supprimer la variable la perdrait.",
+        "en": "Ordinal encoding associates increasing integers with the categories and preserves the order relation. One-hot would assume unordered categories and multiply the columns. A random hash would destroy the information, and removing the variable would lose it."
+      }
+    },
+    {
+      "code": "DPP-009",
+      "difficulty": "medium",
+      "tags": [
+        "preprocessing",
+        "imputation",
+        "median",
+        "calculation"
+      ],
+      "text": {
+        "fr": "Une colonne contient `2, 4, ?, 6, 100` où `?` est une valeur manquante. Quelle valeur donne l'imputation par la médiane ?",
+        "en": "A column contains `2, 4, ?, 6, 100` where `?` is a missing value. Which value does median imputation give?"
+      },
+      "options": [
+        {
+          "fr": "28",
+          "en": "28"
+        },
+        {
+          "fr": "4",
+          "en": "4"
+        },
+        {
+          "fr": "6",
+          "en": "6"
+        },
+        {
+          "fr": "5",
+          "en": "5"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "On calcule la médiane des valeurs connues 2, 4, 6 et 100 : elle vaut (4 + 6) / 2 = 5. La moyenne, 28, serait fortement tirée par la valeur extrême 100, ce qui rend la médiane plus robuste. Les valeurs 4 et 6 ne sont que les deux valeurs centrales prises séparément.",
+        "en": "The median of the known values 2, 4, 6 and 100 is computed: it equals (4 + 6) / 2 = 5. The mean, 28, would be strongly pulled by the extreme value 100, which makes the median more robust. The values 4 and 6 are only the two central values taken separately."
+      }
+    },
+    {
+      "code": "DPP-010",
+      "difficulty": "medium",
+      "tags": [
+        "preprocessing",
+        "feature-scaling",
+        "knn"
+      ],
+      "text": {
+        "fr": "Quel algorithme est le plus sensible à l'absence de mise à l'échelle des variables ?",
+        "en": "Which algorithm is the most sensitive to unscaled features?"
+      },
+      "options": [
+        {
+          "fr": "Un arbre de décision",
+          "en": "A decision tree"
+        },
+        {
+          "fr": "Les k plus proches voisins (k-NN)",
+          "en": "k-nearest neighbors (k-NN)"
+        },
+        {
+          "fr": "Une forêt aléatoire",
+          "en": "A random forest"
+        },
+        {
+          "fr": "Un modèle de gradient boosting sur arbres",
+          "en": "A tree-based gradient boosting model"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "k-NN repose sur des distances : une variable à grande échelle (un salaire en dirhams) écrase une variable à petite échelle (l'âge). Les modèles à base d'arbres (arbre, forêt, boosting) comparent des seuils variable par variable et n'ont pas besoin de mise à l'échelle.",
+        "en": "k-NN relies on distances: a large-scale feature (a salary in dirhams) swamps a small-scale one (age). Tree-based models (tree, forest, boosting) compare thresholds feature by feature and do not need scaling."
+      }
+    },
+    {
+      "code": "DPP-011",
+      "difficulty": "medium",
+      "tags": [
+        "preprocessing",
+        "feature-selection",
+        "feature-extraction"
+      ],
+      "text": {
+        "fr": "Quelle est la différence entre la sélection et l'extraction de caractéristiques ?",
+        "en": "What is the difference between feature selection and feature extraction?"
+      },
+      "options": [
+        {
+          "fr": "La sélection garde des variables d'origine ; l'extraction en construit de nouvelles",
+          "en": "Selection keeps original features; extraction builds new ones"
+        },
+        {
+          "fr": "La sélection crée de nouvelles variables ; l'extraction supprime des lignes",
+          "en": "Selection builds new features; extraction removes rows"
+        },
+        {
+          "fr": "Les deux termes désignent exactement la même opération",
+          "en": "Both terms designate exactly the same operation"
+        },
+        {
+          "fr": "La sélection s'applique au test seulement ; l'extraction à l'entraînement",
+          "en": "Selection applies to the test set only; extraction to training"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "La sélection conserve un sous-ensemble des variables existantes (par exemple les plus liées à la cible). L'extraction construit de nouvelles variables à partir des anciennes, comme les composantes de l'ACP. Ce ne sont donc pas des synonymes, et aucune ne dépend de l'ensemble de test.",
+        "en": "Selection keeps a subset of the existing features (for example those most related to the target). Extraction builds new features from the old ones, like PCA components. They are therefore not synonyms, and neither depends on the test set."
+      }
+    },
+    {
+      "code": "DPP-012",
+      "difficulty": "medium",
+      "tags": [
+        "preprocessing",
+        "transformation",
+        "skewness"
+      ],
+      "text": {
+        "fr": "Pour quel type de distribution applique-t-on souvent une transformation logarithmique ?",
+        "en": "For which type of distribution is a logarithmic transformation often applied?"
+      },
+      "options": [
+        {
+          "fr": "Une distribution déjà parfaitement symétrique",
+          "en": "A distribution that is already perfectly symmetric"
+        },
+        {
+          "fr": "Une distribution contenant uniquement des valeurs négatives",
+          "en": "A distribution containing only negative values"
+        },
+        {
+          "fr": "Une variable catégorielle à nombreuses modalités",
+          "en": "A categorical variable with many categories"
+        },
+        {
+          "fr": "Une distribution asymétrique à droite, comme les revenus",
+          "en": "A right-skewed distribution, such as incomes"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Le logarithme comprime les grandes valeurs et réduit l'asymétrie à droite d'une variable positive comme un revenu ou un prix. Il est inutile sur une distribution déjà symétrique, ne s'applique pas aux valeurs négatives ou nulles sans ajustement, et ne concerne pas les variables catégorielles.",
+        "en": "The logarithm compresses large values and reduces the right skew of a positive variable such as an income or a price. It is pointless on an already symmetric distribution, does not apply to negative or zero values without adjustment, and does not concern categorical variables."
+      }
+    },
+    {
+      "code": "DPP-013",
+      "difficulty": "hard",
+      "tags": [
+        "preprocessing",
+        "train-test-split",
+        "data-leakage",
+        "scaling"
+      ],
+      "text": {
+        "fr": "Pourquoi ajuste-t-on (fit) un normalisateur sur l'ensemble d'entraînement seulement avant de l'appliquer au test ?",
+        "en": "Why is a scaler fitted on the training set only before being applied to the test set?"
+      },
+      "options": [
+        {
+          "fr": "Pour que le jeu de test finisse plus grand qu'avant",
+          "en": "So that the test set ends up larger than before"
+        },
+        {
+          "fr": "Pour garder l'information du test hors de la transformation",
+          "en": "To keep test information out of the transformation"
+        },
+        {
+          "fr": "Parce qu'il est interdit de mettre à l'échelle les données de test",
+          "en": "Because test data are never allowed to be scaled"
+        },
+        {
+          "fr": "Pour rendre l'entraînement nettement plus rapide",
+          "en": "To make the model train noticeably faster"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Si la moyenne et l'écart-type étaient calculés sur l'ensemble complet, la transformation contiendrait de l'information venant du test : c'est une fuite de données qui rend l'évaluation trop optimiste. On apprend donc les paramètres sur l'entraînement, puis on les applique tels quels au test.",
+        "en": "If the mean and standard deviation were computed on the full dataset, the transformation would contain information coming from the test set: this is data leakage that makes the evaluation too optimistic. The parameters are therefore learned on the training set, then applied as they are to the test set."
+      }
+    },
+    {
+      "code": "DPP-014",
+      "difficulty": "hard",
+      "tags": [
+        "preprocessing",
+        "encoding",
+        "high-cardinality",
+        "scenario"
+      ],
+      "text": {
+        "fr": "Une colonne `product_code` compte 5 000 valeurs distinctes. Pourquoi l'encodage one-hot pose-t-il problème ?",
+        "en": "A `product_code` column has 5,000 distinct values. Why is one-hot encoding problematic?"
+      },
+      "options": [
+        {
+          "fr": "Il supprime toute information de la colonne",
+          "en": "It removes all information from the column"
+        },
+        {
+          "fr": "Il ne fonctionne qu'avec des valeurs numériques",
+          "en": "It only works with numeric values"
+        },
+        {
+          "fr": "Il crée des milliers de colonnes presque vides",
+          "en": "It creates thousands of mostly empty columns"
+        },
+        {
+          "fr": "Il impose un ordre arbitraire entre les codes",
+          "en": "It imposes an arbitrary order between the codes"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Le one-hot crée une colonne par valeur distincte, soit ici 5 000 colonnes presque toutes à zéro : la mémoire et le temps de calcul explosent et le risque de surapprentissage augmente. On préfère alors l'encodage par fréquence, par cible (avec précautions) ou des embeddings.",
+        "en": "One-hot creates one column per distinct value, here 5,000 columns almost all at zero: memory and computation time explode and the risk of overfitting increases. Frequency encoding, target encoding (with care) or embeddings are then preferred."
+      }
     }
   ]
 }

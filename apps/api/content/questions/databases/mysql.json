@@ -175,6 +175,298 @@
         "fr": "Avec deux arguments, `LIMIT offset, nombre` : décalage de 5 lignes, puis 10 lignes retournées (équivalent à LIMIT 10 OFFSET 5).",
         "en": "With two arguments, `LIMIT offset, count`: skip 5 rows, then return 10 rows (equivalent to LIMIT 10 OFFSET 5)."
       }
+    },
+    {
+      "code": "MYS-006",
+      "difficulty": "easy",
+      "tags": [
+        "mysql",
+        "commands",
+        "administration"
+      ],
+      "text": {
+        "fr": "Quelle commande MySQL affiche la liste des bases de données du serveur ?",
+        "en": "Which MySQL command displays the list of the server's databases?"
+      },
+      "options": [
+        {
+          "fr": "`LIST DATABASES;`",
+          "en": "`LIST DATABASES;`"
+        },
+        {
+          "fr": "`SHOW DATABASES;`",
+          "en": "`SHOW DATABASES;`"
+        },
+        {
+          "fr": "`SELECT DATABASES;`",
+          "en": "`SELECT DATABASES;`"
+        },
+        {
+          "fr": "`DESCRIBE DATABASES;`",
+          "en": "`DESCRIBE DATABASES;`"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "`SHOW DATABASES;` liste les bases visibles par l'utilisateur courant. `LIST DATABASES` et `SELECT DATABASES` ne sont pas des commandes MySQL valides, et `DESCRIBE` s'applique à une table.",
+        "en": "`SHOW DATABASES;` lists the databases visible to the current user. `LIST DATABASES` and `SELECT DATABASES` are not valid MySQL commands, and `DESCRIBE` applies to a table."
+      }
+    },
+    {
+      "code": "MYS-007",
+      "difficulty": "easy",
+      "tags": [
+        "mysql",
+        "backup",
+        "mysqldump"
+      ],
+      "text": {
+        "fr": "Quel outil de MySQL crée une sauvegarde logique sous forme d'instructions SQL ?",
+        "en": "Which MySQL tool creates a logical backup in the form of SQL statements?"
+      },
+      "options": [
+        {
+          "fr": "`mysqlcheck`",
+          "en": "`mysqlcheck`"
+        },
+        {
+          "fr": "`mysqladmin`",
+          "en": "`mysqladmin`"
+        },
+        {
+          "fr": "`mysqlimport`",
+          "en": "`mysqlimport`"
+        },
+        {
+          "fr": "`mysqldump`",
+          "en": "`mysqldump`"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "`mysqldump` génère un fichier d'instructions SQL (`CREATE TABLE`, `INSERT`) qui permet de recréer la base. `mysqlimport` charge des fichiers de données, `mysqlcheck` vérifie et répare des tables et `mysqladmin` administre le serveur.",
+        "en": "`mysqldump` generates a file of SQL statements (`CREATE TABLE`, `INSERT`) that allows the database to be recreated. `mysqlimport` loads data files, `mysqlcheck` checks and repairs tables and `mysqladmin` administers the server."
+      }
+    },
+    {
+      "code": "MYS-008",
+      "difficulty": "medium",
+      "tags": [
+        "mysql",
+        "character-set",
+        "unicode",
+        "utf8mb4"
+      ],
+      "text": {
+        "fr": "Pourquoi préférer le jeu de caractères utf8mb4 à utf8 dans MySQL ?",
+        "en": "Why prefer the utf8mb4 character set over utf8 in MySQL?"
+      },
+      "options": [
+        {
+          "fr": "Il gère tout Unicode, y compris les émojis sur 4 octets",
+          "en": "It supports all Unicode, including 4-byte emojis"
+        },
+        {
+          "fr": "Il occupe toujours nettement moins d'espace de stockage",
+          "en": "It always takes noticeably less storage space"
+        },
+        {
+          "fr": "Il est le seul jeu de caractères compatible avec InnoDB",
+          "en": "It is the only character set compatible with InnoDB"
+        },
+        {
+          "fr": "Il chiffre automatiquement tous les textes enregistrés",
+          "en": "It automatically encrypts all the stored texts"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Dans MySQL, `utf8` (alias de utf8mb3) n'encode que 3 octets par caractère et ne peut pas stocker les émojis ou certains caractères rares ; `utf8mb4` couvre tout Unicode avec jusqu'à 4 octets. Il peut occuper plus d'espace, n'est pas obligatoire pour InnoDB et ne chiffre rien.",
+        "en": "In MySQL, `utf8` (an alias of utf8mb3) only encodes 3 bytes per character and cannot store emojis or some rare characters; `utf8mb4` covers all Unicode with up to 4 bytes. It may take more space, is not required for InnoDB and encrypts nothing."
+      }
+    },
+    {
+      "code": "MYS-009",
+      "difficulty": "medium",
+      "tags": [
+        "mysql",
+        "data-types",
+        "char",
+        "varchar"
+      ],
+      "text": {
+        "fr": "Quelle est la différence entre `CHAR(10)` et `VARCHAR(10)` ?",
+        "en": "What is the difference between `CHAR(10)` and `VARCHAR(10)`?"
+      },
+      "options": [
+        {
+          "fr": "`CHAR` accepte du texte alors que `VARCHAR` n'accepte que des nombres",
+          "en": "`CHAR` accepts text whereas `VARCHAR` only accepts numbers"
+        },
+        {
+          "fr": "`VARCHAR` a toujours une longueur fixe de 10 caractères",
+          "en": "`VARCHAR` always has a fixed length of 10 characters"
+        },
+        {
+          "fr": "`CHAR` a une longueur fixe, `VARCHAR` une longueur variable",
+          "en": "`CHAR` has a fixed length, `VARCHAR` a variable length"
+        },
+        {
+          "fr": "Les deux types ont exactement le même stockage",
+          "en": "Both types have exactly the same storage"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "`CHAR(10)` réserve toujours 10 caractères (complétés par des espaces), alors que `VARCHAR(10)` ne stocke que la longueur réellement utilisée, jusqu'à 10 caractères, plus un petit préfixe de longueur. `CHAR` convient aux valeurs de taille constante (codes), `VARCHAR` aux textes variables.",
+        "en": "`CHAR(10)` always reserves 10 characters (padded with spaces), whereas `VARCHAR(10)` only stores the length actually used, up to 10 characters, plus a small length prefix. `CHAR` suits constant-size values (codes), `VARCHAR` variable texts."
+      }
+    },
+    {
+      "code": "MYS-010",
+      "difficulty": "medium",
+      "tags": [
+        "mysql",
+        "upsert",
+        "on-duplicate-key-update"
+      ],
+      "text": {
+        "fr": "Que fait `INSERT ... ON DUPLICATE KEY UPDATE` ?",
+        "en": "What does `INSERT ... ON DUPLICATE KEY UPDATE` do?"
+      },
+      "options": [
+        {
+          "fr": "Il supprime la ligne en conflit puis s'arrête sans rien insérer",
+          "en": "It deletes the conflicting row and then stops without inserting anything"
+        },
+        {
+          "fr": "Il ignore toujours la ligne sans produire la moindre erreur",
+          "en": "It always skips the row without producing any error"
+        },
+        {
+          "fr": "Il duplique la ligne existante dans la même table",
+          "en": "It duplicates the existing row in the same table"
+        },
+        {
+          "fr": "Il insère, ou met à jour la ligne en cas de conflit de clé",
+          "en": "It inserts, or updates the row on a key conflict"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Si l'insertion viole une clé primaire ou une contrainte UNIQUE, MySQL exécute la clause `UPDATE` sur la ligne existante au lieu de renvoyer une erreur : c'est un « upsert ». `INSERT IGNORE` ignorerait simplement la ligne en conflit.",
+        "en": "If the insertion violates a primary key or a UNIQUE constraint, MySQL runs the `UPDATE` clause on the existing row instead of returning an error: it is an “upsert”. `INSERT IGNORE` would simply skip the conflicting row."
+      }
+    },
+    {
+      "code": "MYS-011",
+      "difficulty": "medium",
+      "tags": [
+        "mysql",
+        "aggregation",
+        "group-concat"
+      ],
+      "text": {
+        "fr": "Que renvoie `GROUP_CONCAT(nom)` associé à un `GROUP BY service` ?",
+        "en": "What does `GROUP_CONCAT(nom)` return when combined with `GROUP BY service`?"
+      },
+      "options": [
+        {
+          "fr": "Une chaîne réunissant les valeurs de chaque groupe",
+          "en": "One string joining the values of each group"
+        },
+        {
+          "fr": "Le nombre de valeurs de chaque groupe",
+          "en": "The number of values in each group"
+        },
+        {
+          "fr": "La plus longue valeur de chaque groupe",
+          "en": "The longest value in each group"
+        },
+        {
+          "fr": "Un tableau JSON de toute la table",
+          "en": "A JSON array of the whole table"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "`GROUP_CONCAT` concatène en une seule chaîne les valeurs d'un groupe, séparées par une virgule par défaut (par exemple `Amine,Sara,Youssef` pour un service). Pour compter on utilise `COUNT`, et pour la valeur la plus longue il faudrait combiner `MAX` et `LENGTH`.",
+        "en": "`GROUP_CONCAT` concatenates the values of a group into one string, separated by a comma by default (for example `Amine,Sara,Youssef` for a department). To count, `COUNT` is used, and for the longest value `MAX` and `LENGTH` would have to be combined."
+      }
+    },
+    {
+      "code": "MYS-012",
+      "difficulty": "hard",
+      "tags": [
+        "mysql",
+        "replication",
+        "binlog",
+        "recovery"
+      ],
+      "text": {
+        "fr": "Que contient le journal binaire (binlog) de MySQL ?",
+        "en": "What does MySQL's binary log (binlog) contain?"
+      },
+      "options": [
+        {
+          "fr": "Uniquement les requêtes lentes qui dépassent un seuil de durée sur le serveur",
+          "en": "Only the slow queries that exceeded a time threshold on the server"
+        },
+        {
+          "fr": "Les mots de passe de tous les utilisateurs en clair",
+          "en": "The passwords of all the users stored in clear text"
+        },
+        {
+          "fr": "Les modifications de données, pour la réplication et la restauration",
+          "en": "Data changes, for replication and point-in-time recovery"
+        },
+        {
+          "fr": "Les erreurs de connexion des clients",
+          "en": "The connection errors raised by the clients"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Le binlog enregistre les événements qui modifient les données (INSERT, UPDATE, DELETE, DDL). Les réplicas le relisent pour se synchroniser, et on le rejoue après une sauvegarde pour restaurer la base à un instant précis. Les requêtes lentes ont leur propre journal, et les mots de passe n'y figurent pas en clair.",
+        "en": "The binlog records the events that modify data (INSERT, UPDATE, DELETE, DDL). Replicas reread it to synchronize, and it is replayed after a backup to restore the database to a precise point in time. Slow queries have their own log, and passwords do not appear in it in clear text."
+      }
+    },
+    {
+      "code": "MYS-013",
+      "difficulty": "hard",
+      "tags": [
+        "mysql",
+        "explain",
+        "optimization",
+        "full-table-scan"
+      ],
+      "text": {
+        "fr": "Dans le résultat de `EXPLAIN`, que signifie la valeur `type = ALL` ?",
+        "en": "In the output of `EXPLAIN`, what does the value `type = ALL` mean?"
+      },
+      "options": [
+        {
+          "fr": "Le premier index disponible est utilisé pour toute la requête",
+          "en": "The first available index is used for the whole query"
+        },
+        {
+          "fr": "Un parcours complet de la table (full table scan)",
+          "en": "A full table scan"
+        },
+        {
+          "fr": "Toutes les colonnes de la table sont indexées",
+          "en": "All the columns of the table are indexed"
+        },
+        {
+          "fr": "Tous les verrous de la table sont acquis",
+          "en": "All the locks on the table are acquired"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "`type = ALL` indique que MySQL lit toutes les lignes de la table pour répondre à la requête, souvent signe d'un index manquant sur la colonne filtrée. On préfère des types comme `ref`, `range` ou `const`, qui exploitent un index.",
+        "en": "`type = ALL` indicates that MySQL reads all the rows of the table to answer the query, often a sign of a missing index on the filtered column. Types such as `ref`, `range` or `const`, which use an index, are preferred."
+      }
     }
   ]
 }

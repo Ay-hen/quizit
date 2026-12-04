@@ -350,6 +350,297 @@
         "fr": "5432 pour PostgreSQL, 3306 pour MySQL, 1433 pour SQL Server et 27017 pour MongoDB.",
         "en": "5432 for PostgreSQL, 3306 for MySQL, 1433 for SQL Server and 27017 for MongoDB."
       }
+    },
+    {
+      "code": "PGS-011",
+      "difficulty": "easy",
+      "tags": [
+        "postgresql",
+        "backup",
+        "pg-dump"
+      ],
+      "text": {
+        "fr": "Quel outil crée une sauvegarde logique d'une base PostgreSQL ?",
+        "en": "Which tool creates a logical backup of a PostgreSQL database?"
+      },
+      "options": [
+        {
+          "fr": "`pg_ctl`",
+          "en": "`pg_ctl`"
+        },
+        {
+          "fr": "`psql -l`",
+          "en": "`psql -l`"
+        },
+        {
+          "fr": "`pg_dump`",
+          "en": "`pg_dump`"
+        },
+        {
+          "fr": "`pg_isready`",
+          "en": "`pg_isready`"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "`pg_dump` exporte une base (schéma et données) sous forme de script SQL ou d'archive que l'on restaure avec `psql` ou `pg_restore`. `pg_ctl` démarre et arrête le serveur, `psql -l` liste les bases et `pg_isready` teste si le serveur répond.",
+        "en": "`pg_dump` exports a database (schema and data) as an SQL script or an archive restored with `psql` or `pg_restore`. `pg_ctl` starts and stops the server, `psql -l` lists the databases and `pg_isready` checks whether the server responds."
+      }
+    },
+    {
+      "code": "PGS-012",
+      "difficulty": "easy",
+      "tags": [
+        "postgresql",
+        "operators",
+        "ilike"
+      ],
+      "text": {
+        "fr": "Que fait l'opérateur `ILIKE` en PostgreSQL ?",
+        "en": "What does the `ILIKE` operator do in PostgreSQL?"
+      },
+      "options": [
+        {
+          "fr": "Il compare un motif sans tenir compte de la casse",
+          "en": "It matches a pattern ignoring case"
+        },
+        {
+          "fr": "Il compare uniquement des nombres entre eux",
+          "en": "It only compares numbers with each other"
+        },
+        {
+          "fr": "Il ignore automatiquement toutes les valeurs nulles",
+          "en": "It automatically ignores all the null values"
+        },
+        {
+          "fr": "Il trie les résultats par ordre alphabétique croissant",
+          "en": "It sorts the results in ascending alphabetical order"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "`ILIKE` fonctionne comme `LIKE` mais sans distinguer majuscules et minuscules : `nom ILIKE 'amine%'` trouve aussi `Amine`. C'est une extension de PostgreSQL. Il ne compare pas des nombres, ne traite pas spécialement les nulls et ne trie rien.",
+        "en": "`ILIKE` works like `LIKE` but without distinguishing uppercase and lowercase: `nom ILIKE 'amine%'` also finds `Amine`. It is a PostgreSQL extension. It does not compare numbers, does not treat nulls specially and sorts nothing."
+      }
+    },
+    {
+      "code": "PGS-013",
+      "difficulty": "medium",
+      "tags": [
+        "postgresql",
+        "materialized-view",
+        "performance"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'une vue matérialisée dans PostgreSQL ?",
+        "en": "What is a materialized view in PostgreSQL?"
+      },
+      "options": [
+        {
+          "fr": "Une vue qui réexécute toujours sa requête en temps réel",
+          "en": "A view that always reruns its query in real time"
+        },
+        {
+          "fr": "Une copie de sauvegarde de la base de données entière",
+          "en": "A backup copy of the entire database"
+        },
+        {
+          "fr": "Une table temporaire supprimée à la fin de la connexion",
+          "en": "A temporary table dropped when the connection ends"
+        },
+        {
+          "fr": "Une vue dont le résultat est stocké sur disque",
+          "en": "A view whose result is stored on disk"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Une vue matérialisée enregistre physiquement le résultat de sa requête, ce qui accélère les lectures de requêtes lourdes. Ses données ne se mettent à jour qu'avec `REFRESH MATERIALIZED VIEW`. Une vue ordinaire, elle, réexécute sa requête à chaque appel.",
+        "en": "A materialized view physically stores the result of its query, which speeds up reads of heavy queries. Its data is only updated with `REFRESH MATERIALIZED VIEW`. An ordinary view, on the other hand, reruns its query on each call."
+      }
+    },
+    {
+      "code": "PGS-014",
+      "difficulty": "medium",
+      "tags": [
+        "postgresql",
+        "schema",
+        "namespaces"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'un schéma (schema) dans PostgreSQL ?",
+        "en": "What is a schema in PostgreSQL?"
+      },
+      "options": [
+        {
+          "fr": "Un diagramme dessiné par les développeurs pour documenter les tables d'une base",
+          "en": "A diagram drawn by the developers to document the tables of a database"
+        },
+        {
+          "fr": "Un espace de noms d'une base regroupant tables, vues et fonctions",
+          "en": "A namespace within a database grouping tables, views and functions"
+        },
+        {
+          "fr": "Une copie de la base entière gardée sur un autre serveur en lecture",
+          "en": "A copy of the whole database kept on another server for reading"
+        },
+        {
+          "fr": "Un type de données réservé aux textes très longs",
+          "en": "A data type reserved for storing very long text values"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Un schéma est un espace de noms à l'intérieur d'une base : il regroupe tables, vues et fonctions, et permet d'avoir deux tables de même nom dans des schémas différents (`public` est le schéma par défaut). Ce n'est ni un diagramme, ni une copie, ni un type de données.",
+        "en": "A schema is a namespace inside a database: it groups tables, views and functions, and allows two tables with the same name in different schemas (`public` is the default schema). It is neither a diagram, nor a copy, nor a data type."
+      }
+    },
+    {
+      "code": "PGS-015",
+      "difficulty": "medium",
+      "tags": [
+        "postgresql",
+        "copy",
+        "bulk-load",
+        "csv"
+      ],
+      "text": {
+        "fr": "Quelle commande charge efficacement un fichier CSV dans une table PostgreSQL ?",
+        "en": "Which command efficiently loads a CSV file into a PostgreSQL table?"
+      },
+      "options": [
+        {
+          "fr": "`COPY clients FROM '/tmp/clients.csv' WITH (FORMAT csv, HEADER)`",
+          "en": "`COPY clients FROM '/tmp/clients.csv' WITH (FORMAT csv, HEADER)`"
+        },
+        {
+          "fr": "`LOAD DATA INFILE '/tmp/clients.csv' INTO TABLE clients FIELDS TERMINATED BY ','`",
+          "en": "`LOAD DATA INFILE '/tmp/clients.csv' INTO TABLE clients FIELDS TERMINATED BY ','`"
+        },
+        {
+          "fr": "`IMPORT clients FROM '/tmp/clients.csv' AS CSV WITH HEADER ROW`",
+          "en": "`IMPORT clients FROM '/tmp/clients.csv' AS CSV WITH HEADER ROW`"
+        },
+        {
+          "fr": "`INSERT INTO clients FILE '/tmp/clients.csv' FORMAT csv HEADER ROW`",
+          "en": "`INSERT INTO clients FILE '/tmp/clients.csv' FORMAT csv HEADER ROW`"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "`COPY` est la commande native de PostgreSQL pour importer ou exporter des données en masse, bien plus rapide que de nombreux `INSERT`. `LOAD DATA INFILE` est la syntaxe de MySQL, et les deux autres commandes n'existent pas.",
+        "en": "`COPY` is PostgreSQL's native command to import or export data in bulk, much faster than many `INSERT` statements. `LOAD DATA INFILE` is MySQL syntax, and the other two commands do not exist."
+      }
+    },
+    {
+      "code": "PGS-016",
+      "difficulty": "medium",
+      "tags": [
+        "postgresql",
+        "upsert",
+        "on-conflict"
+      ],
+      "text": {
+        "fr": "Que fait `INSERT ... ON CONFLICT DO NOTHING` en PostgreSQL ?",
+        "en": "What does `INSERT ... ON CONFLICT DO NOTHING` do in PostgreSQL?"
+      },
+      "options": [
+        {
+          "fr": "Il supprime la ligne existante puis insère la nouvelle",
+          "en": "It deletes the existing row then inserts the new one"
+        },
+        {
+          "fr": "Il met toujours à jour la ligne existante",
+          "en": "It always updates the existing row"
+        },
+        {
+          "fr": "Il renvoie une erreur et annule la transaction",
+          "en": "It raises an error and cancels the transaction"
+        },
+        {
+          "fr": "Il ignore la ligne en conflit sans erreur",
+          "en": "It skips the conflicting row without an error"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Quand une ligne viole une contrainte d'unicité, `ON CONFLICT DO NOTHING` l'ignore silencieusement au lieu de lever une erreur. Pour mettre à jour la ligne existante, on écrit `ON CONFLICT (...) DO UPDATE`, l'équivalent PostgreSQL d'un upsert.",
+        "en": "When a row violates a uniqueness constraint, `ON CONFLICT DO NOTHING` silently skips it instead of raising an error. To update the existing row, `ON CONFLICT (...) DO UPDATE` is written, PostgreSQL's equivalent of an upsert."
+      }
+    },
+    {
+      "code": "PGS-017",
+      "difficulty": "hard",
+      "tags": [
+        "postgresql",
+        "explain-analyze",
+        "query-plan",
+        "optimization"
+      ],
+      "text": {
+        "fr": "Qu'ajoute `EXPLAIN ANALYZE` par rapport à `EXPLAIN` en PostgreSQL ?",
+        "en": "What does `EXPLAIN ANALYZE` add compared with `EXPLAIN` in PostgreSQL?"
+      },
+      "options": [
+        {
+          "fr": "Il réécrit automatiquement la requête pour l'accélérer",
+          "en": "It automatically rewrites the query to make it faster"
+        },
+        {
+          "fr": "Il exécute vraiment la requête et affiche temps et lignes réels",
+          "en": "It really runs the query and shows actual times and rows"
+        },
+        {
+          "fr": "Il crée tous les index manquants sur les tables utilisées",
+          "en": "It creates all the missing indexes on the tables used"
+        },
+        {
+          "fr": "Il affiche seulement le coût estimé, sans aucune mesure de durée",
+          "en": "It only displays the estimated cost, without any timing"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "`EXPLAIN` affiche seulement le plan estimé, alors que `EXPLAIN ANALYZE` exécute vraiment la requête et ajoute les temps et nombres de lignes réels, pour comparer l'estimation à la réalité. Attention : un `UPDATE` ou un `DELETE` est réellement exécuté, il faut donc l'encadrer d'une transaction annulée.",
+        "en": "`EXPLAIN` only shows the estimated plan, whereas `EXPLAIN ANALYZE` really runs the query and adds the actual times and row counts, to compare the estimate with reality. Beware: an `UPDATE` or a `DELETE` is actually executed, so it must be wrapped in a transaction that is rolled back."
+      }
+    },
+    {
+      "code": "PGS-018",
+      "difficulty": "hard",
+      "tags": [
+        "postgresql",
+        "indexes",
+        "partial-index",
+        "optimization"
+      ],
+      "text": {
+        "fr": "Quel est l'intérêt d'un index partiel `CREATE INDEX ON commandes (date) WHERE statut = 'ouvert'` ?",
+        "en": "What is the benefit of a partial index `CREATE INDEX ON commandes (date) WHERE statut = 'ouvert'`?"
+      },
+      "options": [
+        {
+          "fr": "Il indexe toutes les lignes de la table mais en lecture seule",
+          "en": "It indexes all the rows of the table but in read-only mode"
+        },
+        {
+          "fr": "Il remplace automatiquement la clé primaire de la table",
+          "en": "It automatically replaces the table's primary key"
+        },
+        {
+          "fr": "Il est plus petit car il n'indexe que les lignes concernées",
+          "en": "It is smaller since it indexes only matching rows"
+        },
+        {
+          "fr": "Il chiffre la colonne indexée sur le disque du serveur",
+          "en": "It encrypts the indexed column on the server's disk"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Un index partiel n'indexe que les lignes qui satisfont la clause `WHERE` (ici les commandes ouvertes) : il est plus petit, donc plus rapide à parcourir et à maintenir, et il sert aux requêtes qui reprennent la même condition. Il ne remplace pas la clé primaire et ne chiffre rien.",
+        "en": "A partial index only indexes the rows that satisfy the `WHERE` clause (here the open orders): it is smaller, therefore faster to scan and maintain, and it serves queries that repeat the same condition. It does not replace the primary key and encrypts nothing."
+      }
     }
   ]
 }

@@ -206,6 +206,292 @@
         "fr": "BERT et les grands modèles de langage utilisent cette approche pour pré-entraîner sur d'énormes corpus sans annotation manuelle.",
         "en": "BERT and large language models use this approach to pretrain on huge corpora without manual annotation."
       }
+    },
+    {
+      "code": "LPD-007",
+      "difficulty": "easy",
+      "tags": [
+        "reinforcement-learning",
+        "paradigms",
+        "examples"
+      ],
+      "text": {
+        "fr": "Lequel de ces exemples relève de l'apprentissage par renforcement ?",
+        "en": "Which of these examples is reinforcement learning?"
+      },
+      "options": [
+        {
+          "fr": "Classer des courriels en spam ou non-spam à partir d'exemples étiquetés",
+          "en": "Classifying emails as spam or not spam from labeled examples"
+        },
+        {
+          "fr": "Un robot qui apprend à marcher par essais, erreurs et récompenses",
+          "en": "A robot learning to walk through trial, error and rewards"
+        },
+        {
+          "fr": "Regrouper des clients par similarité sans étiquettes",
+          "en": "Grouping customers by similarity with no labels"
+        },
+        {
+          "fr": "Prédire le prix d'un logement à partir de ses caractéristiques",
+          "en": "Predicting a home's price from its characteristics"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "En apprentissage par renforcement, un agent interagit avec un environnement et améliore son comportement grâce aux récompenses reçues. Les autres exemples relèvent respectivement de la classification supervisée, du regroupement non supervisé et de la régression supervisée.",
+        "en": "In reinforcement learning, an agent interacts with an environment and improves its behavior thanks to the rewards received. The other examples are respectively supervised classification, unsupervised clustering and supervised regression."
+      }
+    },
+    {
+      "code": "LPD-008",
+      "difficulty": "medium",
+      "tags": [
+        "reinforcement-learning",
+        "exploration",
+        "exploitation"
+      ],
+      "text": {
+        "fr": "Qu'est-ce que le dilemme exploration–exploitation en apprentissage par renforcement ?",
+        "en": "What is the exploration–exploitation dilemma in reinforcement learning?"
+      },
+      "options": [
+        {
+          "fr": "Choisir entre entraîner le modèle et le déployer",
+          "en": "Choosing between training the model and deploying it"
+        },
+        {
+          "fr": "Choisir entre données étiquetées et données non étiquetées",
+          "en": "Choosing between labeled and unlabeled data"
+        },
+        {
+          "fr": "Choisir entre un réseau profond et un réseau peu profond",
+          "en": "Choosing between a deep and a shallow network"
+        },
+        {
+          "fr": "Arbitrer entre actions nouvelles et meilleures actions connues",
+          "en": "Trading off new actions against known best ones"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "L'agent doit explorer (essayer des actions peu connues, au risque d'une récompense plus faible) pour découvrir de meilleures stratégies, mais aussi exploiter ce qu'il sait déjà être efficace. Une stratégie comme epsilon-greedy dose ces deux comportements. Les autres propositions n'ont aucun rapport avec ce compromis.",
+        "en": "The agent must explore (try little-known actions, at the risk of a lower reward) to discover better strategies, but also exploit what it already knows to be effective. A strategy such as epsilon-greedy balances these two behaviors. The other options have nothing to do with this trade-off."
+      }
+    },
+    {
+      "code": "LPD-009",
+      "difficulty": "hard",
+      "tags": [
+        "reinforcement-learning",
+        "q-learning",
+        "value-function"
+      ],
+      "text": {
+        "fr": "Dans l'algorithme Q-learning, que représente la valeur `Q(s, a)` ?",
+        "en": "In the Q-learning algorithm, what does the value `Q(s, a)` represent?"
+      },
+      "options": [
+        {
+          "fr": "La récompense future attendue en choisissant a dans l'état s",
+          "en": "The expected future reward of choosing a in state s"
+        },
+        {
+          "fr": "La probabilité que l'état s apparaisse",
+          "en": "The probability that state s occurs"
+        },
+        {
+          "fr": "Le nombre de fois où l'action a a été essayée",
+          "en": "The number of times action a has been tried"
+        },
+        {
+          "fr": "La récompense immédiate uniquement, sans tenir compte du futur",
+          "en": "Only the immediate reward, ignoring the future"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "`Q(s, a)` estime la récompense cumulée espérée (actualisée) si l'agent effectue l'action a dans l'état s, puis agit de façon optimale. Elle est mise à jour à chaque transition par la règle de Bellman. Ce n'est ni une probabilité d'état, ni un compteur, ni la seule récompense immédiate.",
+        "en": "`Q(s, a)` estimates the expected (discounted) cumulative reward if the agent performs action a in state s, then acts optimally. It is updated at each transition by the Bellman rule. It is neither a state probability, nor a counter, nor the immediate reward alone."
+      }
+    },
+    {
+      "code": "LPD-010",
+      "difficulty": "medium",
+      "tags": [
+        "online-learning",
+        "streaming",
+        "paradigms"
+      ],
+      "text": {
+        "fr": "Dans quel cas l'apprentissage en ligne (incrémental) est-il approprié ?",
+        "en": "When is online (incremental) learning appropriate?"
+      },
+      "options": [
+        {
+          "fr": "Quand toutes les données tiennent dans un fichier statique qui ne change jamais",
+          "en": "When all the data fit in a static file that never changes"
+        },
+        {
+          "fr": "Quand le modèle ne doit jamais être mis à jour après l'entraînement",
+          "en": "When the model must never be updated after training"
+        },
+        {
+          "fr": "Quand les données arrivent en continu, sous forme de flux",
+          "en": "When data arrive continuously as a stream"
+        },
+        {
+          "fr": "Quand aucune donnée n'est disponible du tout",
+          "en": "When no data is available at all"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "L'apprentissage en ligne met le modèle à jour au fur et à mesure de l'arrivée des données, sans tout réentraîner : il convient aux flux (transactions, capteurs) ou aux données trop volumineuses pour la mémoire. Un jeu statique se traite plutôt par lots.",
+        "en": "Online learning updates the model as data arrive, without retraining everything: it suits streams (transactions, sensors) or data too large for memory. A static dataset is rather processed in batches."
+      }
+    },
+    {
+      "code": "LPD-011",
+      "difficulty": "medium",
+      "tags": [
+        "active-learning",
+        "labeling",
+        "paradigms"
+      ],
+      "text": {
+        "fr": "Que fait l'apprentissage actif (active learning) ?",
+        "en": "What does active learning do?"
+      },
+      "options": [
+        {
+          "fr": "Il étiquette automatiquement toutes les données sans intervention humaine",
+          "en": "It automatically labels all the data with no human intervention"
+        },
+        {
+          "fr": "Il supprime les exemples les plus difficiles du jeu d'entraînement",
+          "en": "It removes the hardest examples from the training set"
+        },
+        {
+          "fr": "Il entraîne le modèle uniquement pendant la nuit",
+          "en": "It trains the model only during the night"
+        },
+        {
+          "fr": "Il choisit les exemples les plus utiles à faire étiqueter",
+          "en": "It picks the most useful examples to label"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Le modèle demande à un annotateur (l'oracle) d'étiqueter les exemples dont il est le plus incertain ou qui l'informent le plus. On réduit ainsi le coût d'annotation. Il n'étiquette pas tout seul et ne supprime pas les cas difficiles.",
+        "en": "The model asks an annotator (the oracle) to label the examples it is most uncertain about or that inform it the most. Annotation cost is thus reduced. It does not label everything by itself and does not remove hard cases."
+      }
+    },
+    {
+      "code": "LPD-012",
+      "difficulty": "medium",
+      "tags": [
+        "federated-learning",
+        "privacy",
+        "paradigms"
+      ],
+      "text": {
+        "fr": "Qu'est-ce que l'apprentissage fédéré (federated learning) ?",
+        "en": "What is federated learning?"
+      },
+      "options": [
+        {
+          "fr": "Entraîner sur de nombreux appareils sans rassembler les données brutes",
+          "en": "Training on many devices without gathering raw data"
+        },
+        {
+          "fr": "Fusionner plusieurs bases de données dans un entrepôt unique avant l'entraînement",
+          "en": "Merging several databases into one warehouse before training"
+        },
+        {
+          "fr": "Entraîner un modèle uniquement sur des données publiques accessibles à tous",
+          "en": "Training a model only on openly available public data"
+        },
+        {
+          "fr": "Répéter le même entraînement une nouvelle fois sur un seul serveur",
+          "en": "Repeating the same training run again on one server"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Chaque appareil (smartphone, hôpital) entraîne localement le modèle sur ses propres données et n'envoie que des mises à jour de paramètres, agrégées par un serveur. Cela protège la confidentialité, contrairement à une centralisation des données.",
+        "en": "Each device (smartphone, hospital) trains the model locally on its own data and only sends parameter updates, aggregated by a server. This protects privacy, unlike centralizing the data."
+      }
+    },
+    {
+      "code": "LPD-013",
+      "difficulty": "hard",
+      "tags": [
+        "reinforcement-learning",
+        "discount-factor"
+      ],
+      "text": {
+        "fr": "En apprentissage par renforcement, que signifie un facteur d'actualisation γ proche de 0 ?",
+        "en": "In reinforcement learning, what does a discount factor γ close to 0 mean?"
+      },
+      "options": [
+        {
+          "fr": "L'agent privilégie fortement les récompenses lointaines",
+          "en": "The agent strongly favors distant rewards"
+        },
+        {
+          "fr": "L'agent ignore complètement les récompenses",
+          "en": "The agent completely ignores rewards"
+        },
+        {
+          "fr": "L'agent privilégie les récompenses immédiates",
+          "en": "The agent favors immediate rewards"
+        },
+        {
+          "fr": "L'agent n'explore jamais l'environnement",
+          "en": "The agent never explores the environment"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Le facteur γ pondère les récompenses futures : proche de 0, l'agent est myope et ne valorise que le gain immédiat ; proche de 1, il tient compte du long terme. Il n'ignore pas les récompenses et ne détermine pas l'exploration.",
+        "en": "The factor γ weights future rewards: close to 0, the agent is short-sighted and only values immediate gain; close to 1, it takes the long term into account. It does not ignore rewards and does not determine exploration."
+      }
+    },
+    {
+      "code": "LPD-014",
+      "difficulty": "easy",
+      "tags": [
+        "reinforcement-learning",
+        "policy"
+      ],
+      "text": {
+        "fr": "Qu'est-ce qu'une politique (policy) en apprentissage par renforcement ?",
+        "en": "What is a policy in reinforcement learning?"
+      },
+      "options": [
+        {
+          "fr": "Un règlement qui limite l'accès aux données",
+          "en": "A rule that restricts access to the data"
+        },
+        {
+          "fr": "Une correspondance entre chaque état et une action",
+          "en": "A mapping from each state to an action"
+        },
+        {
+          "fr": "Le nombre d'épisodes d'entraînement",
+          "en": "The number of training episodes"
+        },
+        {
+          "fr": "La somme de toutes les récompenses reçues",
+          "en": "The sum of all received rewards"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "La politique définit le comportement de l'agent : pour chaque état, quelle action (ou quelle distribution d'actions) choisir. L'objectif de l'apprentissage est de trouver la politique qui maximise la récompense cumulée. Les autres propositions décrivent des notions sans lien.",
+        "en": "The policy defines the agent's behavior: for each state, which action (or which distribution of actions) to choose. The goal of learning is to find the policy that maximizes the cumulative reward. The other options describe unrelated notions."
+      }
     }
   ]
 }

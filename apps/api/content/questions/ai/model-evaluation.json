@@ -276,6 +276,297 @@
         "fr": "Un AUC de 1 indique une séparation parfaite ; il est indépendant du seuil de décision choisi.",
         "en": "An AUC of 1 indicates perfect separation; it is independent of the chosen decision threshold."
       }
+    },
+    {
+      "code": "EVL-009",
+      "difficulty": "easy",
+      "tags": [
+        "model-evaluation",
+        "regression",
+        "rmse"
+      ],
+      "text": {
+        "fr": "Quelle métrique convient pour évaluer un modèle qui prédit le prix de logements ?",
+        "en": "Which metric is suitable to evaluate a model that predicts house prices?"
+      },
+      "options": [
+        {
+          "fr": "L'exactitude (accuracy)",
+          "en": "Accuracy"
+        },
+        {
+          "fr": "La RMSE (racine de l'erreur quadratique moyenne)",
+          "en": "The RMSE (root mean squared error)"
+        },
+        {
+          "fr": "Le score F1",
+          "en": "The F1 score"
+        },
+        {
+          "fr": "L'AUC-ROC",
+          "en": "The ROC AUC"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "Le prix est une valeur continue : il s'agit d'une régression, évaluée par une erreur comme la RMSE ou la MAE. L'exactitude, le score F1 et l'AUC-ROC sont des métriques de classification.",
+        "en": "The price is a continuous value: this is a regression, evaluated by an error such as the RMSE or the MAE. Accuracy, the F1 score and the ROC AUC are classification metrics."
+      }
+    },
+    {
+      "code": "EVL-010",
+      "difficulty": "easy",
+      "tags": [
+        "model-evaluation",
+        "baseline",
+        "methodology"
+      ],
+      "text": {
+        "fr": "Pourquoi compare-t-on un modèle à une référence simple (baseline) ?",
+        "en": "Why is a model compared with a simple baseline?"
+      },
+      "options": [
+        {
+          "fr": "Pour réduire automatiquement le temps d'entraînement",
+          "en": "To automatically reduce training time"
+        },
+        {
+          "fr": "Pour éviter d'utiliser un jeu de test",
+          "en": "To avoid using a test set"
+        },
+        {
+          "fr": "Pour garantir une exactitude de 100 %",
+          "en": "To guarantee 100% accuracy"
+        },
+        {
+          "fr": "Pour vérifier que le modèle apporte vraiment quelque chose",
+          "en": "To check the model really adds value"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Une baseline (par exemple prédire la classe majoritaire ou la moyenne) donne un point de comparaison : un modèle complexe qui ne fait pas mieux n'a aucun intérêt. Cette comparaison ne réduit pas le temps d'entraînement, ne remplace pas le jeu de test et ne garantit aucune exactitude.",
+        "en": "A baseline (for example predicting the majority class or the mean) provides a point of comparison: a complex model that does no better is of no interest. This comparison does not reduce training time, does not replace the test set and guarantees no accuracy."
+      }
+    },
+    {
+      "code": "EVL-011",
+      "difficulty": "medium",
+      "tags": [
+        "model-evaluation",
+        "regression",
+        "mse",
+        "calculation"
+      ],
+      "text": {
+        "fr": "Un modèle de régression commet des erreurs de +2, −2, +4 et −4. Quelle est l'erreur quadratique moyenne (MSE) ?",
+        "en": "A regression model makes errors of +2, −2, +4 and −4. What is the mean squared error (MSE)?"
+      },
+      "options": [
+        {
+          "fr": "10",
+          "en": "10"
+        },
+        {
+          "fr": "0",
+          "en": "0"
+        },
+        {
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "fr": "40",
+          "en": "40"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "On élève chaque erreur au carré : 4, 4, 16 et 16, soit une somme de 40, puis on divise par 4 observations : MSE = 10. La moyenne des erreurs signées vaut 0 car elles s'annulent, la MAE vaut 3, et 40 est la somme des carrés non divisée.",
+        "en": "Each error is squared: 4, 4, 16 and 16, giving a sum of 40, then divided by 4 observations: MSE = 10. The mean of the signed errors is 0 because they cancel out, the MAE is 3, and 40 is the sum of squares not divided."
+      }
+    },
+    {
+      "code": "EVL-012",
+      "difficulty": "medium",
+      "tags": [
+        "model-evaluation",
+        "regression",
+        "r-squared"
+      ],
+      "text": {
+        "fr": "Que signifie un coefficient de détermination R² égal à 0 ?",
+        "en": "What does a coefficient of determination R² equal to 0 mean?"
+      },
+      "options": [
+        {
+          "fr": "Le modèle prédit parfaitement toutes les valeurs",
+          "en": "The model predicts every value perfectly"
+        },
+        {
+          "fr": "Le modèle se trompe toujours dans le même sens",
+          "en": "The model is always wrong in the same direction"
+        },
+        {
+          "fr": "Le modèle ne fait pas mieux que la moyenne",
+          "en": "The model does no better than the mean"
+        },
+        {
+          "fr": "Le modèle a été entraîné sur zéro observation",
+          "en": "The model was trained on zero observations"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "R² compare l'erreur du modèle à celle d'un modèle constant qui prédit toujours la moyenne : R² = 1 signifie un ajustement parfait et R² = 0 signifie que le modèle n'apporte rien par rapport à cette moyenne. Il peut même devenir négatif sur de nouvelles données si le modèle est pire.",
+        "en": "R² compares the model's error with that of a constant model that always predicts the mean: R² = 1 means a perfect fit and R² = 0 means the model brings nothing compared with this mean. It can even become negative on new data if the model is worse."
+      }
+    },
+    {
+      "code": "EVL-013",
+      "difficulty": "medium",
+      "tags": [
+        "model-evaluation",
+        "multiclass",
+        "f1",
+        "averaging"
+      ],
+      "text": {
+        "fr": "En classification multiclasse, que calcule le score F1 macro ?",
+        "en": "In multiclass classification, what does the macro F1 score compute?"
+      },
+      "options": [
+        {
+          "fr": "Un F1 global sur l'ensemble des prédictions regroupées",
+          "en": "One global F1 over all the pooled predictions"
+        },
+        {
+          "fr": "Le F1 de la classe majoritaire uniquement",
+          "en": "The F1 of the majority class only"
+        },
+        {
+          "fr": "Le F1 pondéré par la taille de chaque classe",
+          "en": "The F1 weighted by the size of each class"
+        },
+        {
+          "fr": "La moyenne simple des F1 de chaque classe",
+          "en": "The simple average of each class's F1"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "fr": "Le F1 macro calcule un F1 par classe puis en fait la moyenne simple : chaque classe compte autant, quelle que soit sa taille. Le F1 micro regroupe toutes les prédictions, et le F1 pondéré tient compte du nombre d'exemples de chaque classe.",
+        "en": "The macro F1 computes one F1 per class then takes the simple average: each class counts equally, whatever its size. The micro F1 pools all predictions, and the weighted F1 takes into account the number of examples in each class."
+      }
+    },
+    {
+      "code": "EVL-014",
+      "difficulty": "medium",
+      "tags": [
+        "model-evaluation",
+        "f-beta",
+        "recall"
+      ],
+      "text": {
+        "fr": "Dans le score Fβ, que privilégie une valeur β = 2 ?",
+        "en": "In the Fβ score, what does a value β = 2 favor?"
+      },
+      "options": [
+        {
+          "fr": "Le rappel, plus important que la précision",
+          "en": "Recall, weighted more than precision"
+        },
+        {
+          "fr": "La précision, plus importante que le rappel",
+          "en": "Precision, weighted more than recall"
+        },
+        {
+          "fr": "L'exactitude globale uniquement",
+          "en": "Overall accuracy only"
+        },
+        {
+          "fr": "Un poids identique pour précision et rappel",
+          "en": "An equal weight for precision and recall"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "fr": "Le paramètre β règle l'importance du rappel : β = 1 donne le score F1 (poids égaux), β = 2 pondère davantage le rappel (utile quand manquer un positif coûte cher, comme en dépistage), et β = 0,5 favorise la précision.",
+        "en": "The parameter β sets the importance of recall: β = 1 gives the F1 score (equal weights), β = 2 weights recall more (useful when missing a positive is costly, as in screening), and β = 0.5 favors precision."
+      }
+    },
+    {
+      "code": "EVL-015",
+      "difficulty": "hard",
+      "tags": [
+        "model-evaluation",
+        "confusion-matrix",
+        "specificity",
+        "calculation"
+      ],
+      "text": {
+        "fr": "Matrice de confusion : VP = 30, FN = 10, FP = 20, VN = 140. Quelle est la spécificité ?",
+        "en": "Confusion matrix: TP = 30, FN = 10, FP = 20, TN = 140. What is the specificity?"
+      },
+      "options": [
+        {
+          "fr": "75 %",
+          "en": "75%"
+        },
+        {
+          "fr": "60 %",
+          "en": "60%"
+        },
+        {
+          "fr": "87,5 %",
+          "en": "87.5%"
+        },
+        {
+          "fr": "85 %",
+          "en": "85%"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "fr": "Spécificité = VN / (VN + FP) = 140 / 160 = 87,5 %. Le rappel vaut 30 / 40 = 75 %, la précision 30 / 50 = 60 % et l'exactitude (30 + 140) / 200 = 85 %.",
+        "en": "Specificity = TN / (TN + FP) = 140 / 160 = 87.5%. Recall is 30 / 40 = 75%, precision 30 / 50 = 60% and accuracy (30 + 140) / 200 = 85%."
+      }
+    },
+    {
+      "code": "EVL-016",
+      "difficulty": "hard",
+      "tags": [
+        "model-evaluation",
+        "log-loss",
+        "probabilities"
+      ],
+      "text": {
+        "fr": "Un classifieur attribue une probabilité de 0,99 à la mauvaise classe. Quelle métrique pénalise le plus lourdement cette erreur ?",
+        "en": "A classifier assigns a probability of 0.99 to the wrong class. Which metric penalizes this error the most heavily?"
+      },
+      "options": [
+        {
+          "fr": "L'exactitude (accuracy)",
+          "en": "Accuracy"
+        },
+        {
+          "fr": "La perte logarithmique (log loss)",
+          "en": "The logarithmic loss (log loss)"
+        },
+        {
+          "fr": "Le rappel",
+          "en": "Recall"
+        },
+        {
+          "fr": "La précision",
+          "en": "Precision"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "fr": "La perte logarithmique (entropie croisée) évalue la qualité des probabilités prédites : une erreur commise avec une forte confiance est très pénalisée, car −log(p) devient grand quand p est proche de 0. L'exactitude, la précision et le rappel ne regardent que la classe prédite, pas la confiance.",
+        "en": "The logarithmic loss (cross-entropy) evaluates the quality of the predicted probabilities: an error made with high confidence is heavily penalized, because −log(p) becomes large when p is close to 0. Accuracy, precision and recall only look at the predicted class, not the confidence."
+      }
     }
   ]
 }
